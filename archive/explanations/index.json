@@ -4153,12 +4153,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of Bill Miller's quote is accurate but omits the attribution marker 'Bill Miller likes to remind us that', which is present in the source text.; The Chinese text includes a meta-commentary ('This argument is based on...') that is not explicitly detailed as such in the source evidence, though it ac"
     },
     "marks-11862d6247a0d0": {
-      "at": "2026-11-25T14:01:02+00:00",
+      "at": "2026-11-28T19:58:19+00:00",
       "status": "retry",
       "inputHash": "8a54ce4367408a355610a551accece5191d93368a7e7fde43eff34491697a0be",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-28T14:01:02+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s20-s23) does not contain the specific phrase 'fallacy of assuming a single price' or explicitly name this concept as a 'fallacy'. The content describes market dynamics and price uncertainty but does not use the canonical term 'Fallacy of a Single Price Assumption'.; The source text (s20-s23) mentions 'G"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-01T19:58:19+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the source text (s23). The source states: 'Assets are being valued based on what people will pay for them'. The translation incorrectly adds 'which is the goal', implying that paying what people will pay is the objective, whereas the cont"
     },
     "marks-7344b034ec8674": {
       "at": "2026-11-26T23:01:33+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-28T19:55:46+00:00"
+  "updatedAt": "2026-11-28T19:58:19+00:00"
 }
