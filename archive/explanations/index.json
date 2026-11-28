@@ -3849,12 +3849,12 @@
       "reason": "JSONDecodeError: Extra data: line 1 column 1639 (char 1638)"
     },
     "marks-9d549bcb95c052": {
-      "at": "2026-11-25T13:34:43+00:00",
+      "at": "2026-11-28T19:35:03+00:00",
       "status": "retry",
       "inputHash": "08a20ae3e9880d050f2e13526d721b99fb23111f5608e05b94528f901ea25919",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-28T13:34:43+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the content section contains a factual error regarding the source text: it states 'interest rates near zero' whereas the source (s14) specifies 'interest rates near zero can fail to produce a strong rebound', which is accurate; however, the phrasing 'Fed bond buying reduction did not bring on h"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-01T19:35:03+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the content section incorrectly states 'interest rates near zero' instead of 'interest rates near zero can fail to produce a strong rebound', missing the conditional failure aspect present in s14.; The Chinese text adds specific details about 'unanimous expectations' and 'Fed bond buying reduct"
     },
     "marks-60fc27c3fdbd0f": {
       "at": "2026-11-27T21:52:01+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-28T19:33:48+00:00"
+  "updatedAt": "2026-11-28T19:35:03+00:00"
 }
