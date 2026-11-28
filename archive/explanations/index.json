@@ -558,20 +558,20 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 400"
     },
     "vinall-2c8021ee8f5f62": {
-      "at": "2026-11-25T13:24:59+00:00",
+      "at": "2026-11-28T19:09:55+00:00",
       "status": "retry",
       "inputHash": "31008bb54652daf1224abce54b2998f44b943f9b08078fbd3365b56bca57362c",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-28T13:24:59+00:00",
+      "failures": 8,
+      "nextAttemptAt": "2026-12-01T19:09:55+00:00",
       "reason": "ValueError: Unsupported numerical claim: 9"
     },
     "webb-38c6e1d522bcc3": {
-      "at": "2026-11-25T12:58:37+00:00",
+      "at": "2026-11-28T19:04:15+00:00",
       "status": "retry",
       "inputHash": "45538c74bfcc56378ef59e18952471103c113462d915d0f8b685e81dd1569a80",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-28T12:58:37+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of 'Hong Kong will never die' is accurate to the source.; The name 'Leung Kwok-wun' is correctly translated from 'Long Hair' Leung Kwok-wun (as per canonical names provided in the prompt context, though not explicitly listed in the JSON input, it is a well-known figure and the translation is faith"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-01T19:04:15+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states Webb's cancer was prostate cancer; source s0 confirms it was throat/salivary gland cancer ('salivary glands', 'throat easily dried up').; The English text claims he invested over HK$10 million manually collecting data; source s2 says he spent over 10 million HKD hiring people to collec"
     },
     "buffett-8cfe0c548fe1a9": {
       "at": "2026-11-26T08:56:42+00:00",
@@ -622,12 +622,12 @@
       "reason": "ValueError: Unsupported numerical claim: 6"
     },
     "lilu-26e7f20245e789": {
-      "at": "2026-11-25T13:32:17+00:00",
+      "at": "2026-11-28T19:01:09+00:00",
       "status": "retry",
       "inputHash": "f5d65497be8780448e85ddf4def2f657ae0c873ab9b32528286ad0200f342815",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-28T13:32:17+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not contain the specific phrase 'beyond temporal and spatial constraints' (transcending time and space); it only states teachings will continue to spread/impact. This is an editorial expansion.; The source text does not explicitly mention 'empirical data' or 'verifiable empirical data'; it simply say"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-01T19:01:09+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s5) states teachings will 'spread, inspire and impact', but the content claims they will 'impact the world even more profoundly'. The phrase 'even more profoundly' is an unwritten intensifier not present in the original quote.; The source text mentions Li Lu's essay title as 'Remembering My Teacher Charl"
     },
     "buffett-af803f0ccc1d8b": {
       "at": "2026-11-26T01:15:14+00:00",
@@ -1288,12 +1288,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1986"
     },
     "pabrai-d094a7f0cb80e3": {
-      "at": "2026-11-25T15:06:13+00:00",
+      "at": "2026-11-28T19:04:02+00:00",
       "status": "retry",
       "inputHash": "34a66e6c78df0fad16d49c7ad57b0a7e43788dfc29f1c7bc0622de445f9dcd1c",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-28T15:06:13+00:00",
-      "reason": "ValueError: Unsupported scaled numerical claim: 25"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-01T19:04:02+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the anecdote to Pabrai as if he were bidding for a lunch with Buffett; however, the source (s3, s4, s5) clearly states that Mohnish Li was the one bidding and paying the tuition.; The English text claims Pabrai's net worth was $84 million in 2007, whereas the source (s3) explicitly"
     },
     "pabrai-7bfbc5a1d4d5fb": {
       "at": "2026-11-26T01:33:48+00:00",
@@ -2096,12 +2096,12 @@
       "reason": "JSONDecodeError: Expecting ':' delimiter: line 1 column 666 (char 665)"
     },
     "vinall-5d9ce22dd4537e": {
-      "at": "2026-11-25T13:19:38+00:00",
+      "at": "2026-11-28T19:07:28+00:00",
       "status": "retry",
       "inputHash": "2415fa16d12887ffcf317a2f26cf7a36573dc7b68ffad00ac6ac325024fd43d1",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-28T13:19:38+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text contains a fabricated quote attributed to Graham: 'why one should not simply buy the most promising looking growth companies and let the cash roll in.' The source (s16) only records Graham's rhetorical question as 'why not simply buy the most promising looking growth companies and let the cash roll in?' "
+      "failures": 8,
+      "nextAttemptAt": "2026-12-01T19:07:28+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text contains a factual error: it states Graham 'rhetorically questioned why one should not simply buy...', whereas the source (s16) indicates he asked rhetorically 'why not simply buy... and let the cash roll in?', implying the action is positive, which Graham then refutes. The translation misrepresents the "
     },
     "vinall-0316198ffd7198": {
       "at": "2026-11-28T17:22:21+00:00",
@@ -2128,12 +2128,12 @@
       "reason": "ValueError: Unsupported numerical claim: 12"
     },
     "vinall-53f42cca11bfa3": {
-      "at": "2026-11-25T13:04:06+00:00",
+      "at": "2026-11-28T19:03:08+00:00",
       "status": "retry",
       "inputHash": "14d4f420a6eed2b73323d44a7dc800c66c244ace8bc033a5326f74b876c5360f",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-28T13:04:06+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text contains factual errors regarding the source material: it incorrectly states that MITIMCo 'actively sought to establish deep connections with investors' and 'refused to view itself merely as a passive asset management entity,' whereas the transcript (s1-s2) indicates MITIMCo was the one reaching out to V"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-01T19:03:08+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'MITIMCo' as the entity with the largest endowment; source s1 identifies 'MIT's Endowment' as the large entity, while MITIMCo is the company Joel Cohen works for.; The English text claims Vinall was invited to visit and listen to his philosophy by an institutional investor; source s2 c"
     },
     "lilu-a3cf37658bd8ce": {
       "at": "2026-11-26T09:17:07+00:00",
@@ -2144,11 +2144,11 @@
       "reason": "ValueError: Bilingual editorial review: The English summary incorrectly states that US-led sanctions 'inadvertently provided vital market demand' for China's semiconductor industry. The source text (s10) explicitly states the opposite: 'US-led technology sanctions... became a blessing in disguise because it allowed this industry to obtain one of the most preci"
     },
     "vinall-c550c8c4eb0384": {
-      "at": "2026-11-25T13:07:55+00:00",
+      "at": "2026-11-28T19:06:14+00:00",
       "status": "retry",
       "inputHash": "1185e6ae44c1d49db2209f103b06e68c24940b3693da4234b57d2ceb975c3565",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-28T13:07:55+00:00",
+      "failures": 8,
+      "nextAttemptAt": "2026-12-01T19:06:14+00:00",
       "reason": "ValueError: Unsupported numerical claim: 1990"
     },
     "webb-d8610db2454149": {
@@ -2556,11 +2556,11 @@
       "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it states 'undistributed profits' were predicted and came to '$40 million', but the source text (s7) specifies these are 'undistributed operating earnings'.; The English translation incorrectly claims this figure was 'completely not included in reported earnings'. The sou"
     },
     "webb-0ba17a64cdb8de": {
-      "at": "2026-11-25T15:06:34+00:00",
+      "at": "2026-11-28T19:10:50+00:00",
       "status": "retry",
       "inputHash": "0001c12e5e95f69b91beb74f161aa40226e07ebc2f9b8c81554f739975f92478",
-      "failures": 6,
-      "nextAttemptAt": "2026-11-28T15:06:34+00:00",
+      "failures": 7,
+      "nextAttemptAt": "2026-12-01T19:10:50+00:00",
       "reason": "ValueError: Unsupported numerical claim: 2"
     },
     "buffett-9169b59ba08b0c": {
@@ -3177,12 +3177,12 @@
       "reason": "ValueError: Unsupported numerical claim: 2016"
     },
     "mclemore-cafc5fef7f0e8b": {
-      "at": "2026-11-25T15:09:04+00:00",
+      "at": "2026-11-28T19:11:30+00:00",
       "status": "retry",
       "inputHash": "1829b13b624cedc4be6a216919b3a4eaafd6d6f7ed31a3e6f4092855f2a8aba8",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-28T15:09:04+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 2008"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-01T19:11:30+00:00",
+      "reason": "ValueError: Incomplete AI Write at 3200 tokens"
     },
     "marks-6932069018106d": {
       "at": "2026-11-27T21:51:57+00:00",
@@ -3345,12 +3345,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "marks-10f074d6974836": {
-      "at": "2026-11-25T13:02:38+00:00",
+      "at": "2026-11-28T19:07:58+00:00",
       "status": "retry",
       "inputHash": "4d773d9bcb2a77424b53be8a331cb0f2c1235521d934e6735ed03717dbee1e69",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-28T13:02:38+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 97%"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-01T19:07:58+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 7"
     },
     "marks-969e63ca9662d0": {
       "at": "2026-11-26T09:30:47+00:00",
@@ -4641,11 +4641,11 @@
       "reason": "ValueError: Unsupported numerical claim: 0.50"
     },
     "berkowitz-7aacda9994cc0c": {
-      "at": "2026-11-25T13:08:48+00:00",
+      "at": "2026-11-28T19:12:02+00:00",
       "status": "retry",
       "inputHash": "7d8a2e2629f6bcaa257d638a062459f24201354dd1c5420697f0d3e2b4cb1eca",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-28T13:08:48+00:00",
+      "failures": 8,
+      "nextAttemptAt": "2026-12-01T19:12:02+00:00",
       "reason": "ValueError: Unsupported numerical claim: 12"
     },
     "berkowitz-5e514b72ec1a07": {
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-28T18:26:59+00:00"
+  "updatedAt": "2026-11-28T19:12:02+00:00"
 }
