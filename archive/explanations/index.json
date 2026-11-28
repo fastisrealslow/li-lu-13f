@@ -654,12 +654,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text in the source (s5) ends abruptly mid-sentence ('when it was bought and'), but the provided translation completes the thought with 'transaction records,' which is an unwritten completion not found in the source.; The English text in the source (s5) contains a factual error regarding John Arrillaga's death"
     },
     "vinall-c919ac8b6b58c4": {
-      "at": "2026-11-25T13:14:02+00:00",
+      "at": "2026-11-28T19:17:58+00:00",
       "status": "retry",
       "inputHash": "5af4c68010fe5d16e180b31a59d9e58951db06672d9fbd70506aed811829e319",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-28T13:14:02+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Ohio' for Omaha; adding it is an unwritten addition.; The source states Buffett's meeting was his 'final', but the context implies it was a regular annual meeting in 2025 (as he is alive), making 'final' potentially factually unsupported without external knowledge."
+      "failures": 8,
+      "nextAttemptAt": "2026-12-01T19:17:58+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states the recording date as May 22, 2025, while the ASR transcript (s0) explicitly says 'Thursday, the 22nd of May, 2025' but does not specify the month; however, contextually it refers to April travel and spring break, making May plausible. But wait — s0 says '[00:00] Postcard from around t"
     },
     "buffett-d5e534b6a5c51f": {
       "at": "2026-11-28T08:48:33+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-28T19:16:31+00:00"
+  "updatedAt": "2026-11-28T19:17:58+00:00"
 }
