@@ -1056,12 +1056,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1999"
     },
     "pabrai-1410746e64c5fd": {
-      "at": "2026-11-25T13:54:50+00:00",
+      "at": "2026-11-28T18:22:12+00:00",
       "status": "retry",
       "inputHash": "1f11cf62d1efe16e7efd29c8dc84a86a9d428dd71d3cace8e4f7a2e00a056dfa",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-28T13:54:50+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0]` incorrectly attributes the view that 'even with exceptional management, mediocre moats are not ideal combinations' to Pabrai. Source `s13` states: 'We can have a situation where management is exceptional, but the moat is mediocre, and that is not so good.' The source doe"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-01T18:22:12+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'under-promise and over-deliver' instead of the source's 'under-promise and over-deliver'. The Chinese text correctly translates this as 'low expectation high delivery', but the English version has a typo in the first part.; The phrase 'genes for generating shareholder returns' "
     },
     "buffett-30a507095b61cd": {
       "at": "2026-11-26T01:24:05+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-28T18:15:28+00:00"
+  "updatedAt": "2026-11-28T18:22:12+00:00"
 }
