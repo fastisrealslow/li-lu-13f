@@ -840,12 +840,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states the script was written by a 'speechwriter' for Saddam Hussein; the content claims it was 'humorously noted had previously been used for Saddam Hussein', implying the speechwriter wrote it for him. This is an unsupported inference about the speechwriter's identity or past work, not explicitly s"
     },
     "buffett-d6f1a801f004df": {
-      "at": "2026-11-25T12:55:06+00:00",
+      "at": "2026-11-28T17:19:40+00:00",
       "status": "retry",
       "inputHash": "5e6f0af3b4f6b4986097903db9bab953daf45a3d009a0aabf2c838c01c2a8e57",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-28T12:55:06+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-01T17:19:40+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: 'investing more than a dollar of cost' is incorrect. The source text says 'creating more than a dollar of present value by investing', implying the investment itself creates value, not that it costs more than a dollar to create value.; The phrase 'where one can create mor"
     },
     "buffett-56163a42ef5133": {
       "at": "2026-11-27T22:14:24+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-28T17:19:28+00:00"
+  "updatedAt": "2026-11-28T17:19:40+00:00"
 }
