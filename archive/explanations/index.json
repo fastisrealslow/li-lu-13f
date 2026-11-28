@@ -3313,12 +3313,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese translation incorrectly attributes the quote 'It was too good to be true' and 'What were they thinking?' as being listed by Marks; the source text (s2) only quotes 'What were they thinking?', omitting the first phrase.; The Chinese translation adds specific examples ('Peter Pan', 'flight is physically impossi"
     },
     "marks-88f102e1c2bfef": {
-      "at": "2026-11-25T15:20:27+00:00",
+      "at": "2026-11-28T19:55:46+00:00",
       "status": "retry",
       "inputHash": "2d6c9d04590f9312913d773b79aeb2f90e12d5a15170b597e0163f7689d5bbd1",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-28T15:20:27+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 20"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-01T19:55:46+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0]` incorrectly paraphrases the source text by adding 'or downgraded' (line 2) and 'unforeseen disasters' (line 3), which are not explicitly stated in s18 or s20. The phrase 'cannot produce dependable results' is an interpretation, not a direct quote from the provided eviden"
     },
     "marks-6b3b7eccb7e22b": {
       "at": "2026-11-26T01:21:50+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-28T19:50:30+00:00"
+  "updatedAt": "2026-11-28T19:55:46+00:00"
 }
