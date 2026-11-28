@@ -944,12 +944,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) contains Hindi ('main kya maza hai') which translates to 'what is the fun in easy questions?'. The English paraphrase correctly captures this meaning but does not explicitly note the original language of the quote, which could be considered a minor fidelity issue regarding direct speech attribution.;"
     },
     "vinall-467e0c3e85b252": {
-      "at": "2026-11-25T13:14:33+00:00",
+      "at": "2026-11-28T17:32:34+00:00",
       "status": "retry",
       "inputHash": "3c5008a532056a12133be0fedb68b589cd812015b73371bc08cb6d373af1e3c8",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-28T13:14:33+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-01T17:32:34+00:00",
+      "reason": "ValueError: Bilingual editorial review: Author name mismatch: Source s6/s7/s8 refers to 'Rob Vinall' (English) but the content section lists 'Rob Vinall' in English while Chinese header says 'Core Argument...' which is generic. The source text does not explicitly state 'Rob Vinall argues', it is an ASR transcript of Will Lundin speaking about his grandfather a"
     },
     "buffett-87787b7bbb5dca": {
       "at": "2026-11-25T15:00:20+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-28T17:32:21+00:00"
+  "updatedAt": "2026-11-28T17:32:34+00:00"
 }
