@@ -2266,12 +2266,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text contains an unverified claim: 'reinvestment is a core element distinguishing successful enterprises from mediocre ones' (reinvestment is a core element distinguishing successful enterprises from mediocre ones). The source text does not make this specific comparative distinction; it only states that reinv"
     },
     "buffett-c2573b3eeb21ad": {
-      "at": "2026-11-25T13:38:07+00:00",
+      "at": "2026-11-28T18:07:43+00:00",
       "status": "retry",
       "inputHash": "8e71a2ba74522d62338498a87e123af65d81bececfc8e967fd5c19eb023a0fa8",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-28T13:38:07+00:00",
-      "reason": "ValueError: Unsupported scaled numerical claim: 15"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-01T18:07:43+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text in the 'content' section contains a factual error regarding the Marmon acquisition percentage. The source (s12) states Buffett owns 64% and will purchase the remaining stock over six years. The content translation incorrectly states he 'successfully closed the Marmon acquisition, owning 64%', implying th"
     },
     "buffett-3970939bd1323c": {
       "at": "2026-11-26T21:58:25+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-28T18:07:40+00:00"
+  "updatedAt": "2026-11-28T18:07:43+00:00"
 }
