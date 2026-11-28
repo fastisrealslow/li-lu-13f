@@ -4305,12 +4305,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese translation incorrectly states the S&P 500 return as 'more than tripled' (221% is more than double, not triple). The English text correctly says 'achieved a 221% total return'.; The Chinese translation adds 'worth buying during the crisis' which is an interpretation not explicitly in the source; the source on"
     },
     "marks-4ec6eeb131b75c": {
-      "at": "2026-11-25T15:07:32+00:00",
+      "at": "2026-11-28T20:04:32+00:00",
       "status": "retry",
       "inputHash": "7e2a7cde23d4b45402dcea82291b62dcff4b24f2862493c31e820fa982c92700",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-28T15:07:32+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-01T20:04:32+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the content section contains significant factual errors regarding the source text.; Error 1: The source (s1) states 'high interest rates' enabled Wall Street to promise returns. The actual quote and context refer to 'high-enough ratings' making debt attractive, not high interest rates on mortga"
     },
     "mclemore-317d7c6b4d1fe9": {
       "at": "2026-11-26T22:58:44+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-28T20:00:41+00:00"
+  "updatedAt": "2026-11-28T20:04:32+00:00"
 }
