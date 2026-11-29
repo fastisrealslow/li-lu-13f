@@ -1040,12 +1040,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of the evidence text (s5) is missing; only the Chinese paraphrase is provided in the content section.; The English translation of the paragraph content is inaccurate: it claims Li Lu 'did not frame civilization versus the uneducated as a fundamental boundary,' but the source text explicitly states"
     },
     "lilu-cd61a9ec3c93bd": {
-      "at": "2026-11-26T22:05:33+00:00",
+      "at": "2026-11-29T23:05:54+00:00",
       "status": "retry",
       "inputHash": "e133997104dd032f27765b0d1513b83e318c1f7c64db4ae0e04bf465ede2a9a3",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T22:05:33+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T23:05:54+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly states that Li Lu argues the Keju system 'fundamentally solved the problems of governing a large empire.' The source text (s76) only says it provided the 'strongest guarantee' and 'made it possible,' not that it fully solved the problems. This is an overstateme"
     },
     "pabrai-d346f1bebb0f55": {
       "at": "2026-11-29T01:58:12+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-11-29T23:05:50+00:00"
+  "updatedAt": "2026-11-29T23:05:54+00:00"
 }
