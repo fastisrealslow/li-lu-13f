@@ -1936,12 +1936,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'this specific trip marked his first visit after the pre-pandemic regular pattern', whereas the source (s0) says it was his 'first trip to China for four years' and implies he traveled once a year since 2013 before the pandemic, suggesting the current trip is the first in four years ra"
     },
     "pabrai-1e956456cad67c": {
-      "at": "2026-11-26T22:39:33+00:00",
+      "at": "2026-11-29T23:50:46+00:00",
       "status": "retry",
       "inputHash": "067c627cd69870aa6bfc7d791a2ec58805940a9dbe1a08b37da77713f9f9c1e4",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T22:39:33+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s2) does not mention David Hawkins or his book 'Power Versus Force'; this is an invented attribution in the translation.; The source text (s3) describes a log scale of lies vs. truth but does not specify examples like dyeing hair or wearing a toupee; these are fabricated details.; The source text (s2) st"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T23:50:46+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Professor Scott', yet the content claims he mentioned Charlie Munger's 'latticework of mental models'.; The source text does not mention David Hawkins or his book 'Power Versus Force'; the content falsely attributes these to Pabrai.; The source text does not mention 'cognitive distortion"
     },
     "pabrai-d1dea134078fdc": {
       "at": "2026-11-27T10:11:03+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-11-29T23:50:28+00:00"
+  "updatedAt": "2026-11-29T23:50:46+00:00"
 }
