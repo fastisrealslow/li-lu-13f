@@ -4694,12 +4694,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese heading claims the shift is in 'Chinese Public Perception' (Chinese public's view of AI), but the source text (s0-s2) explicitly states that Rob Vinall argued this about *Western* companies' ability to compete and that skepticism flipped to fear about *Chinese* companies. The text does not mention Chinese pub"
     },
     "marks-3582a029e7c200": {
-      "at": "2026-11-26T09:16:25+00:00",
+      "at": "2026-11-29T14:35:17+00:00",
       "status": "retry",
       "inputHash": "1a845dca9addfdfe29ca516f82344bce7c4af1ea6d6337266479e861b249ce23",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T09:16:25+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s19) states that frontier labs score between 1 and 2 ('practically unknowable'), but the content section incorrectly attributes this specific quote to Howard Marks as if he were summarizing Claude's output. The text actually presents Claude's summary of its own judgment, not a direct quote from Marks.; T"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T14:35:17+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'equity gains' related to frontier labs 'goosed S&P 500 earnings in the second quarter'; it only says equity gains were related to this sector and describes the sector as 'least predictable'. The specific timing (Q2) and the causal link ('goosed') are editorial additions not"
     },
     "mclemore-f9530f786e15f6": {
       "at": "2026-11-29T02:27:45+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-29T14:33:18+00:00"
+  "updatedAt": "2026-11-29T14:35:17+00:00"
 }
