@@ -1032,12 +1032,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states '1960s to early 1970s' while the English source (s2) specifies 'late 1960s and early 70s'. The translation should be precise: 'late 1960s to early 1970s'.; The Chinese text uses 'Nifty 50', but the English source (s2) refers to it as 'the Nifty 50' (with an article). While not a factua"
     },
     "lilu-f461b1db08860a": {
-      "at": "2026-11-26T00:58:20+00:00",
+      "at": "2026-11-29T01:47:34+00:00",
       "status": "retry",
       "inputHash": "fe91358b1b252370a4dd769dcd3ebb85d02ab09ddb38e56614b6670717f30b3c",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T00:58:20+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains an editorial interpretation ('referred to in the text simply as') not present in the source evidence.; The English translation adds specific phrasing ('deep understanding', 'heart of education', 'cornerstones of Western civilization') that expands beyond the liter"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T01:47:34+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of the evidence text (s5) is missing; only the Chinese paraphrase is provided in the content section.; The English translation of the paragraph content is inaccurate: it claims Li Lu 'did not frame civilization versus the uneducated as a fundamental boundary,' but the source text explicitly states"
     },
     "lilu-cd61a9ec3c93bd": {
       "at": "2026-11-26T22:05:33+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-29T01:47:12+00:00"
+  "updatedAt": "2026-11-29T01:47:34+00:00"
 }
