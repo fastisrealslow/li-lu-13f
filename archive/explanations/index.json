@@ -4385,12 +4385,12 @@
       "reason": "ValueError: Bilingual editorial review: The English paraphrase incorrectly states 'Fund A's capital base was only about $50' as a rounded figure; the source text explicitly compares Fund B's $1,540 to Fund A's '$50', implying an exact comparison rather than an approximation. The phrase 'about $50' introduces unwarranted uncertainty not present in the source.; "
     },
     "mclemore-e2f1a12640c4d3": {
-      "at": "2026-11-26T01:01:35+00:00",
+      "at": "2026-11-29T02:21:04+00:00",
       "status": "retry",
       "inputHash": "34699a1d30b5ea3d40ff36369cd56a3837b23611f7f9a0c80b4c49a5d4ab42a8",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T01:01:35+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state the specific percentage increase in sale price for realtors selling their own homes (it says '3%+' but the reasoning about income outweighing effort is implied rather than stated as a fact).; The source mentions 'wounds left from 2008' as a possible influence on advisors' behavio"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T02:21:04+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text claims the portfolio was 'intended for capital appreciation based on their high-risk tolerance', but the source (s0) states the grandmother's hobby was stock picking and the user felt comfortable with a higher risk tolerance; it does not explicitly state the grandparents' original intent was capital appr"
     },
     "mclemore-3cfab01d768cef": {
       "at": "2026-11-29T01:56:22+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-29T02:20:26+00:00"
+  "updatedAt": "2026-11-29T02:21:04+00:00"
 }
