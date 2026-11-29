@@ -2364,12 +2364,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 1,076"
     },
     "buffett-66b41faf4e8b02": {
-      "at": "2026-11-26T09:04:01+00:00",
+      "at": "2026-11-29T13:58:53+00:00",
       "status": "retry",
       "inputHash": "122b63e206e086d89395c9c5cd41029a4c155659fa94278652243b1e3edf624f",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T09:04:01+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states 'American Express' as 'Amex', which is an abbreviation not used in formal shareholder letters; the source uses the full name.; The Chinese text claims the bond investment would deliver 'unchanged annual income of about $80 million', but the English source says '$80 million or so', impl"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T13:58:53+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'American Express purchases... completed in 1995' as costing '$1.3 billion', whereas the source (s13) explicitly says 'coincidentally, also cost $1.3 billion', implying both Coke and Amex investments each cost that amount; however, the Chinese translation omits the word 'also' before t"
     },
     "buffett-e9609ea16efe3e": {
       "at": "2026-11-29T01:53:35+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-29T13:57:22+00:00"
+  "updatedAt": "2026-11-29T13:58:53+00:00"
 }
