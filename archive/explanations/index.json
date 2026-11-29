@@ -2684,12 +2684,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'embodied understanding' in the content section uses a non-standard phrasing; the source text (s4) explicitly states 'no embodied understanding', which is a direct quote from Claude's argument as presented by Marks. The Chinese translation correctly renders this concept, but the English paraphr"
     },
     "marks-8e0ec13e9cb837": {
-      "at": "2026-11-26T09:22:35+00:00",
+      "at": "2026-11-29T14:35:46+00:00",
       "status": "retry",
       "inputHash": "aae29530db158796b78155e8b1ed83ba5a6857a0ebbd1ec074e3449497113e8e",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T09:22:35+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the 'A Look Under the Hood' article to Howard Marks in 2025-10-28. The source evidence (s1, s2) describes a meeting with a consultant and discusses a board survey regarding pension plans, but does not mention Howard Marks, Oaktree Capital, or the specific title 'A Look Under the Ho"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T14:35:46+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text contains a factual error: it states 'investors' have high ability/willingness, whereas the source (s2) explicitly refers to 'the plan' and 'its constituencies'.; The Chinese text incorrectly attributes the label 'protective' to the quadrant of 'low ability and low willingness', while s2 defines this as '"
     },
     "marks-ac11cf5787b86b": {
       "at": "2026-11-26T22:10:48+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-29T14:35:17+00:00"
+  "updatedAt": "2026-11-29T14:35:46+00:00"
 }
