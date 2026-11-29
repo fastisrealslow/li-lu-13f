@@ -2234,12 +2234,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "hawkins-07ba7351c5c8c9": {
-      "at": "2026-11-26T01:01:16+00:00",
+      "at": "2026-11-29T01:59:47+00:00",
       "status": "retry",
       "inputHash": "28f771b0e61a10ef0244a7223b6669523c73b870af745ae71f6edbbd8c140f94",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T01:01:16+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the source text (s14). The source states: 'the vast majority of the value of today's cable segment comes from two main things:' but cuts off without listing them. The translation incorrectly concludes with 'related to costs', implying the"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T01:59:47+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English paragraph incorrectly attributes the statement 'investors generally prefer a seller rather than a buyer role because sellers typically receive a premium' to Mason Hawkins. The source text (s13) states this preference is 'good old fashion business' and does not explicitly attribute it to Hawkins as an argument"
     },
     "buffett-a281a253c85fdf": {
       "at": "2026-11-26T01:33:07+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-29T01:58:42+00:00"
+  "updatedAt": "2026-11-29T01:59:47+00:00"
 }
