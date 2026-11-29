@@ -1120,12 +1120,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s25) contains the phrase 'any reason', but the Chinese translation uses 'for any reason' which is accurate; however, the English paraphrase in the content section adds 'without reporting usage or amounts' explicitly, while the source says 'you never need to tell me how much money you have taken, you neve"
     },
     "lilu-f9c5b8c9904f52": {
-      "at": "2026-11-26T09:05:26+00:00",
+      "at": "2026-11-29T13:54:22+00:00",
       "status": "retry",
       "inputHash": "9addc758852c86ede5329bd7c0146e09e1bab7e0e9d1ba6f26deda417cd8015c",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T09:05:26+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English paraphrase contains a factual error: it claims Li Lu 'never tried other methods' (s4), but the source text says he 'never really tried anything else' after hearing value investing for the first time, implying a specific context rather than an absolute lifetime claim.; The English paraphrase misquotes Warren B"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T13:54:22+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of 'DNA' in paragraph s12 (evidence) is a metaphorical interpretation not explicitly present in the source text ('DNAs of businesses'). While common in business analysis, the source uses it as a direct descriptor. The Chinese version also uses this metaphor directly, so the inconsistency lies only"
     },
     "vinall-2cbcc40389a099": {
       "at": "2026-11-28T17:20:12+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-29T13:52:50+00:00"
+  "updatedAt": "2026-11-29T13:54:22+00:00"
 }
