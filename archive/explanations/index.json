@@ -4465,12 +4465,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text contains a factual error: it states 'margin fears' (likely referring to short selling or margin trading fears) but the English source explicitly says 'sold off on margin fears'. In financial contexts regarding homebuilders, this usually refers to fear of falling prices leading to deleveraging. The transl"
     },
     "mclemore-eb19ffa8d4e786": {
-      "at": "2026-11-26T01:07:58+00:00",
+      "at": "2026-11-29T02:27:59+00:00",
       "status": "retry",
       "inputHash": "4fbf88bdecfcfab33383498bea4c83bf0994311f3102c9e4092f16203e0858e2",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T01:07:58+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states that the S&P returned '5.1% above Monday's close' and then claims this 'only annualizes to a whopping 9476% return'. The source (s2) says the market ended the week '5.1% above Monday's close', but it does not claim this represents a 9476% annualized return; that figure is mathematicall"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T02:27:59+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 2"
     },
     "marks-33ba7b1341d9b6": {
       "at": "2026-11-27T09:47:37+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-29T02:27:45+00:00"
+  "updatedAt": "2026-11-29T02:27:59+00:00"
 }
