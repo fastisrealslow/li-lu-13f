@@ -2612,12 +2612,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'book value grew from $19 to $59,377' while the source (s4) explicitly says it increased per-share book value by 6.4% and cites a growth from $19 to $59,377 in the context of total years since management took over, but the specific figure $59,377 is not present in s4; s4 only mentions "
     },
     "buffett-8ac7156186bd0c": {
-      "at": "2026-11-26T22:54:37+00:00",
+      "at": "2026-11-29T23:59:20+00:00",
       "status": "retry",
       "inputHash": "a337be1724e564a52815895e631949388fb8b28e32e5f0cd057710c493545c92",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T22:54:37+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text in the source (s4, s5) does not contain any explicit mention of 'Coca-Cola' as a consistent buyer of its own shares; this specific example is absent from the provided evidence.; The English translation incorrectly attributes the claim about Coca-Cola's share repurchase behavior to the source text, which "
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T23:59:20+00:00",
+      "reason": "ValueError: Copied source passage"
     },
     "marks-e3929fd4a88d38": {
       "at": "2026-11-29T22:57:13+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-11-29T23:59:01+00:00"
+  "updatedAt": "2026-11-29T23:59:20+00:00"
 }
