@@ -4425,12 +4425,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'industry leaders following explosive patterns typical of innovators' as if the pattern was a result of innovation itself; the source text says the stock followed the pattern *because* predictions were correct and the industry changed the world, implying the pattern is character"
     },
     "mclemore-2ab9591831eb1d": {
-      "at": "2026-11-26T00:57:15+00:00",
+      "at": "2026-11-29T02:16:23+00:00",
       "status": "retry",
       "inputHash": "db33b03493c9439ad8647c9d02d9979c92a46db5c44da8c6a3c1a3e6d9cd3e58",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T00:57:15+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states Jose Neves' compensation requires stock prices to reach $75 or $250 'by 2026 or 2029'. The source (s7) specifies a single target of $75 by 2026, with additional increments up to $250 by 2029. It does not state that the $250 target is also due in 2029 as an alternative or parallel condi"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T02:16:23+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states Farfetch's stock price is ~$15 when the source (s7) says ~$10.; The Chinese text claims Jose Neves' compensation requires the stock to exceed $75 by 2026, whereas the source (s7) specifies $250 by 2029.; The Chinese text omits the critical detail that only 5% of Neves' incentives pay o"
     },
     "mclemore-24b0bf430a4f7b": {
       "at": "2026-11-26T01:04:48+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-29T02:16:19+00:00"
+  "updatedAt": "2026-11-29T02:16:23+00:00"
 }
