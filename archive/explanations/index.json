@@ -1760,12 +1760,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a critical factual error: it states Pabrai's central argument is that entrepreneurs strive for 'low-risk, high-return outcomes'. The source text (s4) explicitly says they try to minimize risk and counter the idea of 'high return', implying they aim for low risk bu"
     },
     "pabrai-669ee549324b11": {
-      "at": "2026-11-26T22:25:05+00:00",
+      "at": "2026-11-29T23:30:43+00:00",
       "status": "retry",
       "inputHash": "3dcd814a226b27f9418794b72bf768569c96db3ad5cb45410116611497fef339",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T22:25:05+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (evidence s4, s5, s6) does not contain content regarding 'investment philosophy', 'practical experience in building businesses', or 'advice for MBA students on career paths'.; Evidence s4 and s5 consist of Pabrai's predictions about future efficiency improvements in the food delivery industry (e.g., cloud"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T23:30:43+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s4-s6) does not contain the specific phrase 'control of key variables' or explicitly discuss how MBA students should control such variables. The provided Chinese translation introduces this concept ('MBA students should control key variables') which is an editorial interpretation not grounded in the actu"
     },
     "pabrai-3e87834c3b997b": {
       "at": "2026-11-29T02:11:20+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-11-29T23:30:16+00:00"
+  "updatedAt": "2026-11-29T23:30:43+00:00"
 }
