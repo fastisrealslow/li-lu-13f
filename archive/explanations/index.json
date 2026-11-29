@@ -1840,12 +1840,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 10"
     },
     "pabrai-ca1a86e32f1581": {
-      "at": "2026-11-26T01:43:46+00:00",
+      "at": "2026-11-29T13:57:22+00:00",
       "status": "retry",
       "inputHash": "1f51254f2c7a117b7e1ad2e45877ded41d7167d56c04a60232acd7581da2151c",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T01:43:46+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s18) states the stock price was '4 or $5', while s20 mentions a 10% asset limit. The summary correctly reflects these details without inventing new claims.; The phrase 'liquidation value' in the summary corresponds to 'liquidation value' in s18, which is accurate.; The summary accurately captures Pabrai'"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T13:57:22+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states the liquidation value was '$8 or $9' per share; source s18 says '8 or $9', implying 8 (currency unspecified) and $9.; The English text misrepresents Pabrai's position management rule by stating he prefers a portfolio of 'around ten stocks'; source s20 describes it as a '10 by 10' portf"
     },
     "vinall-733efaf9628935": {
       "at": "2026-11-28T08:35:46+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-29T13:56:56+00:00"
+  "updatedAt": "2026-11-29T13:57:22+00:00"
 }
