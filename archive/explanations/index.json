@@ -1968,12 +1968,12 @@
       "reason": "ValueError: Incomplete AI Write at 3200 tokens"
     },
     "pabrai-246965219e21a9": {
-      "at": "2026-11-26T01:56:34+00:00",
+      "at": "2026-11-29T14:18:18+00:00",
       "status": "retry",
       "inputHash": "eff8beef13d4c1d2c235f2683a1e0cf34733689e8501a9787e29eabae19f321e",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T01:56:34+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states that Microsoft's revenue comes from products 'which were all clones or acquisitions'. The source (s14) explicitly lists specific items: Windows was cloned; PowerPoint was bought; Word was from Word Perfect; Excel was from Lotus; SQL Server was lifted from Oracle. It does not claim *all"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T14:18:18+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: 'wealth network' is not used in the source text; the correct term is 'net worth'.; The English translation incorrectly states that Walmart 'simply replicated... without introducing new innovations,' whereas the source says it did not come up with any innovation, implying "
     },
     "pabrai-81ff2f9d531409": {
       "at": "2026-11-26T09:02:53+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-29T14:15:46+00:00"
+  "updatedAt": "2026-11-29T14:18:18+00:00"
 }
