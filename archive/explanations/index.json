@@ -832,12 +832,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text states 'perhaps the second worst' while the English source says 'probably the second worst'; this is a faithful translation of the uncertainty.; The Chinese text claims 'about fifty percent occurring in September', matching the source's 'about 50 percent'.; The Chinese text correctly translates 'Pacific "
     },
     "buffett-8788fc4c92b085": {
-      "at": "2026-11-26T09:22:40+00:00",
+      "at": "2026-11-29T14:44:20+00:00",
       "status": "retry",
       "inputHash": "966d590bfc2bf36ab4d3404c83801c4b71f12dbcc4a4d31e20411a687f4bc976",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T09:22:40+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s1) states the script was written by a 'speechwriter' for Saddam Hussein; the content claims it was 'humorously noted had previously been used for Saddam Hussein', implying the speechwriter wrote it for him. This is an unsupported inference about the speechwriter's identity or past work, not explicitly s"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T14:44:20+00:00",
+      "reason": "ValueError: Bilingual editorial review: s1 contains a fabricated reference to a 'script written by the speechwriter for Saddam Hussein' regarding Buffett's meeting conduct; this is not supported by any credible source and appears to be an invented quotation or motive.; The content incorrectly attributes specific details about the meeting schedule (e.g., reconv"
     },
     "buffett-d6f1a801f004df": {
       "at": "2026-11-28T17:19:40+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-29T14:44:06+00:00"
+  "updatedAt": "2026-11-29T14:44:20+00:00"
 }
