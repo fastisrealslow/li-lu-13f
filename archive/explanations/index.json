@@ -1296,12 +1296,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the anecdote to Pabrai as if he were bidding for a lunch with Buffett; however, the source (s3, s4, s5) clearly states that Mohnish Li was the one bidding and paying the tuition.; The English text claims Pabrai's net worth was $84 million in 2007, whereas the source (s3) explicitly"
     },
     "pabrai-7bfbc5a1d4d5fb": {
-      "at": "2026-11-26T01:33:48+00:00",
+      "at": "2026-11-29T02:21:53+00:00",
       "status": "retry",
       "inputHash": "40abdca7194da6e7c6656837f07dbea65a1de6b62e4ad11d0e4b85baa2027eb6",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T01:33:48+00:00",
-      "reason": "ValueError: Incomplete AI Write at 3200 tokens"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T02:21:53+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s8) states Buffett's ownership has been static 'other than giving money away to charity', but the summary omits this nuance.; The source text (s7) mentions a range of '$4,000 market price' in 1990, while the summary generalizes it as '$4,000 per share' without explicitly linking the specific year context"
     },
     "pabrai-1fcbfca9aa46bc": {
       "at": "2026-11-27T00:08:21+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-29T02:21:32+00:00"
+  "updatedAt": "2026-11-29T02:21:53+00:00"
 }
