@@ -4457,12 +4457,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1994"
     },
     "mclemore-c9cce3ba950c1c": {
-      "at": "2026-11-26T01:08:41+00:00",
+      "at": "2026-11-29T02:34:01+00:00",
       "status": "retry",
       "inputHash": "6b31b9484ff6529134a19771a193ec219553ef59a410403d3fe759cd99e12149",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T01:08:41+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text contains a factual error: it states 'margin fears' (likely referring to short selling or margin trading fears) but the English source explicitly says 'sold off on margin fears'. In financial contexts regarding homebuilders, this usually refers to fear of falling prices leading to deleveraging. The transl"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T02:34:01+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text contains a factual error: it states 'single-family starts will increase 32% to 840,000 units' (implying an absolute target of 840k), whereas the source data ('rise 32% to 840,000') indicates the *result* is 840k, not necessarily a future increase *to* that number from a previous base in the same phrasing"
     },
     "mclemore-eb19ffa8d4e786": {
       "at": "2026-11-29T02:27:59+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-29T02:33:42+00:00"
+  "updatedAt": "2026-11-29T02:34:01+00:00"
 }
