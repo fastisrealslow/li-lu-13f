@@ -1504,12 +1504,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 60"
     },
     "pabrai-636da2e84a2df1": {
-      "at": "2026-11-26T22:20:58+00:00",
+      "at": "2026-11-29T23:20:15+00:00",
       "status": "retry",
       "inputHash": "9818d8800976d2faff0770df267ac6254f64d1b828dbc32efb65a4bb752ed2d1",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T22:20:58+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'over 80% of assets are often placed in areas where they should not be, such as complex derivatives markets.' The source text (s15) says 'such as life', referring to the asset class 'life' insurance/annuities, not derivatives. This is a factual error regarding the specific examp"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T23:20:15+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s12) states Rakesh's investment was 'maybe worth less than $50 million or $25 million', implying a range up to $50M. The summary incorrectly narrows this to 'less than $25 million or $50 million' without clarifying the upper bound ambiguity.; The source text (s12) quotes John Templeton as saying the best"
     },
     "pabrai-75b47c21fd6d84": {
       "at": "2026-11-28T09:21:46+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-11-29T23:18:50+00:00"
+  "updatedAt": "2026-11-29T23:20:15+00:00"
 }
