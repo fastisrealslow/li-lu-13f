@@ -1648,12 +1648,12 @@
       "reason": "ValueError: Bilingual editorial review: The English paraphrase incorrectly attributes the '10 by 10' portfolio strategy to Pabrai. The source text (s10) explicitly states: 'the standard way I try to invest is what I call a 10 by 10 portfolio,' referring to Mohnish, not Pabrai.; The English paraphrase misrepresents the comparison regarding diversification. Whil"
     },
     "pabrai-1ef3ab18d3d46e": {
-      "at": "2026-11-26T01:15:34+00:00",
+      "at": "2026-11-29T02:18:49+00:00",
       "status": "retry",
       "inputHash": "e74ec1d25d2195259c423bd7861c06bd5cb5428a7bdb0c089ccb7a542d7f772d",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T01:15:34+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 2014"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T02:18:49+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text in the source (s2) cuts off mid-sentence ('Jesse Oven's son, the sprinter'), but the Chinese translation completes the thought by referencing Jesse Owens' son starting a 100-meter dash from the 40-meter line. This is a faithful completion based on context and known Buffett quotes.; The source text (s3) c"
     },
     "pabrai-e1be2343625f85": {
       "at": "2026-11-26T22:40:30+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-29T02:18:31+00:00"
+  "updatedAt": "2026-11-29T02:18:49+00:00"
 }
