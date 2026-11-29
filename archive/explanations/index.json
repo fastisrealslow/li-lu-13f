@@ -1352,12 +1352,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that Pabrai's skills are 'genetic'; he asks the question about genetic skills but answers with 'No', implying they are not genetic, which the summary correctly interprets as denying genetic ability.; The phrase 'deep immersion' is a slight paraphrase of 'hanging out... for five o"
     },
     "pabrai-18c92ff6cf0411": {
-      "at": "2026-11-26T22:03:03+00:00",
+      "at": "2026-11-29T23:02:03+00:00",
       "status": "retry",
       "inputHash": "7d10c52179c247f4c7294163bc2bbe9a2f7fc068aefe1f75c735cdc4d6b51c80",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T22:03:03+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 20"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T23:02:03+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 1700"
     },
     "pabrai-0fc40bd3353d10": {
       "at": "2026-11-28T18:13:26+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-11-29T23:01:44+00:00"
+  "updatedAt": "2026-11-29T23:02:03+00:00"
 }
