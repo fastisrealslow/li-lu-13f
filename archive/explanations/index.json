@@ -1136,12 +1136,12 @@
       "reason": "ValueError: Unsupported numerical claim: 6"
     },
     "pabrai-7f291e9d73d552": {
-      "at": "2026-11-26T01:18:28+00:00",
+      "at": "2026-11-29T02:14:21+00:00",
       "status": "retry",
       "inputHash": "e906ed4ac15d08ba3f984411274d28494360b6b82a74d1070761cde5eddda10c",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T01:18:28+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that Narayana Healthcare System is a 'major donor' (only says 'one of the donors'); this is an editorial amplification.; The source text states '95%' in s9 and '99.99%' separately, but the combined range '95% to 99.99%' implies a single continuous spectrum which may be slightly i"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T02:14:21+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s8) explicitly states 'pg. 3 of 17' regarding the quote about the purpose of business, but the content section claims it is from 'page 3 and page 16-17', conflating two different pages.; The source text (s9) mentions 'three models' when speaking to the audience, while later stating he combines 'six or se"
     },
     "pabrai-e2b8759f740dd0": {
       "at": "2026-11-27T09:19:53+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-29T02:13:15+00:00"
+  "updatedAt": "2026-11-29T02:14:21+00:00"
 }
