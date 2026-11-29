@@ -1176,12 +1176,12 @@
       "reason": "ValueError: Bilingual editorial review: The content section incorrectly claims the dialogue discusses 'Natural Disaster Risks and Underwriting Capacity' (zh/en headings), which are completely absent from the transcript evidence.; The text falsely asserts that Buffett clarifies records are not derived from 'sourcing leather from different steers'; the transcrip"
     },
     "pabrai-700b304a279285": {
-      "at": "2026-11-26T09:03:21+00:00",
+      "at": "2026-11-29T13:56:56+00:00",
       "status": "retry",
       "inputHash": "2d59b3cd06731bb13712a5036c180d95356edf0246b69733e358dee41b0f102f",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T09:03:21+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'compounding returns' (accumulated through long-term ownership); it only discusses the value of holding decisions over time.; The source text does not state that mistakes are 'inevitable'; this is an editorial interpretation added in the English paragraph.; The source text does not explic"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-02T13:56:56+00:00",
+      "reason": "JSONDecodeError: Extra data: line 4 column 1 (char 1740)"
     },
     "pabrai-89c54f52c79a5d": {
       "at": "2026-11-27T22:27:22+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu studied Buffett, Munger, and Berkshire Hathaway for 'a year', whereas the source text (s4) explicitly says he studied for 'a whole year'. This is not an error but a direct quote. The issue lies in the phrasing 'an activity he has n"
     }
   },
-  "updatedAt": "2026-11-29T13:56:50+00:00"
+  "updatedAt": "2026-11-29T13:56:56+00:00"
 }
