@@ -598,12 +598,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text states Prosus is 'over 100% of its net asset value' (s12), but the content claims this implies other businesses contribute 'no material financial value'. Mathematically, if a stake exceeds 100% of NAV, it implies negative liabilities or valuation errors in the remaining assets; the source does not explici"
     },
     "buffett-0dffc205cf0707": {
-      "at": "2026-11-26T23:05:24+00:00",
+      "at": "2026-11-30T09:11:29+00:00",
       "status": "retry",
       "inputHash": "1d76788f6afc3705ee7312a9df35d32e151aa4a046a084d5a6cdc80fb154b0d8",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T23:05:24+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text contains a factual error regarding Ajit Jain's location. The source (s2) states he is 'safely in New York', but the translation claims he did not travel to Omaha due to scheduling arrangements and confirmed his safety there. While the source doesn't explicitly state why he didn't travel, it does confirm "
+      "failures": 8,
+      "nextAttemptAt": "2026-12-03T09:11:29+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that Ajit Jain 'chose' not to travel; it only says it 'did not seem worthwhile'. The paraphrase infers a voluntary choice ('choosen') which is a slight over-interpretation of the original phrasing.; The phrase 'stepping over a peanut' is correctly identified as Buffett's descript"
     },
     "pabrai-7cdabeb4fe63b6": {
       "at": "2026-11-28T09:03:18+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-11-30T09:10:58+00:00"
+  "updatedAt": "2026-11-30T09:11:29+00:00"
 }
