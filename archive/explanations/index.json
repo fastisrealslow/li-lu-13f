@@ -1336,12 +1336,12 @@
       "reason": "ValueError: Unsupported numerical claim: 3"
     },
     "pabrai-e3b4089e3ab4c6": {
-      "at": "2026-11-26T23:04:32+00:00",
+      "at": "2026-11-30T09:17:20+00:00",
       "status": "retry",
       "inputHash": "06482ca1be1e492edada57a7dee4873243f975fa01f5d20b8e196300bfe3c83d",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T23:04:32+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'price-to-earnings (PE) multiples' instead of 'price/earnings (P/E) ratios'.; The phrase 'undervalued hidden PE' is a mistranslation; the source text refers to stocks trading at a P/E of 1, not an 'undervalued hidden PE' concept.; The translation claims the screen reveals stocks"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-03T09:17:20+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s7) states 'tens of thousands' for the initial screen, not '50,000'. The 50,000 figure is an approximation ('let's say') for total stocks, but the specific count fitting the first criteria is explicitly described as 'tens of thousands', which contradicts the claim that 50,000 fit the initial multiple cri"
     },
     "pabrai-36450d370316ee": {
       "at": "2026-11-28T09:31:09+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-11-30T09:17:18+00:00"
+  "updatedAt": "2026-11-30T09:17:20+00:00"
 }
