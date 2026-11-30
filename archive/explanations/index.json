@@ -4161,12 +4161,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the source text (s23). The source states: 'Assets are being valued based on what people will pay for them'. The translation incorrectly adds 'which is the goal', implying that paying what people will pay is the objective, whereas the cont"
     },
     "marks-7344b034ec8674": {
-      "at": "2026-11-26T23:01:33+00:00",
+      "at": "2026-11-30T09:13:26+00:00",
       "status": "retry",
       "inputHash": "5c58de2b81d494135eda1d25841bb0d17387e197cab07f969356042c7b0f99f8",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-29T23:01:33+00:00",
-      "reason": "ValueError: Bilingual editorial review: s10 claims 'now 4% is the right rate for the 10-year (not 6%)', but s7 states investors need 6-7% to go into stocks; s10 conflates bond yields with equity thresholds without clarifying that 4% refers to bonds while 6-7% refers to stocks.; s10 says 'junk bonds may not be worth it at yields below 7%', yet s7 implies junk b"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-03T09:13:26+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of the paragraph incorrectly states '4% has become the appropriate rate for the 10-year bond (not the 6-year)' as if it were a new fact. The source text (s9) actually says 'now 4% is the right rate for the 10-year (not 6%)', implying that in the historical context of the time, 4% was considered ap"
     },
     "marks-a7349c82108581": {
       "at": "2026-11-27T09:18:40+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-11-30T09:13:16+00:00"
+  "updatedAt": "2026-11-30T09:13:26+00:00"
 }
