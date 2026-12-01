@@ -1904,12 +1904,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "pabrai-efad7b7c7bcc40": {
-      "at": "2026-11-27T10:05:59+00:00",
+      "at": "2026-12-01T04:14:50+00:00",
       "status": "retry",
       "inputHash": "5e2677667b9e000d1dd61169cc92b5c3d8a3a36ef4aa7d9609092a4702228bc2",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-30T10:05:59+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that Pabrai 'admitted' selection bias; it states he believes there is a negative (selection bias) to case studies. The phrasing 'he admitted this approach suffers from...' is an editorial interpretation rather than a direct claim by the speaker.; The source text says John Templet"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-04T04:14:50+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s3) does not explicitly state that Pabrai 'acknowledged a tendency to select businesses with exceptional performance for teaching purposes' as a personal habit; it states he 'picks businesses where we have had huge home runs', which is an action, not necessarily a stated personal tendency. The paraphrase"
     },
     "pabrai-5940c7a73f82e5": {
       "at": "2026-11-28T17:55:48+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-01T04:12:53+00:00"
+  "updatedAt": "2026-12-01T04:14:50+00:00"
 }
