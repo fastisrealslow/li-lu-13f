@@ -622,12 +622,12 @@
       "reason": "ValueError: Unsupported numerical claim: 6"
     },
     "lilu-26e7f20245e789": {
-      "at": "2026-11-28T19:01:09+00:00",
+      "at": "2026-12-01T23:41:06+00:00",
       "status": "retry",
       "inputHash": "f5d65497be8780448e85ddf4def2f657ae0c873ab9b32528286ad0200f342815",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-01T19:01:09+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s5) states teachings will 'spread, inspire and impact', but the content claims they will 'impact the world even more profoundly'. The phrase 'even more profoundly' is an unwritten intensifier not present in the original quote.; The source text mentions Li Lu's essay title as 'Remembering My Teacher Charl"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-04T23:41:06+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s5) contains a typo: 'conƟnue' instead of 'continue'. This is corrected to 'continue' in the paraphrase.; The source text (s5) uses 'more profoundly' but the Chinese translation omits this intensifier ('...impact the world even more profoundly'). The English paraphrase correctly includes 'even more profo"
     },
     "buffett-af803f0ccc1d8b": {
       "at": "2026-11-29T02:24:23+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-01T23:40:41+00:00"
+  "updatedAt": "2026-12-01T23:41:06+00:00"
 }
