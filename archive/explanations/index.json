@@ -1576,12 +1576,12 @@
       "reason": "ValueError: Unsupported numerical claim: 60%"
     },
     "pabrai-e25d421918d362": {
-      "at": "2026-11-27T22:37:00+00:00",
+      "at": "2026-12-01T04:04:22+00:00",
       "status": "retry",
       "inputHash": "558873c3ea6c5ef3c2dd9870217d60b64f3da944a56d2169f2a57840e24ab0b6",
-      "failures": 8,
-      "nextAttemptAt": "2026-11-30T22:37:00+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s3) states the lecture title is 'Competition is for Losers', but the Chinese translation uses '《competition is for losers》' which appears to be a mistranslation of the actual English title 'Competition Is For Losers'. However, since the source text itself says 'Competition is for Losers', this is not an "
+      "failures": 9,
+      "nextAttemptAt": "2026-12-04T04:04:22+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s3) states Peter Thiel posted the video in '2015 or 2016', but the content claims it was given at Stanford Business School. The source does not explicitly confirm the lecture's date of delivery, only that the video was posted around 2015-2016. Inferring the lecture date directly from the posting date is "
     },
     "pabrai-fc099d6ba1ac88": {
       "at": "2026-11-29T02:01:24+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-01T04:03:07+00:00"
+  "updatedAt": "2026-12-01T04:04:22+00:00"
 }
