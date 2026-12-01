@@ -2660,12 +2660,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the content section incorrectly quotes Richard Feynman: 'if electrons had feelings' is missing the crucial phrase 'imagine how much harder physics would be'. The source text (s7) includes this full quote, but the output omits it.; The English translation misquotes Howard Marks regarding Trump's"
     },
     "marks-bee01f7fefbaee": {
-      "at": "2026-11-27T22:27:03+00:00",
+      "at": "2026-12-01T03:57:22+00:00",
       "status": "retry",
       "inputHash": "6dd9da60809e39709c13e2eefad5cc4b015784f7627c46c27e9315488171fc4a",
-      "failures": 8,
-      "nextAttemptAt": "2026-11-30T22:27:03+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of the title in the content section ('More on Repealing the Laws of Economics') is accurate to the source (s0), but the Chinese heading provided in the input ('How Government Intervention Distorts Market Mechanisms: Examples of Rent Control and Fire Insurance') does not appear in the source text a"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-04T03:57:22+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s0) does not mention 'fire insurance' or discuss it as an example of market distortion; this is a hallucination in the provided content.; The source text (s0) describes rent control but never mentions 'elected officials' explicitly as the actors passing laws, though it implies governments do so. The Chin"
     },
     "marks-634492e880737b": {
       "at": "2026-12-01T03:49:54+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-01T03:56:57+00:00"
+  "updatedAt": "2026-12-01T03:57:22+00:00"
 }
