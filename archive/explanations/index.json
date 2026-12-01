@@ -4297,12 +4297,12 @@
       "reason": "ValueError: Unsupported numerical claim: -45%"
     },
     "mclemore-f7019c2b110482": {
-      "at": "2026-11-27T09:43:36+00:00",
+      "at": "2026-12-01T03:53:55+00:00",
       "status": "retry",
       "inputHash": "c21d1ccc2c72a752f253ade9abd7324ea8ed9e65ee16f367dbceb86ca0c84ec6",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-30T09:43:36+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese translation incorrectly states the S&P 500 return as 'more than tripled' (221% is more than double, not triple). The English text correctly says 'achieved a 221% total return'.; The Chinese translation adds 'worth buying during the crisis' which is an interpretation not explicitly in the source; the source on"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-04T03:53:55+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text claims the S&P 500 return was '221%' while the Opportunity Equity strategy returned '443% (twice the market's)'. The source (s2) states the S&P 500 achieved a '221% total return' and the strategy achieved '443% total return net of fees', but does not explicitly state that 443% is exactly twice 221%. Whil"
     },
     "marks-4ec6eeb131b75c": {
       "at": "2026-11-28T20:04:32+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-01T03:53:25+00:00"
+  "updatedAt": "2026-12-01T03:53:55+00:00"
 }
