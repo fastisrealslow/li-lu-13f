@@ -912,12 +912,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not mention 'ethical boundaries' (ethics) or the specific phrase 'human-in-the-loop principle' as a formal concept; it only discusses the narrative of 'no human in the loop' (RSI). The section title and the paragraph's first sentence introduce these terms as if they are established concepts discussed"
     },
     "pabrai-deed882841e367": {
-      "at": "2026-11-27T22:04:24+00:00",
+      "at": "2026-12-01T04:26:38+00:00",
       "status": "retry",
       "inputHash": "c1196969031f851ef22db0b1b25b76469b5ace52d0abe526bb35068e056d5bb9",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-30T22:04:24+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the brain's development timeline. The source text (s5) states that after age 10-11, the brain is optimally set up to specialize, and activities done between ages 10-20 allocate neural capacity. However, the English translation claims the "
+      "failures": 8,
+      "nextAttemptAt": "2026-12-04T04:26:38+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Pabrai 'explicitly confirms Kevin's exact age' (implied by context of using him as a representative), but the source only states 'which is the age you are at Kevin' without confirming the specific number 10 or 11 as fact, rather than referencing it as Kevin's current age. The text should reflect t"
     },
     "buffett-98e90a4cbe9b9a": {
       "at": "2026-11-30T09:30:07+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-01T04:25:54+00:00"
+  "updatedAt": "2026-12-01T04:26:38+00:00"
 }
