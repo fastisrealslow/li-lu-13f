@@ -2096,12 +2096,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of the heading contains a factual error: 'Fireside Chat with ShawSpring Partners Founder Dennis Hong and Rob Vinall' incorrectly lists Rob Vinall as a co-founder alongside Dennis Hong. The source text (s8) only mentions Tillman as handling technical aspects and does not attribute founding status t"
     },
     "vinall-5d9ce22dd4537e": {
-      "at": "2026-11-28T19:07:28+00:00",
+      "at": "2026-12-01T23:30:43+00:00",
       "status": "retry",
       "inputHash": "2415fa16d12887ffcf317a2f26cf7a36573dc7b68ffad00ac6ac325024fd43d1",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-01T19:07:28+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text contains a factual error: it states Graham 'rhetorically questioned why one should not simply buy...', whereas the source (s16) indicates he asked rhetorically 'why not simply buy... and let the cash roll in?', implying the action is positive, which Graham then refutes. The translation misrepresents the "
+      "failures": 9,
+      "nextAttemptAt": "2026-12-04T23:30:43+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the quote about 'two catches' to Graham directly without using quotation marks around the specific phrase 'There are two catches to this simple idea', which is present in source s16.; The Chinese text states 's14, s16' together for the 'two traps', but source s14 only mentions that"
     },
     "vinall-0316198ffd7198": {
       "at": "2026-12-01T23:27:20+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-01T23:30:35+00:00"
+  "updatedAt": "2026-12-01T23:30:43+00:00"
 }
