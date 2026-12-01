@@ -1240,12 +1240,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not mention 'industrial psychologists' or specify that tests were conducted 26 years ago; it only states 'a couple of industrial psychologists do a bunch of tests on me 26 years ago', which is ambiguous about the profession and timing.; The source text does not explicitly state that Pabrai prefers si"
     },
     "pabrai-a08413f47088be": {
-      "at": "2026-11-28T17:48:23+00:00",
+      "at": "2026-12-01T23:55:32+00:00",
       "status": "retry",
       "inputHash": "e0d728dcf1dbcdc0030a0a94b51d25b84925c064cdfcb68220445c8bb820881a",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-01T17:48:23+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett's first business was buying Cokes at a nickel and selling them at a dime. The content incorrectly claims he 'purchased Coca-Cola', which is factually inaccurate as he bought individual bottles from his grandfather's store.; The source text (s2) specifies the neuron connection growth ra"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-04T23:55:32+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 5"
     },
     "pabrai-96a9fab5d602f9": {
       "at": "2026-11-29T23:42:28+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-01T23:55:06+00:00"
+  "updatedAt": "2026-12-01T23:55:32+00:00"
 }
