@@ -2604,12 +2604,12 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     },
     "buffett-bc092806e972bf": {
-      "at": "2026-11-27T22:50:45+00:00",
+      "at": "2026-12-01T04:20:25+00:00",
       "status": "retry",
       "inputHash": "7f4790ecedde33e161d485ca03fbf389e59b410ccf822fac7e99f26320289826",
-      "failures": 8,
-      "nextAttemptAt": "2026-11-30T22:50:45+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'book value grew from $19 to $59,377' while the source (s4) explicitly says it increased per-share book value by 6.4% and cites a growth from $19 to $59,377 in the context of total years since management took over, but the specific figure $59,377 is not present in s4; s4 only mentions "
+      "failures": 9,
+      "nextAttemptAt": "2026-12-04T04:20:25+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'per-share book value' grew from $19 to $59,377; the source (s4) explicitly says this increased the per-share book value by 6.4% and s11/s13 show $19 growing to $2,407 (book value) and $74,129 (investment), not $59,377.; The English text misattributes the $59,377 figure as 'per-share b"
     },
     "buffett-8ac7156186bd0c": {
       "at": "2026-11-29T23:59:20+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-01T04:19:45+00:00"
+  "updatedAt": "2026-12-01T04:20:25+00:00"
 }
