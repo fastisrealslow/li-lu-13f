@@ -1864,12 +1864,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state the book was published in 1936; it only says Warren checked it out five years before he read it (implied timeline relative to his story), though the text claims 'It was published in 1936'. This is a factual claim not directly supported by the provided evidence snippet s2.; The so"
     },
     "pabrai-c6c00d61fd5d75": {
-      "at": "2026-11-27T22:06:13+00:00",
+      "at": "2026-12-01T03:31:53+00:00",
       "status": "retry",
       "inputHash": "aa63454949e27bada43391194c2083fb90210d4cb72ff5c8428a62775235c6f3",
-      "failures": 8,
-      "nextAttemptAt": "2026-11-30T22:06:13+00:00",
-      "reason": "ValueError: Unsupported scaled numerical claim: 5"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-04T03:31:53+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly translates 'Bhindi' (a vegetable) as 'flattened bean' or implies a specific crop context not supported by the source; the source simply says 'king of Bhindi'.; The Chinese text adds 'Patel owned motel from sea to shining sea' and 'Singh Chevrolet in Riverside' details that are present in Engl"
     },
     "pabrai-9a0eba26aa2ca1": {
       "at": "2026-11-28T17:39:15+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-01T03:31:38+00:00"
+  "updatedAt": "2026-12-01T03:31:53+00:00"
 }
