@@ -840,12 +840,12 @@
       "reason": "ValueError: Bilingual editorial review: s1 contains a fabricated reference to a 'script written by the speechwriter for Saddam Hussein' regarding Buffett's meeting conduct; this is not supported by any credible source and appears to be an invented quotation or motive.; The content incorrectly attributes specific details about the meeting schedule (e.g., reconv"
     },
     "buffett-d6f1a801f004df": {
-      "at": "2026-11-28T17:19:40+00:00",
+      "at": "2026-12-01T23:29:07+00:00",
       "status": "retry",
       "inputHash": "5e6f0af3b4f6b4986097903db9bab953daf45a3d009a0aabf2c838c01c2a8e57",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-01T17:19:40+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: 'investing more than a dollar of cost' is incorrect. The source text says 'creating more than a dollar of present value by investing', implying the investment itself creates value, not that it costs more than a dollar to create value.; The phrase 'where one can create mor"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-04T23:29:07+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of 'unjustifiably' in the source text ('perhaps unjustifiably') is rendered as 'unjustified' in the content paragraph, losing the nuance that the view might be unreasonable but still defensible.; The phrase 'by every dollar retained, he can overall turn it into a greater than one dollar of present"
     },
     "buffett-56163a42ef5133": {
       "at": "2026-11-27T22:14:24+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-01T23:29:03+00:00"
+  "updatedAt": "2026-12-01T23:29:07+00:00"
 }
