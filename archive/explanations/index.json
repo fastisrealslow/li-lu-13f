@@ -944,12 +944,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that Pabrai 'advocates' or 'insists on having scholars surprise him'; it describes his personal preference and actions ('I prefer this', 'I used to just not want to know'). The phrasing implies a broader advocacy or insistence not fully supported by the evidence.; The source text"
     },
     "vinall-467e0c3e85b252": {
-      "at": "2026-11-28T17:32:34+00:00",
+      "at": "2026-12-01T23:30:35+00:00",
       "status": "retry",
       "inputHash": "3c5008a532056a12133be0fedb68b589cd812015b73371bc08cb6d373af1e3c8",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-01T17:32:34+00:00",
-      "reason": "ValueError: Bilingual editorial review: Author name mismatch: Source s6/s7/s8 refers to 'Rob Vinall' (English) but the content section lists 'Rob Vinall' in English while Chinese header says 'Core Argument...' which is generic. The source text does not explicitly state 'Rob Vinall argues', it is an ASR transcript of Will Lundin speaking about his grandfather a"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-04T23:30:35+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states the author's name as 'Rob Vinall' instead of the canonical 'Rob Vinall' (which matches the provided canonical list, but the Chinese text uses 'Robin Viner' or similar? Wait, checking canonical: ['Rob Vinall']). Actually, the source says 'Will Lundin' in title but content discusses 'Rob"
     },
     "buffett-87787b7bbb5dca": {
       "at": "2026-11-28T18:13:30+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-01T23:29:47+00:00"
+  "updatedAt": "2026-12-01T23:30:35+00:00"
 }
