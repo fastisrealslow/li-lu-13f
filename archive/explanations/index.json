@@ -3505,12 +3505,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s0) does not explicitly state that Delta's free cash flow yield is 'well over 100% higher' than the average S&P industrial yield; it only states the yield is 'well over 100%' and implies a comparison to the 5% average, but the phrasing 'well over 100% higher' in the content section is an interpretive add"
     },
     "marks-d39edc8226b5ec": {
-      "at": "2026-11-28T08:53:07+00:00",
+      "at": "2026-12-01T23:38:42+00:00",
       "status": "retry",
       "inputHash": "c6271ade474619d78e16e2e2a5530762855a24224d3aa4f02edebd5ee50c6a63",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-01T08:53:07+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly attributes a quote to John Kenneth Galbraith. The source text (s2) contains the phrase 'We have two classes of forecasters: Those who don't know -- and those who don't know they don't know.' However, this is a famous quote by **Albert Einstein**, not Galbraith."
+      "failures": 9,
+      "nextAttemptAt": "2026-12-04T23:38:42+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of the title is incorrect: 'Where'd All This Rain Come From?' should be 'Where Did All This Rain Come From?' (missing space before 'Did').; The content incorrectly attributes a quote to John Kenneth Galbraith. The text in evidence s2 contains a typo ('UBut It's Hard...') which appears to be a corr"
     },
     "mclemore-06adf7d58762c4": {
       "at": "2026-11-28T20:04:39+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-01T23:38:32+00:00"
+  "updatedAt": "2026-12-01T23:38:42+00:00"
 }
