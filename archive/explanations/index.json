@@ -992,12 +992,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error regarding the speaker's name: 'Li Lu' is used instead of the canonical form 'Li Lu' (which matches the provided canonical list exactly, but the Chinese text uses 'Li Lu' while the source text implies the speaker is Li Lu; however, the provided canonical list includes both "
     },
     "pabrai-001b06856653c9": {
-      "at": "2026-11-28T09:02:53+00:00",
+      "at": "2026-12-01T23:57:54+00:00",
       "status": "retry",
       "inputHash": "c08d37d6cfef2b746eaec2c90dce97e1ef5d7c7dd287daf7b5f80b500c2e1a6e",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-01T09:02:53+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s9) does not mention 'cloning technology' or 'masters of cloning'; the phrase appears to be an invented interpretation by the editor.; The source text (s10) cuts off mid-sentence ('they may') and does not contain the claim that Google's ventures were 'acquisitions' or lacked 'sustained validation process"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-04T23:57:54+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s9) explicitly states that nothing useful has come from Microsoft Research Labs, but the summary claims Gates 'agreed with this assessment' while simultaneously noting he was 'quite agreeable to that' regarding the two types of research. The text does not confirm Gates agreed that *nothing* came out; it "
     },
     "lilu-11d369bb564cef": {
       "at": "2026-11-30T09:10:25+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-01T23:55:56+00:00"
+  "updatedAt": "2026-12-01T23:57:54+00:00"
 }
