@@ -2916,12 +2916,12 @@
       "reason": "ValueError: Unsupported numerical claim: 3"
     },
     "marks-c3270b71aecf96": {
-      "at": "2026-11-28T17:45:58+00:00",
+      "at": "2026-12-01T23:42:37+00:00",
       "status": "retry",
       "inputHash": "31b6d21a0a68d6e9a08dbc354d89f2af499cff71fe1047ef4db34dc4a0d77937",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-01T17:45:58+00:00",
-      "reason": "ValueError: English text contains untranslated Chinese"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-04T23:42:37+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text contains a typo 'ULooking to the FutureU' which should be formatted as a section header 'Looking to the Future'.; In s2, the phrase 'UbecauseU we deal with an uncertain future' appears to be a formatting error where 'because' is split by 'U', likely intended as 'we deal with an uncertain future because..."
     },
     "marks-61dd43b500f7b0": {
       "at": "2026-11-30T09:24:15+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-01T23:42:30+00:00"
+  "updatedAt": "2026-12-01T23:42:37+00:00"
 }
