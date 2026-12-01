@@ -3673,12 +3673,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "mclemore-d125d606df3e41": {
-      "at": "2026-11-27T21:57:51+00:00",
+      "at": "2026-12-01T03:38:14+00:00",
       "status": "retry",
       "inputHash": "25b6ea58d57896faeba0529e6608706510e1398cb4c087ab50cfc79927b1d4b8",
-      "failures": 8,
-      "nextAttemptAt": "2026-11-30T21:57:51+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-04T03:38:14+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states 'her held Nvidia stock', but the source text (s1) says 'Our only exposure, Nvidia...'. The pronoun should be 'our' to match the first-person plural perspective of the original text.; The English translation incorrectly attributes the quo"
     },
     "mclemore-d1590c8fd49264": {
       "at": "2026-11-27T22:07:39+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-01T03:38:02+00:00"
+  "updatedAt": "2026-12-01T03:38:14+00:00"
 }
