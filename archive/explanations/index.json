@@ -1080,12 +1080,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) does not mention 'GPA standards' or that hiring was based on GPA; it only states they recruited 'smart and top-level students'.; The source text (s4) does not state that candidates refused tasks due to 'pride'; it attributes their refusal to the excuse 'I didn't go to college to do that.'; The source"
     },
     "pabrai-a368a4ef14193f": {
-      "at": "2026-11-27T09:16:19+00:00",
+      "at": "2026-12-01T03:19:50+00:00",
       "status": "retry",
       "inputHash": "92dfe0c6e61567496dd2ce5c545da682075f0c7ff02b880bfac1a2cd16402306",
-      "failures": 7,
-      "nextAttemptAt": "2026-11-30T09:16:19+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s3) states Buffett identified 'four people who were turnoffs because of their arrogance and ego' out of a hundred. The summary claims he identified 'four exceptional individuals AND four who were turn-offs', implying eight total. This misrepresents the count as two groups of four instead of one group of "
+      "failures": 8,
+      "nextAttemptAt": "2026-12-04T03:19:50+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of 'inner circle' in the source text (s4) is rendered as 'inner circle', but the Chinese text uses 'Inner Circle' with capitalization implying a proper noun. While not a factual error, consistency in terminology regarding Buffett's specific phrase might be preferred.; The English translation state"
     },
     "pabrai-0c3b0137fc117b": {
       "at": "2026-11-28T19:50:30+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-01T03:19:43+00:00"
+  "updatedAt": "2026-12-01T03:19:50+00:00"
 }
