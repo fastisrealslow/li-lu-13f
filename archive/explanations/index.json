@@ -2652,12 +2652,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "marks-81b1197a807270": {
-      "at": "2026-11-28T17:27:32+00:00",
+      "at": "2026-12-01T23:37:47+00:00",
       "status": "retry",
       "inputHash": "f6a8f537dbd19631afc63b902330f44895199fd7dd35449293f5dcbc8a97989d",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-01T17:27:32+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the content section incorrectly quotes Richard Feynman: 'if electrons had feelings' is missing the crucial phrase 'imagine how much harder physics would be'. The source text (s7) includes this full quote, but the output omits it.; The English translation misquotes Howard Marks regarding Trump's"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-04T23:37:47+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of the Feynman quote in evidence s7 is accurate and faithful to the source text.; The attribution of the quote to Richard Feynman is correct based on the provided source.; The paraphrase accurately reflects Howard Marks' arguments regarding tariffs, economics, and unpredictability without adding e"
     },
     "marks-bee01f7fefbaee": {
       "at": "2026-12-01T03:57:22+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-01T23:37:07+00:00"
+  "updatedAt": "2026-12-01T23:37:47+00:00"
 }
