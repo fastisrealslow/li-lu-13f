@@ -654,12 +654,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly attributes the '20-punch card' concept to Charlie Munger; the source text (s5) explicitly states 'Buffett talks about the '20-punch card.''; The English translation misidentifies the individuals in the diagram description. The source (s5) identifies the man on the left as Mark Andreess"
     },
     "vinall-c919ac8b6b58c4": {
-      "at": "2026-11-28T19:17:58+00:00",
+      "at": "2026-12-01T23:34:01+00:00",
       "status": "retry",
       "inputHash": "5af4c68010fe5d16e180b31a59d9e58951db06672d9fbd70506aed811829e319",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-01T19:17:58+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states the recording date as May 22, 2025, while the ASR transcript (s0) explicitly says 'Thursday, the 22nd of May, 2025' but does not specify the month; however, contextually it refers to April travel and spring break, making May plausible. But wait — s0 says '[00:00] Postcard from around t"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-04T23:34:01+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 4"
     },
     "buffett-d5e534b6a5c51f": {
       "at": "2026-11-28T08:48:33+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-01T23:33:59+00:00"
+  "updatedAt": "2026-12-01T23:34:01+00:00"
 }
