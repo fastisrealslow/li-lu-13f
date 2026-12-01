@@ -1200,12 +1200,12 @@
       "reason": "ValueError: Bilingual editorial review: s1 text contains 'DJ Khaled' and 'All I Do Is Win', which contradicts the context of Mohnish Pabrai at Harvard Business School; this appears to be an unrelated insertion or error.; s2 text mentions 'Charles' as the interviewer, but the source does not identify him by name; assuming 'Charles' is Charles Schwab without exp"
     },
     "pabrai-81c4cce972a1fc": {
-      "at": "2026-11-28T09:01:33+00:00",
+      "at": "2026-12-01T23:29:47+00:00",
       "status": "retry",
       "inputHash": "c6eb31aace805199b8cb0988f560d250618ac6a1582bbea056c83c915e635f0a",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-01T09:01:33+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of the Chinese text contains a factual error: it states 'by 2016 sales had doubled' while the source text (s7) explicitly says 'sales have doubled' in the context of going forward from 2005 to 2016, implying a doubling *from* the 2005 level, but the phrasing 'sales had gone up... profits had gone "
+      "failures": 9,
+      "nextAttemptAt": "2026-12-04T23:29:47+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states the market valuation of Conwood was approximately $500 million in 1986; source s7 explicitly says it was offered for $400 million.; The English text claims Munger called Valeant 'sewer'-like and that even that word was too light; source s9 quotes Munger saying 'sewer' was too light a w"
     },
     "pabrai-1cc8f23bc132e8": {
       "at": "2026-11-29T23:29:09+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-01T23:29:07+00:00"
+  "updatedAt": "2026-12-01T23:29:47+00:00"
 }
