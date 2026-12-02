@@ -1584,12 +1584,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s3) states Peter Thiel posted the video in '2015 or 2016', but the content claims it was given at Stanford Business School. The source does not explicitly confirm the lecture's date of delivery, only that the video was posted around 2015-2016. Inferring the lecture date directly from the posting date is "
     },
     "pabrai-fc099d6ba1ac88": {
-      "at": "2026-11-29T02:01:24+00:00",
+      "at": "2026-12-02T22:25:16+00:00",
       "status": "retry",
       "inputHash": "cd6bbae9552dfc90beea8daa56d3beb3bda1d6cea2f4ce950c06d521d2e16a72",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-02T02:01:24+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in evidence s6 incorrectly states 'Berkshire shares' instead of 'Coca-Cola shares', contradicting the source text which says 'he gave Coke shares'.; The English translation in evidence s7 misidentifies the interviewee as 'Mr. Charlie Munger' when the speaker is Mohnish Pabrai discussing his own me"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-05T22:25:16+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s7) states Munger will be 100 on January 1st; the content claims he was invited to his 100th birthday party but does not explicitly state he *will* attend it as a confirmed fact, whereas Pabrai says 'I'm looking forward to attending'. The content treats this as a certainty ('celebration for Charlie's 100"
     },
     "pabrai-99a0eff7272af5": {
       "at": "2026-11-29T02:20:09+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-02T22:24:40+00:00"
+  "updatedAt": "2026-12-02T22:25:16+00:00"
 }
