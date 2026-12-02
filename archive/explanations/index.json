@@ -824,12 +824,12 @@
       "inputHash": "d3c8e59998069cd89f516c183f44c39e0e4522d560ab7429e5a68f8819f9009d"
     },
     "buffett-4e1e67fe2cf0cb": {
-      "at": "2026-11-29T14:02:20+00:00",
+      "at": "2026-12-02T23:18:20+00:00",
       "status": "retry",
       "inputHash": "ee7958ce5411d19457a8da4c7cc32941fa697e4b02fa5234e5ff600d4833a949",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-02T14:02:20+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text states 'perhaps the second worst' while the English source says 'probably the second worst'; this is a faithful translation of the uncertainty.; The Chinese text claims 'about fifty percent occurring in September', matching the source's 'about 50 percent'.; The Chinese text correctly translates 'Pacific "
+      "failures": 9,
+      "nextAttemptAt": "2026-12-05T23:18:20+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 50%"
     },
     "buffett-8788fc4c92b085": {
       "at": "2026-11-29T14:44:20+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-02T23:17:21+00:00"
+  "updatedAt": "2026-12-02T23:18:20+00:00"
 }
