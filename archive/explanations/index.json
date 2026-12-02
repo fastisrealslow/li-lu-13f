@@ -718,12 +718,12 @@
       "reason": "ValueError: Unsupported numerical claim: 3%"
     },
     "buffett-93d809e47b192e": {
-      "at": "2026-11-28T17:56:03+00:00",
+      "at": "2026-12-02T00:24:02+00:00",
       "status": "retry",
       "inputHash": "5cb5bd7ff80bba09e4615146a3625e7af29086b53e5fdec573223c077739edef",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-01T17:56:03+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English paragraph incorrectly states 'only Class B shareholders owning at least seven registered shares... would be eligible', whereas the source (s26) specifies 'Class B shareholders who own at least seven registered shares of Class B stock'. The phrasing in the output implies a restriction to *only* Class B shareho"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-05T00:24:02+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English paragraph contains a factual error: it states the proposal was 'recommended by the board' but later claims this arrangement was 'already recommended by the board of directors' while noting it was 'vetoed'. The source (s26) explicitly says directors recommended voting *against* the proposal, meaning the propos"
     },
     "buffett-5fd3188639a7cb": {
       "at": "2026-12-01T03:33:32+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-02T00:24:03+00:00"
+  "updatedAt": "2026-12-02T00:24:02+00:00"
 }
