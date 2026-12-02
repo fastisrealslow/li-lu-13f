@@ -904,12 +904,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "lilu-1abd9fac13a133": {
-      "at": "2026-11-29T13:59:01+00:00",
+      "at": "2026-12-02T23:05:42+00:00",
       "status": "retry",
       "inputHash": "0a0f97870ba74586001cffc1b0a70112c9d2162592515640edff0b78f97fdbae",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-02T13:59:01+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'ethical boundaries' (ethics) or the specific phrase 'human-in-the-loop principle' as a formal concept; it only discusses the narrative of 'no human in the loop' (RSI). The section title and the paragraph's first sentence introduce these terms as if they are established concepts discussed"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-05T23:05:42+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it states 'nearly four years ago' as if referring to the past relative to the speech date, but the source text ('At that point... nearly four years ago') is part of Li Lu's narrative describing the Turing Test event itself. The translation incorrectly frames this as a ret"
     },
     "pabrai-deed882841e367": {
       "at": "2026-12-01T04:26:38+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-02T23:05:07+00:00"
+  "updatedAt": "2026-12-02T23:05:42+00:00"
 }
