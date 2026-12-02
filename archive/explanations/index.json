@@ -1048,12 +1048,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly states that Li Lu argues the Keju system 'fundamentally solved the problems of governing a large empire.' The source text (s76) only says it provided the 'strongest guarantee' and 'made it possible,' not that it fully solved the problems. This is an overstateme"
     },
     "pabrai-d346f1bebb0f55": {
-      "at": "2026-11-29T01:58:12+00:00",
+      "at": "2026-12-02T22:21:24+00:00",
       "status": "retry",
       "inputHash": "8b8aefaa73adafd677770f8f952d45e05181310719155ee07418940c17a204e9",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-02T01:58:12+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states Microsoft's market cap as 'over six hundred billion dollars' (600 billion), whereas the source text (s16) clearly specifies 'over 600 billion' in the context of early 2000s US markets, where this figure represents $600 billion. However, the Chinese translation correctly identifi"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-05T22:21:24+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 1999"
     },
     "pabrai-1410746e64c5fd": {
       "at": "2026-11-28T18:22:12+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-02T22:20:55+00:00"
+  "updatedAt": "2026-12-02T22:21:24+00:00"
 }
