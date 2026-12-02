@@ -646,12 +646,12 @@
       "reason": "ValueError: Bilingual editorial review: The content section incorrectly claims that evidence s196 shifts to a topic about determining if a company is 'pure' and mentions Buffett admitting it is difficult to make that call. However, the provided text for s196 states: '[104:07] And if you get to what companies are pure and which ones aren't pure — (applause) — I"
     },
     "pabrai-80ac2772f94ba4": {
-      "at": "2026-11-28T19:29:08+00:00",
+      "at": "2026-12-02T22:19:52+00:00",
       "status": "retry",
       "inputHash": "13aa1ee6f43a048e56b259cfed50f497bc0e8337defe223690e99ece6d519885",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-01T19:29:08+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly attributes the '20-punch card' concept to Charlie Munger; the source text (s5) explicitly states 'Buffett talks about the '20-punch card.''; The English translation misidentifies the individuals in the diagram description. The source (s5) identifies the man on the left as Mark Andreess"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-05T22:19:52+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s5) states John Arrillaga passed away 'two to three years ago'. The content section claims he was a friend of Charlie Munger's but does not explicitly state this relationship in the provided evidence. While the content adds this detail, it is not present in the source text s5.; The source text (s5) ends "
     },
     "vinall-c919ac8b6b58c4": {
       "at": "2026-12-01T23:34:01+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-02T22:19:23+00:00"
+  "updatedAt": "2026-12-02T22:19:52+00:00"
 }
