@@ -2700,12 +2700,12 @@
       "reason": "ValueError: Unsupported numerical claim: 6"
     },
     "marks-e0b442c1fa596c": {
-      "at": "2026-11-29T01:54:35+00:00",
+      "at": "2026-12-02T22:34:14+00:00",
       "status": "retry",
       "inputHash": "3fbf5fb422850944f4c5cc5f027e23362b1cccee5c428c8535e7a07d91fea1e6",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-02T01:54:35+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese translation of 'Bull Market Rhymes' in the source metadata is incorrect; it should be '《 Bull Market Rhymes》', not '《 2022-05-26》'.; The English title provided in the source metadata ('Bull Market Rhymes') does not match the actual content of the memo, which discusses historical cycles and investor psychology"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-05T22:34:14+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese summary incorrectly attributes the quote 'History doesn't repeat itself, but it does rhyme' to Mark Twain without noting the source's uncertainty about the full quote (s0).; The Chinese text claims Marks explicitly distinguishes between a 'real bull market' and percentage-based gains, but s1 only contrasts 20"
     },
     "marks-5617528248df21": {
       "at": "2026-12-02T22:17:13+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-02T22:33:37+00:00"
+  "updatedAt": "2026-12-02T22:34:14+00:00"
 }
