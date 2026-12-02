@@ -1968,12 +1968,12 @@
       "reason": "ValueError: Incomplete AI Write at 3200 tokens"
     },
     "pabrai-246965219e21a9": {
-      "at": "2026-11-29T14:18:18+00:00",
+      "at": "2026-12-02T23:14:45+00:00",
       "status": "retry",
       "inputHash": "eff8beef13d4c1d2c235f2683a1e0cf34733689e8501a9787e29eabae19f321e",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-02T14:18:18+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: 'wealth network' is not used in the source text; the correct term is 'net worth'.; The English translation incorrectly states that Walmart 'simply replicated... without introducing new innovations,' whereas the source says it did not come up with any innovation, implying "
+      "failures": 9,
+      "nextAttemptAt": "2026-12-05T23:14:45+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0].en` contains significant factual errors compared to the source text (`s1`, `s14`, `s15`). Specifically, it misrepresents Pabrai's argument about Microsoft by stating revenue comes from 'products like Windows' (implying original creation) rather than 'cloned' software. The"
     },
     "pabrai-81ff2f9d531409": {
       "at": "2026-11-29T14:19:02+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-02T23:14:43+00:00"
+  "updatedAt": "2026-12-02T23:14:45+00:00"
 }
