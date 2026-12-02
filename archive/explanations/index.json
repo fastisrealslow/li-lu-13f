@@ -1872,12 +1872,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly translates 'Bhindi' (a vegetable) as 'flattened bean' or implies a specific crop context not supported by the source; the source simply says 'king of Bhindi'.; The Chinese text adds 'Patel owned motel from sea to shining sea' and 'Singh Chevrolet in Riverside' details that are present in Engl"
     },
     "pabrai-9a0eba26aa2ca1": {
-      "at": "2026-11-28T17:39:15+00:00",
+      "at": "2026-12-02T00:08:45+00:00",
       "status": "retry",
       "inputHash": "64459bc9da3b1aabb44389afedb829c01c8b04c434c3a0ea9f5e54c3fedbbfff",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-01T17:39:15+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 100"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-05T00:08:45+00:00",
+      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "pabrai-59f6d87e592581": {
       "at": "2026-11-29T02:01:37+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-02T00:07:17+00:00"
+  "updatedAt": "2026-12-02T00:08:45+00:00"
 }
