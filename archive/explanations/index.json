@@ -2372,12 +2372,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'American Express purchases... completed in 1995' as costing '$1.3 billion', whereas the source (s13) explicitly says 'coincidentally, also cost $1.3 billion', implying both Coke and Amex investments each cost that amount; however, the Chinese translation omits the word 'also' before t"
     },
     "buffett-e9609ea16efe3e": {
-      "at": "2026-11-29T01:53:35+00:00",
+      "at": "2026-12-02T22:24:03+00:00",
       "status": "retry",
       "inputHash": "3e33aa7f680730bcb96887c414ebccfcdc9db933a8262eb3d4f50789a1f00c45",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-02T01:53:35+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly translates Buffett's metaphor 'albatross' (a burden) as 'Arab bird' (‘ā-lā-bó-èr niǎo’), which is a literal mistranslation of the English word 'albatross' (an albatross). The correct translation should be 'a burden' or 'an albatross'.; The Chinese text adds the phrase 'based on absolute confi"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-05T22:24:03+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the content section misrepresents Buffett's quote from s25. The source states float is 'money we hold but don't own', but the translation adds 'by the company' which is not in the text and changes the subject.; The English translation of s32 incorrectly attributes the phrase 'reservations about"
     },
     "buffett-1ea6f63056d762": {
       "at": "2026-11-29T02:08:05+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-02T22:22:32+00:00"
+  "updatedAt": "2026-12-02T22:24:03+00:00"
 }
