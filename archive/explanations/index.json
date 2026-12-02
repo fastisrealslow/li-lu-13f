@@ -1032,12 +1032,12 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     },
     "lilu-f461b1db08860a": {
-      "at": "2026-11-29T01:47:34+00:00",
+      "at": "2026-12-02T22:12:45+00:00",
       "status": "retry",
       "inputHash": "fe91358b1b252370a4dd769dcd3ebb85d02ab09ddb38e56614b6670717f30b3c",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-02T01:47:34+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of the evidence text (s5) is missing; only the Chinese paraphrase is provided in the content section.; The English translation of the paragraph content is inaccurate: it claims Li Lu 'did not frame civilization versus the uneducated as a fundamental boundary,' but the source text explicitly states"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-05T22:12:45+00:00",
+      "reason": "JSONDecodeError: Expecting ',' delimiter: line 6 column 342 (char 1474)"
     },
     "lilu-cd61a9ec3c93bd": {
       "at": "2026-11-29T23:05:54+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-02T22:12:35+00:00"
+  "updatedAt": "2026-12-02T22:12:45+00:00"
 }
