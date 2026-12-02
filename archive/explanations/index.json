@@ -1176,12 +1176,12 @@
       "reason": "ValueError: Bilingual editorial review: The content section references 'Natural Disaster Risks and Underwriting Capacity' as a heading, but all provided evidence (s150-s152) concerns the shoe industry, not natural disasters or underwriting capacity.; The text claims Buffett discussed 'economic characteristics of the shoe industry', yet his actual comments focu"
     },
     "pabrai-700b304a279285": {
-      "at": "2026-11-29T13:56:56+00:00",
+      "at": "2026-12-02T22:13:18+00:00",
       "status": "retry",
       "inputHash": "2d59b3cd06731bb13712a5036c180d95356edf0246b69733e358dee41b0f102f",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-02T13:56:56+00:00",
-      "reason": "JSONDecodeError: Extra data: line 4 column 1 (char 1740)"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-05T22:13:18+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 200"
     },
     "pabrai-89c54f52c79a5d": {
       "at": "2026-12-01T03:43:14+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-02T22:12:54+00:00"
+  "updatedAt": "2026-12-02T22:13:18+00:00"
 }
