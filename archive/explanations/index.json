@@ -2860,12 +2860,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the source content contains a factual error: it states the stock price rises to '$50' (a 25% increase from $40), but then claims this results in an approximately '1% gain'. Mathematically, a 25% increase in a 4% position yields a 1% NAV increase only if the calculation is applied correctly; how"
     },
     "marks-49e0212382a26b": {
-      "at": "2026-11-28T17:29:43+00:00",
+      "at": "2026-12-02T22:20:03+00:00",
       "status": "retry",
       "inputHash": "4fc2cef43c39352d833c1cd958bbd646208f9db9d653a53ea608dfaaeb8f49c5",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-01T17:29:43+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s12) does not contain the phrase 'irrational boom' or explicitly state that price cuts lead to 'rationalized valuations'; these are editorial interpretations added in the Chinese and English paraphrases.; The source text (s13) contains a factual error: it attributes Buffett's famous quote about hamburger"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-05T22:20:03+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the content section misquotes Warren Buffett. The source text (s13) states: 'famous for saying he likes hamburgers, and when hamburgers go on sale, he eats more hamburgers.' The content translates this as 'eating more hamburgers when they go on sale', which is accurate to the source but the sur"
     },
     "marks-e85898c6125044": {
       "at": "2026-11-29T02:26:35+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-02T22:19:52+00:00"
+  "updatedAt": "2026-12-02T22:20:03+00:00"
 }
