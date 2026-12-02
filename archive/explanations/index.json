@@ -2748,12 +2748,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states banks were unable to lend due to 'poverty', whereas the source text (s3) uses the term 'chastened'.; The English translation incorrectly translates 'tranching' as 'internal leverage tranching'; while technically descriptive, the source i"
     },
     "marks-bc5806f86a4042": {
-      "at": "2026-11-28T09:22:47+00:00",
+      "at": "2026-12-02T00:10:18+00:00",
       "status": "retry",
       "inputHash": "0d525c74a863ac22d994c7a662c8ecaf4e46b74b15e74c71334625c08d147196",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-01T09:22:47+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s1) does not contain a quote from Benjamin Franklin; the editor incorrectly claims it is absent while citing it as if present in the original.; The content section falsely attributes the article to 'Howard Marks' on June 11, 2020. The provided evidence and title indicate the author is Howard Marks, but t"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-05T00:10:18+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s1) does not contain Benjamin Franklin's quote; attributing it to him is an invented quotation.; The source text (s1) does not mention 'profiling', 'harassment', or 'addiction' as specific injustices suffered by black people; these are absent from the provided evidence.; The source text (s3) does not sta"
     },
     "marks-dc039fc38e2232": {
       "at": "2026-11-29T14:32:11+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-02T00:10:16+00:00"
+  "updatedAt": "2026-12-02T00:10:18+00:00"
 }
