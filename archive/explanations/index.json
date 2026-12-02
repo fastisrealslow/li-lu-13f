@@ -1816,12 +1816,12 @@
       "reason": "ValueError: Unsupported numerical claim: 7"
     },
     "pabrai-d23537e255095e": {
-      "at": "2026-11-29T02:52:09+00:00",
+      "at": "2026-12-02T23:00:27+00:00",
       "status": "retry",
       "inputHash": "9356bc88be6b6b84eec0b66e8293aa5229c1b14270dd2a53c0ddf2cc9d9c75d6",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-02T02:52:09+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s0) states Mohnish Pabrai has been an accomplished investor 'Since 2011', but the event date is December 22, 2015. The claim that he was already an accomplished investor by 2011 contradicts the timeline of his known career achievements (e.g., founding Dakshana in 2008), making the specific phrasing 'Sinc"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-05T23:00:27+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'between 2011 and 2015' for the Dakshana data; Source s0 says 'Since 2011', implying from that point until the speech date (Dec 2015), not a closed interval ending in 2015.; The English translation claims 'total universe of 1715 admissions' for IITs. Source s0 states 'total univ"
     },
     "pabrai-d28857586cddd3": {
       "at": "2026-12-01T04:10:06+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-02T23:00:20+00:00"
+  "updatedAt": "2026-12-02T23:00:27+00:00"
 }
