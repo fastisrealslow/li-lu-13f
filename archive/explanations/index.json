@@ -4017,12 +4017,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states the Patient Strategy's inception date as '2014' in the context of Samantha McLemore's individual track record. Source s9 clarifies that the 'Patient Strategy Composite Performance' started on 12/31/2014, but it was used to show her individual track record only where she was Lead/Sole P"
     },
     "mclemore-7cec44513d4e52": {
-      "at": "2026-11-28T17:43:25+00:00",
+      "at": "2026-12-02T22:35:31+00:00",
       "status": "retry",
       "inputHash": "86a6a270808bcbd7c5e47c6ec4d8835ef7906d38575aed4aaa326698c938e7d3",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-01T17:43:25+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states Celgene's stock price as 'high $80s' (high 80s), whereas the source (s4) specifies it trades in the 'high $80's' but does not explicitly confirm this range; however, the text later mentions '~$89', which contradicts 'high $80s'. The Chinese translation should reflect the ~$89 figure fo"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-05T22:35:31+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states Celgene trades at 'only 7x expected earnings for 2020 ($12.50 per share)'. The source (s4) says the stock is '~$89' and that this price represents 'only 7x 2020 earnings', implying $12.71 per share, not $12.50. The text conflates the company's belief ($12.50) with the implied EPS from "
     },
     "marks-268f0205d751c3": {
       "at": "2026-11-29T23:20:34+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-02T22:35:21+00:00"
+  "updatedAt": "2026-12-02T22:35:31+00:00"
 }
