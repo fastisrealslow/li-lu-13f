@@ -15,7 +15,7 @@ import re
 import time
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
-from urllib.parse import urlencode, quote, urlparse
+from urllib.parse import urlencode, quote
 from urllib.request import Request, urlopen
 
 VERSION = 1
@@ -255,18 +255,26 @@ def audit_investor(key,config,limit=6,fetcher=None,price=quarter_price):
     for q in queue[:limit]:
         attempts+=1;print(f'{key} audit {q}',flush=True)
         try:
-            source=replacements.get(q) or history.get('filing_sources',{}).get(q)
+            stored_source=history.get('filing_sources',{}).get(q) or {}
+            source=replacements.get(q) or stored_source
+            if stored_source.get('additiveAmendments') and source is not stored_source:
+                # Do not replace a verified bundle with a single table. Rediscover
+                # the baseline and supplements using the same publication ordering.
+                if filings is None:filings=sec.investor_filings(config,True)
+                source=next((f for f in filings if sec.quarter_label(f['reportDate'])==q), stored_source)
             if not source or not source.get('url') or not source.get('filingDate'):
                 if filings is None:filings=sec.investor_filings(config,True)
                 hits=[f for f in filings if sec.quarter_label(f['reportDate'])==q]
                 if not hits:raise ValueError('No complete primary filing for quarter')
                 f=hits[0];path=sec.find_info_table_xml(f.get('cik',config['cik']),f['accession'],f['accessionDashed'])
                 source={**f,'url':'https://www.sec.gov'+path}
-            raw=fetcher(source['url']) if fetcher else sec.sec_fetch(urlparse(source['url']).path)
-            parsed=sec.parse_holdings(raw,filing_date=source['filingDate'],retain_legacy_discrepancies=True)
+            parsed, source, source_digest = sec.filed_portfolio(config['cik'], source, fetcher=fetcher,
+                                                               retain_legacy_discrepancies=True)
             proof=verify_units(parsed,q,price)
             record={'version':VERSION,'checkedAt':today,'source':source['url'],'filingDate':source['filingDate'],
-                    'sourceDigest':hashlib.sha256(raw).hexdigest(),'sourceHash':digest(parsed),**proof}
+                    'sourceDigest':source_digest,'sourceHash':digest(parsed),**proof}
+            if proof['status']=='verified' and proof['factor']!=1 and source.get('additiveAmendments'):
+                raise ValueError('Composite SEC portfolio requires independent source-unit review before rescaling')
             if proof['status']=='verified':
                 factor=proof['factor']
                 for h in parsed:

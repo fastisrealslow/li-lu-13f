@@ -670,14 +670,17 @@ def get_recent_filings(cik: str, include_archives: bool = False, include_restate
             filings[accession] = {
                 "accession": accession.replace("-", ""), "accessionDashed": accession,
                 "filingDate": rec["filingDate"][i], "reportDate": rec["reportDate"][i],
-                **({"form": form, "primaryDocument": rec["primaryDocument"][i]} if include_restatements else {}),
+                **({"form": form, "primaryDocument": rec["primaryDocument"][i],
+                    **({"acceptedAt": rec["acceptanceDateTime"][i]} if i < len(rec.get("acceptanceDateTime", [])) and rec["acceptanceDateTime"][i] else {})} if include_restatements else {}),
             }
-    ordered = sorted(filings.values(), key=lambda f: (f["reportDate"], f["filingDate"], f["accession"]), reverse=True)
+    ordered = sorted(filings.values(), key=lambda f: (f["reportDate"], f["filingDate"], f.get("acceptedAt", ""), f["accession"]), reverse=True)
     if not include_restatements:
         return FilingBatch(ordered,notices)
-    # Only a complete RESTATEMENT can replace a quarter. Additive amendments
-    # contain a subset of securities and must never become a full portfolio.
+    # Work from the latest publication toward the first complete report.
+    # Only a RESTATEMENT can replace the baseline. Collect later public additions
+    # separately, discarding orphan additions and those superseded by that baseline.
     complete = {}
+    additions = {}
     for filing in ordered:
         period = filing['reportDate']
         if period in complete:
@@ -693,18 +696,57 @@ def get_recent_filings(cik: str, include_archives: bool = False, include_restate
                 cover = ET.fromstring(sec_fetch(path))
                 fields = {node.tag.split('}')[-1]: (node.text or '').strip() for node in cover.iter()}
                 report = datetime.strptime(fields.get('periodOfReport', ''), '%m-%d-%Y').strftime('%Y-%m-%d')
+                filer_cik = cover.findtext('./{*}headerData/{*}filerInfo/{*}filer/{*}credentials/{*}cik')
+                fields.pop('cik', None)
+                if filer_cik:
+                    fields['cik'] = filer_cik.strip()
+                for field in ('cik', 'submissionType', 'reportCalendarOrQuarter'):
+                    if field not in fields:
+                        continue
+                    expected = {'cik': str(int(cik)), 'submissionType': '13F-HR/A',
+                                'reportCalendarOrQuarter': datetime.fromisoformat(period).strftime('%m-%d-%Y')}[field]
+                    observed = str(int(fields[field])) if field == 'cik' else fields[field]
+                    if observed != expected:
+                        raise ValueError(f'Amendment cover {field} differs from SEC submissions')
             except (urllib.error.URLError, TimeoutError, ConnectionError):
                 from sec_history_index import bind_submission
                 submission = f"/Archives/edgar/data/{int(cik)}/{filing['accessionDashed']}.txt"
-                bound = bind_submission(sec_fetch(submission), {**filing, 'submissionPath':submission}, cik)
+                raw_submission = sec_fetch(submission)
+                bound = bind_submission(raw_submission, {**filing, 'submissionPath':submission}, cik)
                 report = bound['reportDate']
                 fields = {'amendmentType':bound['amendmentType']}
+                for block in re.findall(rb'<XML>(.*?)</XML>', raw_submission, re.I | re.S):
+                    try:
+                        root = ET.fromstring(block.strip())
+                    except ET.ParseError:
+                        continue
+                    if root.tag.split('}')[-1] == 'edgarSubmission':
+                        fields.update({node.tag.split('}')[-1]: (node.text or '').strip() for node in root.iter()})
+                        if fields.get('periodOfReport') != datetime.fromisoformat(period).strftime('%m-%d-%Y'):
+                            raise ValueError('Amendment submission and embedded cover periods differ')
+                        if fields.get('amendmentType') != bound['amendmentType']:
+                            raise ValueError('Amendment submission and cover types differ')
+                        break
                 path = submission
             if report != period:
                 raise ValueError('Amendment cover period differs from SEC submissions')
-            if fields.get('amendmentType', '').upper() != 'RESTATEMENT':
+            kind = fields.get('amendmentType', '').upper()
+            if kind not in ('RESTATEMENT', 'NEW HOLDINGS'):
+                raise ValueError(f'Unrecognized amendment type for {filing["accessionDashed"]}')
+            filing.update(amendmentType=kind, coverSource='https://www.sec.gov'+path)
+            if kind == 'NEW HOLDINGS':
+                for src, dst in (('tableEntryTotal', 'declaredEntries'), ('tableValueTotal', 'declaredValue')):
+                    if fields.get(src, '').isdigit():
+                        filing[dst] = int(fields[src])
+                if fields.get('amendmentNo', '').isdigit():
+                    filing['amendmentNumber'] = int(fields['amendmentNo'])
+                filing['cik'] = cik
+                additions.setdefault(period, []).append(filing)
                 continue
-            filing.update(amendmentType='RESTATEMENT', coverSource='https://www.sec.gov'+path)
+        if additions.get(period):
+            filing['additiveAmendments'] = list(reversed(additions[period]))
+        else:
+            filing.pop('acceptedAt', None)
         complete[period] = filing
     return FilingBatch(complete.values(),notices)
 
@@ -781,7 +823,11 @@ def backfill_history_gaps(cik, data, filings, consolidate=False, limit=4, review
         replacements={}
         try:
             replacements=discover_restatements({'cik':cik},data['history'],set(missing),sec_fetch)
-            by_quarter.update(replacements)
+            for q, replacement in replacements.items():
+                selected = by_quarter.get(q, {})
+                if (not selected.get('additiveAmendments')
+                        or replacement['filingDate'] > selected['filingDate']):
+                    by_quarter[q] = replacement
         except Exception as exc:
             data['history']['restatementLookupError']=str(exc)
         for q in missing:
@@ -823,20 +869,25 @@ def backfill_history_gaps(cik, data, filings, consolidate=False, limit=4, review
                     bound=bind_submission(original,{**filing,'form':filing.get('form') or ('13F-HR/A' if filing.get('amendmentType')=='RESTATEMENT' else '13F-HR'),'submissionPath':path},filing.get('cik',cik))
                     if bound['reportDate']!=filing['reportDate']:raise ValueError('Historical cover period differs from SEC index')
                     verify_report_file_number(original, filing["expected13FFileNumber"])
-                rows = parse_holdings(original, consolidate=consolidate,
-                                      filing_date=filing["filingDate"], retain_legacy_discrepancies=True)
-                if not rows:
-                    raise ValueError("Empty information table requires manual verification")
                 from audit_13f_history import refresh_parser_proof
-                if filing.get('amendmentType')!='RESTATEMENT':
-                    refresh_parser_proof(data, quarter, rows, original)
+                source = {**filing, 'url': 'https://www.sec.gov' + path}
+                if filing.get('additiveAmendments'):
+                    rows, source, _ = filed_portfolio(cik, source, consolidate=consolidate,
+                                                       retain_legacy_discrepancies=True)
+                    preserve_composite_source(data, quarter, source)
                 else:
-                    # A replacement is a different primary document; the old
-                    # price-unit proof cannot be silently attached to its rows.
-                    data['history'].get('valueAudit',{}).pop(quarter,None)
+                    rows = parse_holdings(original, consolidate=consolidate,
+                                          filing_date=filing["filingDate"], retain_legacy_discrepancies=True)
+                    if not rows:
+                        raise ValueError("Empty information table requires manual verification")
+                    if filing.get('amendmentType') != 'RESTATEMENT':
+                        refresh_parser_proof(data, quarter, rows, original)
+                    else:
+                        # A replacement requires a fresh source-specific proof.
+                        data['history'].get('valueAudit', {}).pop(quarter, None)
                 update_history(data, quarter, rows)
                 data["history"].setdefault("filing_sources", {})[quarter] = {
-                    **filing, "url": "https://www.sec.gov" + path,
+                    **source,
                     **({"format":"legacy_13f","parserVersion":legacy_version} if path.endswith('.txt') else {}),
                     **({'sourceReconciliation': rows.reconciliation} if getattr(rows,'reconciliation',None) else {}),
                 }
@@ -991,6 +1042,90 @@ def parse_holdings(xml_bytes: bytes, consolidate: bool = False, *, filing_date: 
     return holdings
 
 
+
+def filed_portfolio(cik, filing, *, consolidate=False, retain_legacy_discrepancies=False,
+                    fetcher=None):
+    """Read a complete public report and any verified supplemental tables.
+
+    Each source retains its report period and publication date. Exact overlapping
+    allocations across documents are ambiguous; stop rather than double-count or
+    guess that a genuinely distinct allocation is a duplicate.
+    """
+    from hashlib import sha256
+    from urllib.parse import urlparse
+    from holdings_diff import instrument
+
+    def read(source):
+        path = urlparse(source['url']).path if source.get('url') else find_info_table_xml(
+            source.get('cik', cik), source['accession'], source['accessionDashed'])
+        url = 'https://www.sec.gov' + path
+        raw = fetcher(url) if fetcher else sec_fetch(path)
+        return raw, {**source, 'url': url}
+
+    raw, source = read(filing)
+    rows = parse_holdings(raw, consolidate=consolidate, filing_date=filing['filingDate'],
+                          retain_legacy_discrepancies=retain_legacy_discrepancies)
+    if not filing.get('additiveAmendments'):
+        return rows, source, sha256(raw).hexdigest()
+    if not rows or getattr(rows, 'reconciliation', None):
+        raise ValueError('A verified complete XML portfolio is required before adding holdings')
+
+    def allocations(records):
+        return {(row['cusip'], *instrument(row), tuple(sorted(a['managerIds'])),
+                 a['shares'], a['value']) for row in records for a in row['managerAllocations']}
+
+    signatures = allocations(rows)
+    used = {filing['accession']}
+    digests = [sha256(raw).hexdigest()]
+    applied = []
+    account = str(int(filing.get('cik', cik)))
+    for amendment in filing['additiveAmendments']:
+        accession = amendment['accession']
+        if accession in used:
+            continue
+        if (amendment.get('amendmentType') != 'NEW HOLDINGS'
+                or str(int(amendment['cik'])) != account
+                or amendment['reportDate'] != filing['reportDate']
+                or ((amendment['filingDate'], amendment.get('acceptedAt', ''), accession)
+                    <= (filing['filingDate'], filing.get('acceptedAt', ''), filing['accession']))):
+            raise ValueError(f'Addition does not bind to baseline: {accession}')
+        if amendment.get('declaredEntries', 0) <= 0 or amendment.get('declaredValue') is None:
+            raise ValueError(f'Missing SEC cover table totals for addition: {accession}')
+        payload, evidence = read(amendment)
+        table = ET.fromstring(payload)
+        if len(table.findall('ns:infoTable', NS)) != amendment['declaredEntries']:
+            raise ValueError(f'Addition entry count differs from SEC cover: {accession}')
+        holdings = parse_holdings(payload, consolidate=consolidate, filing_date=amendment['filingDate'])
+        multiplier = 1000 if amendment['filingDate'] < '2023-01-03' else 1
+        if sum(h['value'] for h in holdings) != amendment['declaredValue'] * multiplier:
+            raise ValueError(f'Addition value differs from SEC cover: {accession}')
+        keys = allocations(holdings)
+        if signatures & keys:
+            raise ValueError(f'Overlapping allocations between SEC filings: {accession}')
+        signatures.update(keys)
+        used.add(accession)
+        digests.append(sha256(payload).hexdigest())
+        # Carry row-level public availability through consolidation.
+        for h in holdings:
+            for alloc in h['managerAllocations']:
+                alloc.update(sourceAccession=amendment['accessionDashed'], publicFilingDate=amendment['filingDate'])
+        applied.append(evidence)
+        rows += holdings
+    source['additiveAmendments'] = applied
+    return sorted(consolidate_holdings(rows), key=lambda h: -h['value']), source, sha256('\n'.join(digests).encode()).hexdigest()
+
+
+def preserve_composite_source(data, quarter, source):
+    """A unit proof tied to the old source does not verify a different bundle."""
+    history = data['history']
+    old = history.get('filing_sources', {}).get(quarter, {})
+    def key(x):
+        return (x.get('accession'), tuple(a.get('accession') for a in x.get('additiveAmendments', [])))
+    if (source.get('additiveAmendments') or old.get('additiveAmendments')) and key(old) != key(source):
+        history.get('valueAudit', {}).pop(quarter, None)
+    history.setdefault('filing_sources', {})[quarter] = source
+
+
 def _quarter_sort_key(q_label: str) -> int:
     """'2024 Q3' -> 20243，用于按时间顺序排序（跨字段名不受影响）。"""
     year, q = q_label.split(" Q")
@@ -1115,6 +1250,10 @@ def investor_filings(config, full_mode=False):
             if (legacy and legacy.get('fromPeriod') and period < legacy['fromPeriod']) or (before and period >= before) or (not before and config.get('reportingFrom') and period < config['reportingFrom']):
                 continue
             # Current reporting entity wins over a predecessor for the same period.
+            if filing.get('additiveAmendments'):
+                filing = {**filing, 'additiveAmendments': [
+                    a for a in filing['additiveAmendments']
+                    if a['accession'] not in config.get('historicalFilingQuarantine', {})]}
             by_period.setdefault(period, {**filing, 'cik': cik, **({'expected13FFileNumber':legacy['reportFileNumber']} if legacy and legacy.get('reportFileNumber') else {})})
     return FilingBatch(sorted(by_period.values(), key=lambda f: (f['reportDate'], f['filingDate']), reverse=True),notices)
 
@@ -1138,14 +1277,13 @@ def backfill_security_classes(data, filings, max_quarters=4):
         if not f:
             errors[q]='No original filing found';continue
         try:
-            path=find_info_table_xml(f['cik'],f['accession'],f['accessionDashed'])
-            parsed=parse_holdings(sec_fetch(path),filing_date=f['filingDate'])
+            parsed, source, _ = filed_portfolio(f['cik'], f)
             for h in parsed:
                 old=next((r for r in history[q] if r.get('cusip')==h['cusip']),{})
                 for key in ('cnName','sector'):
                     if old.get(key): h[key]=old[key]
             update_history(data,q,parsed)
-            data['history'].setdefault('filing_sources',{})[q]={**f,'url':'https://www.sec.gov'+path}
+            preserve_composite_source(data, q, source)
         except Exception as exc: errors[q]=str(exc)
     pending=[q for q,rows in history.items() if any(h['ticker'] in affected and ('putCall' not in h or 'shareType' not in h) for h in rows)]
     known=[q for q in sorted(history) if not pending or q>max(pending)]
@@ -1154,26 +1292,37 @@ def backfill_security_classes(data, filings, max_quarters=4):
 
 
 def backfill_restatements(data, filings, cik, consolidate=False, limit=4):
-    """Replace stored original quarters when a verified complete restatement exists."""
+    """Refresh stored quarters from a new restatement or added public holdings."""
     sources = data['history'].setdefault('filing_sources', {})
     repaired = []
     for filing in filings:
         quarter = quarter_label(filing['reportDate'])
-        if filing.get('amendmentType') != 'RESTATEMENT' or sources.get(quarter, {}).get('accession') == filing['accession']:
+        old = sources.get(quarter, {})
+        additions = lambda src: tuple(a.get('accession') for a in src.get('additiveAmendments', []))
+        if not (filing.get('amendmentType') == 'RESTATEMENT' or additions(filing)):
+            continue
+        if old.get('accession') == filing['accession'] and additions(old) == additions(filing):
             continue
         if len(repaired)>=limit:break
-        path = find_info_table_xml(filing.get('cik', cik), filing['accession'], filing['accessionDashed'])
-        rows = parse_holdings(sec_fetch(path), consolidate=consolidate, filing_date=filing['filingDate'])
+        try:
+            rows, source, _ = filed_portfolio(cik, filing, consolidate=consolidate)
+            if not rows:
+                raise ValueError('Empty amended portfolio')
+        except Exception as error:
+            history = data['history']
+            history.setdefault('amendmentRefreshErrors', {})[quarter] = str(error)
+            continue
+        data['history'].get('amendmentRefreshErrors', {}).pop(quarter,None)
         data['history'].get('valueAudit',{}).pop(quarter,None)
         update_history(data, quarter, rows)
-        sources[quarter] = {**filing, 'url':'https://www.sec.gov'+path}
+        sources[quarter] = source
         repaired.append(quarter)
     if repaired:
         history = data['history']['holdings']
         ordered = sorted(history)
         for previous, current in zip(ordered, ordered[1:]):
             attach_previous(history[current], history[previous], previous_quarter=previous, current_quarter=current)
-        print('  Applied complete restatements:', ', '.join(repaired))
+        print('  Applied amended portfolios:', ', '.join(repaired))
     return repaired
 
 
@@ -1230,12 +1379,8 @@ def process_investor(key: str, config: dict, full_mode: bool):
     print(f"  Latest:   {quarter_label(cur_f['reportDate'])} (filed {cur_f['filingDate']})")
     print(f"  Previous: {quarter_label(prev_f['reportDate'])} (filed {prev_f['filingDate']})")
 
-    cur_path = find_info_table_xml(cur_f.get('cik', cik), cur_f['accession'], cur_f['accessionDashed'])
-    prev_path = find_info_table_xml(prev_f.get('cik', cik), prev_f['accession'], prev_f['accessionDashed'])
-    cur_xml  = sec_fetch(cur_path)
-    prev_xml = sec_fetch(prev_path)
-    cur_holdings  = parse_holdings(cur_xml, consolidate=consolidate, filing_date=cur_f["filingDate"])
-    prev_holdings = parse_holdings(prev_xml, consolidate=consolidate, filing_date=prev_f["filingDate"])
+    cur_holdings, cur_source, _ = filed_portfolio(cik, cur_f, consolidate=consolidate)
+    prev_holdings, prev_source, _ = filed_portfolio(cik, prev_f, consolidate=consolidate)
 
     attach_previous(cur_holdings, prev_holdings,
                     previous_quarter=quarter_label(prev_f["reportDate"]),
@@ -1261,15 +1406,18 @@ def process_investor(key: str, config: dict, full_mode: bool):
 
     update_history(data, quarter_label(prev_f["reportDate"]), prev_holdings)
     update_history(data, quarter_label(cur_f["reportDate"]), cur_holdings)
-    data['history'].setdefault('filing_sources', {}).update({
-        quarter_label(cur_f['reportDate']): {**cur_f, 'url': 'https://www.sec.gov' + cur_path},
-        quarter_label(prev_f['reportDate']): {**prev_f, 'url': 'https://www.sec.gov' + prev_path},
-    })
+    preserve_composite_source(data, quarter_label(cur_f['reportDate']), cur_source)
+    preserve_composite_source(data, quarter_label(prev_f['reportDate']), prev_source)
     if config.get('useRestatements'):
         backfill_restatements(data, filings, cik, consolidate)
     backfill_security_classes(data, filings)
     backfill_history_gaps(cik, data, filings, consolidate,
                           reviewed_quarters=config.get("historyGapNotices", {}).get("mutedQuarters", []))
+    amendment_errors = data['history'].get('amendmentRefreshErrors') or {}
+    if amendment_errors:
+        from update_status import record_source_warning
+        step = "akre_greenberg_13f" if key in ("akre", "greenberg") else f"{key}_13f"
+        record_source_warning(step, f"SEC 增补申报未通过核验，保留已验证数据：{', '.join(sorted(amendment_errors))}")
     remaining = history_notice_quarters(data["history"]["coverage"],config)
     if remaining:
         from update_status import record_source_warning, record_source_notice
@@ -1304,9 +1452,8 @@ def process_full(key: str, config: dict, filings: list[dict], data: dict):
     refreshed = 0
 
     def fetch_quarter(filing):
-        path = find_info_table_xml(filing.get('cik', cik), filing['accession'], filing['accessionDashed'])
-        rows = parse_holdings(sec_fetch(path), consolidate=consolidate, filing_date=filing['filingDate'])
-        return path, rows
+        rows, source, _ = filed_portfolio(cik, filing, consolidate=consolidate)
+        return source, rows
 
     # A bounded pool speeds initial onboarding; immutable SEC originals are cached
     # locally, so an interrupted backfill resumes without re-downloading history.
@@ -1318,7 +1465,7 @@ def process_full(key: str, config: dict, filings: list[dict], data: dict):
 
         print(f"  [{i+1}/{len(filings_sorted)}] Fetching {q_label} (filed {f['filingDate']})...")
         try:
-            xml_path, holdings = futures[f['accession']].result()
+            source, holdings = futures[f['accession']].result()
             all_fetched[q_label] = holdings
 
             # 找最近的前一期用于 prevShares
@@ -1333,7 +1480,7 @@ def process_full(key: str, config: dict, filings: list[dict], data: dict):
                 attach_previous(holdings,all_fetched[prev_q],previous_quarter=prev_q,current_quarter=q_label)
             else:
                 for h in holdings: h.update(prevShares=None,prevValue=None)
-            data['history'].setdefault('filing_sources',{})[q_label]={**f,'url':'https://www.sec.gov'+xml_path}
+            preserve_composite_source(data, q_label, source)
 
             total = sum(h["value"] for h in holdings)
             update_history(data, q_label, holdings)
@@ -1354,16 +1501,16 @@ def process_full(key: str, config: dict, filings: list[dict], data: dict):
     if latest_q in all_fetched:
         latest_holdings = all_fetched[latest_q]
     else:
-        xml_bytes = sec_fetch(find_info_table_xml(latest.get('cik', cik), latest["accession"], latest["accessionDashed"]))
-        latest_holdings = parse_holdings(xml_bytes, consolidate=consolidate, filing_date=latest["filingDate"])
+        latest_holdings, source = fetch_quarter(latest)
+        preserve_composite_source(data, latest_q, source)
 
     prev_f = filings[1]
     prev_q = quarter_label(prev_f["reportDate"])
     if prev_q in all_fetched:
         prev_holdings = all_fetched[prev_q]
     else:
-        xml_bytes = sec_fetch(find_info_table_xml(prev_f.get('cik', cik), prev_f["accession"], prev_f["accessionDashed"]))
-        prev_holdings = parse_holdings(xml_bytes, consolidate=consolidate, filing_date=prev_f["filingDate"])
+        prev_holdings, source = fetch_quarter(prev_f)
+        preserve_composite_source(data, prev_q, source)
 
     attach_previous(latest_holdings, prev_holdings,
                     previous_quarter=prev_q, current_quarter=latest_q)
