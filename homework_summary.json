@@ -340,19 +340,6 @@
       ]
     ],
     [
-      "TRIP",
-      "Tripadvisor, Inc.",
-      [
-        [
-          "hawkins",
-          1.04,
-          "hold",
-          "梅森·霍金斯",
-          "2026 Q3"
-        ]
-      ]
-    ],
-    [
       "NRG",
       "NRG能源",
       [
@@ -361,6 +348,19 @@
           1.8,
           "trimmed",
           "大卫·泰珀",
+          "2026 Q3"
+        ]
+      ]
+    ],
+    [
+      "TRIP",
+      "Tripadvisor, Inc.",
+      [
+        [
+          "hawkins",
+          1.04,
+          "hold",
+          "梅森·霍金斯",
           "2026 Q3"
         ]
       ]
@@ -1543,6 +1543,34 @@
       "verdictEn": "Among qualifying holders, 1 show entries or additions and 0 reductions. The lowest reference is from Howard Marks, for 2026 Q2."
     },
     {
+      "ticker": "NRG",
+      "name": "NRG能源",
+      "sector": "能源",
+      "mos": 20.0,
+      "mosTier": "中等折价",
+      "buy": 127.27,
+      "price": 101.78,
+      "holders": [
+        {
+          "investor": "大卫·泰珀",
+          "investorEn": "David Tepper",
+          "chg": "trimmed",
+          "weight": 1.8,
+          "reportQuarter": "2026 Q3",
+          "buy": 127.27,
+          "buyQuarter": "2026 Q2",
+          "shareChangePct": -19.034,
+          "hold_quarters": 0,
+          "hold_years": 0
+        }
+      ],
+      "holderCount": 1,
+      "holderText": "大卫·泰珀 2026 Q3",
+      "nearMiss": [],
+      "verdict": "达标持有人中，0 位新增或增持，1 位减持。最低参考来自大卫·泰珀，对应 2026 Q2。",
+      "verdictEn": "Among qualifying holders, 0 show entries or additions and 1 reductions. The lowest reference is from David Tepper, for 2026 Q2."
+    },
+    {
       "ticker": "TRIP",
       "name": "Tripadvisor, Inc.",
       "sector": "消费",
@@ -1569,34 +1597,6 @@
       "nearMiss": [],
       "verdict": "达标持有人中，0 位新增或增持，0 位减持。最低参考来自梅森·霍金斯，对应 2026 Q1。",
       "verdictEn": "Among qualifying holders, 0 show entries or additions and 0 reductions. The lowest reference is from Mason Hawkins, for 2026 Q1."
-    },
-    {
-      "ticker": "NRG",
-      "name": "NRG能源",
-      "sector": "能源",
-      "mos": 18.6,
-      "mosTier": "中等折价",
-      "buy": 127.27,
-      "price": 103.58,
-      "holders": [
-        {
-          "investor": "大卫·泰珀",
-          "investorEn": "David Tepper",
-          "chg": "trimmed",
-          "weight": 1.8,
-          "reportQuarter": "2026 Q3",
-          "buy": 127.27,
-          "buyQuarter": "2026 Q2",
-          "shareChangePct": -19.034,
-          "hold_quarters": 0,
-          "hold_years": 0
-        }
-      ],
-      "holderCount": 1,
-      "holderText": "大卫·泰珀 2026 Q3",
-      "nearMiss": [],
-      "verdict": "达标持有人中，0 位新增或增持，1 位减持。最低参考来自大卫·泰珀，对应 2026 Q2。",
-      "verdictEn": "Among qualifying holders, 0 show entries or additions and 1 reductions. The lowest reference is from David Tepper, for 2026 Q2."
     },
     {
       "ticker": "YPF",
@@ -2356,8 +2356,8 @@
     }
   ],
   "droppedOut": [],
-  "generatedAt": "2026-12-03T03:33:23Z",
+  "generatedAt": "2026-12-03T04:09:29Z",
   "candidateCount": 54,
   "consensusCount": 1,
-  "signalHash": "acb4f19f91305eef70f14ed7f14207fb8ee2e3a2f90a5a09368dcf83596b7852"
+  "signalHash": "79337899b38786cf085265e8a6efc5da862197faee64546dd02b4e3f36f4d798"
 }
