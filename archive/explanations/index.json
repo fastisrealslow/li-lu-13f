@@ -590,12 +590,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the source content contains a factual error: it states Buffett's lunch lasted 'several hours', but the original text (s7) explicitly says he offered unlimited time starting around 1 o'clock and said he would leave when guests got tired, without specifying a duration. The phrase 'several hours' "
     },
     "vinall-b8757c659b8401": {
-      "at": "2026-12-01T23:23:18+00:00",
+      "at": "2026-12-04T23:49:41+00:00",
       "status": "retry",
       "inputHash": "259588b8fb80deba3028e4c0bb289884be1df032ee261719c328e81644d70917",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-04T23:23:18+00:00",
-      "reason": "ValueError: Bilingual editorial review: Factual error in English paragraph: 'accounts for over 100% of its net asset value' contradicts s14's claim that Prosus's value consists primarily of its stake in 10 Cent (which is implied to be the bulk but not exceeding 100% of total NAV). A company cannot have a single investment account for more than 100% of its tota"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-07T23:49:41+00:00",
+      "reason": "ValueError: Copied source passage"
     },
     "buffett-0dffc205cf0707": {
       "at": "2026-12-04T02:41:02+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     }
   },
-  "updatedAt": "2026-12-04T23:49:38+00:00"
+  "updatedAt": "2026-12-04T23:49:41+00:00"
 }
