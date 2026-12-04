@@ -598,12 +598,12 @@
       "reason": "ValueError: Bilingual editorial review: Factual error in English paragraph: 'accounts for over 100% of its net asset value' contradicts s14's claim that Prosus's value consists primarily of its stake in 10 Cent (which is implied to be the bulk but not exceeding 100% of total NAV). A company cannot have a single investment account for more than 100% of its tota"
     },
     "buffett-0dffc205cf0707": {
-      "at": "2026-11-30T09:11:29+00:00",
+      "at": "2026-12-04T02:41:02+00:00",
       "status": "retry",
       "inputHash": "1d76788f6afc3705ee7312a9df35d32e151aa4a046a084d5a6cdc80fb154b0d8",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-03T09:11:29+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that Ajit Jain 'chose' not to travel; it only says it 'did not seem worthwhile'. The paraphrase infers a voluntary choice ('choosen') which is a slight over-interpretation of the original phrasing.; The phrase 'stepping over a peanut' is correctly identified as Buffett's descript"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-07T02:41:02+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English paraphrase contains a factual error: it states Buffett described Munger's adaptation as 'stepping over a peanut', whereas the source text (s1) uses the idiom 'stepping over a peanut' to describe how trivial the achievement of skipping technology is for him, not the act itself. The paraphrase misattributes the"
     },
     "pabrai-7cdabeb4fe63b6": {
       "at": "2026-12-01T23:54:15+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     }
   },
-  "updatedAt": "2026-12-04T02:39:15+00:00"
+  "updatedAt": "2026-12-04T02:41:02+00:00"
 }
