@@ -3497,12 +3497,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "mclemore-91da59523b1f9c": {
-      "at": "2026-11-30T09:31:51+00:00",
+      "at": "2026-12-04T02:33:42+00:00",
       "status": "retry",
       "inputHash": "30bd13db233f614f681e7c6036d71e876d104a832e04b7fe28c509561be4ddb0",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-03T09:31:51+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s0) does not explicitly state that Delta's free cash flow yield is 'well over 100% higher' than the average S&P industrial yield; it only states the yield is 'well over 100%' and implies a comparison to the 5% average, but the phrasing 'well over 100% higher' in the content section is an interpretive add"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-07T02:33:42+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that Delta's free cash flow yield is 'well over 100% higher' than the 5% industry average; it only says it is 'well over 100%' (implying the yield itself exceeds 100%, which contradicts the stated 12%). The paraphrase incorrectly interprets the magnitude of the difference.; The s"
     },
     "marks-d39edc8226b5ec": {
       "at": "2026-12-01T23:38:42+00:00",
@@ -4734,5 +4734,5 @@
       "reason": "ValueError: Copied source passage"
     }
   },
-  "updatedAt": "2026-12-04T02:31:18+00:00"
+  "updatedAt": "2026-12-04T02:33:42+00:00"
 }
