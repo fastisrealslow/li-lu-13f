@@ -1384,12 +1384,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the content section contains factual errors regarding the source text (s2 and s3). Specifically, it misrepresents Pabrai's argument about mental models. The source states that common models (like being honest) do not provide an edge because everyone follows them, but the translation incorrectly"
     },
     "pabrai-9152afaf247ee4": {
-      "at": "2026-12-01T04:12:53+00:00",
+      "at": "2026-12-04T14:51:53+00:00",
       "status": "retry",
       "inputHash": "754c2124bcd3591a58d8ae6d0a40511d1d515752d36df33cd8329283bbbed39f",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-04T04:12:53+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'Master of Business Administration degrees' (plural) and implies he completed multiple MBAs before age 18; the source only mentions finishing 'many MBAs', not necessarily multiple distinct degrees.; The Chinese text claims Pabrai served as his father's 'board of directors' from age 11-"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-07T14:51:53+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Pabrai completed 'many courses (such as an MBA)' by age 17-18. The source (s26) states he 'finished many MBAs' but does not specify the type of degree or imply a formal MBA curriculum was completed; it only says he saw the full lifecycle of businesses before college, which led him to finish 'many "
     },
     "pabrai-6aa3d87fb959bc": {
       "at": "2026-12-01T23:38:00+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     }
   },
-  "updatedAt": "2026-12-04T14:49:36+00:00"
+  "updatedAt": "2026-12-04T14:51:53+00:00"
 }
