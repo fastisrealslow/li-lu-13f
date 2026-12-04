@@ -4297,12 +4297,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text states SpaceX's price-to-sales ratio is 'approaching 100 times' (implied by $1.75T valuation / $18.7B sales), but the Chinese translation incorrectly claims it exceeds '94 times'. The calculation ($1,750,000M / $18,700M) equals approximately 93.6, so 'approaching 100' is more accurate to the source's phra"
     },
     "mclemore-f7019c2b110482": {
-      "at": "2026-12-01T03:53:55+00:00",
+      "at": "2026-12-04T23:44:44+00:00",
       "status": "retry",
       "inputHash": "c21d1ccc2c72a752f253ade9abd7324ea8ed9e65ee16f367dbceb86ca0c84ec6",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-04T03:53:55+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text claims the S&P 500 return was '221%' while the Opportunity Equity strategy returned '443% (twice the market's)'. The source (s2) states the S&P 500 achieved a '221% total return' and the strategy achieved '443% total return net of fees', but does not explicitly state that 443% is exactly twice 221%. Whil"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-07T23:44:44+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states the S&P 500 return as '221% total return' while the source (s2) explicitly says '221% total return' for the index but clarifies the strategy returned '443% total return net of fees'. The phrasing in the translation implies the 221% applies to both, which is misleading given the source "
     },
     "marks-4ec6eeb131b75c": {
       "at": "2026-12-02T00:23:12+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     }
   },
-  "updatedAt": "2026-12-04T23:44:22+00:00"
+  "updatedAt": "2026-12-04T23:44:44+00:00"
 }
