@@ -2580,12 +2580,12 @@
       "reason": "ValueError: Bilingual editorial review: The content incorrectly attributes the discussion of 'media industry decline' to Buffett in this letter. Source s9 mentions two forces causing a decline in look-through earnings but does not identify them as the media industry; it only states they were discussed in the previous report.; The content falsely claims Buffett"
     },
     "buffett-3eda688cd8a50f": {
-      "at": "2026-12-01T03:29:43+00:00",
+      "at": "2026-12-04T14:39:43+00:00",
       "status": "retry",
       "inputHash": "4adf803b1cf25dda6bc812081112dcfcf3ba633c5a8bccefdacc1f3aa2104355",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-04T03:29:43+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the insurance operations to Buffett personally ('his insurance operations', 'Buffett's company') instead of referring to Berkshire Hathaway or the insurance group as a corporate entity.; The Chinese text contains an unverified factual claim that the error in loss liabilities was 'f"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-07T14:39:43+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation contains factual inaccuracies regarding the source text. Specifically, it misrepresents Buffett's statement about the company's growth ranking: the source says 'we probably still ranked first in growth' (conditional), but the translation states 'the ranking might still be first', which is semantic"
     },
     "buffett-ba600cd7bd91ce": {
       "at": "2026-12-04T14:38:17+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     }
   },
-  "updatedAt": "2026-12-04T14:39:34+00:00"
+  "updatedAt": "2026-12-04T14:39:43+00:00"
 }
