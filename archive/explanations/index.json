@@ -1576,12 +1576,12 @@
       "reason": "ValueError: Unsupported numerical claim: 2000"
     },
     "pabrai-e25d421918d362": {
-      "at": "2026-12-01T04:04:22+00:00",
+      "at": "2026-12-04T14:51:58+00:00",
       "status": "retry",
       "inputHash": "558873c3ea6c5ef3c2dd9870217d60b64f3da944a56d2169f2a57840e24ab0b6",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-04T04:04:22+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s3) states Peter Thiel posted the video in '2015 or 2016', but the content claims it was given at Stanford Business School. The source does not explicitly confirm the lecture's date of delivery, only that the video was posted around 2015-2016. Inferring the lecture date directly from the posting date is "
+      "failures": 10,
+      "nextAttemptAt": "2026-12-07T14:51:58+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the phrase 'competition is for losers' to Peter Thiel; the source (s3) states the title is 'Competition is for Losers' but does not explicitly quote Thiel saying this exact phrase as his own viewpoint in the provided text.; The English text claims Thiel's lecture was given at 'Stan"
     },
     "pabrai-fc099d6ba1ac88": {
       "at": "2026-12-02T22:25:16+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     }
   },
-  "updatedAt": "2026-12-04T14:51:53+00:00"
+  "updatedAt": "2026-12-04T14:51:58+00:00"
 }
