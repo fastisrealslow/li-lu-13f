@@ -4081,12 +4081,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'falling oil prices represent a net positive for consumers overall' as a direct argument by McLemore; it reports that Jamie Dimon and Brian Moynihan commented on the net benefit they were seeing. The paraphrase attributes this specific conclusion directly to McLemore, which "
     },
     "marks-05b38067d482db": {
-      "at": "2026-11-30T00:04:26+00:00",
+      "at": "2026-12-04T02:36:02+00:00",
       "status": "retry",
       "inputHash": "c059d951b763be37ac7080839d7e7324bce04c6610655c0e672c589837bb46f7",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-03T00:04:26+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English paragraph incorrectly attributes the specific phrase 'improbable disasters' (plural) to Howard Marks; the source text (s25) uses the singular 'improbable disaster' and quotes Taleb's book title directly.; The English paragraph claims Marks 'contends that Taleb's discussion... reveals', but the source only sta"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-07T02:36:02+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the content section misquotes Nassim Nicholas Taleb's book title as 'Fooled by Randomness' (s25) without verifying if this is the intended reference or a generic placeholder; however, since the source text explicitly states this quote and no correction is requested for canonical names beyond th"
     },
     "marks-2b0acf3944f6ef": {
       "at": "2026-12-04T02:09:56+00:00",
@@ -4734,5 +4734,5 @@
       "reason": "ValueError: Copied source passage"
     }
   },
-  "updatedAt": "2026-12-04T02:34:47+00:00"
+  "updatedAt": "2026-12-04T02:36:02+00:00"
 }
