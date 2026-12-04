@@ -864,12 +864,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1%"
     },
     "lilu-e7f97d240f730c": {
-      "at": "2026-12-01T03:24:32+00:00",
+      "at": "2026-12-04T14:06:19+00:00",
       "status": "retry",
       "inputHash": "7b41dfe01abd22c80a40620be7b66b5bea7859557ceadb3a77bb535436f199fa",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-04T03:24:32+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-07T14:06:19+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s0) states 'Li Liu', but the canonical author name is 'Li Lu'. The content section incorrectly uses 'Li Lu' in the English paragraph while the Chinese correctly uses 'Li Lu' (assuming a typo in the source's use of 'Liu').; The source text (s0) explicitly states Li Lu was '23 years old at the time of the "
     },
     "buffett-e7d731459f5bc2": {
       "at": "2026-12-02T00:11:45+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     }
   },
-  "updatedAt": "2026-12-04T14:06:11+00:00"
+  "updatedAt": "2026-12-04T14:06:19+00:00"
 }
