@@ -1936,12 +1936,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states '2019  상반기' (H1 2019) as the time of the claim about Western underestimation, whereas the source evidence (s2) explicitly says this was written in the 'H1 2019 letter', implying the observation or context relates to that period but the specific phrasing in the Chinese summary adds inte"
     },
     "pabrai-1e956456cad67c": {
-      "at": "2026-11-29T23:50:46+00:00",
+      "at": "2026-12-04T02:10:03+00:00",
       "status": "retry",
       "inputHash": "067c627cd69870aa6bfc7d791a2ec58805940a9dbe1a08b37da77713f9f9c1e4",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-02T23:50:46+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Professor Scott', yet the content claims he mentioned Charlie Munger's 'latticework of mental models'.; The source text does not mention David Hawkins or his book 'Power Versus Force'; the content falsely attributes these to Pabrai.; The source text does not mention 'cognitive distortion"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-07T02:10:03+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s2, s3, s4) does not mention 'logarithmic theory' or 'log scale'; it uses the term 'log scale', which is a misinterpretation of Hawkins' concept.; The source text states that Pabrai's experiment with his wife led to cancelled dates but ultimately strengthened their relationship; the summary claims this w"
     },
     "pabrai-d1dea134078fdc": {
       "at": "2026-12-01T04:20:46+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-04T02:09:56+00:00"
+  "updatedAt": "2026-12-04T02:10:03+00:00"
 }
