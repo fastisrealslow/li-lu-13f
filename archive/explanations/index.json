@@ -1400,12 +1400,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1999"
     },
     "pabrai-f3593335049251": {
-      "at": "2026-11-29T23:07:40+00:00",
+      "at": "2026-12-04T01:53:04+00:00",
       "status": "retry",
       "inputHash": "282f660b324229fd9e891811e33df4630c2991ccc5a2240d92a5a2a6165ca686",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-02T23:07:40+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'cognitive compounding effects' or 'exponential growth'; this is an external interpretation added to the English translation.; The source text does not explicitly state that peers will have 'significantly deeper insight'; it only says one looks left and right, implying comparison but not "
+      "failures": 9,
+      "nextAttemptAt": "2026-12-07T01:53:04+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of the evidence text is missing; only the Chinese paragraph is provided in the 'content' section.; The content claims the source text cuts off before specifying who achieved excellence, but the provided JSON snippet ends mid-sentence ('the people who'), making it impossible to verify if this trunc"
     },
     "pabrai-276244f32cb972": {
       "at": "2026-11-29T01:47:45+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-04T01:52:36+00:00"
+  "updatedAt": "2026-12-04T01:53:04+00:00"
 }
