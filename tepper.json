@@ -73350,11 +73350,11 @@
       },
       "2002 Q2": {
         "version": 1,
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "source": "https://www.sec.gov/Archives/edgar/data/1006438/0001006438-02-000007.txt",
         "filingDate": "2002-08-12",
         "sourceDigest": "f655aa934b84172fb627b113d7ff71b8cacb68f09550387deaca2aed42a7c32d",
-        "sourceHash": "052e8822190fb7d4c00e4b9dfb72e696e2f7db50a5066dcd38ff2b94956945d8",
+        "sourceHash": "d7e4d9c980cd5ff063af262dfc498074f54b9f914f890b8a5966eb97b29ae37f",
         "status": "pending",
         "anchors": [
           {
@@ -73364,7 +73364,7 @@
             "price": 17.889999389648438,
             "date": "2002-06-28",
             "currency": "USD",
-            "url": "https://query1.finance.yahoo.com/v8/finance/chart/PCG?period1=0&period2=1796353977&interval=1d&events=splits",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/PCG?period1=0&period2=1796447681&interval=1d&events=splits",
             "candidates": [
               1
             ]
@@ -73376,16 +73376,17 @@
             "price": 8.5,
             "date": "2002-06-28",
             "currency": "USD",
-            "url": "https://query1.finance.yahoo.com/v8/finance/chart/LTC?period1=0&period2=1796353977&interval=1d&events=splits",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/LTC?period1=0&period2=1796447681&interval=1d&events=splits",
             "candidates": [
               1
             ]
           }
         ],
         "errors": [
+          "NXTL: ValueError",
           "KND: ValueError"
         ],
-        "normalizedHash": "052e8822190fb7d4c00e4b9dfb72e696e2f7db50a5066dcd38ff2b94956945d8"
+        "normalizedHash": "d7e4d9c980cd5ff063af262dfc498074f54b9f914f890b8a5966eb97b29ae37f"
       },
       "2002 Q3": {
         "version": 1,
@@ -74762,7 +74763,7 @@
       "1999 Q1": {
         "version": 1,
         "status": "pending",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "normalizedHash": "c873479368866b4be6b316ce3fd12d06ba463ab257ca54f035b86fc8539e47fa",
         "error": "Legacy table reconciliation failed: 24/25 rows, $222661000/$228622133000"
       },
@@ -77210,11 +77211,11 @@
     "instrumentVerification": {
       "pendingQuarters": [],
       "errors": {},
-      "checkedAt": "2026-12-03T21:50:36.342615+00:00"
+      "checkedAt": "2026-12-04T05:14:38.327327+00:00"
     },
     "excludedValueQuarters": [],
     "coverage": {
-      "checkedAt": "2026-12-03T21:50:37Z",
+      "checkedAt": "2026-12-04T05:14:40Z",
       "missingQuarters": [
         "1999 Q3",
         "1999 Q4",
@@ -77248,18 +77249,18 @@
         "2004 Q1": "No matching complete 13F portfolio in submissions and checked quarterly indexes; not a zero position"
       },
       "attempts": {
-        "2002 Q1": 38,
-        "2003 Q1": 37,
-        "2000 Q1": 38,
-        "1999 Q1": 127,
-        "1999 Q3": 38,
-        "2003 Q3": 37,
-        "2010 Q3": 37,
         "2010 Q2": 37,
-        "1999 Q4": 38,
         "2001 Q4": 38,
-        "2003 Q2": 37,
-        "2003 Q4": 37
+        "2003 Q2": 38,
+        "2003 Q1": 38,
+        "2000 Q1": 38,
+        "2002 Q1": 38,
+        "2003 Q4": 37,
+        "2010 Q3": 37,
+        "1999 Q4": 38,
+        "1999 Q3": 38,
+        "1999 Q1": 128,
+        "2003 Q3": 38
       },
       "pendingRefreshQuarters": [
         "1999 Q1",
@@ -77319,7 +77320,7 @@
         "schemaVersion": 1,
         "cik": "1656456",
         "checkedAt": "2026-12-01T02:45:36Z",
-        "attemptedAt": "2026-12-03T21:50:37Z",
+        "attemptedAt": "2026-12-04T05:14:39Z",
         "status": "checked",
         "indexes": {
           "2004/QTR2": {
@@ -77692,7 +77693,7 @@
     ],
     "manager": "Appaloosa LP",
     "costHistoryFrom": "2016 Q1",
-    "lastUpdated": "2026-12-03T21:50:36Z",
+    "lastUpdated": "2026-12-04T05:14:38Z",
     "notablePeople": [
       "David Tepper"
     ],
