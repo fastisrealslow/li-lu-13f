@@ -1192,12 +1192,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 100"
     },
     "pabrai-31dca9727a5159": {
-      "at": "2026-12-01T03:28:10+00:00",
+      "at": "2026-12-04T14:37:56+00:00",
       "status": "retry",
       "inputHash": "0a8e3c31f2753b01733ce418d4c919dbca9d007cf12dd69ee3b7817923bce61e",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-04T03:28:10+00:00",
-      "reason": "ValueError: Bilingual editorial review: s1 text contains 'DJ Khaled' and 'All I Do Is Win', which contradicts the context of Mohnish Pabrai at Harvard Business School; this appears to be an unrelated insertion or error.; s2 text mentions 'Charles' as the interviewer, but the source does not identify him by name; assuming 'Charles' is Charles Schwab without exp"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-07T14:37:56+00:00",
+      "reason": "ValueError: Bilingual editorial review: s2 contains no mention of Michael Jordan; the quote is absent from the source text.; s6 does not contain any reference to Cambridge or Chinese restaurants; these examples are fabricated.; The English translation in s1 incorrectly attributes a quote to DJ Khaled that appears to be misattributed or invented in context.; Th"
     },
     "pabrai-81c4cce972a1fc": {
       "at": "2026-12-01T23:29:47+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     }
   },
-  "updatedAt": "2026-12-04T14:36:02+00:00"
+  "updatedAt": "2026-12-04T14:37:56+00:00"
 }
