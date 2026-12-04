@@ -3761,12 +3761,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly paraphrases Mark Twain's quote. The source (s0) states: 'It ain't what you don't know that gets you into trouble. It's what you know for sure that just ain't so.' The content claims investors fall into traps due to 'confirmed misinformation,' which contradicts the source meaning that trouble "
     },
     "marks-7c8c8b2a70295c": {
-      "at": "2026-11-30T10:03:24+00:00",
+      "at": "2026-12-04T14:13:00+00:00",
       "status": "retry",
       "inputHash": "9bcd2dec9801aee3d424853dd860e6c8197508e6e739afc7371f7b28ae7ec996",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-03T10:03:24+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the quote to John Kenneth Galbraith; the source (s1) does not mention Galbraith at all.; The Chinese text claims 'unprecedented new inventions are now in place', but the source (s1) states 'many new inventions are in place that never existed before' without specifying they are 'unp"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-07T14:13:00+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text claims 'the original text does not explicitly name the author' regarding Galbraith's quote, but source s1 clearly states: 'This is a great time for my favorite quote from John Kenneth Galbraith', which explicitly names him. This contradicts the claim that the author is unnamed in the source.; The Chinese"
     },
     "mclemore-8b93293153e790": {
       "at": "2026-12-01T04:01:38+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     }
   },
-  "updatedAt": "2026-12-04T14:12:22+00:00"
+  "updatedAt": "2026-12-04T14:13:00+00:00"
 }
