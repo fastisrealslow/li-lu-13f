@@ -1864,12 +1864,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly attributes the quote 'take a simple idea and take it seriously' to Einstein. The source text (s1) explicitly states: 'I think it's an Einstein quote, I'm not sure where he says that', indicating uncertainty rather than confirmation.; The English translation cla"
     },
     "pabrai-c6c00d61fd5d75": {
-      "at": "2026-12-01T03:31:53+00:00",
+      "at": "2026-12-04T14:25:50+00:00",
       "status": "retry",
       "inputHash": "aa63454949e27bada43391194c2083fb90210d4cb72ff5c8428a62775235c6f3",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-04T03:31:53+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly translates 'Bhindi' (a vegetable) as 'flattened bean' or implies a specific crop context not supported by the source; the source simply says 'king of Bhindi'.; The Chinese text adds 'Patel owned motel from sea to shining sea' and 'Singh Chevrolet in Riverside' details that are present in Engl"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-07T14:25:50+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states Pabrai established a hedge fund 'exceeding one billion dollars' as a past achievement; the source (s0) only mentions he runs a fund that is 'more than half a billion dollars' and does not confirm it has exceeded $1B.; The English text claims Pabrai did not conduct deep financial analys"
     },
     "pabrai-9a0eba26aa2ca1": {
       "at": "2026-12-02T00:08:45+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     }
   },
-  "updatedAt": "2026-12-04T14:25:46+00:00"
+  "updatedAt": "2026-12-04T14:25:50+00:00"
 }
