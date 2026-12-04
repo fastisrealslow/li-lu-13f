@@ -920,12 +920,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text claims Pabrai 'explicitly confirms Kevin's exact age' (implied by context of using him as a representative), but the source only states 'which is the age you are at Kevin' without confirming the specific number 10 or 11 as fact, rather than referencing it as Kevin's current age. The text should reflect t"
     },
     "buffett-98e90a4cbe9b9a": {
-      "at": "2026-11-30T09:30:07+00:00",
+      "at": "2026-12-04T14:08:37+00:00",
       "status": "retry",
       "inputHash": "4ca52cd078b7ec227bc345736c0dda40ed2ebb561b23f42bbae0dc5cc71c004b",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-03T09:30:07+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly translates 'sucking your thumb' as 'inertia of sucking one's thumb', which is redundant and misses the metaphorical meaning of doing nothing when action is needed.; The English text states Buffett planned to buy shares at '$23 per share', but the source only says 'at about 23', omittin"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-07T14:08:37+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states Buffett's expenditure on Walmart was 'about $10 billion' as if it were a net loss or final cost; the source (s193) clarifies this is the *target* amount he set out to buy at ~$23/share, not a realized loss. The phrase 'actual cost was significantly higher than his initial target price'"
     },
     "pabrai-8e99da8abadc1f": {
       "at": "2026-12-02T23:07:33+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     }
   },
-  "updatedAt": "2026-12-04T14:08:35+00:00"
+  "updatedAt": "2026-12-04T14:08:37+00:00"
 }
