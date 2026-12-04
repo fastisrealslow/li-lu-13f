@@ -1792,12 +1792,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the 'Nawab of Dalal Street' title to Ramesh Damani; the source (s3) explicitly states this title refers to the other guest, Big Bull Rakesh Jhunjhunwala.; The Chinese text claims Pabrai's team supported charitable causes in Bengal without mentors' perseverance, whereas the source ("
     },
     "pabrai-f5fcff5c4d79a8": {
-      "at": "2026-12-01T03:27:06+00:00",
+      "at": "2026-12-04T14:18:01+00:00",
       "status": "retry",
       "inputHash": "02144b6d0dca10bc382de80731e62f6d86fa8d0158352089869913e456b0cffd",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-04T03:27:06+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it states Pabrai sold his firm 'thirty-five years before' he heard about Buffett in 1994. The source text (s2) explicitly says he left Clemson 35 years prior to the interview date (Jan 2021), and that he heard about Buffett in 1994, which is only 8 years after leaving Cle"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-07T14:18:01+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 10"
     },
     "pabrai-632419fca50123": {
       "at": "2026-12-01T23:36:09+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     }
   },
-  "updatedAt": "2026-12-04T14:17:45+00:00"
+  "updatedAt": "2026-12-04T14:18:01+00:00"
 }
