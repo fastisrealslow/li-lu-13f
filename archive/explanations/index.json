@@ -4049,12 +4049,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "marks-d7340ccf6b811f": {
-      "at": "2026-11-29T23:30:16+00:00",
+      "at": "2026-12-04T02:07:32+00:00",
       "status": "retry",
       "inputHash": "403e9b13a7471af39baea1bff1b04a29ec17255dbb84f76903847134fb71de84",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-02T23:30:16+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text in the 'content' section contains factual errors regarding the source material (s0 and s1).; Error 1: The source (s0) states the author wrote about Babe Ruth representing 'The Credo of the Home Run', but the paraphrase claims this is a 'stereotype' used as a 'counter-example'. The source uses it to illus"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-07T02:07:32+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the 'Home Run Credo' to Babe Ruth; the source (s0) states the author wrote of Babe Ruth but does not explicitly attribute the credo to him, and the English paraphrase also makes this unsupported attribution.; The Chinese text cuts off mid-sentence ('...must be willing to fall into "
     },
     "marks-b86a61b70ef225": {
       "at": "2026-12-01T04:06:07+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-04T02:07:03+00:00"
+  "updatedAt": "2026-12-04T02:07:32+00:00"
 }
