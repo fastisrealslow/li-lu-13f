@@ -4481,12 +4481,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "marks-5a01e8c6cdc121": {
-      "at": "2026-12-01T03:51:11+00:00",
+      "at": "2026-12-04T23:44:22+00:00",
       "status": "retry",
       "inputHash": "9d5b056bcec5e945c888e2566b24e562796dac2014dc5f493d4a1684eb08bcc2",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-04T03:51:11+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states '1980' instead of '1980s' for the real estate investment period.; The English text uses 'company prices' which is imprecise compared to the source's implied context of asset/company valuation in LBOs; 'stock prices' or 'valuations' would be more accurate.; The English text adds interpr"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-07T23:44:22+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the content section misrepresents the source text by adding specific details not present in the provided evidence (e.g., 'structures for which there were no tenants' and 'unsustainable levels'). The source only states prices were pushed to 'levels which were', leaving the adjective incomplete.;"
     },
     "mclemore-c63cd49977e879": {
       "at": "2026-12-04T14:59:34+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     }
   },
-  "updatedAt": "2026-12-04T23:43:57+00:00"
+  "updatedAt": "2026-12-04T23:44:22+00:00"
 }
