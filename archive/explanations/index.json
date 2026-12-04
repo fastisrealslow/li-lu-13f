@@ -2924,12 +2924,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text contains a typo 'ULooking to the FutureU' which should be formatted as a section header 'Looking to the Future'.; In s2, the phrase 'UbecauseU we deal with an uncertain future' appears to be a formatting error where 'because' is split by 'U', likely intended as 'we deal with an uncertain future because..."
     },
     "marks-61dd43b500f7b0": {
-      "at": "2026-11-30T09:24:15+00:00",
+      "at": "2026-12-04T14:23:39+00:00",
       "status": "retry",
       "inputHash": "8a86e3aa4ff9e9df7d79377be959428118a05a17e694d89f290231b354a5eabb",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-03T09:24:15+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 1"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-07T14:23:39+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly claims the memo 'does not invent motives, facts, trades, quotations, or numbers,' which contradicts the source's explicit use of Graham's hypothetical $1,000 share example and specific numerical values.; The Chinese text states the author 'did not fabricate any numbers or cases' (he did not i"
     },
     "marks-f21264667ec473": {
       "at": "2026-12-02T23:04:40+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     }
   },
-  "updatedAt": "2026-12-04T14:21:27+00:00"
+  "updatedAt": "2026-12-04T14:23:39+00:00"
 }
