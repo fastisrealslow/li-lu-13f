@@ -944,12 +944,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) contains the phrase 'easy question main kya maza hai' which translates to 'what is the fun in easy questions'. The summary paraphrase correctly captures this sentiment but does not explicitly attribute the Hindi quote or its translation as a direct element of the source's reasoning, which could be co"
     },
     "vinall-467e0c3e85b252": {
-      "at": "2026-12-01T23:30:35+00:00",
+      "at": "2026-12-04T23:55:04+00:00",
       "status": "retry",
       "inputHash": "3c5008a532056a12133be0fedb68b589cd812015b73371bc08cb6d373af1e3c8",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-04T23:30:35+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states the author's name as 'Rob Vinall' instead of the canonical 'Rob Vinall' (which matches the provided canonical list, but the Chinese text uses 'Robin Viner' or similar? Wait, checking canonical: ['Rob Vinall']). Actually, the source says 'Will Lundin' in title but content discusses 'Rob"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-07T23:55:04+00:00",
+      "reason": "ValueError: Bilingual editorial review: Author name mismatch: Source s8 mentions 'Ian' and 'Lucas' as sons, but content claims 'three of his four sons—Ian, Lucas, and Luke'. The source lists exactly two sons (Ian and Lucas) among the four children; adding a third named son contradicts the text.; Factual error: Content states 'Luke you're gonna be in mining... "
     },
     "buffett-87787b7bbb5dca": {
       "at": "2026-12-02T00:24:06+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     }
   },
-  "updatedAt": "2026-12-04T23:54:37+00:00"
+  "updatedAt": "2026-12-04T23:55:04+00:00"
 }
