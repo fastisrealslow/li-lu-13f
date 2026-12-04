@@ -1200,12 +1200,12 @@
       "reason": "ValueError: Bilingual editorial review: s2 contains no mention of Michael Jordan; the quote is absent from the source text.; s6 does not contain any reference to Cambridge or Chinese restaurants; these examples are fabricated.; The English translation in s1 incorrectly attributes a quote to DJ Khaled that appears to be misattributed or invented in context.; Th"
     },
     "pabrai-81c4cce972a1fc": {
-      "at": "2026-12-01T23:29:47+00:00",
+      "at": "2026-12-04T23:49:38+00:00",
       "status": "retry",
       "inputHash": "c6eb31aace805199b8cb0988f560d250618ac6a1582bbea056c83c915e635f0a",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-04T23:29:47+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states the market valuation of Conwood was approximately $500 million in 1986; source s7 explicitly says it was offered for $400 million.; The English text claims Munger called Valeant 'sewer'-like and that even that word was too light; source s9 quotes Munger saying 'sewer' was too light a w"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-07T23:49:38+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 35"
     },
     "pabrai-1cc8f23bc132e8": {
       "at": "2026-12-04T02:03:33+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     }
   },
-  "updatedAt": "2026-12-04T23:48:44+00:00"
+  "updatedAt": "2026-12-04T23:49:38+00:00"
 }
