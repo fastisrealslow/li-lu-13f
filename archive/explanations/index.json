@@ -2048,12 +2048,12 @@
       "reason": "ValueError: Unsupported numerical claim: 60%"
     },
     "pabrai-bf33f90c636d0e": {
-      "at": "2026-12-01T03:31:38+00:00",
+      "at": "2026-12-04T14:14:23+00:00",
       "status": "retry",
       "inputHash": "37f20a5f90cbf18829ed723f3097372dfb42e8a0d3df00dc9a993789083b0374",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-04T03:31:38+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation contains factual errors regarding the 'Mayors and Powers Fund'. The source text (s3) states it is based in Minneapolis and invests in companies based in Minneapolis. The translation incorrectly claims it invests in Minnesota companies (a state vs city distinction error) and uses a non-existent fin"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-07T14:14:23+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains significant factual errors regarding the source text.; Error 1: The source text (s3) states Charlie Munger's view is that knowing the *boundaries* of the circle is more important than its size. The translation incorrectly attributes to Munger the idea that investo"
     },
     "vinall-e7152280e09201": {
       "at": "2026-12-04T14:07:30+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     }
   },
-  "updatedAt": "2026-12-04T14:13:41+00:00"
+  "updatedAt": "2026-12-04T14:14:23+00:00"
 }
