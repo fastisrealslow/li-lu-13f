@@ -1040,12 +1040,12 @@
       "reason": "JSONDecodeError: Expecting ',' delimiter: line 6 column 342 (char 1474)"
     },
     "lilu-cd61a9ec3c93bd": {
-      "at": "2026-11-29T23:05:54+00:00",
+      "at": "2026-12-04T01:50:19+00:00",
       "status": "retry",
       "inputHash": "e133997104dd032f27765b0d1513b83e318c1f7c64db4ae0e04bf465ede2a9a3",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-02T23:05:54+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly states that Li Lu argues the Keju system 'fundamentally solved the problems of governing a large empire.' The source text (s76) only says it provided the 'strongest guarantee' and 'made it possible,' not that it fully solved the problems. This is an overstateme"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-07T01:50:19+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in s76 incorrectly uses 'legacy' (singular) instead of 'legacies' (plural), contradicting the Chinese source which says 'building legacies for their descendants'.; The phrase 'natural hard ceiling' in the English text is a stylistic preference; while not a factual error, it differs slightly from t"
     },
     "pabrai-d346f1bebb0f55": {
       "at": "2026-12-02T22:21:24+00:00",
@@ -4726,5 +4726,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the duration of Li Lu's investment behavior. The source text (s4) states he has never done anything else for the past '25 or 26 years', but the translation claims this behavior has been maintained for 'over twenty-five years'. While numer"
     }
   },
-  "updatedAt": "2026-12-04T01:50:10+00:00"
+  "updatedAt": "2026-12-04T01:50:19+00:00"
 }
