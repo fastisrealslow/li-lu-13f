@@ -4686,12 +4686,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not mention 'four quarters' of growth; it lists three specific quarterly figures ($21.6M, $53.1M, $72.9M) and states revenue increased from the first to the third. Claiming 'consecutive four quarters' is an unwritten addition.; The source text does not state that the positive operating cash flow resu"
     },
     "vinall-9841a594da96d9": {
-      "at": "2026-12-01T03:24:05+00:00",
+      "at": "2026-12-04T14:13:36+00:00",
       "status": "retry",
       "inputHash": "904d036646eb217f3ee2cfb7cf2fa881c5d17b20ad25dcdec5a8a7df88bb4a83",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-04T03:24:05+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English title 'Rob's 2026 Postcard from China' does not match the ASR text which refers to it as 'Rob's 2026 postcard' (lowercase 'p'), though this is a minor stylistic preference rather than a factual error.; The Chinese heading claims the content discusses 'Chinese Public Perception of AI', but the source text (s0-"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-07T14:13:36+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese title claims the content is about 'Chinese Public Perception of AI', but the source text (s0-s2) contains no mention of AI or public perception; it discusses Rob Vinall's personal view shift regarding China's economic innovation.; The English title claims the content is a 'Postcard from China', but the source"
     },
     "marks-3582a029e7c200": {
       "at": "2026-12-04T01:40:03+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     }
   },
-  "updatedAt": "2026-12-04T14:13:00+00:00"
+  "updatedAt": "2026-12-04T14:13:36+00:00"
 }
