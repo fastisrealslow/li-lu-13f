@@ -1784,12 +1784,12 @@
       "reason": "ValueError: Unsupported numerical claim: 12"
     },
     "pabrai-73536d0821810e": {
-      "at": "2026-12-02T00:01:19+00:00",
+      "at": "2026-12-05T09:15:48+00:00",
       "status": "retry",
       "inputHash": "cff9da5391eb0f78812fb1f177e1863f064015009ae576142a2c23acc86e7704",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T00:01:19+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the 'Nawab of Dalal Street' title to Ramesh Damani; the source (s3) explicitly states this title refers to the other guest, Big Bull Rakesh Jhunjhunwala.; The Chinese text claims Pabrai's team supported charitable causes in Bengal without mentors' perseverance, whereas the source ("
+      "failures": 10,
+      "nextAttemptAt": "2026-12-08T09:15:48+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s2) does not mention 'Mr. Bhuwania' or attribute any role to him; the claim that he is missing from the text is an external assumption.; The source text (s2) does not specify the gender of Pooja and Sreela as 'Ms.'; this detail is an unwritten addition rather than part of the original transcript."
     },
     "pabrai-f5fcff5c4d79a8": {
       "at": "2026-12-04T14:18:01+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'biotechnology might not be his cup of tea' as a general rule; it only mentions this as an example of something outside his specific interest ('Not my cup of tea, if you will'), which the summary presents as a definitive exclusion criterion for biotech ideas.; The source tex"
     }
   },
-  "updatedAt": "2026-12-05T09:15:36+00:00"
+  "updatedAt": "2026-12-05T09:15:48+00:00"
 }
