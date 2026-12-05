@@ -3401,12 +3401,12 @@
       "reason": "ValueError: Bilingual editorial review: The English paraphrase in the content section contains a factual error regarding the source text. The original quote is 'any bond can be triple-A at a price', but the paraphrase incorrectly states 'any bond can be triple-A at a price' (repeating the same phrase) and then claims it demonstrates that no security is so good"
     },
     "mclemore-19da9051365a28": {
-      "at": "2026-12-02T00:20:57+00:00",
+      "at": "2026-12-05T09:21:21+00:00",
       "status": "retry",
       "inputHash": "4da7d2a54728af69f9a251add7bf9d5d3c92745808f923d1cfcd90eae2786433",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T00:20:57+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-08T09:21:21+00:00",
+      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "marks-30e00062105852": {
       "at": "2026-12-04T14:40:17+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'biotechnology might not be his cup of tea' as a general rule; it only mentions this as an example of something outside his specific interest ('Not my cup of tea, if you will'), which the summary presents as a definitive exclusion criterion for biotech ideas.; The source tex"
     }
   },
-  "updatedAt": "2026-12-05T09:21:16+00:00"
+  "updatedAt": "2026-12-05T09:21:21+00:00"
 }
