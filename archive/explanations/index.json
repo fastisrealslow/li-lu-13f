@@ -1912,12 +1912,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Johnson and Johnson' or its talcum powder issue; it only says 'if you take a company like Johnson and Johnson... would have thought that talcum powder which they have sold forever would have a issue'. The paraphrase incorrectly states the talcum powder problem as an established fact rath"
     },
     "pabrai-5940c7a73f82e5": {
-      "at": "2026-12-02T00:07:17+00:00",
+      "at": "2026-12-05T09:31:30+00:00",
       "status": "retry",
       "inputHash": "1766ad519fb200ff2185f226c34a4176070f7ee334d99a00e4b3a9502dfb1ac6",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T00:07:17+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of 'judgment day' (s1) is accurate to the source text but culturally specific; however, the Chinese translation correctly uses ' Judgment Day' as a standard financial metaphor.; The content section incorrectly attributes the quote about entrepreneurs needing PhDs and tenure struggles to Mohnish Pa"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-08T09:31:30+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of the heading contains a factual error: 'Auction-Driven Markets' is not supported by the source text. The source mentions 'frothy markets', 'swimming naked when the tide goes out', and an example from Microsoft in 2000, but never uses or implies the specific term 'auction-driven markets'. This ap"
     },
     "pabrai-7b63bdce3eef9a": {
       "at": "2026-12-04T02:14:54+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'biotechnology might not be his cup of tea' as a general rule; it only mentions this as an example of something outside his specific interest ('Not my cup of tea, if you will'), which the summary presents as a definitive exclusion criterion for biotech ideas.; The source tex"
     }
   },
-  "updatedAt": "2026-12-05T09:29:23+00:00"
+  "updatedAt": "2026-12-05T09:31:30+00:00"
 }
