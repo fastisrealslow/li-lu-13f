@@ -992,12 +992,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'where you sit determines how you think and what you say' is accurate to the source text (s2).; The paraphrase correctly identifies Li Lu's argument regarding information asymmetry and compensation structures based on s2, s3, and s4.; No factual errors or invented quotations were found in the p"
     },
     "pabrai-001b06856653c9": {
-      "at": "2026-12-01T23:57:54+00:00",
+      "at": "2026-12-05T08:57:36+00:00",
       "status": "retry",
       "inputHash": "c08d37d6cfef2b746eaec2c90dce97e1ef5d7c7dd287daf7b5f80b500c2e1a6e",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-04T23:57:54+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s9) explicitly states that nothing useful has come from Microsoft Research Labs, but the summary claims Gates 'agreed with this assessment' while simultaneously noting he was 'quite agreeable to that' regarding the two types of research. The text does not confirm Gates agreed that *nothing* came out; it "
+      "failures": 10,
+      "nextAttemptAt": "2026-12-08T08:57:36+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text contains a non-existent word 'paradab' instead of 'paradigm'.; The source (s9) does not mention YouTube or Android as Google acquisitions; this is external knowledge not present in the provided text.; The source (s10) cuts off mid-sentence ('they may') and does not explicitly state that Microsoft acts on"
     },
     "lilu-11d369bb564cef": {
       "at": "2026-12-04T02:10:56+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'biotechnology might not be his cup of tea' as a general rule; it only mentions this as an example of something outside his specific interest ('Not my cup of tea, if you will'), which the summary presents as a definitive exclusion criterion for biotech ideas.; The source tex"
     }
   },
-  "updatedAt": "2026-12-05T08:57:21+00:00"
+  "updatedAt": "2026-12-05T08:57:36+00:00"
 }
