@@ -5,7 +5,7 @@
     "notablePeople": [
       "Seth Klarman"
     ],
-    "lastUpdated": "2026-12-05T17:36:49Z",
+    "lastUpdated": "2026-12-05T22:25:37Z",
     "aiSummary": "克拉曼大幅增持亚马逊与谷歌，新进芝商所等，显示其持续看好科技巨头及特定周期机会，同时减持部分传统行业仓位。",
     "aiSummaryQuarter": "2026 Q2",
     "shareActions": [
@@ -27243,7 +27243,7 @@
               "value": 232000
             }
           ],
-          "ticker": "?COMVERSE TECHNOLOGY INC",
+          "ticker": "CMVT",
           "sector": "其他",
           "prevShares": 0,
           "prevValue": 0
@@ -27445,7 +27445,7 @@
               "value": 9437000
             }
           ],
-          "ticker": "?COMVERSE TECHNOLOGY INC",
+          "ticker": "CMVT",
           "sector": "其他",
           "prevShares": 25000,
           "prevValue": 232000
@@ -58538,10 +58538,10 @@
           "ticker": "CSE",
           "sector": "商业贷款",
           "cnName": "资本来源金融",
-          "displayName": "CapitalSource",
-          "sectorEn": "Commercial lending",
           "prevShares": 20278400,
-          "prevValue": 113356000
+          "prevValue": 113356000,
+          "displayName": "CapitalSource",
+          "sectorEn": "Commercial lending"
         },
         {
           "name": "DOMTAR CORP",
@@ -58639,10 +58639,8 @@
             }
           ],
           "ticker": "?CAPITALSOURCE INC",
-          "sector": "商业贷款",
+          "sector": "其他",
           "cnName": "资本来源金融",
-          "displayName": "CapitalSource",
-          "sectorEn": "Commercial lending",
           "prevShares": 48298000,
           "prevValue": 45943000
         },
@@ -63729,7 +63727,7 @@
       ]
     },
     "coverage": {
-      "checkedAt": "2026-12-05T17:36:49Z",
+      "checkedAt": "2026-12-05T22:25:38Z",
       "missingQuarters": [
         "1999 Q3"
       ],
@@ -63738,7 +63736,7 @@
         "1999 Q3": "Legacy table reconciliation failed: 40/41 rows, $610102000/$647531000"
       },
       "attempts": {
-        "1999 Q3": 151
+        "1999 Q3": 152
       },
       "pendingRefreshQuarters": [],
       "expandedLookup": null,
@@ -69584,7 +69582,7 @@
         "source": "https://www.sec.gov/Archives/edgar/data/1061768/0001061768-02-000010.txt",
         "filingDate": "2002-08-13",
         "sourceDigest": "6fb4ad7850171de58a6d988cac9507858334096d26177762b021665a6b22f4d4",
-        "sourceHash": "c2d8bda6e5f39ba364b5d24f005ef5e0137d98876636af1caae04b07adb1f17d",
+        "sourceHash": "b903b9ab4cae451b0b8e85ceca1ba8d324358f657b8ce7f0e212fe74537271f7",
         "status": "verified",
         "factor": 1,
         "anchors": [
@@ -69628,7 +69626,7 @@
         "agreementCount": 3,
         "anchorCount": 3,
         "outlierTickers": [],
-        "normalizedHash": "c2d8bda6e5f39ba364b5d24f005ef5e0137d98876636af1caae04b07adb1f17d"
+        "normalizedHash": "b903b9ab4cae451b0b8e85ceca1ba8d324358f657b8ce7f0e212fe74537271f7"
       },
       "2002 Q3": {
         "version": 1,
@@ -70751,11 +70749,11 @@
       },
       "1999 Q1": {
         "version": 1,
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-12-05",
         "source": "https://www.sec.gov/Archives/edgar/data/1061768/0001054420-99-000019.txt",
         "filingDate": "1999-05-14",
         "sourceDigest": "7f9071831962217b22636f5134b5ac4e41ad51130fde4e0d00bb370723d37cee",
-        "sourceHash": "b6e689268eaacbe27209584aec5322319672dccec813f9df1b5fff19a564f648",
+        "sourceHash": "9beda8d6bc58d35cb7e4e7e67c7cfb45886afb8fb8dce644296323b65f722240",
         "status": "pending",
         "anchors": [
           {
@@ -70765,7 +70763,7 @@
             "price": 6.000000552606583,
             "date": "1999-03-31",
             "currency": "USD",
-            "url": "https://query1.finance.yahoo.com/v8/finance/chart/VTR?period1=0&period2=1795990526&interval=1d&events=splits",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/VTR?period1=0&period2=1796595939&interval=1d&events=splits",
             "candidates": [
               1
             ]
@@ -70777,18 +70775,20 @@
             "price": 13.5625,
             "date": "1999-03-31",
             "currency": "USD",
-            "url": "https://query1.finance.yahoo.com/v8/finance/chart/TMO?period1=0&period2=1795990526&interval=1d&events=splits",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/TMO?period1=0&period2=1796595943&interval=1d&events=splits",
             "candidates": [
               1
             ]
           }
         ],
         "errors": [
+          "FLYR: ValueError",
+          "SGEEQ: ValueError",
           "OWWI: ValueError",
           "NRGN: ValueError",
           "SCZ/A: ValueError"
         ],
-        "normalizedHash": "b6e689268eaacbe27209584aec5322319672dccec813f9df1b5fff19a564f648"
+        "normalizedHash": "9beda8d6bc58d35cb7e4e7e67c7cfb45886afb8fb8dce644296323b65f722240"
       },
       "1999 Q2": {
         "version": 1,
@@ -70857,11 +70857,11 @@
       },
       "1999 Q4": {
         "version": 1,
-        "checkedAt": "2026-11-21",
+        "checkedAt": "2026-12-05",
         "source": "https://www.sec.gov/Archives/edgar/data/1061768/0001054420-00-000042.txt",
         "filingDate": "2000-02-11",
         "sourceDigest": "08a5f4d655213e1994bc7e5b2406533e4298272bb0475da1251b9662b419c5c0",
-        "sourceHash": "b7b35486263d82b6d50b8bdd90b53b6ecc3abb2ca49094df9810fae6e6cca9d8",
+        "sourceHash": "f6fcc50605ff1ffd58717f314687afa139bec04aacaf6ddc0c18ab23dde5e301",
         "status": "pending",
         "anchors": [
           {
@@ -70871,30 +70871,30 @@
             "price": 4.187500163841248,
             "date": "1999-12-31",
             "currency": "USD",
-            "url": "https://query1.finance.yahoo.com/v8/finance/chart/VTR?period1=0&period2=1795389529&interval=1d&events=splits",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/VTR?period1=0&period2=1796595939&interval=1d&events=splits",
             "candidates": [
               1
             ]
           }
         ],
         "errors": [
+          "PTV: ValueError",
           "STEI: ValueError",
           "HCBK: ValueError",
           "WLTGQ: ValueError",
           "OMN: ValueError",
           "CCPRZ: ValueError",
-          "HBP: ValueError",
-          "OWWI: ValueError"
+          "AMFH: ValueError"
         ],
-        "normalizedHash": "b7b35486263d82b6d50b8bdd90b53b6ecc3abb2ca49094df9810fae6e6cca9d8"
+        "normalizedHash": "f6fcc50605ff1ffd58717f314687afa139bec04aacaf6ddc0c18ab23dde5e301"
       },
       "2000 Q1": {
         "version": 1,
-        "checkedAt": "2026-11-21",
+        "checkedAt": "2026-12-05",
         "source": "https://www.sec.gov/Archives/edgar/data/1061768/0001054420-00-000049.txt",
         "filingDate": "2000-05-12",
         "sourceDigest": "40238fa0664b5e63c91f1e65b03950102ffe55b7fe99ef4a1da13cf0650faa46",
-        "sourceHash": "439301f9cf9eeb473f53fb8354436b2aadcf3c1f9232df4e3ec40bfcbac65e58",
+        "sourceHash": "45f622c10e62578e6280d368fbbf0d533ba9c4cd72b5422726768252512993bb",
         "status": "pending",
         "anchors": [
           {
@@ -70904,22 +70904,22 @@
             "price": 3.312499796175957,
             "date": "2000-03-31",
             "currency": "USD",
-            "url": "https://query1.finance.yahoo.com/v8/finance/chart/VTR?period1=0&period2=1795389529&interval=1d&events=splits",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/VTR?period1=0&period2=1796595939&interval=1d&events=splits",
             "candidates": [
               1
             ]
           }
         ],
         "errors": [
+          "PTV: ValueError",
           "HCBK: ValueError",
+          "SOLUQ: ValueError",
           "HBP: ValueError",
           "OMN: ValueError",
-          "WLTGQ: ValueError",
-          "CCPRZ: ValueError",
-          "OWWI: ValueError",
-          "MNY: ValueError"
+          "RTY: ValueError",
+          "WLTGQ: ValueError"
         ],
-        "normalizedHash": "439301f9cf9eeb473f53fb8354436b2aadcf3c1f9232df4e3ec40bfcbac65e58"
+        "normalizedHash": "45f622c10e62578e6280d368fbbf0d533ba9c4cd72b5422726768252512993bb"
       },
       "2000 Q2": {
         "version": 1,
@@ -71143,11 +71143,11 @@
       },
       "2010 Q1": {
         "version": 1,
-        "checkedAt": "2026-11-21",
+        "checkedAt": "2026-12-05",
         "source": "https://www.sec.gov/Archives/edgar/data/1061768/0001140361-10-021047.txt",
         "filingDate": "2010-05-13",
         "sourceDigest": "71b2fa449edbb71b366eea391f7c0fda9d4b9ea1027394e6f6cf07314308f476",
-        "sourceHash": "6af66117d07592932d6f9ee3beb2e9bb9ebd0b74b6ccdc45d9ef28fd21bd9d21",
+        "sourceHash": "ab512f0fffab02fc78bdc4f4e1e3db7b3b7a733c4c417ef29864d1fdc311eee3",
         "status": "pending",
         "anchors": [
           {
@@ -71157,10 +71157,20 @@
             "price": 34.61000061035156,
             "date": "2010-03-31",
             "currency": "USD",
-            "url": "https://query1.finance.yahoo.com/v8/finance/chart/VSAT?period1=0&period2=1795389531&interval=1d&events=splits",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/VSAT?period1=0&period2=1796595941&interval=1d&events=splits",
             "candidates": [
               1
             ]
+          },
+          {
+            "ticker": "SLRC",
+            "cusip": "83413U100",
+            "filedPrice": 20.08281563203484,
+            "price": 21.139999389648438,
+            "date": "2010-03-31",
+            "currency": "USD",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/SLRC?period1=0&period2=1796595941&interval=1d&events=splits",
+            "candidates": []
           },
           {
             "ticker": "ITRN",
@@ -71169,7 +71179,7 @@
             "price": 15.920000076293945,
             "date": "2010-03-31",
             "currency": "USD",
-            "url": "https://query1.finance.yahoo.com/v8/finance/chart/ITRN?period1=0&period2=1795389531&interval=1d&events=splits",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/ITRN?period1=0&period2=1796595942&interval=1d&events=splits",
             "candidates": [
               1
             ]
@@ -71182,16 +71192,17 @@
           "MGAM: ValueError",
           "ELOS: ValueError"
         ],
-        "normalizedHash": "6af66117d07592932d6f9ee3beb2e9bb9ebd0b74b6ccdc45d9ef28fd21bd9d21"
+        "normalizedHash": "ab512f0fffab02fc78bdc4f4e1e3db7b3b7a733c4c417ef29864d1fdc311eee3"
       },
       "2010 Q2": {
         "version": 1,
-        "checkedAt": "2026-11-21",
+        "checkedAt": "2026-12-05",
         "source": "https://www.sec.gov/Archives/edgar/data/1061768/0001140361-10-033359.txt",
         "filingDate": "2010-08-13",
         "sourceDigest": "2a11b138345257c131673c72c00d91832d5dfd01a9be509360f1b70db6b9259b",
-        "sourceHash": "ec01f74070b97abd590149d1c40a062e9e824ce458d8c61b886a1d66c0a2e394",
-        "status": "pending",
+        "sourceHash": "e754e4a97e61d4136212750b27e22196460c0aa58deeca18b6c18084c4e84214",
+        "status": "verified",
+        "factor": 1,
         "anchors": [
           {
             "ticker": "VSAT",
@@ -71200,7 +71211,19 @@
             "price": 32.560001373291016,
             "date": "2010-06-30",
             "currency": "USD",
-            "url": "https://query1.finance.yahoo.com/v8/finance/chart/VSAT?period1=0&period2=1795389531&interval=1d&events=splits",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/VSAT?period1=0&period2=1796595941&interval=1d&events=splits",
+            "candidates": [
+              1
+            ]
+          },
+          {
+            "ticker": "SLRC",
+            "cusip": "83413U100",
+            "filedPrice": 19.25983093756107,
+            "price": 19.260000228881836,
+            "date": "2010-06-30",
+            "currency": "USD",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/SLRC?period1=0&period2=1796595941&interval=1d&events=splits",
             "candidates": [
               1
             ]
@@ -71212,20 +71235,16 @@
             "price": 15.079999923706055,
             "date": "2010-06-30",
             "currency": "USD",
-            "url": "https://query1.finance.yahoo.com/v8/finance/chart/ITRN?period1=0&period2=1795389531&interval=1d&events=splits",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/ITRN?period1=0&period2=1796595942&interval=1d&events=splits",
             "candidates": [
               1
             ]
           }
         ],
-        "errors": [
-          "CSE: ValueError",
-          "BBEPQ: ValueError",
-          "MGAM: ValueError",
-          "UFS: ValueError",
-          "ELOS: ValueError"
-        ],
-        "normalizedHash": "ec01f74070b97abd590149d1c40a062e9e824ce458d8c61b886a1d66c0a2e394"
+        "agreementCount": 3,
+        "anchorCount": 3,
+        "outlierTickers": [],
+        "normalizedHash": "e754e4a97e61d4136212750b27e22196460c0aa58deeca18b6c18084c4e84214"
       },
       "2010 Q3": {
         "version": 1,
@@ -71418,11 +71437,11 @@
       },
       "2011 Q1": {
         "version": 1,
-        "checkedAt": "2026-11-21",
+        "checkedAt": "2026-12-05",
         "source": "https://www.sec.gov/Archives/edgar/data/1061768/0001140361-11-027320.txt",
         "filingDate": "2011-05-13",
         "sourceDigest": "30868a307bb9923d7b30f4f8aeb6046070d5fc90153723f8c461040513d599f7",
-        "sourceHash": "52fb147bee429ed5908f6df0d03443b2ddf77e0cab639cd8247544f36af4a3c5",
+        "sourceHash": "64392d0ac91caae8a7c57fc131b7b558de1528ac382488eac54f206c80fd7fce",
         "status": "pending",
         "anchors": [
           {
@@ -71432,7 +71451,7 @@
             "price": 39.84000015258789,
             "date": "2011-03-31",
             "currency": "USD",
-            "url": "https://query1.finance.yahoo.com/v8/finance/chart/VSAT?period1=0&period2=1795389531&interval=1d&events=splits",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/VSAT?period1=0&period2=1796595941&interval=1d&events=splits",
             "candidates": [
               1
             ]
@@ -71444,7 +71463,7 @@
             "price": 15.0,
             "date": "2011-03-31",
             "currency": "USD",
-            "url": "https://query1.finance.yahoo.com/v8/finance/chart/ITRN?period1=0&period2=1795389531&interval=1d&events=splits",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/ITRN?period1=0&period2=1796595942&interval=1d&events=splits",
             "candidates": [
               1
             ]
@@ -71458,7 +71477,7 @@
           "MGAM: ValueError",
           "ANVGQ: ValueError"
         ],
-        "normalizedHash": "52fb147bee429ed5908f6df0d03443b2ddf77e0cab639cd8247544f36af4a3c5"
+        "normalizedHash": "64392d0ac91caae8a7c57fc131b7b558de1528ac382488eac54f206c80fd7fce"
       },
       "2011 Q2": {
         "version": 1,
