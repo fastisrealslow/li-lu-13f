@@ -1272,12 +1272,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett sold subscriptions to 'Stable Boy Selections' to help people betting on races, not to predict outcomes. The summary claims he predicted race outcomes.; The source text (s2) mentions Warren Buffett was in his early twenties when he studied the Moody's Manual; the summary incorrectly att"
     },
     "pabrai-2dadcddfebe9d5": {
-      "at": "2026-12-02T00:16:23+00:00",
+      "at": "2026-12-05T09:11:25+00:00",
       "status": "retry",
       "inputHash": "2c705de2bd89c5a4ab38a2e8ae4e80b62b957162a4a74675e8e7463c78d0f4f6",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T00:16:23+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s8) does not mention 'payment system friction' or 'Chinese business environment' as a topic discussed by Pabrai; the heading and content summary invent these themes.; The source text (s9) mentions innovation/regulation sequences for China, Europe, and the US, but the summary incorrectly attributes this t"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-08T09:11:25+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 50"
     },
     "pabrai-801d184237a3d3": {
       "at": "2026-12-04T02:07:03+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'biotechnology might not be his cup of tea' as a general rule; it only mentions this as an example of something outside his specific interest ('Not my cup of tea, if you will'), which the summary presents as a definitive exclusion criterion for biotech ideas.; The source tex"
     }
   },
-  "updatedAt": "2026-12-05T09:11:24+00:00"
+  "updatedAt": "2026-12-05T09:11:25+00:00"
 }
