@@ -4670,12 +4670,12 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     },
     "pabrai-6c0b7ef252e6e1": {
-      "at": "2026-12-02T00:06:49+00:00",
+      "at": "2026-12-05T09:12:37+00:00",
       "status": "retry",
       "inputHash": "71dfdbbbf3314e4bd2eb193ab2f4d386a3527cd6a78197dec9bfdfc579a104ec",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T00:06:49+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that the S&P 500 contains exactly 500 companies; it says 'all 500 companies' as a descriptor for the index at that time, which is historically accurate but phrased as a general reference in the quote. The paraphrase clarifies this without inventing new facts.; The phrase 'Elons o"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-08T09:12:37+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s4) states the top two companies are 'over $10 trillion' combined or individually? The phrasing 'the top two companies... are over $10 trillion' is ambiguous in English but likely means their *combined* value or each is over a certain amount. However, the Chinese translation says 'just Nvidia and Apple.."
     },
     "mclemore-63c13891e48d9e": {
       "at": "2026-12-04T02:30:51+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'biotechnology might not be his cup of tea' as a general rule; it only mentions this as an example of something outside his specific interest ('Not my cup of tea, if you will'), which the summary presents as a definitive exclusion criterion for biotech ideas.; The source tex"
     }
   },
-  "updatedAt": "2026-12-05T09:11:25+00:00"
+  "updatedAt": "2026-12-05T09:12:37+00:00"
 }
