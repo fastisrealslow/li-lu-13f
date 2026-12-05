@@ -912,12 +912,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it states 'nearly four years ago' as if referring to the past relative to the speech date, but the source text ('At that point... nearly four years ago') is part of Li Lu's narrative describing the Turing Test event itself. The translation incorrectly frames this as a ret"
     },
     "pabrai-deed882841e367": {
-      "at": "2026-12-01T04:26:38+00:00",
+      "at": "2026-12-05T00:00:21+00:00",
       "status": "retry",
       "inputHash": "c1196969031f851ef22db0b1b25b76469b5ace52d0abe526bb35068e056d5bb9",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-04T04:26:38+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Pabrai 'explicitly confirms Kevin's exact age' (implied by context of using him as a representative), but the source only states 'which is the age you are at Kevin' without confirming the specific number 10 or 11 as fact, rather than referencing it as Kevin's current age. The text should reflect t"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-08T00:00:21+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the content section incorrectly states that Justin's parents bought him a stock when he was four years old; the source text (s8) explicitly says 'I was four' as Justin's response to Mohnish asking if he bought a stock at age one, indicating Justin himself is the subject of the question, not his"
     },
     "buffett-98e90a4cbe9b9a": {
       "at": "2026-12-04T14:08:37+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     }
   },
-  "updatedAt": "2026-12-05T00:00:11+00:00"
+  "updatedAt": "2026-12-05T00:00:21+00:00"
 }
