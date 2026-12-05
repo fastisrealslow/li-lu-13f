@@ -3201,12 +3201,12 @@
       "reason": "ValueError: Unsupported numerical claim: 8"
     },
     "marks-dd2b55d302b8fb": {
-      "at": "2026-12-01T23:47:05+00:00",
+      "at": "2026-12-05T08:51:17+00:00",
       "status": "retry",
       "inputHash": "6dad0aa74a5889e68c168ade6fb49ef8f4432550b8bb0d987e5060659af557a4",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-04T23:47:05+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the Federal Reserve's rate cut timeline. The source text (s1) states the Fed began cutting rates in Q3 2007 and lowered it to zero around the end of 2008. The translation incorrectly claims the Fed cut rates 'in late 2008', omitting the s"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-08T08:51:17+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English paraphrase in the 'content' section contains a factual error regarding the date of the memo. The source text (s0) explicitly states the memo is from 'Nov 22, 2022', but the paraphrase claims it cites 'his own 2022 memo points' without specifying the year as 2022 in the context of the argument's origin, creati"
     },
     "marks-b1a24fd7f60406": {
       "at": "2026-12-04T01:41:08+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'biotechnology might not be his cup of tea' as a general rule; it only mentions this as an example of something outside his specific interest ('Not my cup of tea, if you will'), which the summary presents as a definitive exclusion criterion for biotech ideas.; The source tex"
     }
   },
-  "updatedAt": "2026-12-05T08:50:58+00:00"
+  "updatedAt": "2026-12-05T08:51:17+00:00"
 }
