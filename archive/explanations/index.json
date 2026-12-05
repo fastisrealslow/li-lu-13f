@@ -2298,12 +2298,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states Buffett and Munger 'opposed' the rule; the source only says they 'do not agree' with it.; The Chinese text claims GAAP earnings 'surged by 1,900%' in 2019; the source describes this as a 'crazy 1,900% increase', which is an emotional characterization rather than a factual claim of surg"
     },
     "buffett-66688fc8f75fb7": {
-      "at": "2026-12-02T00:17:44+00:00",
+      "at": "2026-12-05T09:27:44+00:00",
       "status": "retry",
       "inputHash": "71fda9d9e87e317fc9306833fd8128213a14e2fb5f972808e4f0b8897ca6b233",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T00:17:44+00:00",
-      "reason": "ValueError: Unsupported scaled numerical claim: 10"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-08T09:27:44+00:00",
+      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "buffett-5ac84a1f6e89c4": {
       "at": "2026-12-04T01:46:03+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'biotechnology might not be his cup of tea' as a general rule; it only mentions this as an example of something outside his specific interest ('Not my cup of tea, if you will'), which the summary presents as a definitive exclusion criterion for biotech ideas.; The source tex"
     }
   },
-  "updatedAt": "2026-12-05T09:27:19+00:00"
+  "updatedAt": "2026-12-05T09:27:44+00:00"
 }
