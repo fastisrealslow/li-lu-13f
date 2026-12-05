@@ -1872,12 +1872,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states Pabrai established a hedge fund 'exceeding one billion dollars' as a past achievement; the source (s0) only mentions he runs a fund that is 'more than half a billion dollars' and does not confirm it has exceeded $1B.; The English text claims Pabrai did not conduct deep financial analys"
     },
     "pabrai-9a0eba26aa2ca1": {
-      "at": "2026-12-02T00:08:45+00:00",
+      "at": "2026-12-05T09:28:18+00:00",
       "status": "retry",
       "inputHash": "64459bc9da3b1aabb44389afedb829c01c8b04c434c3a0ea9f5e54c3fedbbfff",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T00:08:45+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-08T09:28:18+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s3) explicitly states: 'Satyam was the largest, it was approximately half of the pie.' This contradicts the claim that 'the text does not explicitly name it as Satyam Computers'. The name is clearly provided in the evidence.; The source text (s2) mentions investing in India with a total allocation of '$3"
     },
     "pabrai-59f6d87e592581": {
       "at": "2026-12-02T22:20:12+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'biotechnology might not be his cup of tea' as a general rule; it only mentions this as an example of something outside his specific interest ('Not my cup of tea, if you will'), which the summary presents as a definitive exclusion criterion for biotech ideas.; The source tex"
     }
   },
-  "updatedAt": "2026-12-05T09:27:44+00:00"
+  "updatedAt": "2026-12-05T09:28:18+00:00"
 }
