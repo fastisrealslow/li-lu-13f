@@ -550,12 +550,12 @@
       "reason": "ValueError: No audio obtained"
     },
     "pabrai-84930e49b02b52": {
-      "at": "2026-12-02T00:16:01+00:00",
+      "at": "2026-12-05T09:35:12+00:00",
       "status": "retry",
       "inputHash": "b4d36f511c7aedd42636de384f8527b7507d4382936957e66a1f014c97a55b01",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T00:16:01+00:00",
-      "reason": "ValueError: Bilingual editorial review: Canonical author name mismatch: The source text refers to the speakers as 'Brandon' and 'Mohnish', but the content incorrectly attributes them as 'Pabrai and Mohnish Pabrai'. The canonical names are 'Pabrai' and 'Pabrai' (or 'Brandon' if referring to a different person, but the text implies both are Pabrai).; Factual err"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-08T09:35:12+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 400"
     },
     "vinall-2c8021ee8f5f62": {
       "at": "2026-12-05T08:42:33+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'biotechnology might not be his cup of tea' as a general rule; it only mentions this as an example of something outside his specific interest ('Not my cup of tea, if you will'), which the summary presents as a definitive exclusion criterion for biotech ideas.; The source tex"
     }
   },
-  "updatedAt": "2026-12-05T09:32:34+00:00"
+  "updatedAt": "2026-12-05T09:35:12+00:00"
 }
