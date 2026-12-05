@@ -654,12 +654,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s5) states John Arrillaga passed away 'two to three years ago'. The content section claims he was a friend of Charlie Munger's but does not explicitly state this relationship in the provided evidence. While the content adds this detail, it is not present in the source text s5.; The source text (s5) ends "
     },
     "vinall-c919ac8b6b58c4": {
-      "at": "2026-12-01T23:34:01+00:00",
+      "at": "2026-12-05T08:37:10+00:00",
       "status": "retry",
       "inputHash": "5af4c68010fe5d16e180b31a59d9e58951db06672d9fbd70506aed811829e319",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-04T23:34:01+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 4"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-08T08:37:10+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Warren Buffett's final shareholder meeting'. The transcript only states 'attend the Berkshire Hathaway shareholder meeting in Omaha' and later mentions witnessing it, but provides no evidence that this was his *final* meeting.; The source text does not specify that Rob Vinall visited Chi"
     },
     "buffett-d5e534b6a5c51f": {
       "at": "2026-12-01T23:39:19+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'biotechnology might not be his cup of tea' as a general rule; it only mentions this as an example of something outside his specific interest ('Not my cup of tea, if you will'), which the summary presents as a definitive exclusion criterion for biotech ideas.; The source tex"
     }
   },
-  "updatedAt": "2026-12-05T08:36:20+00:00"
+  "updatedAt": "2026-12-05T08:37:10+00:00"
 }
