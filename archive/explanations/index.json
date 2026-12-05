@@ -1168,12 +1168,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the content section contains a factual error: it states 'Bill Gates' success stemmed from cloning external technologies,' whereas the source text (s26) explicitly attributes this to Microsoft's R&D yielding nothing and lists specific products (Word, Excel, Windows) as clones of competitors. The"
     },
     "buffett-2d755ae6f4137c": {
-      "at": "2026-12-02T00:10:28+00:00",
+      "at": "2026-12-05T09:14:24+00:00",
       "status": "retry",
       "inputHash": "62fb8ead1e8e910db33c1c12750360c6d520fecbdbadf4dfb9b1c0b1f11b37ab",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T00:10:28+00:00",
-      "reason": "ValueError: Bilingual editorial review: The content section references 'Natural Disaster Risks and Underwriting Capacity' as a heading, but all provided evidence (s150-s152) concerns the shoe industry, not natural disasters or underwriting capacity.; The text claims Buffett discussed 'economic characteristics of the shoe industry', yet his actual comments focu"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-08T09:14:24+00:00",
+      "reason": "ValueError: Bilingual editorial review: The content section incorrectly links evidence IDs s150, s151, and s152 to the topic 'Natural Disaster Risks and Underwriting Capacity'. The provided transcript (s150-s152) discusses the shoe industry's profitability and management quality, with no mention of natural disasters or underwriting capacity.; The content secti"
     },
     "pabrai-700b304a279285": {
       "at": "2026-12-02T22:13:18+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'biotechnology might not be his cup of tea' as a general rule; it only mentions this as an example of something outside his specific interest ('Not my cup of tea, if you will'), which the summary presents as a definitive exclusion criterion for biotech ideas.; The source tex"
     }
   },
-  "updatedAt": "2026-12-05T09:13:17+00:00"
+  "updatedAt": "2026-12-05T09:14:24+00:00"
 }
