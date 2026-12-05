@@ -960,12 +960,12 @@
       "reason": "ValueError: No audio obtained"
     },
     "buffett-bb93f8bbc85d5d": {
-      "at": "2026-12-01T04:09:18+00:00",
+      "at": "2026-12-05T00:10:04+00:00",
       "status": "retry",
       "inputHash": "2a82e76d96aa7f98c256c2ae219a37c69a867bb384a631ea2a87c30560d4ab1a",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-04T04:09:18+00:00",
-      "reason": "ValueError: Bilingual editorial review: The content claims Buffett addressed 'taxation issues and the regulatory environment of insurance float' (evidenceIds: s27, s33, s34), but the provided transcript evidence only covers a question about converting Berkshire A to B shares and tax wash-sale rules. There is no mention of insurance float or its regulatory envi"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-08T00:10:04+00:00",
+      "reason": "ValueError: Bilingual editorial review: The content claims Buffett addressed 'taxation issues and the regulatory environment of insurance float' (s27), but the transcript evidence (s27, s33, s34) contains no mention of insurance float or its regulation; this is a hallucinated topic attribution.; The content states Buffett 'cited the tax code's reference to sub"
     },
     "pabrai-d51fbb24bf6958": {
       "at": "2026-12-01T23:50:31+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'biotechnology might not be his cup of tea' as a general rule; it only mentions this as an example of something outside his specific interest ('Not my cup of tea, if you will'), which the summary presents as a definitive exclusion criterion for biotech ideas.; The source tex"
     }
   },
-  "updatedAt": "2026-12-05T00:09:07+00:00"
+  "updatedAt": "2026-12-05T00:10:04+00:00"
 }
