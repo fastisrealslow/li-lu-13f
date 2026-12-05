@@ -1240,12 +1240,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Forrest Gump' in relation to Pabrai's friendship with Charlie Munger; this is an editorial interpretation not found in the evidence.; The phrase 'like Forrest Gump' appears in s5 but refers to the general sentiment of being friends with icons like Warren and Charlie, not specifically as "
     },
     "pabrai-a08413f47088be": {
-      "at": "2026-12-01T23:55:32+00:00",
+      "at": "2026-12-05T08:56:13+00:00",
       "status": "retry",
       "inputHash": "e0d728dcf1dbcdc0030a0a94b51d25b84925c064cdfcb68220445c8bb820881a",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-04T23:55:32+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 5"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-08T08:56:13+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of the quote 'the cake is not fully baked yet' is inaccurate; the source text uses this idiom metaphorically to suggest potential remains, but the Chinese translation adds an explicit interpretation ('implying there is still time...') which conflates the metaphor with a direct claim about timing.;"
     },
     "pabrai-96a9fab5d602f9": {
       "at": "2026-12-04T02:13:10+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'biotechnology might not be his cup of tea' as a general rule; it only mentions this as an example of something outside his specific interest ('Not my cup of tea, if you will'), which the summary presents as a definitive exclusion criterion for biotech ideas.; The source tex"
     }
   },
-  "updatedAt": "2026-12-05T08:55:54+00:00"
+  "updatedAt": "2026-12-05T08:56:13+00:00"
 }
