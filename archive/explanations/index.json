@@ -787,12 +787,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Greg Abel became Vice Chairman in 2021, not 2018. The summary incorrectly claims he has been running operations since 2018.; The source text (s2) mentions 'Mormon Group' as having hundreds of businesses within Berkshire. This is factually incorrect; the correct name is 'Berkshire Hathaway Ener"
     },
     "pabrai-802921b1b7af6e": {
-      "at": "2026-12-01T23:48:44+00:00",
+      "at": "2026-12-05T08:49:36+00:00",
       "status": "retry",
       "inputHash": "294647c39d11b15aa1d910b98938ba2ac8de2180e55c5c55932e26f63a4a9b17",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-04T23:48:44+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly identifies 'Todd/Ted' as Tim Allen (Tim Allen is a famous actor; the text refers to Satya Nadella).; The Chinese translation contains a factual error stating Gates predicted companies would go into oblivion ('statistically accurate assessment'), whereas the source text says he was 'mos"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-08T08:49:36+00:00",
+      "reason": "ValueError: Bilingual editorial review: Factual error: The source text (s21) states Vijay Vashee introduced Mohnish Arja to Satya Nadella, but the meeting occurred in early 2000. Satya Nadella was not at Microsoft as CEO or a prominent figure until much later; he joined Microsoft in 2005 and became CEO in 2014. The source text mentions 'Satya' with a full head"
     },
     "pabrai-bc7ec8286850d8": {
       "at": "2026-12-04T14:17:45+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'biotechnology might not be his cup of tea' as a general rule; it only mentions this as an example of something outside his specific interest ('Not my cup of tea, if you will'), which the summary presents as a definitive exclusion criterion for biotech ideas.; The source tex"
     }
   },
-  "updatedAt": "2026-12-05T08:49:30+00:00"
+  "updatedAt": "2026-12-05T08:49:36+00:00"
 }
