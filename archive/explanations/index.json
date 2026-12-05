@@ -622,12 +622,12 @@
       "reason": "ValueError: Unsupported numerical claim: 6"
     },
     "lilu-26e7f20245e789": {
-      "at": "2026-12-01T23:41:06+00:00",
+      "at": "2026-12-05T08:37:28+00:00",
       "status": "retry",
       "inputHash": "f5d65497be8780448e85ddf4def2f657ae0c873ab9b32528286ad0200f342815",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-04T23:41:06+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s5) contains a typo: 'conƟnue' instead of 'continue'. This is corrected to 'continue' in the paraphrase.; The source text (s5) uses 'more profoundly' but the Chinese translation omits this intensifier ('...impact the world even more profoundly'). The English paraphrase correctly includes 'even more profo"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-08T08:37:28+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the content section incorrectly attributes the phrase 'even more profoundly' to Munger's original quote in evidence s5. The source text (evidence s5) only contains: 'Charlie’s teachings will conƟnue to spread, inspire and impact the world even more profoundly. That will be his eternal legacy.' "
     },
     "buffett-af803f0ccc1d8b": {
       "at": "2026-12-02T22:48:15+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'biotechnology might not be his cup of tea' as a general rule; it only mentions this as an example of something outside his specific interest ('Not my cup of tea, if you will'), which the summary presents as a definitive exclusion criterion for biotech ideas.; The source tex"
     }
   },
-  "updatedAt": "2026-12-05T08:37:12+00:00"
+  "updatedAt": "2026-12-05T08:37:28+00:00"
 }
