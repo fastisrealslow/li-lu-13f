@@ -4289,12 +4289,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "mclemore-2cd355e2f0ad30": {
-      "at": "2026-12-01T23:22:38+00:00",
+      "at": "2026-12-05T00:17:23+00:00",
       "status": "retry",
       "inputHash": "f0772c7077ceaba2c573cd5e14aad4ee191e5504d6afb0719159c09e0ace52a2",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-04T23:22:38+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text states SpaceX's price-to-sales ratio is 'approaching 100 times' (implied by $1.75T valuation / $18.7B sales), but the Chinese translation incorrectly claims it exceeds '94 times'. The calculation ($1,750,000M / $18,700M) equals approximately 93.6, so 'approaching 100' is more accurate to the source's phra"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-08T00:17:23+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text states the price-to-sales ratio is '94x', but the summary claims it is '94x trailing sales' while also stating the implied ratio approaches '100 times'. The source does not explicitly confirm a 100x figure; this appears to be an unsupported extrapolation or error in the summary.; The source text mentions "
     },
     "mclemore-f7019c2b110482": {
       "at": "2026-12-04T23:44:44+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'biotechnology might not be his cup of tea' as a general rule; it only mentions this as an example of something outside his specific interest ('Not my cup of tea, if you will'), which the summary presents as a definitive exclusion criterion for biotech ideas.; The source tex"
     }
   },
-  "updatedAt": "2026-12-05T00:13:23+00:00"
+  "updatedAt": "2026-12-05T00:17:23+00:00"
 }
