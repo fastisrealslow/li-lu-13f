@@ -4521,12 +4521,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states that Samantha McLemore 'argues in the preface' (in the preface she proposes/puts forward) rather than arguing it herself as a primary author of the thesis; the source material attributes the argument to her position within the piece.; The English translation uses 'history's most succes"
     },
     "marks-b11ef300a404cf": {
-      "at": "2026-12-01T04:18:19+00:00",
+      "at": "2026-12-05T00:27:18+00:00",
       "status": "retry",
       "inputHash": "d47eba5a290fa900f82fb967e7d802654a9f0d9d6546a10e16d2108826247164",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-04T04:18:19+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of 'brass ring' in paragraph s4 correctly reflects the source text's metaphor ('hoped-for brass ring'), though the Chinese version adds an explanatory parenthetical '(gold ring)' which is not in the original English source; this is a minor editorial clarification rather than a factual error.; The "
+      "failures": 9,
+      "nextAttemptAt": "2026-12-08T00:27:18+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text in `content.paragraphs[0]` contains a factual error regarding the source: it claims 'fixed fees covering only expenses' and that incentive fees were the 'brass ring'. The source (`s4`) states fixed fees covered managers' expenses but does not describe incentive fees as a 'brass ring'; this is an invented"
     },
     "mclemore-f83d00a61891f4": {
       "at": "2026-12-05T00:21:35+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'biotechnology might not be his cup of tea' as a general rule; it only mentions this as an example of something outside his specific interest ('Not my cup of tea, if you will'), which the summary presents as a definitive exclusion criterion for biotech ideas.; The source tex"
     }
   },
-  "updatedAt": "2026-12-05T00:22:07+00:00"
+  "updatedAt": "2026-12-05T00:27:18+00:00"
 }
