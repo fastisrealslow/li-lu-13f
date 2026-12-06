@@ -742,11 +742,11 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 35"
     },
     "buffett-30288645558b65": {
-      "at": "2026-12-02T23:17:21+00:00",
+      "at": "2026-12-06T07:32:23+00:00",
       "status": "retry",
       "inputHash": "b8d1a012d9ea2d03afbeb6c9eeda6a9c2362808914d4aebfeab5e6e86df80e40",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T23:17:21+00:00",
+      "failures": 10,
+      "nextAttemptAt": "2026-12-09T07:32:23+00:00",
       "reason": "ValueError: Unsupported numerical claim: 4%"
     },
     "pabrai-f5dcfaa376a4b8": {
@@ -1368,12 +1368,12 @@
       "reason": "ValueError: Unsupported numerical claim: 10%"
     },
     "pabrai-cbe1dfa22a4564": {
-      "at": "2026-12-02T23:16:15+00:00",
+      "at": "2026-12-06T07:28:39+00:00",
       "status": "retry",
       "inputHash": "9100216339c47101ffd0a04bf378cd97beddaa0dc1c0b461cdccca93a75a1b43",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T23:16:15+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 2"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-09T07:28:39+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text in the source (s15-s17) is fragmented and contains transcription errors (e.g., 'rounding era' instead of 'rounding off', 'Pg 5 of 17' inserted mid-sentence). The provided English summary paraphrase corrects these errors, fixes the broken sentence structure regarding the Rule of 72, and clarifies the math"
     },
     "pabrai-c9c2f45338a0ca": {
       "at": "2026-12-06T02:56:38+00:00",
@@ -1968,12 +1968,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 800"
     },
     "pabrai-246965219e21a9": {
-      "at": "2026-12-02T23:14:45+00:00",
+      "at": "2026-12-06T07:26:57+00:00",
       "status": "retry",
       "inputHash": "eff8beef13d4c1d2c235f2683a1e0cf34733689e8501a9787e29eabae19f321e",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T23:14:45+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0].en` contains significant factual errors compared to the source text (`s1`, `s14`, `s15`). Specifically, it misrepresents Pabrai's argument about Microsoft by stating revenue comes from 'products like Windows' (implying original creation) rather than 'cloned' software. The"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-09T07:26:57+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text in the source (e.g., s14) contains a clear factual error: it states 'Sam Walton... would not call him a brilliant man' and later claims he was 'not someone who would've been blowing of IQ tests'. This contradicts the well-documented historical fact that Sam Walton famously took an IQ test at age 12 and s"
     },
     "pabrai-81ff2f9d531409": {
       "at": "2026-12-04T02:20:40+00:00",
@@ -2242,12 +2242,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text claims 'two-thirds of the value' comes from the cable division, but the source text (s14) cuts off before stating this figure ('the vast majority of the value... comes from two main things:.'), making it impossible to verify.; The Chinese text states Hawkins breaks down Comcast into 'Business, People, Pr"
     },
     "buffett-a281a253c85fdf": {
-      "at": "2026-12-02T23:19:59+00:00",
+      "at": "2026-12-06T07:27:12+00:00",
       "status": "retry",
       "inputHash": "8f069238a14251c589d2c8b6b5d078c76a313f0f0eb3290a808c8ff4e49c483b",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T23:19:59+00:00",
-      "reason": "ValueError: Unsupported numerical claim: -5.50%"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-09T07:27:12+00:00",
+      "reason": "ValueError: Copied source passage"
     },
     "buffett-7a7be582d1415f": {
       "at": "2026-12-04T23:38:49+00:00",
@@ -3321,12 +3321,12 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     },
     "marks-6b3b7eccb7e22b": {
-      "at": "2026-12-02T23:19:14+00:00",
+      "at": "2026-12-06T07:25:24+00:00",
       "status": "retry",
       "inputHash": "a29ed5b000b5125d757ad6e5db106ce4bbade02ec59896da17ab8a1af5433ff0",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T23:19:14+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 1990"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-09T07:25:24+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the content section contains a factual error regarding the title: it states 'Hedge Funds: A Case for Caution' but the source text and canonical name confirm the correct title is 'Hedge Funds: A Case for Cautions'.; The English paragraph incorrectly attributes the phrase 'Everyone's doing it; I "
     },
     "marks-daf0ad253be7ac": {
       "at": "2026-12-04T14:15:52+00:00",
@@ -4726,12 +4726,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the `content` section contains a factual error regarding the author's name: 'Warren Buffett' is misspelled as 'Warren'.; The English translation incorrectly states 'Berkshire Hathaway' instead of the source's 'Berkshire', which refers to the specific entity mentioned by Li Lu.; The English tran"
     },
     "lilu-125203fafce23f": {
-      "at": "2026-12-05T17:39:31+00:00",
+      "at": "2026-12-06T07:26:29+00:00",
       "status": "retry",
-      "inputHash": "59c01a3073ea501d22cffb1669b3078844fb98c3a4756ec99951df01c9bfc501",
-      "failures": 4,
-      "nextAttemptAt": "2026-12-07T01:39:31+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English title 'A Tribute to Warren Buffett' is factually inaccurate; Li Lu explicitly states he views Buffett as a mentor/idol but does not claim the text is a tribute to him. The correct attribution should reflect Li Lu's personal admiration.; The English paragraph incorrectly attributes the investment in BYD to bei"
+      "inputHash": "9b691dbecc7b604c73fc804b72326f9077ccaad12a445dd269e2a555003432fa",
+      "failures": 1,
+      "nextAttemptAt": "2026-12-06T11:26:29+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s0) does not mention 'BYD' or a '16-year collaboration' on it; Li Lu's actual partnership was with Charlie Munger in Berkshire Hathaway investments. The content section incorrectly attributes a specific BYD investment to Li Lu and Buffett/Munger.; The source text states Buffett passed away 'three years a"
     },
     "pabrai-2c0d2cffb6e74b": {
       "at": "2026-12-05T17:43:22+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly states that Pabrai reserves the discussion for 'the rest' (implying a specific group) rather than clarifying he is focusing on strategies *other* than those for the masses. The source text says: 'We are going to spend our time on everything else but that today."
     }
   },
-  "updatedAt": "2026-12-06T03:10:06+00:00"
+  "updatedAt": "2026-12-06T07:32:23+00:00"
 }
