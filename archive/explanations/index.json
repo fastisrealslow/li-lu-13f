@@ -1096,12 +1096,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('who has visited more'), so the claim that 'Walmart even buried them' and the implication about 'risks' are editorial inferences not fully supported by the provided evidence.; The source does not explicitly state that Sears and Kmart have 'gone bankrupt'; it only says they ar"
     },
     "pabrai-656ae25b22f620": {
-      "at": "2026-12-02T22:18:19+00:00",
+      "at": "2026-12-06T02:11:32+00:00",
       "status": "retry",
       "inputHash": "17a6cb82183d71de20de077db9f78fa457349eec2c056d4ff31a4a1f2937af83",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T22:18:19+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 100,000"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-09T02:11:32+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains factual errors regarding Mohnish Pabrai's views on Buffett and capital scales. Specifically, it incorrectly states that Buffett would achieve 50% returns with $10M+ capital (s2 says Buffett gets 50% with $1M-$10M), misrepresents the threshold for shifting strategy"
     },
     "pabrai-58b2cd1ba68941": {
       "at": "2026-12-04T02:03:12+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly states that Pabrai reserves the discussion for 'the rest' (implying a specific group) rather than clarifying he is focusing on strategies *other* than those for the masses. The source text says: 'We are going to spend our time on everything else but that today."
     }
   },
-  "updatedAt": "2026-12-06T02:11:36+00:00"
+  "updatedAt": "2026-12-06T02:11:32+00:00"
 }
