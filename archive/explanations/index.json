@@ -1560,12 +1560,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1,000"
     },
     "pabrai-6dd66553e9d9ce": {
-      "at": "2026-12-02T22:51:35+00:00",
+      "at": "2026-12-06T02:43:06+00:00",
       "status": "retry",
       "inputHash": "513d94599cadb560acfa23941d98e3cf7de9c345b77ec1f582c75cf2182af419",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T22:51:35+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not contain the specific phrase 'hard-coded' or the exact age range 'five or six to ninety-six' as a single continuous claim; it states traits are hard-coded at age five/six and remain unchanged between age six and ninety-six.; The source text attributes the quote about selling too soon to Thomas Phe"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-09T02:43:06+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not contain the phrase 'uphill battle' (Chinese: 'uphill battle' is an English idiom; the Chinese translation uses 'uphill battle' directly without proper localization or explanation, which is a minor stylistic issue but not a factual error).; The source text mentions 'age of 96' as the upper limit f"
     },
     "pabrai-2babcacb8a348d": {
       "at": "2026-12-04T01:43:54+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly states that Pabrai reserves the discussion for 'the rest' (implying a specific group) rather than clarifying he is focusing on strategies *other* than those for the masses. The source text says: 'We are going to spend our time on everything else but that today."
     }
   },
-  "updatedAt": "2026-12-06T02:43:02+00:00"
+  "updatedAt": "2026-12-06T02:43:06+00:00"
 }
