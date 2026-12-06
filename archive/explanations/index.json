@@ -2234,12 +2234,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'investment gain' instead of the source's 'gain', which is ambiguous but not a concrete error; however, it omits the specific context that this gain came from operations/investments without explicit qualification in the source.; The English text claims Buffett 'detailed' the tax charge"
     },
     "hawkins-07ba7351c5c8c9": {
-      "at": "2026-12-02T22:13:35+00:00",
+      "at": "2026-12-06T02:03:16+00:00",
       "status": "retry",
       "inputHash": "28f771b0e61a10ef0244a7223b6669523c73b870af745ae71f6edbbd8c140f94",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T22:13:35+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English paragraph incorrectly states that management sold The Washington Post 'rather than acquiring it,' whereas the source (s6) indicates Graham Holdings invested in and owned the company before selling it to Jeff Bezos.; The English text claims Comcast's core value stems from its 'historical cable division,' but t"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-09T02:03:16+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text claims 'two-thirds of the value' comes from the cable division, but the source text (s14) cuts off before stating this figure ('the vast majority of the value... comes from two main things:.'), making it impossible to verify.; The Chinese text states Hawkins breaks down Comcast into 'Business, People, Pr"
     },
     "buffett-a281a253c85fdf": {
       "at": "2026-12-02T23:19:59+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly states that Pabrai reserves the discussion for 'the rest' (implying a specific group) rather than clarifying he is focusing on strategies *other* than those for the masses. The source text says: 'We are going to spend our time on everything else but that today."
     }
   },
-  "updatedAt": "2026-12-06T02:03:14+00:00"
+  "updatedAt": "2026-12-06T02:03:16+00:00"
 }
