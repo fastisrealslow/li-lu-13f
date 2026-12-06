@@ -1064,12 +1064,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the `paragraphs` section contains a factual error regarding the TransDigm case: it states 'due to private equity roots and the business model of shareholders frequently entering and exiting acquisitions', whereas the source text (s14) attributes the success primarily to the fact that leaders we"
     },
     "buffett-30a507095b61cd": {
-      "at": "2026-12-02T23:05:46+00:00",
+      "at": "2026-12-06T03:04:48+00:00",
       "status": "retry",
       "inputHash": "83760cda18c99df372c30e0bb74f7ca0e2fb64780aeb26d5e28f11724e0ac841",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T23:05:46+00:00",
-      "reason": "JSONDecodeError: Expecting ',' delimiter: line 4 column 52 (char 86)"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-09T03:04:48+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not support the claim that Buffett described cash flow ability as a 'mathematical foundation' for valuation; it only states this ability allows one to come to a 'precise figure'.; The source text does not mention weighing 'certainty against potential returns'; it discusses growth potential and good e"
     },
     "pabrai-ebbacc9bcedbf3": {
       "at": "2026-12-06T02:49:46+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly states that Pabrai reserves the discussion for 'the rest' (implying a specific group) rather than clarifying he is focusing on strategies *other* than those for the masses. The source text says: 'We are going to spend our time on everything else but that today."
     }
   },
-  "updatedAt": "2026-12-06T03:03:55+00:00"
+  "updatedAt": "2026-12-06T03:04:48+00:00"
 }
