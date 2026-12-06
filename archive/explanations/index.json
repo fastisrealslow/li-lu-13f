@@ -1048,12 +1048,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in s76 incorrectly uses 'legacy' (singular) instead of 'legacies' (plural), contradicting the Chinese source which says 'building legacies for their descendants'.; The phrase 'natural hard ceiling' in the English text is a stylistic preference; while not a factual error, it differs slightly from t"
     },
     "pabrai-d346f1bebb0f55": {
-      "at": "2026-12-02T22:21:24+00:00",
+      "at": "2026-12-06T02:10:54+00:00",
       "status": "retry",
       "inputHash": "8b8aefaa73adafd677770f8f952d45e05181310719155ee07418940c17a204e9",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T22:21:24+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 1999"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-09T02:10:54+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation uses 'trillion-dollar' for Microsoft's market cap (600 billion), but the source text says 'over 600 billion', which is consistent with trillions in US dollars at that time; however, the Chinese version correctly specifies '600 billion'. The English paragraph should clarify the currency unit to avo"
     },
     "pabrai-1410746e64c5fd": {
       "at": "2026-12-02T23:14:43+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly states that Pabrai reserves the discussion for 'the rest' (implying a specific group) rather than clarifying he is focusing on strategies *other* than those for the masses. The source text says: 'We are going to spend our time on everything else but that today."
     }
   },
-  "updatedAt": "2026-12-06T02:09:51+00:00"
+  "updatedAt": "2026-12-06T02:10:54+00:00"
 }
