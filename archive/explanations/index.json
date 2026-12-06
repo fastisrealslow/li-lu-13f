@@ -928,12 +928,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states Buffett's expenditure on Walmart was 'about $10 billion' as if it were a net loss or final cost; the source (s193) clarifies this is the *target* amount he set out to buy at ~$23/share, not a realized loss. The phrase 'actual cost was significantly higher than his initial target price'"
     },
     "pabrai-8e99da8abadc1f": {
-      "at": "2026-12-02T23:07:33+00:00",
+      "at": "2026-12-06T02:54:07+00:00",
       "status": "retry",
       "inputHash": "18d37c20e9dfac159f4965dded424c0abb6992a728544aa710486aa7ded7c404",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T23:07:33+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 100"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-09T02:54:07+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 1999"
     },
     "pabrai-b518e0f932d19c": {
       "at": "2026-12-04T14:36:02+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly states that Pabrai reserves the discussion for 'the rest' (implying a specific group) rather than clarifying he is focusing on strategies *other* than those for the masses. The source text says: 'We are going to spend our time on everything else but that today."
     }
   },
-  "updatedAt": "2026-12-06T02:54:03+00:00"
+  "updatedAt": "2026-12-06T02:54:07+00:00"
 }
