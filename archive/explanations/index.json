@@ -1056,12 +1056,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation uses 'trillion-dollar' for Microsoft's market cap (600 billion), but the source text says 'over 600 billion', which is consistent with trillions in US dollars at that time; however, the Chinese version correctly specifies '600 billion'. The English paragraph should clarify the currency unit to avo"
     },
     "pabrai-1410746e64c5fd": {
-      "at": "2026-12-02T23:14:43+00:00",
+      "at": "2026-12-06T03:02:36+00:00",
       "status": "retry",
       "inputHash": "1f11cf62d1efe16e7efd29c8dc84a86a9d428dd71d3cace8e4f7a2e00a056dfa",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T23:14:43+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s14) does not mention 'private equity roots' or describe TransDigm's success stemming from PE background; this is an invented explanation.; The source text (s14) states leaders were used to shareholders making money and exiting, but does not explicitly state they adopted a philosophy of 'shareholders pro"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-09T03:02:36+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the `paragraphs` section contains a factual error regarding the TransDigm case: it states 'due to private equity roots and the business model of shareholders frequently entering and exiting acquisitions', whereas the source text (s14) attributes the success primarily to the fact that leaders we"
     },
     "buffett-30a507095b61cd": {
       "at": "2026-12-02T23:05:46+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly states that Pabrai reserves the discussion for 'the rest' (implying a specific group) rather than clarifying he is focusing on strategies *other* than those for the masses. The source text says: 'We are going to spend our time on everything else but that today."
     }
   },
-  "updatedAt": "2026-12-06T03:01:31+00:00"
+  "updatedAt": "2026-12-06T03:02:36+00:00"
 }
