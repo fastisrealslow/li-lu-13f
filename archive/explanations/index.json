@@ -1120,12 +1120,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not mention a 'younger sibling' or a brother giving money to the narrator at age 16; it states the narrator's *brother* sat them down when the narrator was 16 and his brother was 17. The correction should reflect that the brother initiated the arrangement, not that the brother received money.; The so"
     },
     "lilu-f9c5b8c9904f52": {
-      "at": "2026-12-02T23:07:48+00:00",
+      "at": "2026-12-06T02:55:52+00:00",
       "status": "retry",
       "inputHash": "9addc758852c86ede5329bd7c0146e09e1bab7e0e9d1ba6f26deda417cd8015c",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T23:07:48+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0]` incorrectly attributes Warren Buffett's quote ('Value investing is like an inoculation...') to Li Lu as his own observation or paraphrase, whereas the source text (`s4`) clearly states 'Warren used to say...' indicating it is Buffett's saying.; The English translation in"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-09T02:55:52+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0]` misrepresents the source text by adding specific details not present in the provided evidence (e.g., 'yielding returns far exceeding expectations' is an inference, not a direct quote or explicit claim in s4/s8/s12; 'no middle ground' is a paraphrase of 'either it takes o"
     },
     "vinall-2cbcc40389a099": {
       "at": "2026-12-04T23:43:33+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly states that Pabrai reserves the discussion for 'the rest' (implying a specific group) rather than clarifying he is focusing on strategies *other* than those for the masses. The source text says: 'We are going to spend our time on everything else but that today."
     }
   },
-  "updatedAt": "2026-12-06T02:54:07+00:00"
+  "updatedAt": "2026-12-06T02:55:52+00:00"
 }
