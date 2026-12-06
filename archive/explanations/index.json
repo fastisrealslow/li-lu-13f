@@ -646,12 +646,12 @@
       "reason": "ValueError: Bilingual editorial review: The content claims evidence discusses 'Shareholder Return Policy' (special dividends/repurchases), but the provided text (s193, s194, s196) is exclusively about Buffett's political views and fundraising for Hillary Clinton. There is no mention of shareholder returns.; The content incorrectly states that Buffett used the "
     },
     "pabrai-80ac2772f94ba4": {
-      "at": "2026-12-02T22:19:52+00:00",
+      "at": "2026-12-06T02:09:52+00:00",
       "status": "retry",
       "inputHash": "13aa1ee6f43a048e56b259cfed50f497bc0e8337defe223690e99ece6d519885",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-05T22:19:52+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s5) states John Arrillaga passed away 'two to three years ago'. The content section claims he was a friend of Charlie Munger's but does not explicitly state this relationship in the provided evidence. While the content adds this detail, it is not present in the source text s5.; The source text (s5) ends "
+      "failures": 10,
+      "nextAttemptAt": "2026-12-09T02:09:52+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states '1+1=11' and '1+1+1+1>1000'; the source uses 'over 1,000', implying a magnitude greater than 1,000 rather than exactly 1,000.; The English text claims John Arrillaga's wife 'started as a billionaire and then married a billionaire,' which contradicts the source stating she started with "
     },
     "vinall-c919ac8b6b58c4": {
       "at": "2026-12-05T08:37:10+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly states that Pabrai reserves the discussion for 'the rest' (implying a specific group) rather than clarifying he is focusing on strategies *other* than those for the masses. The source text says: 'We are going to spend our time on everything else but that today."
     }
   },
-  "updatedAt": "2026-12-06T02:09:38+00:00"
+  "updatedAt": "2026-12-06T02:09:52+00:00"
 }
