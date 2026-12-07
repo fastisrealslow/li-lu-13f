@@ -1856,12 +1856,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "pabrai-ebc459cca804c1": {
-      "at": "2026-12-04T02:02:57+00:00",
+      "at": "2026-12-07T09:37:06+00:00",
       "status": "retry",
       "inputHash": "6194868b9b88bd39ec48cff0733bc03f5f3e81e1ed00cfa537560472cfa6d8c2",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-07T02:02:57+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly attributes the quote 'take a simple idea and take it seriously' to Einstein. The source text (s1) explicitly states: 'I think it's an Einstein quote, I'm not sure where he says that', indicating uncertainty rather than confirmation.; The English translation cla"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-10T09:37:06+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s1) does not explicitly attribute the quote 'take a simple idea and take it seriously' to Einstein; Mohnish states he is unsure of the origin. The content section presents this as a confirmed citation without supporting evidence from the source.; The source text (s3) states Pabrai's estimate is that $1,0"
     },
     "pabrai-c6c00d61fd5d75": {
       "at": "2026-12-04T14:25:50+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-07T09:36:47+00:00"
+  "updatedAt": "2026-12-07T09:37:06+00:00"
 }
