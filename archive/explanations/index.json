@@ -1112,12 +1112,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states Buffett's hit rate as 'merely 3%' while the source (s10) explicitly calculates it as 'approximately one great idea every five years' over 58 years with 12 ideas, which is roughly 21% (12/58), not 3%. The 3% figure appears to be a misinterpretation or error in the English translation of"
     },
     "pabrai-c601c5640111d6": {
-      "at": "2026-12-04T01:54:35+00:00",
+      "at": "2026-12-07T09:31:45+00:00",
       "status": "retry",
       "inputHash": "e32bcdfbc843caa48fc9a723c3c99199d434cc9ba64e75c22a923297ef257ea6",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-07T01:54:35+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention a 'younger sibling' or a brother giving money to the narrator at age 16; it states the narrator's *brother* sat them down when the narrator was 16 and his brother was 17. The correction should reflect that the brother initiated the arrangement, not that the brother received money.; The so"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-10T09:31:45+00:00",
+      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "lilu-f9c5b8c9904f52": {
       "at": "2026-12-06T02:55:52+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-07T09:31:32+00:00"
+  "updatedAt": "2026-12-07T09:31:45+00:00"
 }
