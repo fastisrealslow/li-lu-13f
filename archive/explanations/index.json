@@ -4678,12 +4678,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) states the top two companies are 'over $10 trillion' combined or individually? The phrasing 'the top two companies... are over $10 trillion' is ambiguous in English but likely means their *combined* value or each is over a certain amount. However, the Chinese translation says 'just Nvidia and Apple.."
     },
     "mclemore-63c13891e48d9e": {
-      "at": "2026-12-04T02:30:51+00:00",
+      "at": "2026-12-07T10:13:11+00:00",
       "status": "retry",
       "inputHash": "d121fa272ec8613c54fcfa64ae7ce184e0f1f50f3f8cd4dc78b112aee6d7590e",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-07T02:30:51+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'four quarters' of growth; it lists three specific quarterly figures ($21.6M, $53.1M, $72.9M) and states revenue increased from the first to the third. Claiming 'consecutive four quarters' is an unwritten addition.; The source text does not state that the positive operating cash flow resu"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-10T10:13:11+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text in the 'content' section incorrectly attributes the specific revenue figures ($147.6 million, $215 million estimate, etc.) to Samantha McLemore's team as if they were her own internal projections, whereas the source evidence (s2) presents these numbers as objective facts about PAPZIMEOS's performance wit"
     },
     "vinall-9841a594da96d9": {
       "at": "2026-12-04T14:13:36+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-07T10:10:59+00:00"
+  "updatedAt": "2026-12-07T10:13:11+00:00"
 }
