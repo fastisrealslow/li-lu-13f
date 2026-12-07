@@ -1640,12 +1640,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'sprinters' in the Chinese paragraph uses a non-standard capitalization ('Sprinters'), which should be lowercase unless starting a sentence. However, this is a minor stylistic choice and does not constitute a concrete material error requiring rejection.; The phrase 'possibly under a few million"
     },
     "pabrai-5e5f9600af5b36": {
-      "at": "2026-12-04T01:48:06+00:00",
+      "at": "2026-12-07T09:20:53+00:00",
       "status": "retry",
       "inputHash": "25eef77ce1b3c536ad2975d97ba257dbf0174adf94cc7caf8e7031e99e51fb26",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-07T01:48:06+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the '10 by 10' portfolio strategy to Pabrai. The source (s10) explicitly states this is Mohnish's standard investment method, not Pabrai's.; The English translation of the heading ('Stock Selection Strategy: From Index Funds to Individual Stocks') does not match the provided conten"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-10T09:20:53+00:00",
+      "reason": "ValueError: Bilingual editorial review: Author attribution error: The text attributes the views to 'Pabrai (Mohnish)' and uses 'Pabrai' in English sections. Mohnish is the correct name for Mohnish Pabrai; 'Pabrai' alone is ambiguous and should not be used as a primary identifier when 'Mohnish' is available.; Factual error: The text claims Mohnish's portfolio c"
     },
     "pabrai-1ef3ab18d3d46e": {
       "at": "2026-12-04T01:52:36+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly states that Pabrai reserves the discussion for 'the rest' (implying a specific group) rather than clarifying he is focusing on strategies *other* than those for the masses. The source text says: 'We are going to spend our time on everything else but that today."
     }
   },
-  "updatedAt": "2026-12-07T09:20:15+00:00"
+  "updatedAt": "2026-12-07T09:20:53+00:00"
 }
