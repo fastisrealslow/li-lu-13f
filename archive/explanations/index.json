@@ -3209,12 +3209,12 @@
       "reason": "ValueError: Bilingual editorial review: The English paraphrase in the 'content' section contains a factual error regarding the date of the memo. The source text (s0) explicitly states the memo is from 'Nov 22, 2022', but the paraphrase claims it cites 'his own 2022 memo points' without specifying the year as 2022 in the context of the argument's origin, creati"
     },
     "marks-b1a24fd7f60406": {
-      "at": "2026-12-04T01:41:08+00:00",
+      "at": "2026-12-07T09:12:15+00:00",
       "status": "retry",
       "inputHash": "20a0112d39ecb7abe03e5f4b82bdfce885d05a40b9bb35ed0c9d98e992433d0c",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-07T01:41:08+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-10T09:12:15+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s6) states that disintermediation involved banks 'selling off loans rather than hold them'. The Chinese translation uses 'bank selling off loans', which is accurate. However, the English translation in the content section says 'where banks sold off loans', missing the crucial contrast 'rather than holdin"
     },
     "marks-19e82a738d8712": {
       "at": "2026-12-06T02:31:11+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly states that Pabrai reserves the discussion for 'the rest' (implying a specific group) rather than clarifying he is focusing on strategies *other* than those for the masses. The source text says: 'We are going to spend our time on everything else but that today."
     }
   },
-  "updatedAt": "2026-12-07T09:12:07+00:00"
+  "updatedAt": "2026-12-07T09:12:15+00:00"
 }
