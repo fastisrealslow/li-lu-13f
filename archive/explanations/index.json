@@ -1248,12 +1248,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of the quote 'the cake is not fully baked yet' is inaccurate; the source text uses this idiom metaphorically to suggest potential remains, but the Chinese translation adds an explicit interpretation ('implying there is still time...') which conflates the metaphor with a direct claim about timing.;"
     },
     "pabrai-96a9fab5d602f9": {
-      "at": "2026-12-04T02:13:10+00:00",
+      "at": "2026-12-07T09:56:03+00:00",
       "status": "retry",
       "inputHash": "82b6a0151b8903655945cc4e5fbd21f4dde54786010a242a84a95ee57e169992",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-07T02:13:10+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the `content.paragraphs` section contains significant factual errors and misinterpretations not supported by the source text.; Error 1: The text claims 'Spawners' avoid tax costs while Cannibals pay them. Source s9 only states Cannibals pay tax on earnings before buybacks; it does not claim Spa"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-10T09:56:03+00:00",
+      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "pabrai-fe92dc8bae7992": {
       "at": "2026-12-06T02:33:58+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-07T09:55:50+00:00"
+  "updatedAt": "2026-12-07T09:56:03+00:00"
 }
