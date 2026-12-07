@@ -4718,12 +4718,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "lilu-49cd89506a8f58": {
-      "at": "2026-12-04T02:38:36+00:00",
+      "at": "2026-12-07T10:07:39+00:00",
       "status": "retry",
       "inputHash": "7187a7c61a1f60b8ffe081c1285b25535e2b84c79f2ac4cc3d58ca3fc231613a",
-      "failures": 6,
-      "nextAttemptAt": "2026-12-07T02:38:36+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the `content` section contains a factual error regarding the author's name: 'Warren Buffett' is misspelled as 'Warren'.; The English translation incorrectly states 'Berkshire Hathaway' instead of the source's 'Berkshire', which refers to the specific entity mentioned by Li Lu.; The English tran"
+      "failures": 7,
+      "nextAttemptAt": "2026-12-10T10:07:39+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the timeline: it states Li Lu spent a year studying Buffett *before* borrowing money to buy his first stock, whereas the source text (s4) indicates he studied for a year and then bought the stock 'a year later', implying a two-year gap fr"
     },
     "lilu-125203fafce23f": {
       "at": "2026-12-06T23:04:03+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-07T10:06:35+00:00"
+  "updatedAt": "2026-12-07T10:07:39+00:00"
 }
