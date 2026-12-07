@@ -4089,12 +4089,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the content section misquotes Nassim Nicholas Taleb's book title as 'Fooled by Randomness' (s25) without verifying if this is the intended reference or a generic placeholder; however, since the source text explicitly states this quote and no correction is requested for canonical names beyond th"
     },
     "marks-2b0acf3944f6ef": {
-      "at": "2026-12-04T02:09:56+00:00",
+      "at": "2026-12-07T09:58:49+00:00",
       "status": "retry",
       "inputHash": "c636142f41179d8f622b08bb1db732fd9c6340e084246dd4f186f05a3343b0a1",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-07T02:09:56+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-10T09:58:49+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text contains an invented claim not supported by the source: 'revealing a fundamental shift in investor behavior patterns' (revealing a fundamental shift in market dynamics). The source only describes two historical trends without explicitly stating this broader theoretical conclusion.; The Chinese text inclu"
     },
     "mclemore-fb12d1f663a2b3": {
       "at": "2026-12-04T14:45:51+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-07T09:58:05+00:00"
+  "updatedAt": "2026-12-07T09:58:49+00:00"
 }
