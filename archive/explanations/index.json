@@ -2788,12 +2788,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'shoeshine boy' is inaccurate; the source text explicitly states 'person shining his shoes', which refers to a shoeshine man or attendant, not a child.; The Chinese translation incorrectly attributes the quote 'history doesn't repeat itself, but it often rhymes' to Mark Twain; the source text u"
     },
     "marks-db887d46ee15cf": {
-      "at": "2026-12-04T02:27:00+00:00",
+      "at": "2026-12-07T09:59:55+00:00",
       "status": "retry",
       "inputHash": "f28992fac96c32d765f38d2ffc9a579a883c8bf6865e8868237e6fd79f2e771a",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-07T02:27:00+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states that Graham observed GM trading at $52; the source (s7) attributes this specific example to Howard Marks' own observation ('As I see it...'), not Graham's.; The Chinese text claims Marks emphasizes 'irrational fluctuations' contradicting the Efficient Market Hypothesis. While s8 mentio"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-10T09:59:55+00:00",
+      "reason": "JSONDecodeError: Expecting ',' delimiter: line 5 column 56 (char 582)"
     },
     "marks-c5212c233c1cbe": {
       "at": "2026-12-06T02:53:39+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-07T09:58:49+00:00"
+  "updatedAt": "2026-12-07T09:59:55+00:00"
 }
