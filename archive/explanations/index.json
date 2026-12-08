@@ -492,12 +492,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) states: 'We're going to start our business with 1,000 shares of stock. We just made up that number and we're going to sell 500 shares more for a $1 each to an investor.' This implies the founder initially has 1,000 shares (likely representing the idea/contribution) and sells 500 *additional* shares. "
     },
     "buffett-7177025720de85": {
-      "at": "2026-12-05T08:37:40+00:00",
+      "at": "2026-12-08T16:07:14+00:00",
       "status": "retry",
       "inputHash": "69abb8c8071120fbb3e18b06656133c2bff3deaadf67b3f041f399ae4f5fadcd",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-08T08:37:40+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it states Buffett excludes 'both realized and unrealized capital gains' from GAAP operating earnings. Source s6 clarifies that GAAP earnings exclude capital gains generally (implying realized), but the text does not explicitly mention excluding unrealized gains as part of"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-11T16:07:14+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s6) states that operating earnings are based on GAAP excluding capital gains. The content claims the figure is 'based on GAAP but explicitly excludes...'. This is factually incorrect; GAAP *requires* the exclusion of unrealized capital gains from operating income, so it is not an additional exclusion but"
     },
     "duan-f6089c3187bde2": {
       "at": "2026-10-18T01:38:43+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T16:05:52+00:00"
+  "updatedAt": "2026-12-08T16:07:14+00:00"
 }
