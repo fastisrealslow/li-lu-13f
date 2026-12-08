@@ -4625,12 +4625,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s7-s9) does not mention 'education', 'minimum wage', or 'immigration' as specific examples of economic sectors; it only lists them generally as areas where long-term perspectives might be helpful.; The source text states Joel Greenblatt has been writing the book for three years, but does not explicitly s"
     },
     "greenblatt-fa1bc818776c75": {
-      "at": "2026-12-04T14:05:54+00:00",
+      "at": "2026-12-08T02:44:45+00:00",
       "status": "retry",
       "inputHash": "34b9c685e1aeb066573ff80e3642750b561929b928e33b3d90a58d2b9e282312",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-07T14:05:54+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly attributes the 'lightbulb moment' to reading Ben Graham's article (s17), while the source text (s13) explicitly states that considering alternative careers was due to his brother going to Wharton and his own math skills, not a lightbulb moment. The lightbulb mo"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-11T02:44:45+00:00",
+      "reason": "ValueError: Bilingual editorial review: The phrase 'Cyber and rivalry' is a misinterpretation of the ASR text. The source says 'Cyber and rivalry is always good', which likely refers to 'Clever and rivalry' or simply 'Competition' in context; 'Cyber' (computers/networks) makes no sense here and contradicts the surrounding discussion of business vocation.; The "
     },
     "akre-98d708d2727ef5": {
       "at": "2026-12-04T14:14:33+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T02:44:43+00:00"
+  "updatedAt": "2026-12-08T02:44:45+00:00"
 }
