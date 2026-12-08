@@ -1384,12 +1384,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s3) is truncated mid-sentence ('We are not going to be able'), making the claim that 'the world can accommodate three versions' an unsupported inference rather than a stated fact.; The source text does not explicitly state that humans dislike cloning due to 'herd mentality from evolutionary history where"
     },
     "pabrai-9152afaf247ee4": {
-      "at": "2026-12-04T14:51:53+00:00",
+      "at": "2026-12-08T03:11:31+00:00",
       "status": "retry",
       "inputHash": "754c2124bcd3591a58d8ae6d0a40511d1d515752d36df33cd8329283bbbed39f",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-07T14:51:53+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Pabrai completed 'many courses (such as an MBA)' by age 17-18. The source (s26) states he 'finished many MBAs' but does not specify the type of degree or imply a formal MBA curriculum was completed; it only says he saw the full lifecycle of businesses before college, which led him to finish 'many "
+      "failures": 11,
+      "nextAttemptAt": "2026-12-11T03:11:31+00:00",
+      "reason": "ValueError: Bilingual editorial review: The provided content contains factual errors regarding the source material.; The section claims Pabrai's background was 'not driven by a strong desire to be an engineer but rather resembled a drifting experience'. The source text (s32) explicitly states: 'It was not really any particular strong drive to be an engineer', "
     },
     "pabrai-6aa3d87fb959bc": {
       "at": "2026-12-05T08:43:56+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T03:10:46+00:00"
+  "updatedAt": "2026-12-08T03:11:31+00:00"
 }
