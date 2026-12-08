@@ -795,12 +795,12 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text (s21) states Vijay Vashee introduced Mohnish Arja to Satya Nadella, but the meeting occurred in early 2000. Satya Nadella was not at Microsoft as CEO or a prominent figure until much later; he joined Microsoft in 2005 and became CEO in 2014. The source text mentions 'Satya' with a full head"
     },
     "pabrai-bc7ec8286850d8": {
-      "at": "2026-12-04T14:17:45+00:00",
+      "at": "2026-12-08T03:14:07+00:00",
       "status": "retry",
       "inputHash": "50f8d144e9779d0c6043ed45952a3d034c934d5f125463555e25b6d86031cbbb",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-07T14:17:45+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s4, s5, s6) does not mention 'Esther' or 'Abhijit'. The content section incorrectly attributes the phrase 'Other than me and a handful of people like Esther and Abhijit' to Pabrai. This is an invented name and unsupported claim.; The source text (s4, s5) does not explicitly state that donors 'struggle to"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-11T03:14:07+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 4000"
     },
     "buffett-63e629862df341": {
       "at": "2026-12-06T02:48:22+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T03:13:19+00:00"
+  "updatedAt": "2026-12-08T03:14:07+00:00"
 }
