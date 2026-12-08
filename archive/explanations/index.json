@@ -4473,12 +4473,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'standard deviation' in the first paragraph is incorrect: it states '18%' but the source text (s2) specifies '11.5% vs. 18%', where 11.5% refers to stocks and 18% to US treasuries. The translation incorrectly attributes the 18% figure to stocks.; The English translation of 'standard deviation' "
     },
     "marks-33ba7b1341d9b6": {
-      "at": "2026-12-04T15:12:02+00:00",
+      "at": "2026-12-08T16:31:30+00:00",
       "status": "retry",
       "inputHash": "48cb88c734be0d07a4915317215670283352c90c5de4d85ae97bb6f0c8cbb241",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-07T15:12:02+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-11T16:31:30+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text contains a typo: 'UourU' in the source (s0) is corrected to 'our' in the translation, but the original source actually reads 'raise our level of prudence'. The provided translation correctly fixes this, so no error here. However, the phrase 'one giant step forward' is metaphorical; the source does not ex"
     },
     "marks-5a01e8c6cdc121": {
       "at": "2026-12-04T23:44:22+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T16:30:28+00:00"
+  "updatedAt": "2026-12-08T16:31:30+00:00"
 }
