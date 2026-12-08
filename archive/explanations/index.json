@@ -654,12 +654,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states '1+1=11' and '1+1+1+1>1000'; the source uses 'over 1,000', implying a magnitude greater than 1,000 rather than exactly 1,000.; The English text claims John Arrillaga's wife 'started as a billionaire and then married a billionaire,' which contradicts the source stating she started with "
     },
     "vinall-c919ac8b6b58c4": {
-      "at": "2026-12-05T08:37:10+00:00",
+      "at": "2026-12-08T16:05:27+00:00",
       "status": "retry",
       "inputHash": "5af4c68010fe5d16e180b31a59d9e58951db06672d9fbd70506aed811829e319",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-08T08:37:10+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Warren Buffett's final shareholder meeting'. The transcript only states 'attend the Berkshire Hathaway shareholder meeting in Omaha' and later mentions witnessing it, but provides no evidence that this was his *final* meeting.; The source text does not specify that Rob Vinall visited Chi"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-11T16:05:27+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Warren Buffett's final shareholder meeting' as his last one; it only states 'final shareholder meeting', which is factually unverified in the provided ASR data.; The source text does not specify that Rob Vinall visited 'Germany'; it only says the trip started there, but does not confirm "
     },
     "buffett-d5e534b6a5c51f": {
       "at": "2026-12-05T08:41:19+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T16:05:06+00:00"
+  "updatedAt": "2026-12-08T16:05:27+00:00"
 }
