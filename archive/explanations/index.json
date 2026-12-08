@@ -2604,12 +2604,12 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     },
     "buffett-bc092806e972bf": {
-      "at": "2026-12-04T15:04:57+00:00",
+      "at": "2026-12-08T16:25:40+00:00",
       "status": "retry",
       "inputHash": "7f4790ecedde33e161d485ca03fbf389e59b410ccf822fac7e99f26320289826",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-07T15:04:57+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'net worth gain' instead of 'gain in net worth', misrepresenting the source's phrasing.; The English text claims per-share book value grew from '$19 to $59,377' with a 21.5% CAGR, but the source (s4) explicitly states this growth occurred over '41 years' since management took over, whi"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-11T16:25:40+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'per-share book value grew from $19 in 1965 to $59,377 in 2005'. Source s4 says book value grew from $19 to $59,377 over 41 years, but the table in s11 shows per-share *investment* (price) growing from $4 to $74,129. The text conflates book value with share price.; The English text cla"
     },
     "buffett-8ac7156186bd0c": {
       "at": "2026-12-07T10:09:42+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T16:25:10+00:00"
+  "updatedAt": "2026-12-08T16:25:40+00:00"
 }
