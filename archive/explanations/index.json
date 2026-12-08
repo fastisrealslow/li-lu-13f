@@ -1240,12 +1240,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not mention 'industrial psychologists' performing tests; it states 'a couple of industrial psychologists do a bunch of tests on me', which is ambiguous and potentially inaccurate as the specific field isn't clearly established in the quote.; The phrase 'blue dot' is metaphorical for Earth, but the so"
     },
     "pabrai-a08413f47088be": {
-      "at": "2026-12-05T08:56:13+00:00",
+      "at": "2026-12-08T16:28:06+00:00",
       "status": "retry",
       "inputHash": "e0d728dcf1dbcdc0030a0a94b51d25b84925c064cdfcb68220445c8bb820881a",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-08T08:56:13+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of the quote 'the cake is not fully baked yet' is inaccurate; the source text uses this idiom metaphorically to suggest potential remains, but the Chinese translation adds an explicit interpretation ('implying there is still time...') which conflates the metaphor with a direct claim about timing.;"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-11T16:28:06+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly attributes the childhood Coke-selling story to Warren Buffett in the Chinese text ('...while attributing the childhood story of selling Coke to Warren Buffett...'), whereas the source (s1) explicitly states: 'His very first business was buying Cokes from his grandfather's store...' ref"
     },
     "pabrai-96a9fab5d602f9": {
       "at": "2026-12-07T09:56:03+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T16:27:33+00:00"
+  "updatedAt": "2026-12-08T16:28:06+00:00"
 }
