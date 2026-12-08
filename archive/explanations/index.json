@@ -2924,12 +2924,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text claims Marks argues that 'the future must be assumed different from the past', but s1 only states that economists deal with the future while others deal with the past or present; it does not explicitly state this assumption as a premise for excess returns.; The Chinese text attributes to Marks the view t"
     },
     "marks-61dd43b500f7b0": {
-      "at": "2026-12-04T14:23:39+00:00",
+      "at": "2026-12-08T03:27:12+00:00",
       "status": "retry",
       "inputHash": "8a86e3aa4ff9e9df7d79377be959428118a05a17e694d89f290231b354a5eabb",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-07T14:23:39+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly claims the memo 'does not invent motives, facts, trades, quotations, or numbers,' which contradicts the source's explicit use of Graham's hypothetical $1,000 share example and specific numerical values.; The Chinese text states the author 'did not fabricate any numbers or cases' (he did not i"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-11T03:27:12+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s0) does not contain the specific phrase 'Mr. Market Miscalculates' as a title; it is the actual title of the 2024 memo provided in the metadata, but the quoted text from s0 refers to Graham's 1949 book and general concepts without using this exact title within the quote itself.; The source text (s0) doe"
     },
     "marks-f21264667ec473": {
       "at": "2026-12-06T02:57:35+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T03:26:15+00:00"
+  "updatedAt": "2026-12-08T03:27:12+00:00"
 }
