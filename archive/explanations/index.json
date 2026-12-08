@@ -598,12 +598,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "buffett-0dffc205cf0707": {
-      "at": "2026-12-04T02:41:02+00:00",
+      "at": "2026-12-08T02:46:14+00:00",
       "status": "retry",
       "inputHash": "1d76788f6afc3705ee7312a9df35d32e151aa4a046a084d5a6cdc80fb154b0d8",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-07T02:41:02+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English paraphrase contains a factual error: it states Buffett described Munger's adaptation as 'stepping over a peanut', whereas the source text (s1) uses the idiom 'stepping over a peanut' to describe how trivial the achievement of skipping technology is for him, not the act itself. The paraphrase misattributes the"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-11T02:46:14+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s0-s2) does not mention Ajit Jain's location as 'New Jersey'; it only states he is 'safely in New York'. This is a factual error.; The source text (s1) describes Munger skipping technology as 'stepping over a peanut', but the Chinese translation uses 'overshadowing a peanut' which changes the meaning fro"
     },
     "pabrai-7cdabeb4fe63b6": {
       "at": "2026-12-05T08:45:09+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T02:45:50+00:00"
+  "updatedAt": "2026-12-08T02:46:14+00:00"
 }
