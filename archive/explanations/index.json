@@ -1872,12 +1872,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in 'content' incorrectly states Pabrai's hedge fund assets are 'over $1 billion', whereas source s0 specifies 'more than half a billion dollars'.; The English translation misidentifies the subject of the final sentence as 'true entrepreneurship involves recognizing shared origins and dreaming big'"
     },
     "pabrai-9a0eba26aa2ca1": {
-      "at": "2026-12-05T09:28:18+00:00",
+      "at": "2026-12-08T17:03:00+00:00",
       "status": "retry",
       "inputHash": "64459bc9da3b1aabb44389afedb829c01c8b04c434c3a0ea9f5e54c3fedbbfff",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-08T09:28:18+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s3) explicitly states: 'Satyam was the largest, it was approximately half of the pie.' This contradicts the claim that 'the text does not explicitly name it as Satyam Computers'. The name is clearly provided in the evidence.; The source text (s2) mentions investing in India with a total allocation of '$3"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-11T17:03:00+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the content section misrepresents Mohnish Pabrai's actual words. In the source text (s1), he states his topic is 'the quest for 10, 200 baggers,' but the provided English translation claims this was the driving force behind 'sharing his experience.' The source explicitly says: 'one of the big d"
     },
     "pabrai-59f6d87e592581": {
       "at": "2026-12-06T02:11:35+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T17:02:27+00:00"
+  "updatedAt": "2026-12-08T17:03:00+00:00"
 }
