@@ -3761,12 +3761,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 6.5"
     },
     "marks-7c8c8b2a70295c": {
-      "at": "2026-12-04T14:13:00+00:00",
+      "at": "2026-12-08T03:03:31+00:00",
       "status": "retry",
       "inputHash": "9bcd2dec9801aee3d424853dd860e6c8197508e6e739afc7371f7b28ae7ec996",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-07T14:13:00+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text claims 'the original text does not explicitly name the author' regarding Galbraith's quote, but source s1 clearly states: 'This is a great time for my favorite quote from John Kenneth Galbraith', which explicitly names him. This contradicts the claim that the author is unnamed in the source.; The Chinese"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-11T03:03:31+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Galbraith's quote is 'not explicitly named' in the source, but s0/s1 clearly state: 'favorite quote from John Kenneth Galbraith'.; The English text incorrectly states 'source text does not explicitly name the author', contradicting s1 which names Galbraith.; The Chinese text adds a parenthetical n"
     },
     "mclemore-8b93293153e790": {
       "at": "2026-12-04T14:48:59+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T03:03:29+00:00"
+  "updatedAt": "2026-12-08T03:03:31+00:00"
 }
