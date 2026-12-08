@@ -590,12 +590,12 @@
       "reason": "ValueError: Bilingual editorial review: The English paragraph contains factual errors regarding the source text: it misattributes the $26 million bid to Buffett (s7 states 'someone is paying $26 million' without specifying who, while s6 implies Pabrai's own bidding context); it incorrectly claims Pabrai covered two-thirds of the cost with Guy Spier (s6 states "
     },
     "vinall-b8757c659b8401": {
-      "at": "2026-12-04T23:49:41+00:00",
+      "at": "2026-12-08T03:03:29+00:00",
       "status": "retry",
       "inputHash": "259588b8fb80deba3028e4c0bb289884be1df032ee261719c328e81644d70917",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-07T23:49:41+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-11T03:03:29+00:00",
+      "reason": "ValueError: Bilingual editorial review: Canonical author name mismatch: Source uses 'Rob Vinall' (s39-s41), but content claims 'Rob Vinall' is the speaker. While 'Vinall' matches, the source text does not explicitly confirm the full name 'Rob Vinall' as a canonical match for the speaker identity beyond the ASR transcript context.; Factual claim verification: T"
     },
     "buffett-0dffc205cf0707": {
       "at": "2026-12-08T02:46:14+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T03:03:16+00:00"
+  "updatedAt": "2026-12-08T03:03:29+00:00"
 }
