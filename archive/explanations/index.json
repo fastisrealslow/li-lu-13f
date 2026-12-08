@@ -4113,12 +4113,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not mention 'mean reversion' or 'excess returns'; these are editorial interpretations added in the English paragraph.; The source text does not state that the under-valuation was 'universal across all non-top-tier quality securities'; it only says 'all securities considered to be of less than...'; Th"
     },
     "marks-b834dc74a3b582": {
-      "at": "2026-12-05T08:41:09+00:00",
+      "at": "2026-12-08T17:04:03+00:00",
       "status": "retry",
       "inputHash": "9a7bd09212767de836cee7089b7b7563b0585013f886342624aac1a8fb82a7ef",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-08T08:41:09+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly attributes the story of Ed Thorp and 'Beat the Dealer' to Howard Marks in 'A Case in Point'. The source text (s3) explicitly states this is a story about Ed Thorp; s4 confirms Thorp's pivot to convertible arbitrage, but does not claim Marks told this story or that it was part of his sp"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-11T17:04:03+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section invents a specific analogy between Ed Thorp's blackjack/card counting and convertible arbitrage that is not present in the provided source text (evidence s3, s4, s6). Source s4 mentions Thorp moving to convertible arbitrage but does not contain the detailed mechanistic com"
     },
     "mclemore-41dc37ba8f99c2": {
       "at": "2026-12-06T02:54:03+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T17:03:59+00:00"
+  "updatedAt": "2026-12-08T17:04:03+00:00"
 }
