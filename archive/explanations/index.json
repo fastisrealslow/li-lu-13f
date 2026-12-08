@@ -1688,12 +1688,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Pabrai switched to Graham Deep Value in **1999**, but the summary claims he switched when Nasdaq peaked in **March 2000**. The switch occurred before the peak.; The source text (s4) mentions Coca-Cola was founded by a **pharmacist** who had no idea what he was getting into. The summary incorre"
     },
     "vinall-ac99a6ec8608a5": {
-      "at": "2026-12-04T23:40:10+00:00",
+      "at": "2026-12-08T02:54:09+00:00",
       "status": "retry",
       "inputHash": "cdff013dc10407a889c756ede9e92ffc1eae348de89054ae5ca4593410792268",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-07T23:40:10+00:00",
-      "reason": "ValueError: Bilingual editorial review: Author name mismatch: Source uses 'Rob Vinall' (s12-s14), but content claims 'Rob Viner'.; Factual error in source text: Quote says 'paradisical status', not 'paradise-like'; quote also mentions 'flag' as a plus, not just an advantage.; Invented detail: Content claims the painting is by his wife 'for him' and she 'kindly"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-11T02:54:09+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of 'paradisical' is incorrect; it should be 'paradisiacal' (or 'paradise-like') to match the source text's meaning and grammar.; The phrase 'sacrosanct' in the source text refers to treating customer data as inviolable, but the translation implies a force that 'aims to treat' it this way. The sour"
     },
     "pabrai-00ca7a03f93774": {
       "at": "2026-12-04T23:59:58+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T02:53:41+00:00"
+  "updatedAt": "2026-12-08T02:54:09+00:00"
 }
