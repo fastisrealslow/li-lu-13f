@@ -1904,12 +1904,12 @@
       "reason": "ValueError: Unsupported numerical claim: 50%"
     },
     "pabrai-efad7b7c7bcc40": {
-      "at": "2026-12-05T00:03:46+00:00",
+      "at": "2026-12-08T16:53:13+00:00",
       "status": "retry",
       "inputHash": "5e2677667b9e000d1dd61169cc92b5c3d8a3a36ef4aa7d9609092a4702228bc2",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-08T00:03:46+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Johnson and Johnson' or its talcum powder issue; it only says 'if you take a company like Johnson and Johnson... would have thought that talcum powder which they have sold forever would have a issue'. The paraphrase incorrectly states the talcum powder problem as an established fact rath"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-11T16:53:13+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text in the 'content' section contains a factual error regarding John Templeton's quote. The source (s3) states: 'one in three times', but the content paraphrase incorrectly writes 'one in three times' as 'one in three times' (redundant phrasing) and misquotes the sentiment slightly by implying the analyst is"
     },
     "pabrai-5940c7a73f82e5": {
       "at": "2026-12-05T09:31:30+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T16:53:06+00:00"
+  "updatedAt": "2026-12-08T16:53:13+00:00"
 }
