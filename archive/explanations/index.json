@@ -4081,12 +4081,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly attribute the claim 'credit constraints are easing on the margin' to Jamie Dimon or Brian Moynihan; the original states this as a general observation alongside their comments. The provided English translation incorrectly implies these executives made that specific claim.; The source te"
     },
     "marks-05b38067d482db": {
-      "at": "2026-12-04T02:36:02+00:00",
+      "at": "2026-12-08T03:04:03+00:00",
       "status": "retry",
       "inputHash": "c059d951b763be37ac7080839d7e7324bce04c6610655c0e672c589837bb46f7",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-07T02:36:02+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the content section misquotes Nassim Nicholas Taleb's book title as 'Fooled by Randomness' (s25) without verifying if this is the intended reference or a generic placeholder; however, since the source text explicitly states this quote and no correction is requested for canonical names beyond th"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-11T03:04:03+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of 'Ueven in retrospectU' (s27) contains a transcription error; it should be 'even in retrospect'.; The Chinese text incorrectly attributes the phrase 'alternative histories' to Howard Marks as his own concept, whereas s28 explicitly states Taleb talks about them.; The Chinese text claims Marks us"
     },
     "marks-2b0acf3944f6ef": {
       "at": "2026-12-07T09:58:49+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T03:03:31+00:00"
+  "updatedAt": "2026-12-08T03:04:03+00:00"
 }
