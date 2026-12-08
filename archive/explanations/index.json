@@ -3225,12 +3225,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text claims the $1 trillion figure was a 'projection' by Evans based on which unemployment would fall below 6%; the source states his projection was 'premised on' this amount, implying it was a condition for his forecast rather than a standalone projection itself. While semantically close, the phrasing slight"
     },
     "marks-cbe22289f97d98": {
-      "at": "2026-12-04T14:17:13+00:00",
+      "at": "2026-12-08T03:08:02+00:00",
       "status": "retry",
       "inputHash": "4e40c594ccf6785641936ce41784939d25440331523a8e33417e1d6040e85315",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-07T14:17:13+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese translation of the dialogue between Carlos and Howard Marks contains a factual error regarding the flow of conversation. The source text (s5) states: 'HM: Put it in the bank.' followed by 'Carlos: You know that means you'll get less out on Monday than you put in today.' However, the provided content section i"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-11T03:08:02+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of s5 contains a factual error: 'HM: Okay, then don't put it in the bank' contradicts the source text which states 'HM: So put it in the bank.'; The Chinese translation of s6 incorrectly attributes the phrase 'That's it in a nutshell' to Howard Marks as his own conclusion, whereas the source text "
     },
     "marks-a8162651bb160c": {
       "at": "2026-12-04T14:32:57+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T03:06:12+00:00"
+  "updatedAt": "2026-12-08T03:08:02+00:00"
 }
