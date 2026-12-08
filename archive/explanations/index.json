@@ -1912,12 +1912,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text in the 'content' section contains a factual error regarding John Templeton's quote. The source (s3) states: 'one in three times', but the content paraphrase incorrectly writes 'one in three times' as 'one in three times' (redundant phrasing) and misquotes the sentiment slightly by implying the analyst is"
     },
     "pabrai-5940c7a73f82e5": {
-      "at": "2026-12-05T09:31:30+00:00",
+      "at": "2026-12-08T16:58:15+00:00",
       "status": "retry",
       "inputHash": "1766ad519fb200ff2185f226c34a4176070f7ee334d99a00e4b3a9502dfb1ac6",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-08T09:31:30+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of the heading contains a factual error: 'Auction-Driven Markets' is not supported by the source text. The source mentions 'frothy markets', 'swimming naked when the tide goes out', and an example from Microsoft in 2000, but never uses or implies the specific term 'auction-driven markets'. This ap"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-11T16:58:15+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Pabrai believed Microsoft's valuation was excessive and future results would not be great. However, the source text (s5) indicates he told them the future results *wouldn't* be that great because of overvaluation, but the employees' resp"
     },
     "pabrai-7b63bdce3eef9a": {
       "at": "2026-12-07T09:42:39+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T16:58:09+00:00"
+  "updatedAt": "2026-12-08T16:58:15+00:00"
 }
