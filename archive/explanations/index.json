@@ -4297,12 +4297,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text states the price-to-sales ratio is '94x', but the summary claims it is '94x trailing sales' while also stating the implied ratio approaches '100 times'. The source does not explicitly confirm a 100x figure; this appears to be an unsupported extrapolation or error in the summary.; The source text mentions "
     },
     "mclemore-f7019c2b110482": {
-      "at": "2026-12-04T23:44:44+00:00",
+      "at": "2026-12-08T16:18:59+00:00",
       "status": "retry",
       "inputHash": "c21d1ccc2c72a752f253ade9abd7324ea8ed9e65ee16f367dbceb86ca0c84ec6",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-07T23:44:44+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states the S&P 500 return as '221% total return' while the source (s2) explicitly says '221% total return' for the index but clarifies the strategy returned '443% total return net of fees'. The phrasing in the translation implies the 221% applies to both, which is misleading given the source "
+      "failures": 10,
+      "nextAttemptAt": "2026-12-11T16:18:59+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of the paragraph contains factual inaccuracies regarding the source text. Specifically, it misattributes the conference host as 'Michael Mauboussin' (the source says 'Michael Mauboussin' is correct, but the context implies he hosts the forum, which is accurate). However, the translation introduces"
     },
     "marks-4ec6eeb131b75c": {
       "at": "2026-12-05T09:41:35+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T16:18:35+00:00"
+  "updatedAt": "2026-12-08T16:18:59+00:00"
 }
