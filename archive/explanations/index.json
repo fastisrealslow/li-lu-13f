@@ -992,12 +992,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the content section contains a factual error: it states 'Li Lu identifies unique ethical dilemmas... rooted in the unobservability of service quality' (s2), but s2 explicitly states that users *can* judge car/restaurant/hotel quality after experience, whereas they *cannot* judge financial produ"
     },
     "pabrai-001b06856653c9": {
-      "at": "2026-12-05T08:57:36+00:00",
+      "at": "2026-12-08T16:24:39+00:00",
       "status": "retry",
       "inputHash": "c08d37d6cfef2b746eaec2c90dce97e1ef5d7c7dd287daf7b5f80b500c2e1a6e",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-08T08:57:36+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text contains a non-existent word 'paradab' instead of 'paradigm'.; The source (s9) does not mention YouTube or Android as Google acquisitions; this is external knowledge not present in the provided text.; The source (s10) cuts off mid-sentence ('they may') and does not explicitly state that Microsoft acts on"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-11T16:24:39+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s9) states Gates said Apple lacks R&D compared to Microsoft's 'development and then R&D tied to development,' but does not explicitly claim Microsoft's labs produce 'useful' results or that they are 'masters of cloning.' The paraphrase adds unsupported claims about 'bread-and-butter engineers' and 'cloni"
     },
     "lilu-11d369bb564cef": {
       "at": "2026-12-07T09:42:05+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T16:24:21+00:00"
+  "updatedAt": "2026-12-08T16:24:39+00:00"
 }
