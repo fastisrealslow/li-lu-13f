@@ -3673,12 +3673,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains significant factual errors regarding the Brexit referendum data compared to the source text (evidence s13). Specifically, it misstates the vote counts: the source says 37% voted Leave, 35% Remain, and 28% abstained. The translation incorrectly claims these were pe"
     },
     "mclemore-d125d606df3e41": {
-      "at": "2026-12-04T14:21:27+00:00",
+      "at": "2026-12-08T02:52:26+00:00",
       "status": "retry",
       "inputHash": "25b6ea58d57896faeba0529e6608706510e1398cb4c087ab50cfc79927b1d4b8",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-07T14:21:27+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-11T02:52:26+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Samantha McLemore cited Citigroup's bear market checklist with 11.5 caution indicators versus 17.5 at the March 2000 peak; however, source s6 states Citigroup had 11.5 of 18 indicators flashing caution vs. 17.5 at the March 2000 peak, implying a comparison to the peak count rather than a direct 'v"
     },
     "mclemore-d1590c8fd49264": {
       "at": "2026-12-04T14:32:22+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-08T02:52:10+00:00"
+  "updatedAt": "2026-12-08T02:52:26+00:00"
 }
