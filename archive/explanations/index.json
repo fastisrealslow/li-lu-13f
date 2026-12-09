@@ -1048,12 +1048,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text omits the explicit mention of 'Confucian moral code' present in the Chinese source regarding scholar-bureaucrats' loyalty.; The English translation fails to explicitly state that the Keju system was 'officially established as an institution during the Sui dynasty', a key historical detail in the Chinese "
     },
     "pabrai-d346f1bebb0f55": {
-      "at": "2026-12-06T02:10:54+00:00",
+      "at": "2026-12-09T18:41:01+00:00",
       "status": "retry",
       "inputHash": "8b8aefaa73adafd677770f8f952d45e05181310719155ee07418940c17a204e9",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-09T02:10:54+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation uses 'trillion-dollar' for Microsoft's market cap (600 billion), but the source text says 'over 600 billion', which is consistent with trillions in US dollars at that time; however, the Chinese version correctly specifies '600 billion'. The English paragraph should clarify the currency unit to avo"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-12T18:41:01+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 1999"
     },
     "pabrai-1410746e64c5fd": {
       "at": "2026-12-06T03:02:36+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-09T18:40:30+00:00"
+  "updatedAt": "2026-12-09T18:41:01+00:00"
 }
