@@ -4465,12 +4465,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the article 'The Dream of Home Ownership Remains Alive' to Samantha McLemore as the primary author arguing from LMM LLC's perspective. The source evidence (s2) only contains investor commentary data and disclaimers; it does not mention an article by this title or explicitly state t"
     },
     "mclemore-eb19ffa8d4e786": {
-      "at": "2026-12-06T02:44:45+00:00",
+      "at": "2026-12-09T19:03:41+00:00",
       "status": "retry",
       "inputHash": "4fbf88bdecfcfab33383498bea4c83bf0994311f3102c9e4092f16203e0858e2",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-09T02:44:45+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of 'standard deviation' in the first paragraph is incorrect: it states '18%' but the source text (s2) specifies '11.5% vs. 18%', where 11.5% refers to stocks and 18% to US treasuries. The translation incorrectly attributes the 18% figure to stocks.; The English translation of 'standard deviation' "
+      "failures": 11,
+      "nextAttemptAt": "2026-12-12T19:03:41+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 500"
     },
     "marks-33ba7b1341d9b6": {
       "at": "2026-12-08T16:31:30+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-09T19:02:43+00:00"
+  "updatedAt": "2026-12-09T19:03:41+00:00"
 }
