@@ -1088,12 +1088,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'inner circle' in s4 is rendered as 'core circles', which deviates from the canonical term 'inner circle' used in the source text context.; The English translation of 'turn offs' in s3 is translated as 'turn-offs', but the Chinese text uses 'turnoff' (singular) consistently; while not a factual"
     },
     "pabrai-0c3b0137fc117b": {
-      "at": "2026-12-06T02:24:16+00:00",
+      "at": "2026-12-09T18:58:22+00:00",
       "status": "retry",
       "inputHash": "d920bdd63f02da0b3d18c94617678336364bf0951691b29fde9ce6a8048744ed",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-09T02:24:16+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-12T18:58:22+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the interview to 'Pabrai' instead of 'Mohnish' (Steven Mohnish), contradicting the source evidence where Mohnish is the speaker discussing cloning.; The English text misrepresents the specific quote about Walmart burying Sears and Kmart; the source states 'Walmart buried them' as a"
     },
     "pabrai-656ae25b22f620": {
       "at": "2026-12-09T18:35:15+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-09T18:58:01+00:00"
+  "updatedAt": "2026-12-09T18:58:22+00:00"
 }
