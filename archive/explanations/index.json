@@ -1064,12 +1064,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s14) does not mention 'private equity roots' as the reason for TransDigm's success; it states the company had private equity players who funded acquisitions and then exited, but attributes continued performance to the fact that leaders were used to shareholders entering/exiting for profit, not explicitly"
     },
     "buffett-30a507095b61cd": {
-      "at": "2026-12-06T03:04:48+00:00",
+      "at": "2026-12-09T19:26:32+00:00",
       "status": "retry",
       "inputHash": "83760cda18c99df372c30e0bb74f7ca0e2fb64780aeb26d5e28f11724e0ac841",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-09T03:04:48+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not support the claim that Buffett described cash flow ability as a 'mathematical foundation' for valuation; it only states this ability allows one to come to a 'precise figure'.; The source text does not mention weighing 'certainty against potential returns'; it discusses growth potential and good e"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-12T19:26:32+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 10"
     },
     "pabrai-ebbacc9bcedbf3": {
       "at": "2026-12-09T19:24:53+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-09T19:24:53+00:00"
+  "updatedAt": "2026-12-09T19:26:32+00:00"
 }
