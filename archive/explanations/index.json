@@ -1096,12 +1096,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "pabrai-656ae25b22f620": {
-      "at": "2026-12-06T02:11:32+00:00",
+      "at": "2026-12-09T18:35:15+00:00",
       "status": "retry",
       "inputHash": "17a6cb82183d71de20de077db9f78fa457349eec2c056d4ff31a4a1f2937af83",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-09T02:11:32+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains factual errors regarding Mohnish Pabrai's views on Buffett and capital scales. Specifically, it incorrectly states that Buffett would achieve 50% returns with $10M+ capital (s2 says Buffett gets 50% with $1M-$10M), misrepresents the threshold for shifting strategy"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-12T18:35:15+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 100,000"
     },
     "pabrai-58b2cd1ba68941": {
       "at": "2026-12-07T09:27:44+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-09T18:34:21+00:00"
+  "updatedAt": "2026-12-09T18:35:15+00:00"
 }
