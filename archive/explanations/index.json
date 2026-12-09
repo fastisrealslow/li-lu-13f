@@ -2388,12 +2388,12 @@
       "reason": "ValueError: Bilingual editorial review: The English paragraph contains a concrete factual error: it states managers have 'no incentive to risk taking on more dangerous positions elsewhere,' whereas the source (s20) explicitly says they would feel like failures if stuck in their current role for five years, implying they *would* seek higher-risk/higher-reward r"
     },
     "buffett-748aa6d4424b34": {
-      "at": "2026-12-06T03:01:15+00:00",
+      "at": "2026-12-09T19:03:49+00:00",
       "status": "retry",
       "inputHash": "064ba108f79fb9c7e47e9592adda3bd0790f5f9226d076c00b801da972a1e55a",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-09T03:01:15+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'Mrs. Blumkin crossed borders to leave Russia for America'. The source (s7) says she talked her way past a border guard to leave Russia, implying the crossing happened at the border, but the phrasing 'crossed borders' is slightly ambiguous compared to 'talked her way past a border guar"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-12T19:03:49+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states Mrs. Blumkin had 'no formal education beyond grammar school' when the source (s7) says she had 'not even at the grammar school level', implying zero formal education.; The English text claims she learned words 'she had learned in school during the day', but the source (s7) states her o"
     },
     "buffett-1f81bf7d43a974": {
       "at": "2026-12-08T02:54:52+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-09T19:03:52+00:00"
+  "updatedAt": "2026-12-09T19:03:49+00:00"
 }
