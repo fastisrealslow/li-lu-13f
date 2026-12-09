@@ -28,6 +28,26 @@
       ]
     ],
     [
+      "UBER",
+      "优步",
+      [
+        [
+          "tepper",
+          6.63,
+          "trimmed",
+          "大卫·泰珀",
+          "2026 Q3"
+        ],
+        [
+          "ackman",
+          7.62,
+          "trimmed",
+          "比尔·阿克曼",
+          "2026 Q3"
+        ]
+      ]
+    ],
+    [
       "BTAIQ",
       "BioXcel Therapeutics, Inc.",
       [
@@ -444,25 +464,25 @@
       ]
     ],
     [
-      "ORCL",
-      "甲骨文",
-      [
-        [
-          "tepper",
-          2.28,
-          "new",
-          "大卫·泰珀",
-          "2026 Q3"
-        ]
-      ]
-    ],
-    [
       "TRIP",
       "Tripadvisor, Inc.",
       [
         [
           "hawkins",
           1.04,
+          "hold",
+          "梅森·霍金斯",
+          "2026 Q3"
+        ]
+      ]
+    ],
+    [
+      "MLCO",
+      "美高梅",
+      [
+        [
+          "hawkins",
+          0.4,
           "hold",
           "梅森·霍金斯",
           "2026 Q3"
@@ -478,6 +498,19 @@
           6.94,
           "trimmed",
           "格伦·格林伯格",
+          "2026 Q3"
+        ]
+      ]
+    ],
+    [
+      "ORCL",
+      "甲骨文",
+      [
+        [
+          "tepper",
+          2.28,
+          "new",
+          "大卫·泰珀",
           "2026 Q3"
         ]
       ]
@@ -522,19 +555,6 @@
       ]
     ],
     [
-      "EXE",
-      "Expand Energy Corporation",
-      [
-        [
-          "marks",
-          6.63,
-          "hold",
-          "霍华德·马克思",
-          "2026 Q2"
-        ]
-      ]
-    ],
-    [
       "ASML",
       "阿斯麦",
       [
@@ -574,15 +594,15 @@
       ]
     ],
     [
-      "MLCO",
-      "美高梅",
+      "EXE",
+      "Expand Energy Corporation",
       [
         [
-          "hawkins",
-          0.4,
+          "marks",
+          6.63,
           "hold",
-          "梅森·霍金斯",
-          "2026 Q3"
+          "霍华德·马克思",
+          "2026 Q2"
         ]
       ]
     ],
@@ -783,6 +803,46 @@
       "nearMiss": [],
       "verdict": "达标持有人中，2 位新增或增持，1 位减持。最低参考来自段永平，对应 2026 Q1。",
       "verdictEn": "Among qualifying holders, 2 show entries or additions and 1 reductions. The lowest reference is from Duan, for 2026 Q1."
+    },
+    {
+      "ticker": "UBER",
+      "name": "优步",
+      "sector": "科技",
+      "mos": 11.6,
+      "mosTier": "轻度折价",
+      "buy": 69.03,
+      "price": 61.05,
+      "holders": [
+        {
+          "investor": "大卫·泰珀",
+          "investorEn": "David Tepper",
+          "chg": "trimmed",
+          "weight": 6.63,
+          "reportQuarter": "2026 Q3",
+          "buy": 69.03,
+          "buyQuarter": "2026 Q2",
+          "shareChangePct": -4.927,
+          "hold_quarters": 0,
+          "hold_years": 0
+        },
+        {
+          "investor": "比尔·阿克曼",
+          "investorEn": "Bill Ackman",
+          "chg": "trimmed",
+          "weight": 7.62,
+          "reportQuarter": "2026 Q3",
+          "buy": 69.03,
+          "buyQuarter": "2026 Q2",
+          "shareChangePct": -0.169,
+          "hold_quarters": 0,
+          "hold_years": 0
+        }
+      ],
+      "holderCount": 2,
+      "holderText": "大卫·泰珀 2026 Q3；比尔·阿克曼 2026 Q3",
+      "nearMiss": [],
+      "verdict": "达标持有人中，0 位新增或增持，2 位减持。最低参考来自大卫·泰珀，对应 2026 Q2。",
+      "verdictEn": "Among qualifying holders, 0 show entries or additions and 2 reductions. The lowest reference is from David Tepper, for 2026 Q2."
     },
     {
       "ticker": "BTAIQ",
@@ -1061,10 +1121,10 @@
       "ticker": "FIS",
       "name": "Fidelity 国家信息服务",
       "sector": "金融服务",
-      "mos": 48.0,
+      "mos": 48.8,
       "mosTier": "深度折价",
       "buy": 48.43,
-      "price": 25.19,
+      "price": 24.8,
       "holders": [
         {
           "investor": "梅森·霍金斯",
@@ -1369,10 +1429,10 @@
       "ticker": "LEN",
       "name": "莱纳建筑",
       "sector": "工业",
-      "mos": 29.4,
+      "mos": 28.8,
       "mosTier": "中等折价",
       "buy": 108.13,
-      "price": 76.32,
+      "price": 77.02,
       "holders": [
         {
           "investor": "格伦·格林伯格",
@@ -1411,7 +1471,7 @@
           "costLast": null,
           "buyQuarters": null,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
-          "mos": 2.4,
+          "mos": 1.5,
           "qualifies": false
         }
       ],
@@ -1780,34 +1840,6 @@
       "verdictEn": "Among qualifying holders, 1 show entries or additions and 0 reductions. The lowest reference is from Howard Marks, for 2026 Q2."
     },
     {
-      "ticker": "ORCL",
-      "name": "甲骨文",
-      "sector": "科技",
-      "mos": 20.7,
-      "mosTier": "中等折价",
-      "buy": 122.48,
-      "price": 97.18,
-      "holders": [
-        {
-          "investor": "大卫·泰珀",
-          "investorEn": "David Tepper",
-          "chg": "new",
-          "weight": 2.28,
-          "reportQuarter": "2026 Q3",
-          "buy": 122.48,
-          "buyQuarter": "2026 Q3",
-          "shareChangePct": null,
-          "hold_quarters": 0,
-          "hold_years": 0
-        }
-      ],
-      "holderCount": 1,
-      "holderText": "大卫·泰珀 2026 Q3",
-      "nearMiss": [],
-      "verdict": "达标持有人中，1 位新增或增持，0 位减持。最低参考来自大卫·泰珀，对应 2026 Q3。",
-      "verdictEn": "Among qualifying holders, 1 show entries or additions and 0 reductions. The lowest reference is from David Tepper, for 2026 Q3."
-    },
-    {
       "ticker": "TRIP",
       "name": "Tripadvisor, Inc.",
       "sector": "消费",
@@ -1836,13 +1868,41 @@
       "verdictEn": "Among qualifying holders, 0 show entries or additions and 0 reductions. The lowest reference is from Mason Hawkins, for 2026 Q1."
     },
     {
+      "ticker": "MLCO",
+      "name": "美高梅",
+      "sector": "娱乐",
+      "mos": 20.2,
+      "mosTier": "中等折价",
+      "buy": 4.93,
+      "price": 3.94,
+      "holders": [
+        {
+          "investor": "梅森·霍金斯",
+          "investorEn": "Mason Hawkins",
+          "chg": "hold",
+          "weight": 0.4,
+          "reportQuarter": "2026 Q3",
+          "buy": 4.93,
+          "buyQuarter": "2025 Q2",
+          "shareChangePct": 0.0,
+          "hold_quarters": 0,
+          "hold_years": 0
+        }
+      ],
+      "holderCount": 1,
+      "holderText": "梅森·霍金斯 2026 Q3",
+      "nearMiss": [],
+      "verdict": "达标持有人中，0 位新增或增持，0 位减持。最低参考来自梅森·霍金斯，对应 2025 Q2。",
+      "verdictEn": "Among qualifying holders, 0 show entries or additions and 0 reductions. The lowest reference is from Mason Hawkins, for 2025 Q2."
+    },
+    {
       "ticker": "SLM",
       "name": "萨利美",
       "sector": "金融服务",
-      "mos": 18.0,
+      "mos": 20.1,
       "mosTier": "中等折价",
       "buy": 19.53,
-      "price": 16.02,
+      "price": 15.61,
       "holders": [
         {
           "investor": "格伦·格林伯格",
@@ -1862,6 +1922,34 @@
       "nearMiss": [],
       "verdict": "达标持有人中，0 位新增或增持，1 位减持。最低参考来自格伦·格林伯格，对应 2026 Q1。",
       "verdictEn": "Among qualifying holders, 0 show entries or additions and 1 reductions. The lowest reference is from Glenn Greenberg, for 2026 Q1."
+    },
+    {
+      "ticker": "ORCL",
+      "name": "甲骨文",
+      "sector": "科技",
+      "mos": 19.3,
+      "mosTier": "中等折价",
+      "buy": 122.48,
+      "price": 98.81,
+      "holders": [
+        {
+          "investor": "大卫·泰珀",
+          "investorEn": "David Tepper",
+          "chg": "new",
+          "weight": 2.28,
+          "reportQuarter": "2026 Q3",
+          "buy": 122.48,
+          "buyQuarter": "2026 Q3",
+          "shareChangePct": null,
+          "hold_quarters": 0,
+          "hold_years": 0
+        }
+      ],
+      "holderCount": 1,
+      "holderText": "大卫·泰珀 2026 Q3",
+      "nearMiss": [],
+      "verdict": "达标持有人中，1 位新增或增持，0 位减持。最低参考来自大卫·泰珀，对应 2026 Q3。",
+      "verdictEn": "Among qualifying holders, 1 show entries or additions and 0 reductions. The lowest reference is from David Tepper, for 2026 Q3."
     },
     {
       "ticker": "IDRV",
@@ -1948,34 +2036,6 @@
       "verdictEn": "Among qualifying holders, 1 show entries or additions and 0 reductions. The lowest reference is from David Tepper, for 2026 Q3."
     },
     {
-      "ticker": "EXE",
-      "name": "Expand Energy Corporation",
-      "sector": "能源",
-      "mos": 16.9,
-      "mosTier": "中等折价",
-      "buy": 100.88,
-      "price": 83.82,
-      "holders": [
-        {
-          "investor": "霍华德·马克思",
-          "investorEn": "Howard Marks",
-          "chg": "hold",
-          "weight": 6.63,
-          "reportQuarter": "2026 Q2",
-          "buy": 100.88,
-          "buyQuarter": "2026 Q1",
-          "shareChangePct": 0.0,
-          "hold_quarters": 0,
-          "hold_years": 0
-        }
-      ],
-      "holderCount": 1,
-      "holderText": "霍华德·马克思 2026 Q2",
-      "nearMiss": [],
-      "verdict": "达标持有人中，0 位新增或增持，0 位减持。最低参考来自霍华德·马克思，对应 2026 Q1。",
-      "verdictEn": "Among qualifying holders, 0 show entries or additions and 0 reductions. The lowest reference is from Howard Marks, for 2026 Q1."
-    },
-    {
       "ticker": "ASML",
       "name": "阿斯麦",
       "sector": "半导体",
@@ -2060,32 +2120,32 @@
       "verdictEn": "Among qualifying holders, 0 show entries or additions and 1 reductions. The lowest reference is from Samantha McLemore, for 2026 Q2."
     },
     {
-      "ticker": "MLCO",
-      "name": "美高梅",
-      "sector": "娱乐",
-      "mos": 14.2,
-      "mosTier": "轻度折价",
-      "buy": 4.93,
-      "price": 4.23,
+      "ticker": "EXE",
+      "name": "Expand Energy Corporation",
+      "sector": "能源",
+      "mos": 15.7,
+      "mosTier": "中等折价",
+      "buy": 100.88,
+      "price": 85.03,
       "holders": [
         {
-          "investor": "梅森·霍金斯",
-          "investorEn": "Mason Hawkins",
+          "investor": "霍华德·马克思",
+          "investorEn": "Howard Marks",
           "chg": "hold",
-          "weight": 0.4,
-          "reportQuarter": "2026 Q3",
-          "buy": 4.93,
-          "buyQuarter": "2025 Q2",
+          "weight": 6.63,
+          "reportQuarter": "2026 Q2",
+          "buy": 100.88,
+          "buyQuarter": "2026 Q1",
           "shareChangePct": 0.0,
           "hold_quarters": 0,
           "hold_years": 0
         }
       ],
       "holderCount": 1,
-      "holderText": "梅森·霍金斯 2026 Q3",
+      "holderText": "霍华德·马克思 2026 Q2",
       "nearMiss": [],
-      "verdict": "达标持有人中，0 位新增或增持，0 位减持。最低参考来自梅森·霍金斯，对应 2025 Q2。",
-      "verdictEn": "Among qualifying holders, 0 show entries or additions and 0 reductions. The lowest reference is from Mason Hawkins, for 2025 Q2."
+      "verdict": "达标持有人中，0 位新增或增持，0 位减持。最低参考来自霍华德·马克思，对应 2026 Q1。",
+      "verdictEn": "Among qualifying holders, 0 show entries or additions and 0 reductions. The lowest reference is from Howard Marks, for 2026 Q1."
     },
     {
       "ticker": "SHEN",
@@ -2397,8 +2457,8 @@
     }
   ],
   "droppedOut": [],
-  "generatedAt": "2026-12-09T07:25:37Z",
-  "candidateCount": 55,
-  "consensusCount": 1,
-  "signalHash": "7fd2ded452c0f1ffe19f1bbeef9a102e9c1d6bca0c420a96f03fccc0ec41338e"
+  "generatedAt": "2026-12-09T18:17:24Z",
+  "candidateCount": 56,
+  "consensusCount": 2,
+  "signalHash": "a6d21a18b670ccbe86291fdebb940ce70901690418b83f346d96d539a34b5fe2"
 }
