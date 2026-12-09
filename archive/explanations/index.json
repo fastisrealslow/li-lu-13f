@@ -4305,12 +4305,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of the paragraph contains factual inaccuracies regarding the source text. Specifically, it misattributes the conference host as 'Michael Mauboussin' (the source says 'Michael Mauboussin' is correct, but the context implies he hosts the forum, which is accurate). However, the translation introduces"
     },
     "marks-4ec6eeb131b75c": {
-      "at": "2026-12-05T09:41:35+00:00",
+      "at": "2026-12-09T02:16:01+00:00",
       "status": "retry",
       "inputHash": "7e2a7cde23d4b45402dcea82291b62dcff4b24f2862493c31e820fa982c92700",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-08T09:41:35+00:00",
-      "reason": "ValueError: Incomplete AI Write at 3200 tokens"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-12T02:16:01+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the content section incorrectly attributes the quote 'We don't get paid unless we say YES' to Kevin Schmidt's firm website; the source (s2) cites this quote from The Wall Street Journal regarding Key players, not the broker's website.; The English translation adds interpretive phrases like 'piv"
     },
     "mclemore-317d7c6b4d1fe9": {
       "at": "2026-12-07T10:07:55+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-09T02:15:34+00:00"
+  "updatedAt": "2026-12-09T02:16:01+00:00"
 }
