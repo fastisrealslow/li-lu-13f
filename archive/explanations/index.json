@@ -1376,12 +1376,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text in the source (s15-s17) is fragmented and contains transcription errors (e.g., 'rounding era' instead of 'rounding off', 'Pg 5 of 17' inserted mid-sentence). The provided English summary paraphrase corrects these errors, fixes the broken sentence structure regarding the Rule of 72, and clarifies the math"
     },
     "pabrai-c9c2f45338a0ca": {
-      "at": "2026-12-06T02:56:38+00:00",
+      "at": "2026-12-09T19:15:42+00:00",
       "status": "retry",
       "inputHash": "f74e05d1fa5529a41df403090f7254455600cf786a5e55655368994358b1573c",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-09T02:56:38+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s3) is truncated mid-sentence ('We are not going to be able'), making the claim that 'the world can accommodate three versions' an unsupported inference rather than a stated fact.; The source text does not explicitly state that humans dislike cloning due to 'herd mentality from evolutionary history where"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-12T19:15:42+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s2) states 'I still do not understand why humans have an aversion to cloning' and later repeats 'What I do understand is that humans have an aversion to cloning.' The content section claims Pabrai 'admits he still does not understand why humans generally resist cloning strategies,' which contradicts the "
     },
     "pabrai-9152afaf247ee4": {
       "at": "2026-12-08T03:11:31+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-09T19:12:30+00:00"
+  "updatedAt": "2026-12-09T19:15:42+00:00"
 }
