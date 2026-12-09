@@ -1120,12 +1120,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "lilu-f9c5b8c9904f52": {
-      "at": "2026-12-06T02:55:52+00:00",
+      "at": "2026-12-09T18:35:18+00:00",
       "status": "retry",
       "inputHash": "9addc758852c86ede5329bd7c0146e09e1bab7e0e9d1ba6f26deda417cd8015c",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-09T02:55:52+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0]` misrepresents the source text by adding specific details not present in the provided evidence (e.g., 'yielding returns far exceeding expectations' is an inference, not a direct quote or explicit claim in s4/s8/s12; 'no middle ground' is a paraphrase of 'either it takes o"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-12T18:35:18+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the `content` section contains factual inaccuracies regarding Li Lu's early career. The source text (s4) states he 'didn't want to work in a big company because of the differences in language and culture,' but the translation claims he 'could not start companies due to language and cultural dif"
     },
     "vinall-2cbcc40389a099": {
       "at": "2026-12-08T02:44:38+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-09T18:35:15+00:00"
+  "updatedAt": "2026-12-09T18:35:18+00:00"
 }
