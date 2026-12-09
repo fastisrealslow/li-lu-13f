@@ -2364,12 +2364,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 3.26"
     },
     "buffett-66b41faf4e8b02": {
-      "at": "2026-12-06T02:37:20+00:00",
+      "at": "2026-12-09T19:12:07+00:00",
       "status": "retry",
       "inputHash": "122b63e206e086d89395c9c5cd41029a4c155659fa94278652243b1e3edf624f",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-09T02:37:20+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'Berkshire completed its seven-year purchase' in August 1994. The source (s12) says the purchase was completed in 1994 and lasted seven years; the phrasing implies the purchase itself took seven years to complete.; The English text uses 'Salomon Brothers' instead of the canonical name "
+      "failures": 11,
+      "nextAttemptAt": "2026-12-12T19:12:07+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'paragraphs' section contains a factual error regarding the dividend growth of American Express: it states dividends grew from $41 million to $302 million, whereas source s13 confirms this exact figure ($41M to $302M). However, the Chinese text correctly reflects the source data. The Englis"
     },
     "buffett-e9609ea16efe3e": {
       "at": "2026-12-09T18:37:35+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-09T19:10:17+00:00"
+  "updatedAt": "2026-12-09T19:12:07+00:00"
 }
