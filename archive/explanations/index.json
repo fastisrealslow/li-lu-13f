@@ -1960,12 +1960,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that proceeds will be used to 'optimize asset allocation'; this is an editorial inference rather than a direct claim.; The Chinese translation of the fund's name uses 'Prosus' (correct) but refers to 'Credit Acceptance' without providing the English equivalent found in the ASR ('"
     },
     "pabrai-52346dc951afda": {
-      "at": "2026-12-06T02:19:38+00:00",
+      "at": "2026-12-09T18:44:52+00:00",
       "status": "retry",
       "inputHash": "e4e165f6767bad2c9baa52dcb3b486134cb1c4d0d2bf913f572e8b898679c682",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-09T02:19:38+00:00",
-      "reason": "ValueError: Unsupported scaled numerical claim: 800"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-12T18:44:52+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in 'content' incorrectly states Buffett read the book 'during World War II (1941)' when the source text only mentions the year 1941 as a historical context for the era, not explicitly linking the reading event to WWII itself.; The English translation misquotes Einstein's quote as 'take a simple id"
     },
     "pabrai-246965219e21a9": {
       "at": "2026-12-06T07:26:57+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-09T18:44:42+00:00"
+  "updatedAt": "2026-12-09T18:44:52+00:00"
 }
