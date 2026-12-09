@@ -2380,12 +2380,12 @@
       "reason": "ValueError: Bilingual editorial review: The English paragraph incorrectly states 'float... not owned by the insurer' whereas source s25 says 'money we hold but don't own', implying ownership is with the holder (insurer), making the phrasing ambiguous and potentially misleading.; The English text claims 'four consecutive years of underwriting profits' without s"
     },
     "buffett-1ea6f63056d762": {
-      "at": "2026-12-06T02:09:38+00:00",
+      "at": "2026-12-09T02:33:33+00:00",
       "status": "retry",
       "inputHash": "e545d4228f11793ac74e9e2e8d2b07ea3128c5611d38a30cb7a3edd71fc453dc",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-09T02:09:38+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-12T02:33:33+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English paragraph contains a concrete factual error: it states managers have 'no incentive to risk taking on more dangerous positions elsewhere,' whereas the source (s20) explicitly says they would feel like failures if stuck in their current role for five years, implying they *would* seek higher-risk/higher-reward r"
     },
     "buffett-748aa6d4424b34": {
       "at": "2026-12-06T03:01:15+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-09T02:31:35+00:00"
+  "updatedAt": "2026-12-09T02:33:33+00:00"
 }
