@@ -1560,12 +1560,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1,000"
     },
     "pabrai-6dd66553e9d9ce": {
-      "at": "2026-12-06T02:43:06+00:00",
+      "at": "2026-12-09T19:07:32+00:00",
       "status": "retry",
       "inputHash": "513d94599cadb560acfa23941d98e3cf7de9c345b77ec1f582c75cf2182af419",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-09T02:43:06+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not contain the phrase 'uphill battle' (Chinese: 'uphill battle' is an English idiom; the Chinese translation uses 'uphill battle' directly without proper localization or explanation, which is a minor stylistic issue but not a factual error).; The source text mentions 'age of 96' as the upper limit f"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-12T19:07:32+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s3) attributes a quote to 'Thomas Thomas Phelps' and the book '100 to 1 in the Stock Market'. The correct author is Thomas J. Phelps, Jr., and the book title is '100 to 1 in the Stock Market'. The source contains a duplication error ('Thomas Thomas').; The content section incorrectly states that Lauren P"
     },
     "pabrai-2babcacb8a348d": {
       "at": "2026-12-07T09:13:09+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-09T19:06:49+00:00"
+  "updatedAt": "2026-12-09T19:07:32+00:00"
 }
