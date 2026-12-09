@@ -2961,12 +2961,12 @@
       "inputHash": "ff0fdc04069e3ce3d3c32e34c54d6653ba3cef07bc0143623b7a4eec7cc5e5ef"
     },
     "marks-024bc47d523dd8": {
-      "at": "2026-12-06T02:27:57+00:00",
+      "at": "2026-12-09T18:52:18+00:00",
       "status": "retry",
       "inputHash": "94b76cbc6f21b0f2379440caa243328ebb197196ec580809d0ef5303eff421ea",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-09T02:27:57+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text includes an editorial interpretation ('referring to reliance on government-sponsored enterprises...') not present in the source evidence (s7), which only states '80-85% of all new mortgages' without specifying GSEs or subprime crisis context.; The English text similarly adds the parenthetical explanation"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-12T18:52:18+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0]` contains a factual error: it states 'GDP does not benefit from profit margin expansion if levels of business activity... are not rising.' The original Chinese text and the source evidence (s5) state that GDP doesn't benefit from profit margin expansion *regardless* of wh"
     },
     "marks-43a83bc1418080": {
       "at": "2026-12-07T09:33:04+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-09T18:52:14+00:00"
+  "updatedAt": "2026-12-09T18:52:18+00:00"
 }
