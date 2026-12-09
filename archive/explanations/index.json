@@ -646,12 +646,12 @@
       "reason": "ValueError: Bilingual editorial review: The content section incorrectly claims the evidence set discusses 'Shareholder Return Policy' (special dividends/repurchases), while the provided transcript excerpts (s193, s194, s196) exclusively cover Buffett's political views and fundraising for Hillary Clinton in 2016.; The content section falsely asserts that interp"
     },
     "pabrai-80ac2772f94ba4": {
-      "at": "2026-12-06T02:09:52+00:00",
+      "at": "2026-12-09T02:23:58+00:00",
       "status": "retry",
       "inputHash": "13aa1ee6f43a048e56b259cfed50f497bc0e8337defe223690e99ece6d519885",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-09T02:09:52+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states '1+1=11' and '1+1+1+1>1000'; the source uses 'over 1,000', implying a magnitude greater than 1,000 rather than exactly 1,000.; The English text claims John Arrillaga's wife 'started as a billionaire and then married a billionaire,' which contradicts the source stating she started with "
+      "failures": 11,
+      "nextAttemptAt": "2026-12-12T02:23:58+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the '20-punch card' metaphor to Buffett; the source (s5) states 'Buffett talks about...', but the content section claims 'Pabrai references Buffett's metaphor', which is a misattribution of who proposed it. Pabrai did not invent this concept, and the source text clearly links it to"
     },
     "vinall-c919ac8b6b58c4": {
       "at": "2026-12-08T16:05:27+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-09T02:23:57+00:00"
+  "updatedAt": "2026-12-09T02:23:58+00:00"
 }
