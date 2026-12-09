@@ -4529,12 +4529,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese translation adds specific details (e.g., 'fixed fees surge significantly', 'short-term strategies') not explicitly detailed in the source text beyond general descriptions of fee structures and scale-driven growth.; The English translation uses phrases like 'surge significantly' and 'marginalized or eliminated"
     },
     "mclemore-f83d00a61891f4": {
-      "at": "2026-12-05T00:21:35+00:00",
+      "at": "2026-12-09T02:25:08+00:00",
       "status": "retry",
       "inputHash": "cee70f821473a70e7e3c25b2a65e1e51ad97e01717dc71af716a87d31e6044f9",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-08T00:21:35+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text contains a sentence fragment at the end of the first paragraph: '...and its vertical integration strategy via 'Health Hubs' provides free option value at present prices.' The next sentence begins with 'Regarding Lemonade...', which is grammatically disconnected from the previous thought. The source text "
+      "failures": 10,
+      "nextAttemptAt": "2026-12-12T02:25:08+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'Rmb' (which is not a standard currency code) instead of 'RMB' or '¥' when referring to Chinese Yuan figures.; The English text uses the phrase 'means' in the context of 'success rates significantly higher than means', which is grammatically incorrect; it should be 'averages'.; The Eng"
     },
     "marks-60b6da1ebf415b": {
       "at": "2026-12-09T02:16:31+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-09T02:23:58+00:00"
+  "updatedAt": "2026-12-09T02:25:08+00:00"
 }
