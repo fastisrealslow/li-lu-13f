@@ -3081,12 +3081,12 @@
       "reason": "ValueError: Bilingual editorial review: The English paraphrase in the content section incorrectly attributes the specific list of deregulatory measures (revocation of Glass-Steagall, elimination of up-tick rule, etc.) to Howard Marks. The source text (s8) presents these developments as a factual historical sequence following the period described in s6, without"
     },
     "marks-65169a554c4158": {
-      "at": "2026-12-06T03:05:05+00:00",
+      "at": "2026-12-09T19:21:18+00:00",
       "status": "retry",
       "inputHash": "d8591a80fb2b415fc9ae23c93fb60396696440b6bb953113f83e0561150c8ac1",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-09T03:05:05+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of s10 incorrectly states 'ninety percent... but requires another fifty percent', whereas the source text says 'the other half' (50%), creating a logical contradiction in the summary.; The English translation of s12 misattributes the quote 'In theory there's no difference...' to Marks as his own s"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-12T19:21:18+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 90%"
     },
     "mclemore-c5946ef5ed6368": {
       "at": "2026-12-08T16:25:00+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-09T19:20:13+00:00"
+  "updatedAt": "2026-12-09T19:21:18+00:00"
 }
