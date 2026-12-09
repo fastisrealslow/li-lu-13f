@@ -1968,12 +1968,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in 'content' incorrectly states Buffett read the book 'during World War II (1941)' when the source text only mentions the year 1941 as a historical context for the era, not explicitly linking the reading event to WWII itself.; The English translation misquotes Einstein's quote as 'take a simple id"
     },
     "pabrai-246965219e21a9": {
-      "at": "2026-12-06T07:26:57+00:00",
+      "at": "2026-12-09T19:39:43+00:00",
       "status": "retry",
       "inputHash": "eff8beef13d4c1d2c235f2683a1e0cf34733689e8501a9787e29eabae19f321e",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-09T07:26:57+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text in the source (e.g., s14) contains a clear factual error: it states 'Sam Walton... would not call him a brilliant man' and later claims he was 'not someone who would've been blowing of IQ tests'. This contradicts the well-documented historical fact that Sam Walton famously took an IQ test at age 12 and s"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-12T19:39:43+00:00",
+      "reason": "ValueError: Bilingual editorial review: s14/s15: The source text does not mention 'Microsoft Paint' or its inspiration from Google; this is an invented detail.; s14/s15: The source states Microsoft's revenue comes from products like Windows, Office (PowerPoint/Word/Excel), and SQL Server, but it does not claim these were all 'cloned' in the manner described; t"
     },
     "pabrai-81ff2f9d531409": {
       "at": "2026-12-07T09:48:32+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-09T19:38:43+00:00"
+  "updatedAt": "2026-12-09T19:39:43+00:00"
 }
