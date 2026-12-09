@@ -3569,12 +3569,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text claims Marks 'argues' (he argues/argued) that if managerial behavior conforms to convention, results are predictable. The source (s7) states: 'If your behavior... is conventional, you're likely to get conventional results'. This is a probabilistic statement ('likely'), not a deterministic argument of pre"
     },
     "mclemore-453b77693ecb95": {
-      "at": "2026-12-06T02:42:07+00:00",
+      "at": "2026-12-09T18:48:03+00:00",
       "status": "retry",
       "inputHash": "26b4e3009bd7ca0dab50b2749de38e714e11588182b3f6416a5d021dcd988a4a",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-09T02:42:07+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text contains a factual error: it states Celgene stock rose '47.0%' after the acquisition announcement, but the source (evidence s6) explicitly states it was 'up 47.0%'. While mathematically consistent, the phrasing in the Chinese text ('...Celgene  stocks rose 47.0%...') is a direct paraphrase of the source'"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-12T18:48:03+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'disappointing on 2019 guidance' instead of the grammatically correct 'disappointing 2019 guidance'.; The Chinese translation uses '1.63  billion' (implied by context) but the source says '$163M', which is $163 million, not a billion.; The English text incorrectly states 'unfulfilled g"
     },
     "marks-c79fd177e3b24a": {
       "at": "2026-12-07T09:54:10+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     }
   },
-  "updatedAt": "2026-12-09T18:47:37+00:00"
+  "updatedAt": "2026-12-09T18:48:03+00:00"
 }
