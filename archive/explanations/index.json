@@ -1752,12 +1752,12 @@
       "reason": "JSONDecodeError: Invalid \\escape: line 1 column 1415 (char 1414)"
     },
     "pabrai-87529cf106b12a": {
-      "at": "2026-12-07T09:30:41+00:00",
+      "at": "2026-12-11T07:03:53+00:00",
       "status": "retry",
       "inputHash": "ac633bc3786100b500ba0893eb8ed436234930d450cee71e509dc3ba9f588c83",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-10T09:30:41+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation contains a critical factual error: it states the brand was founded by 'four gifted chemists,' whereas the source text (s4) explicitly identifies them as 'four of them who started this kind of beauty product stash startup' and mentions only one is 'a very gifted chemist.' The other founders' profes"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-14T07:03:53+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s4) does not mention 'four talented individuals' or a 'gifted chemist'; it only states there are four founders and that one is a very gifted chemist who did a kick-ass job. The claim about meticulous design to mitigate downside risks is an interpretation, not a direct quote.; The source text does not sta"
     },
     "pabrai-669ee549324b11": {
       "at": "2026-12-11T06:54:42+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T07:03:41+00:00"
+  "updatedAt": "2026-12-11T07:03:53+00:00"
 }
