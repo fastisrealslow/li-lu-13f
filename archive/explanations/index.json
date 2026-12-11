@@ -944,12 +944,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text in the 'content' section contains a factual error regarding the date: it states 'December 26, 2025', whereas the source evidence (s1) and the provided title indicate the event occurred on December 26, 2024. The year 2025 is not supported by the source material.; The English text incorrectly attributes a "
     },
     "vinall-467e0c3e85b252": {
-      "at": "2026-12-08T03:09:50+00:00",
+      "at": "2026-12-11T06:33:16+00:00",
       "status": "retry",
       "inputHash": "3c5008a532056a12133be0fedb68b589cd812015b73371bc08cb6d373af1e3c8",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T03:09:50+00:00",
-      "reason": "ValueError: Bilingual editorial review: Author name mismatch: Source s6-s8 refers to 'Rob Vinall' (English) but Chinese text uses 'Luke' for one son while source says 'Ian and Lucas'. The Chinese text claims 'Luke was explicitly assigned', but source s8 says 'He said, you know Luke...'. This is a contradiction in identity mapping.; Factual error: Source s6 sta"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-14T06:33:16+00:00",
+      "reason": "ValueError: Bilingual editorial review: Factual error: The source text (s8) mentions 'Ian' as one of the four sons, but the content section incorrectly states that Ian is not mentioned and only Luke is named alongside two unnamed children. This contradicts the transcript evidence.; Factual error: The source text (s8) uses the phrase 'kind of cast', which impli"
     },
     "buffett-87787b7bbb5dca": {
       "at": "2026-12-08T17:00:13+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T06:32:37+00:00"
+  "updatedAt": "2026-12-11T06:33:16+00:00"
 }
