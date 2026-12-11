@@ -4694,12 +4694,12 @@
       "reason": "ValueError: Bilingual editorial review: The English title 'Rob's 2026 Postcard from China' is accurate per ASR, but the Chinese title provided ('...AI ...', 'Communist Backwater', 'Fear of Innovation') introduces specific claims (AI focus, Communist Backwater) not explicitly supported by the ASR text which only mentions 'China maxing' and general skepticism/fe"
     },
     "marks-3582a029e7c200": {
-      "at": "2026-12-07T09:12:07+00:00",
+      "at": "2026-12-11T06:43:01+00:00",
       "status": "retry",
       "inputHash": "1a845dca9addfdfe29ca516f82344bce7c4af1ea6d6337266479e861b249ce23",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-10T09:12:07+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly attributes the Claude assessment to Howard Marks ('Marks cites the assessment provided by an AI assistant named Claude'). The source text (s19) states 'I asked Claude to help... Its answers were highly informative' and later says 'Claude summed up on the subject', implying Claude made "
+      "failures": 11,
+      "nextAttemptAt": "2026-12-14T06:43:01+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of '0.6' in s1 as '(0.6)' is redundant but not an error; however, the phrase 'what investors get paid for' in s19 slightly misrepresents Claude's original 'the things investors get paid for', omitting 'things'.; The summary correctly identifies the author as Howard Marks and accurately reflects th"
     },
     "mclemore-f9530f786e15f6": {
       "at": "2026-12-09T18:53:04+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T06:42:29+00:00"
+  "updatedAt": "2026-12-11T06:43:01+00:00"
 }
