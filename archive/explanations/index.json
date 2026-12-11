@@ -2588,12 +2588,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Pinocchio' rules is inaccurate; the text refers to physiological rules applying to Pinocchio, not general physiological rules.; The Chinese translation incorrectly states Buffett admitted his predictions were 'far from true' three years in a row; the source says he told you last year that it w"
     },
     "buffett-ba600cd7bd91ce": {
-      "at": "2026-12-08T03:35:48+00:00",
+      "at": "2026-12-11T07:13:07+00:00",
       "status": "retry",
       "inputHash": "9125cce955976ca3b07237659118b02e163d89c9db1a21b96da63e4bcddeea1d",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T03:35:48+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text in the 'paragraphs' section contains a factual error: it states Buffett collected '$4.2 billion' in premiums for the remaining 39 contracts, whereas source s62 explicitly states '$4.2 billion' was received at initiation for these specific contracts, but the total initial premium for *all* equity put cont"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-14T07:13:07+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'academic criticism' or 'external skepticism'; the content section invents this context.; The source states premiums were $3.4 billion for high-yield contracts and $4.8 billion for equity puts; the content incorrectly states the latter as '$4.8 billion in premiums over a period where most"
     },
     "buffett-954ddfb7d50c36": {
       "at": "2026-12-08T16:16:04+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T07:13:04+00:00"
+  "updatedAt": "2026-12-11T07:13:07+00:00"
 }
