@@ -2540,12 +2540,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "buffett-85b7099c08190e": {
-      "at": "2026-12-07T09:34:40+00:00",
+      "at": "2026-12-11T06:55:54+00:00",
       "status": "retry",
       "inputHash": "f62898e78280e64cd0a498450925dbaae39f864057c6984f393685245739c21a",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-10T09:34:40+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-14T06:55:54+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text claims Coca-Cola's share price 'dropped from $40 at its 1919 IPO to $19.50 by the end of 1920', but source s8 states the market 'battered the stock down by more than 50%, to $19.50' without explicitly confirming the starting price was exactly $40 at the IPO moment, though this is a minor inference from c"
     },
     "buffett-a18ed90fc42670": {
       "at": "2026-12-11T06:41:06+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T06:55:53+00:00"
+  "updatedAt": "2026-12-11T06:55:54+00:00"
 }
