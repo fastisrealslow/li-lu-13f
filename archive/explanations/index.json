@@ -1688,12 +1688,12 @@
       "reason": "ValueError: Unsupported numerical claim: 3"
     },
     "vinall-ac99a6ec8608a5": {
-      "at": "2026-12-08T02:54:09+00:00",
+      "at": "2026-12-11T06:22:25+00:00",
       "status": "retry",
       "inputHash": "cdff013dc10407a889c756ede9e92ffc1eae348de89054ae5ca4593410792268",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T02:54:09+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of 'paradisical' is incorrect; it should be 'paradisiacal' (or 'paradise-like') to match the source text's meaning and grammar.; The phrase 'sacrosanct' in the source text refers to treating customer data as inviolable, but the translation implies a force that 'aims to treat' it this way. The sour"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-14T06:22:25+00:00",
+      "reason": "ValueError: Bilingual editorial review: Author name mismatch: Source uses 'Vinall', content uses 'Vinall' (consistent), but canonical list includes 'Rob Vinall'. The source text does not explicitly state the full name 'Rob', only 'I'. While 'Vinall' matches the canonical spelling, the attribution in the content ('Rob Vinall') adds a first name not present in t"
     },
     "pabrai-00ca7a03f93774": {
       "at": "2026-12-08T16:30:05+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T06:21:52+00:00"
+  "updatedAt": "2026-12-11T06:22:25+00:00"
 }
