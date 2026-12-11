@@ -5,7 +5,7 @@
     "notablePeople": [
       "David Abrams"
     ],
-    "lastUpdated": "2026-12-11T02:00:36Z",
+    "lastUpdated": "2026-12-11T07:44:52Z",
     "aiSummary": "艾布拉姆斯本季度减持谷歌 A 股 27%，显示其对该科技巨头估值或前景的调整，同时维持对洛尔控股等五家公司的核心持仓。",
     "aiSummaryQuarter": "2026 Q2",
     "instrumentHistoryTickers": [
@@ -22757,7 +22757,7 @@
       ]
     },
     "coverage": {
-      "checkedAt": "2026-12-11T02:00:36Z",
+      "checkedAt": "2026-12-11T07:44:52Z",
       "missingQuarters": [],
       "repairedThisRun": [],
       "errors": {},
@@ -23790,7 +23790,7 @@
     "instrumentVerification": {
       "pendingQuarters": [],
       "errors": {},
-      "checkedAt": "2026-12-11T02:00:36.234904+00:00"
+      "checkedAt": "2026-12-11T07:44:52.208098+00:00"
     },
     "valueAudit": {
       "2013 Q4": {
@@ -28712,8 +28712,9 @@
         "source": "https://www.sec.gov/Archives/edgar/data/1358706/0001140361-11-008336.txt",
         "filingDate": "2011-02-11",
         "sourceDigest": "1534e9ed836f8287a9b8999d0e578c29d2bf96354306677788aef8722f8f29e8",
-        "sourceHash": "3029bd815cbbf8abc5d971c984193226943f5936bd25bd5c575aee1fda1c6f63",
-        "status": "pending",
+        "sourceHash": "ab3b9dda812c75b4e33af7d732ca88230ced2139063a8a4eca9c3ad5ca639a78",
+        "status": "verified",
+        "factor": 1,
         "anchors": [
           {
             "ticker": "SLM",
@@ -28722,7 +28723,7 @@
             "price": 12.590000691413879,
             "date": "2010-12-31",
             "currency": "USD",
-            "url": "https://query1.finance.yahoo.com/v8/finance/chart/SLM?period1=0&period2=1797040837&interval=1d&events=splits",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/SLM?period1=0&period2=1797061492&interval=1d&events=splits",
             "candidates": [
               1
             ]
@@ -28734,16 +28735,28 @@
             "price": 18.149999618530273,
             "date": "2010-12-31",
             "currency": "USD",
-            "url": "https://query1.finance.yahoo.com/v8/finance/chart/PMT?period1=0&period2=1797040837&interval=1d&events=splits",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/PMT?period1=0&period2=1797061493&interval=1d&events=splits",
+            "candidates": [
+              1
+            ]
+          },
+          {
+            "ticker": "CFFN",
+            "cusip": "14057J101",
+            "filedPrice": 11.913333333333334,
+            "price": 11.90999984741211,
+            "date": "2010-12-31",
+            "currency": "USD",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/CFFN?period1=0&period2=1797061494&interval=1d&events=splits",
             "candidates": [
               1
             ]
           }
         ],
-        "errors": [
-          "CFN: ValueError"
-        ],
-        "normalizedHash": "3029bd815cbbf8abc5d971c984193226943f5936bd25bd5c575aee1fda1c6f63"
+        "agreementCount": 3,
+        "anchorCount": 3,
+        "outlierTickers": [],
+        "normalizedHash": "ab3b9dda812c75b4e33af7d732ca88230ced2139063a8a4eca9c3ad5ca639a78"
       },
       "2011 Q1": {
         "version": 1,
