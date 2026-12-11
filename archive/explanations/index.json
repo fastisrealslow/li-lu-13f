@@ -582,12 +582,12 @@
       "reason": "ValueError: No audio obtained"
     },
     "pabrai-902245e808126f": {
-      "at": "2026-12-07T10:03:11+00:00",
+      "at": "2026-12-11T07:06:53+00:00",
       "status": "retry",
       "inputHash": "0380768a64240b20e08d0cff333d2d15a7d69f41e9e400dbf4e64f53a93603ea",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-10T10:03:11+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English paragraph contains factual errors regarding the source text: it misattributes the $26 million bid to Buffett (s7 states 'someone is paying $26 million' without specifying who, while s6 implies Pabrai's own bidding context); it incorrectly claims Pabrai covered two-thirds of the cost with Guy Spier (s6 states "
+      "failures": 11,
+      "nextAttemptAt": "2026-12-14T07:06:53+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it states 'final price reached only $650,000' (implying the final bid was low), whereas the source text says the bidding ended at $650,000 which was 'less than one-third of our budget', implying the *bidder's* expectation was higher. The translation phrasing is slightly m"
     },
     "vinall-b8757c659b8401": {
       "at": "2026-12-11T06:28:57+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T07:05:56+00:00"
+  "updatedAt": "2026-12-11T07:06:53+00:00"
 }
