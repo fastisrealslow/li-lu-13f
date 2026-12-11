@@ -1248,12 +1248,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly attributes the childhood Coke-selling story to Warren Buffett in the Chinese text ('...while attributing the childhood story of selling Coke to Warren Buffett...'), whereas the source (s1) explicitly states: 'His very first business was buying Cokes from his grandfather's store...' ref"
     },
     "pabrai-96a9fab5d602f9": {
-      "at": "2026-12-07T09:56:03+00:00",
+      "at": "2026-12-11T07:01:02+00:00",
       "status": "retry",
       "inputHash": "82b6a0151b8903655945cc4e5fbd21f4dde54786010a242a84a95ee57e169992",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-10T09:56:03+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-14T07:01:02+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 2009"
     },
     "pabrai-fe92dc8bae7992": {
       "at": "2026-12-09T19:20:11+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T07:00:09+00:00"
+  "updatedAt": "2026-12-11T07:01:02+00:00"
 }
