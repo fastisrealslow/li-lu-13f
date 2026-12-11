@@ -1656,12 +1656,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'traction' (s4) is accurate in context ('got traction right away'), though the source text implies rapid growth/attention rather than technical software metrics.; The phrase 'sub-optimizes' correctly reflects the source's meaning of reducing potential, despite being slightly non-standard compar"
     },
     "pabrai-e1be2343625f85": {
-      "at": "2026-12-07T09:51:58+00:00",
+      "at": "2026-12-11T06:59:38+00:00",
       "status": "retry",
       "inputHash": "72da30ea733dbabf2c35378a14ff791a6bf8fd042b7d59ba74938527a3f4bb21",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-10T09:51:58+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 7%"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-14T06:59:38+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0]` incorrectly states 'approximately sixteen hundred businesses go out of business weekly' as a normal condition. Source `s6` says '1600 businesses a week... in normal times', but the context implies this is the baseline against which the current crisis (multiples of that) "
     },
     "pabrai-2ce3d6b3b0941e": {
       "at": "2026-12-09T18:53:47+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T06:59:07+00:00"
+  "updatedAt": "2026-12-11T06:59:38+00:00"
 }
