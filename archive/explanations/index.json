@@ -3673,12 +3673,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of s13 incorrectly states '£200 million' as the net figure; the source text only mentions the gross figure was £350m and the real net was closer to £200m, but does not explicitly state the net figure itself in that sentence structure.; The English translation of s14 incorrectly states '£200 millio"
     },
     "mclemore-d125d606df3e41": {
-      "at": "2026-12-08T02:52:26+00:00",
+      "at": "2026-12-11T06:37:15+00:00",
       "status": "retry",
       "inputHash": "25b6ea58d57896faeba0529e6608706510e1398cb4c087ab50cfc79927b1d4b8",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T02:52:26+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Samantha McLemore cited Citigroup's bear market checklist with 11.5 caution indicators versus 17.5 at the March 2000 peak; however, source s6 states Citigroup had 11.5 of 18 indicators flashing caution vs. 17.5 at the March 2000 peak, implying a comparison to the peak count rather than a direct 'v"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-14T06:37:15+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of 'capital return on investment' in the last paragraph incorrectly uses 'return on investment (ROIC)' instead of the source's 'returns on capital (ROIC)'.; The Chinese text claims six companies gained over 20%, but the source only states six of seven did, and attributes this to 'strategy performa"
     },
     "mclemore-d1590c8fd49264": {
       "at": "2026-12-08T02:59:30+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T06:35:26+00:00"
+  "updatedAt": "2026-12-11T06:37:15+00:00"
 }
