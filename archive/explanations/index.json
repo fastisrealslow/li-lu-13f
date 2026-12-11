@@ -1616,12 +1616,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "pabrai-4c377fa29a8e7e": {
-      "at": "2026-12-07T09:42:13+00:00",
+      "at": "2026-12-11T06:55:26+00:00",
       "status": "retry",
       "inputHash": "32ff5880bf04a7de408f56f8c7c616a2ebe03f93bc6489095d654cd67c7edf9a",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-10T09:42:13+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'the two attempted to convince Marathon Management to spin them out' (s6), whereas the source says 'they were able to convince Marathon management to spin them out', implying success rather than an attempt. This is a factual error in attribution.; The English text claims Sleep's"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-14T06:55:26+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'net worths' instead of 'worth', as the source text refers to fund value ('each worth close to a 100 million dollars'), not personal net worth.; The English translation adds 'such as Amazon, Costco, etc.' which is an unwritten expansion; the source only lists 'five, six stocks' "
     },
     "pabrai-35e6c02262592b": {
       "at": "2026-12-07T09:28:56+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T06:54:42+00:00"
+  "updatedAt": "2026-12-11T06:55:26+00:00"
 }
