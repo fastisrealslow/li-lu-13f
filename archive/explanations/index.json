@@ -2548,12 +2548,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "buffett-a18ed90fc42670": {
-      "at": "2026-12-07T09:15:38+00:00",
+      "at": "2026-12-11T06:41:06+00:00",
       "status": "retry",
       "inputHash": "0cbe0d06ba075a0bc6f90ed52c4ee7f80443bc41eaaaa6f6d3e8556992297b65",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-10T09:15:38+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of the metaphor in the content section is inaccurate: 'shooting an arrow into a blank canvas' should be 'into a blank wall' to match the original source text's imagery.; The content incorrectly states that Buffett abandoned the 'operating earnings/equity capital bullseye' metric; the source only m"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-14T06:41:06+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation contains significant factual and logical errors compared to the source text.; The translation incorrectly attributes the 'blank canvas' metaphor to managers satirizing rigid systems; the source (s3) presents it as Buffett's own suggestion for a flexible measurement system.; The translation misrepr"
     },
     "webb-0ba17a64cdb8de": {
       "at": "2026-12-08T16:05:52+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T06:40:33+00:00"
+  "updatedAt": "2026-12-11T06:41:06+00:00"
 }
