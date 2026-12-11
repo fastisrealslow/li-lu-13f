@@ -484,12 +484,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1992"
     },
     "ackman-918af90dea38d8": {
-      "at": "2026-12-08T02:52:43+00:00",
+      "at": "2026-12-11T06:19:55+00:00",
       "status": "retry",
       "inputHash": "47fa63450520730afba6b4dad46abbf3dd4dbc7d689321f44bde935db2157aa5",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T02:52:43+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s4) states: 'We're going to start our business with 1,000 shares of stock. We just made up that number and we're going to sell 500 shares more for a $1 each to an investor.' This implies the founder initially has 1,000 shares (likely representing the idea/contribution) and sells 500 *additional* shares. "
+      "failures": 12,
+      "nextAttemptAt": "2026-12-14T06:19:55+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'goodwill' in the context of a $1,000 value representing the founder's two-thirds equity. It states the founder put up the name and idea while investors put up $500 for 500 shares out of 1,000 total. The concept of 'goodwill' as a quantified asset on the balance sheet is an editorial inte"
     },
     "buffett-7177025720de85": {
       "at": "2026-12-08T16:07:14+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T06:19:26+00:00"
+  "updatedAt": "2026-12-11T06:19:55+00:00"
 }
