@@ -1624,12 +1624,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'net worths' instead of 'worth', as the source text refers to fund value ('each worth close to a 100 million dollars'), not personal net worth.; The English translation adds 'such as Amazon, Costco, etc.' which is an unwritten expansion; the source only lists 'five, six stocks' "
     },
     "pabrai-35e6c02262592b": {
-      "at": "2026-12-07T09:28:56+00:00",
+      "at": "2026-12-11T07:00:09+00:00",
       "status": "retry",
       "inputHash": "5a7c3b47eee745fd1103fc0f1fc7e9cb7a246980452aea4c5e780ce0d9a19ecb",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-10T09:28:56+00:00",
-      "reason": "ValueError: Unsupported scaled numerical claim: 10"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-14T07:00:09+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 40%"
     },
     "pabrai-a9fc9ab5dab038": {
       "at": "2026-12-08T16:35:00+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T07:00:05+00:00"
+  "updatedAt": "2026-12-11T07:00:09+00:00"
 }
