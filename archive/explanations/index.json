@@ -3825,12 +3825,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 2.3"
     },
     "marks-335d41f318ca1e": {
-      "at": "2026-12-07T10:10:59+00:00",
+      "at": "2026-12-11T07:25:48+00:00",
       "status": "retry",
       "inputHash": "e0299aefcd01dac30d43a165ba25aaac19c1aeb0714f2ab2151a3d9b99debce6",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-10T10:10:59+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the source content contains a factual error: it states 'the Dow Jones fell 30% in eight days in 1987', but the original text (s19) specifies 'the Dow fell 30%', omitting 'Jones'. While 'Dow' is commonly understood as 'Dow Jones', strict source fidelity requires retaining the exact wording or no"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-14T07:25:48+00:00",
+      "reason": "JSONDecodeError: Expecting ',' delimiter: line 4 column 452 (char 487)"
     },
     "marks-3c656ae75a63ce": {
       "at": "2026-12-08T16:12:43+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T07:25:47+00:00"
+  "updatedAt": "2026-12-11T07:25:48+00:00"
 }
