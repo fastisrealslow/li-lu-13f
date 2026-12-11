@@ -2306,12 +2306,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "buffett-5ac84a1f6e89c4": {
-      "at": "2026-12-07T09:13:48+00:00",
+      "at": "2026-12-11T06:42:29+00:00",
       "status": "retry",
       "inputHash": "ef31d06c81472ba7b921f9efbc58c0edb39848d7b365ad990e252b3f3dcd2d52",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-10T09:13:48+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English paraphrase contains an unverified factual claim: 'accounting rules required insurance companies to value equity securities at market price rather than the lower of cost or market.' The source (s6) states that starting in 1979, rules required valuing equity securities at market *rather than* the previously use"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-14T06:42:29+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English paragraph contains factual errors regarding the source text: it misattributes the quote 'over time, however, stock prices and intrinsic value almost invariably converge' to Buffett when the source (s8) attributes this exact sentence to Charlie Munger ('I believe that has been true at Berkshire').; The English"
     },
     "buffett-3d2de219cbd196": {
       "at": "2026-12-08T02:57:45+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T06:42:11+00:00"
+  "updatedAt": "2026-12-11T06:42:29+00:00"
 }
