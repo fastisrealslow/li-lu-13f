@@ -1352,12 +1352,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "pabrai-18c92ff6cf0411": {
-      "at": "2026-12-07T09:13:48+00:00",
+      "at": "2026-12-11T06:34:48+00:00",
       "status": "retry",
       "inputHash": "7d10c52179c247f4c7294163bc2bbe9a2f7fc068aefe1f75c735cdc4d6b51c80",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-10T09:13:48+00:00",
-      "reason": "ValueError: Unsupported scaled numerical claim: 1700"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-14T06:34:48+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a critical factual error: it states Buffett would 'bribe himself', whereas the source text (s3) clearly attributes the bribery to Warren Buffett ('Buffett was willingly taking bribes').; The English translation incorrectly claims Pabrai's net worth exceeded $80 mi"
     },
     "pabrai-0fc40bd3353d10": {
       "at": "2026-12-08T17:00:07+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T06:34:24+00:00"
+  "updatedAt": "2026-12-11T06:34:48+00:00"
 }
