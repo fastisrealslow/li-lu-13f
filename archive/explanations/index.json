@@ -2924,12 +2924,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text claims Marks 'does not provide specific numerical predictions or historical data as support here,' which is an editorial interpretation not explicitly stated in the provided source text (s1-s3). The sources define the nature of investing but do not contain a meta-commentary on the absence of data.; The p"
     },
     "marks-61dd43b500f7b0": {
-      "at": "2026-12-08T03:27:12+00:00",
+      "at": "2026-12-11T07:18:25+00:00",
       "status": "retry",
       "inputHash": "8a86e3aa4ff9e9df7d79377be959428118a05a17e694d89f290231b354a5eabb",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-11T03:27:12+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s0) does not contain the specific phrase 'Mr. Market Miscalculates' as a title; it is the actual title of the 2024 memo provided in the metadata, but the quoted text from s0 refers to Graham's 1949 book and general concepts without using this exact title within the quote itself.; The source text (s0) doe"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-14T07:18:25+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states the article title as 'Mr. Market Miscalculates' (s0/s12) and claims it is an 'article' dated August 22, 2024, whereas the source identifies it as a 'Memo' published by Oaktree Capital on that date.; The English text introduces the phrase 'fundamentals outlook' in the Chinese paragraph "
     },
     "marks-f21264667ec473": {
       "at": "2026-12-09T19:17:03+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T07:18:19+00:00"
+  "updatedAt": "2026-12-11T07:18:25+00:00"
 }
