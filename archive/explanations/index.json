@@ -1640,12 +1640,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "pabrai-5e5f9600af5b36": {
-      "at": "2026-12-07T09:20:53+00:00",
+      "at": "2026-12-11T06:47:03+00:00",
       "status": "retry",
       "inputHash": "25eef77ce1b3c536ad2975d97ba257dbf0174adf94cc7caf8e7031e99e51fb26",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-10T09:20:53+00:00",
-      "reason": "ValueError: Bilingual editorial review: Author attribution error: The text attributes the views to 'Pabrai (Mohnish)' and uses 'Pabrai' in English sections. Mohnish is the correct name for Mohnish Pabrai; 'Pabrai' alone is ambiguous and should not be used as a primary identifier when 'Mohnish' is available.; Factual error: The text claims Mohnish's portfolio c"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-14T06:47:03+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s10) states the Munger family has money in 'Berkshire' (referring to Berkshire Hathaway), but does not explicitly state that Berkshire accounts for '80%' of their fortune; this specific percentage is an editorial interpretation not found in the text.; The source text (s9) mentions Walmart and Costco as e"
     },
     "pabrai-1ef3ab18d3d46e": {
       "at": "2026-12-07T09:25:08+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T06:46:42+00:00"
+  "updatedAt": "2026-12-11T06:47:03+00:00"
 }
