@@ -1112,12 +1112,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states Buffett's hit rate as 'merely 3%' while the source (s10) explicitly calculates it as 'approximately one great idea every five years' over 58 years with 12 ideas, which is roughly 21% (12/58), not 3%. The 3% figure appears to be a misinterpretation or error in the English translation of"
     },
     "pabrai-c601c5640111d6": {
-      "at": "2026-12-07T09:31:45+00:00",
+      "at": "2026-12-11T06:50:34+00:00",
       "status": "retry",
       "inputHash": "e32bcdfbc843caa48fc9a723c3c99199d434cc9ba64e75c22a923297ef257ea6",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-10T09:31:45+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-14T06:50:34+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text contains a factual error: it states Pabrai gave his daughters 'American Express credit cards' with no limit. The source (s27) only specifies 'credit cards' and mentions the US context of tight allowances; it does not name the card brand.; The English text claims Pabrai's father found conventional parenti"
     },
     "lilu-f9c5b8c9904f52": {
       "at": "2026-12-09T18:35:18+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T06:50:10+00:00"
+  "updatedAt": "2026-12-11T06:50:34+00:00"
 }
