@@ -3889,12 +3889,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the quote about bull markets being 'born on pessimism' to Sir John Templeton; the source (s3) explicitly states this is a favorite relevant quote from him, but does not verify the attribution in the provided text snippet. However, since the source text itself includes the quote and"
     },
     "marks-1dc8ee1ff847bc": {
-      "at": "2026-12-07T09:29:34+00:00",
+      "at": "2026-12-11T07:05:56+00:00",
       "status": "retry",
       "inputHash": "b450a99619f34418659224eb8ca705e708aa20e3ac813221cd04825f271afb44",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-10T09:29:34+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of the heading 'The Brevity of Financial Memory and the Repetition of Historical Errors' is accurate but slightly redundant; source text implies repetition through context. However, this is a minor stylistic preference, not a factual error.; The editorial interpretation in the Chinese section adds"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-14T07:05:56+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the quote 'History doesn't repeat itself, but it rhymes' to Mark Twain as a general observation used by Marks; however, the source (s3) presents this as Mark Twain's saying without explicit confirmation that Marks uses it to illustrate the specific point about investors hearing rul"
     },
     "mclemore-7e32ab18209c03": {
       "at": "2026-12-09T18:50:00+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T07:05:43+00:00"
+  "updatedAt": "2026-12-11T07:05:56+00:00"
 }
