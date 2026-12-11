@@ -2128,12 +2128,12 @@
       "reason": "ValueError: Unsupported numerical claim: 12"
     },
     "vinall-53f42cca11bfa3": {
-      "at": "2026-12-08T03:05:23+00:00",
+      "at": "2026-12-11T06:25:42+00:00",
       "status": "retry",
       "inputHash": "14d4f420a6eed2b73323d44a7dc800c66c244ace8bc033a5326f74b876c5360f",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T03:05:23+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the content section contains significant factual errors regarding the source text. The source (s2) states MITIMCo was the first institutional investor to reach out to the speaker; the translation incorrectly attributes this action to 'MIT' as an entity separate from MITIMCo, implying MIT itself"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-14T06:25:42+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (ASR) contains no mention of 'value investing philosophy', 'investment strategies', 'numerical data', or 'replicable investment methodology'. The content section invents these concepts and claims the dialogue lacks them, which contradicts the actual evidence provided.; The source text does not support the"
     },
     "lilu-a3cf37658bd8ce": {
       "at": "2026-12-09T19:31:31+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-11T06:25:27+00:00"
+  "updatedAt": "2026-12-11T06:25:42+00:00"
 }
