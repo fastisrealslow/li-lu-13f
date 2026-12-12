@@ -1056,12 +1056,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Microsoft's market cap exceeded '$600 billion', whereas the source text (s16) explicitly says 'over 600 billion' without the dollar sign and implies trillions given the context of being among the top three companies alongside Cisco and G"
     },
     "pabrai-1410746e64c5fd": {
-      "at": "2026-12-09T19:00:51+00:00",
+      "at": "2026-12-12T21:17:57+00:00",
       "status": "retry",
       "inputHash": "1f11cf62d1efe16e7efd29c8dc84a86a9d428dd71d3cace8e4f7a2e00a056dfa",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-12T19:00:51+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s14) does not mention 'private equity roots' as the reason for TransDigm's success; it states the company had private equity players who funded acquisitions and then exited, but attributes continued performance to the fact that leaders were used to shareholders entering/exiting for profit, not explicitly"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T21:17:57+00:00",
+      "reason": "ValueError: Bilingual editorial review: Factual error: The text incorrectly states 'TransDigg' (sic) instead of the correct company name 'TransDigm'.; Factual error: The text claims TransDigm's management adopted a 'predator' mindset from private equity players seeking short-term profits, which contradicts the source where Mohnish notes they were used to share"
     },
     "buffett-30a507095b61cd": {
       "at": "2026-12-09T19:26:32+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T21:17:20+00:00"
+  "updatedAt": "2026-12-12T21:17:57+00:00"
 }
