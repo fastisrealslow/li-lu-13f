@@ -1344,12 +1344,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s7) does not mention 'numerous' or 'large amounts' of such stocks; it states they are 'not very common' and appear every 2-3 years.; The source text (s8) explicitly states Rain Industries was trading at a normal multiple (10-15x earnings), contradicting the claim that it had a 'hidden PE' or was underval"
     },
     "pabrai-36450d370316ee": {
-      "at": "2026-12-09T02:30:32+00:00",
+      "at": "2026-12-12T08:16:42+00:00",
       "status": "retry",
       "inputHash": "ce433e0b519779154bc0bcf5dd15d2d5b324810bcc3336cdf79eff981d5030c1",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-12T02:30:32+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T08:16:42+00:00",
+      "reason": "ValueError: Bilingual editorial review: Factual error: The text claims Agarwal clarified a misunderstanding by Pabrai about his own abilities, but the source (s3) shows Pabrai asking if Agarwal's skills are genetic; Agarwal answers 'No' and attributes his ability to upbringing, not correcting a prior misconception.; Factual error: The text states Agarwal exper"
     },
     "pabrai-18c92ff6cf0411": {
       "at": "2026-12-11T06:34:48+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T08:16:02+00:00"
+  "updatedAt": "2026-12-12T08:16:42+00:00"
 }
