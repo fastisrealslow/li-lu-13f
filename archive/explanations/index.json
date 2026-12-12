@@ -4617,12 +4617,12 @@
       "reason": "ValueError: Bilingual editorial review: The section contains a meta-commentary on validation feedback ('addressing the validation feedback... this section's interpretation "
     },
     "greenblatt-11a476109fb052": {
-      "at": "2026-12-08T02:57:42+00:00",
+      "at": "2026-12-12T02:05:09+00:00",
       "status": "retry",
       "inputHash": "11b5980f86175d1a6a0e2fc7c61ad4b90a0fafb7db4dff86a099c7403d96bd07",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T02:57:42+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the content section misrepresents the source text. The ASR transcript (s7-s9) states Joel Greenblatt has been writing the book for 'three years' (s8: 'I've been writing this book for three years'), but the provided English content claims he is 'intending to address' problems, implying the book "
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T02:05:09+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'value investors' (s7/s8 only says 'long-term investors even value investors' which is ambiguous/likely misheard; context suggests 'even long-term investors' or similar, but 'value investors' as a distinct group being compared to short-term ones is not clearly supported).; The source text"
     },
     "greenblatt-fa1bc818776c75": {
       "at": "2026-12-11T06:25:27+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-12T02:04:50+00:00"
+  "updatedAt": "2026-12-12T02:05:09+00:00"
 }
