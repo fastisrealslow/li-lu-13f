@@ -686,12 +686,12 @@
       "reason": "ValueError: Unsupported numerical claim: 12"
     },
     "vinall-7630ddfba8bfe7": {
-      "at": "2026-12-08T16:25:08+00:00",
+      "at": "2026-12-12T02:03:12+00:00",
       "status": "retry",
       "inputHash": "d497297541bbb935cdda5daff33c945223c3772e99bd3fdd425c525762819e05",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T16:25:08+00:00",
-      "reason": "ValueError: Bilingual editorial review: The content section incorrectly claims the speaker discusses 'fossil fuels' and 'policy signals', which are absent from the provided ASR evidence (s3-s5). The transcript only covers credit acceptance, subprime loans, and dealer-customer incentives.; The English translation of the paragraph contains a factual error: it st"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T02:03:12+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s3-s5) does not mention 'fossil fuels' or 'policy signals', nor does it discuss 'energy transitions'. The content section incorrectly claims Vinall addresses these topics when he explicitly states he is focusing on the Credit Acceptance Company's loan mechanism.; The source text describes the company as "
     },
     "lilu-1cde24ccac1bfb": {
       "at": "2026-12-11T07:11:11+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-12T02:02:01+00:00"
+  "updatedAt": "2026-12-12T02:03:12+00:00"
 }
