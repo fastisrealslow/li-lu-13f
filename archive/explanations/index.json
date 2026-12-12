@@ -992,12 +992,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the content section incorrectly paraphrases Li Lu's specific point about 'post-experience evaluation' as 'service products cannot be judged by post-experience evaluation'. The source text (s2) states that consumers/users can judge car/restaurant/hotel quality *after* experiencing it, but *canno"
     },
     "pabrai-001b06856653c9": {
-      "at": "2026-12-08T16:24:39+00:00",
+      "at": "2026-12-12T07:51:54+00:00",
       "status": "retry",
       "inputHash": "c08d37d6cfef2b746eaec2c90dce97e1ef5d7c7dd287daf7b5f80b500c2e1a6e",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T16:24:39+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s9) states Gates said Apple lacks R&D compared to Microsoft's 'development and then R&D tied to development,' but does not explicitly claim Microsoft's labs produce 'useful' results or that they are 'masters of cloning.' The paraphrase adds unsupported claims about 'bread-and-butter engineers' and 'cloni"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T07:51:54+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s9) states: 'nothing has come out of Microsoft Research Labs ever that has been of any use.' The content section claims Pabrai *rebutted* Gates' statement by saying these labs never produced useful results. This is a contradiction; the source indicates Pabrai made the claim, and Gates agreed ('He was qui"
     },
     "lilu-11d369bb564cef": {
       "at": "2026-12-11T07:02:56+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Copied source passage"
     }
   },
-  "updatedAt": "2026-12-12T07:51:21+00:00"
+  "updatedAt": "2026-12-12T07:51:54+00:00"
 }
