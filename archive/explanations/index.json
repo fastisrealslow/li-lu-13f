@@ -3833,12 +3833,12 @@
       "reason": "JSONDecodeError: Expecting ',' delimiter: line 4 column 452 (char 487)"
     },
     "marks-3c656ae75a63ce": {
-      "at": "2026-12-08T16:12:43+00:00",
+      "at": "2026-12-12T02:21:45+00:00",
       "status": "retry",
       "inputHash": "27a1763d942be20c8c515e8ea1c00fc458757c054c81d339183150b07488eb2e",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-11T16:12:43+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-15T02:21:45+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English paragraph contains a factual error: it states Bogle's quote is 'after sixty years in business', but source s1 specifies 'after 60 years'. While numerically identical, the phrasing 'in business' is a slight deviation from the source's 'in the business', which could be flagged for strict fidelity.; The English "
     },
     "marks-159247340c6388": {
       "at": "2026-12-11T06:54:01+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-12T02:18:34+00:00"
+  "updatedAt": "2026-12-12T02:21:45+00:00"
 }
