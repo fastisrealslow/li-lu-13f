@@ -2860,12 +2860,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it states the stock price increase is '25%', whereas the source text (s8) clearly states 'the 4% position in the stock' multiplied by a '1% NAV rise'. The math described is 25% * 4%, not 25% itself.; The English translation incorrectly claims the trader is 'implicitly buy"
     },
     "marks-49e0212382a26b": {
-      "at": "2026-12-09T02:29:55+00:00",
+      "at": "2026-12-12T08:48:56+00:00",
       "status": "retry",
       "inputHash": "4fc2cef43c39352d833c1cd958bbd646208f9db9d653a53ea608dfaaeb8f49c5",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-12T02:29:55+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text in the 'content' section contains a hallucinated quote attributed to Howard Marks: 'All great investments begin in discomfort.' This phrase is not found in the provided source evidence (s12 or s13), despite the Chinese translation claiming it is from Marx.; The English text incorrectly attributes the spe"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T08:48:56+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 3"
     },
     "marks-e85898c6125044": {
       "at": "2026-12-09T19:08:12+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T08:48:47+00:00"
+  "updatedAt": "2026-12-12T08:48:56+00:00"
 }
