@@ -1440,12 +1440,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of the paragraph incorrectly states 'gains come not just from fees but also from the upside or downside of their own assets.' The source text (s6) says they gain from fees AND have upside/downside based on their own assets. It does not say gains come *from* the assets' fluctuation, but rather that"
     },
     "pabrai-eac064fbe28765": {
-      "at": "2026-12-08T03:25:04+00:00",
+      "at": "2026-12-12T02:41:09+00:00",
       "status": "retry",
       "inputHash": "cf7409aff80388f1feb9816981d9e5a9ed8862d59573258bb1ef916113d4f838",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-11T03:25:04+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states that Microsoft 'did none of the work' while Google did the work. The source text (s5) says: 'Google did the work. Microsoft did none of the work', which is a factual error in the original transcript or misinterpretation, but the translation presents it as fact without marking it"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-15T02:41:09+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly attributes the quote 'Everything I know is from Sol Price' to James Sinegal; the source text (s5) shows this quote was made by Sol Price himself in response to Sinegal's question.; The English translation misrepresents Pabrai's claim about Microsoft. The source states Microsoft did 'no"
     },
     "vinall-f47e656603551a": {
       "at": "2026-12-11T06:35:26+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-12T02:40:07+00:00"
+  "updatedAt": "2026-12-12T02:41:09+00:00"
 }
