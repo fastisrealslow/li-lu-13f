@@ -654,12 +654,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the '20-punch card' metaphor to Buffett; the source (s5) states 'Buffett talks about...', but the content section claims 'Pabrai references Buffett's metaphor', which is a misattribution of who proposed it. Pabrai did not invent this concept, and the source text clearly links it to"
     },
     "vinall-c919ac8b6b58c4": {
-      "at": "2026-12-08T16:05:27+00:00",
+      "at": "2026-12-12T02:14:40+00:00",
       "status": "retry",
       "inputHash": "5af4c68010fe5d16e180b31a59d9e58951db06672d9fbd70506aed811829e319",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T16:05:27+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Warren Buffett's final shareholder meeting' as his last one; it only states 'final shareholder meeting', which is factually unverified in the provided ASR data.; The source text does not specify that Rob Vinall visited 'Germany'; it only says the trip started there, but does not confirm "
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T02:14:40+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 4"
     },
     "buffett-d5e534b6a5c51f": {
       "at": "2026-12-12T02:08:01+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-12T02:14:19+00:00"
+  "updatedAt": "2026-12-12T02:14:40+00:00"
 }
