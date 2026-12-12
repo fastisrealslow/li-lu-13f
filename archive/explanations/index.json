@@ -638,12 +638,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 100"
     },
     "buffett-a01d917b8f91d1": {
-      "at": "2026-12-08T16:38:34+00:00",
+      "at": "2026-12-12T08:14:01+00:00",
       "status": "retry",
       "inputHash": "5a08f3a2546486a84442acd10cdd0002bb3380972b59b44b86eeb382b890c526",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-11T16:38:34+00:00",
-      "reason": "ValueError: Bilingual editorial review: The content section incorrectly claims the evidence set discusses 'Shareholder Return Policy' (special dividends/repurchases), while the provided transcript excerpts (s193, s194, s196) exclusively cover Buffett's political views and fundraising for Hillary Clinton in 2016.; The content section falsely asserts that interp"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-15T08:14:01+00:00",
+      "reason": "ValueError: Bilingual editorial review: The content claims Buffett raised money for Hillary Clinton in the 2016 elections (s193), but the provided transcript excerpt only states he 'raised a lot of money' and 'spoke out... for Hillary', without explicitly confirming the donation aspect or the specific year 2016 within the visible text snippet. The translation "
     },
     "pabrai-80ac2772f94ba4": {
       "at": "2026-12-09T02:23:58+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T08:13:23+00:00"
+  "updatedAt": "2026-12-12T08:14:01+00:00"
 }
