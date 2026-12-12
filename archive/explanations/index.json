@@ -444,12 +444,12 @@
       "reason": "ValueError: Unsupported numerical claim: 0.5%"
     },
     "duan-d7212008ca9cb0": {
-      "at": "2026-12-08T16:16:34+00:00",
+      "at": "2026-12-12T07:58:27+00:00",
       "status": "retry",
       "inputHash": "810a3b2f8d5187262731841344f42e605af7008d3c96b30a47d7a05a465596bd",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T16:16:34+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T07:58:27+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly translates 'Swallow King' as 'Small Appliances brands like Swallow King'. The Chinese source says 'small appliances', but the brand name is explicitly 'Xiao Bang Wang' (Little King), not a generic description. While 'Xiao Bang Wang' is a known brand, translating it as 'Small Appliances brands"
     },
     "greenberg-6ffab78b7040e3": {
       "at": "2026-12-11T06:19:26+00:00",
@@ -864,12 +864,12 @@
       "reason": "ValueError: Unsupported numerical claim: 2008"
     },
     "lilu-e7f97d240f730c": {
-      "at": "2026-12-08T02:48:25+00:00",
+      "at": "2026-12-12T07:52:30+00:00",
       "status": "retry",
       "inputHash": "7b41dfe01abd22c80a40620be7b66b5bea7859557ceadb3a77bb535436f199fa",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-11T02:48:25+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation uses 'political refuge' instead of the standard term 'political asylum'.; The text states Li Lu applied to seven countries including the US, but the source only explicitly mentions the US being turned down and France accepting them; it does not specify the other six countries.; The claim that Li L"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-15T07:52:30+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text in the 'content' section contains factual errors compared to the source evidence (s0 and s7). Specifically, it states Li Lu hid on an 'unnamed island', whereas the source (s0) says he went to France after escaping with smugglers; the 'unnamed island' detail is not in the provided transcript text.; The En"
     },
     "buffett-e7d731459f5bc2": {
       "at": "2026-12-08T17:03:52+00:00",
@@ -992,12 +992,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the content section incorrectly paraphrases Li Lu's specific point about 'post-experience evaluation' as 'service products cannot be judged by post-experience evaluation'. The source text (s2) states that consumers/users can judge car/restaurant/hotel quality *after* experiencing it, but *canno"
     },
     "pabrai-001b06856653c9": {
-      "at": "2026-12-08T16:24:39+00:00",
+      "at": "2026-12-12T07:51:54+00:00",
       "status": "retry",
       "inputHash": "c08d37d6cfef2b746eaec2c90dce97e1ef5d7c7dd287daf7b5f80b500c2e1a6e",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T16:24:39+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s9) states Gates said Apple lacks R&D compared to Microsoft's 'development and then R&D tied to development,' but does not explicitly claim Microsoft's labs produce 'useful' results or that they are 'masters of cloning.' The paraphrase adds unsupported claims about 'bread-and-butter engineers' and 'cloni"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T07:51:54+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s9) states: 'nothing has come out of Microsoft Research Labs ever that has been of any use.' The content section claims Pabrai *rebutted* Gates' statement by saying these labs never produced useful results. This is a contradiction; the source indicates Pabrai made the claim, and Gates agreed ('He was qui"
     },
     "lilu-11d369bb564cef": {
       "at": "2026-12-11T07:02:56+00:00",
@@ -1080,12 +1080,12 @@
       "reason": "ValueError: Bilingual editorial review: The content section incorrectly claims Pabrai cited Enterprise Rent-A-Car's hiring strategy and GPA standards. The source text (s3, s4) mentions hiring smart students but does not reference 'GPA Standards' or explicitly state a 'hiring strategy' as the main point; it focuses on the mismatch between academic self-percepti"
     },
     "pabrai-a368a4ef14193f": {
-      "at": "2026-12-08T03:27:32+00:00",
+      "at": "2026-12-12T07:58:12+00:00",
       "status": "retry",
       "inputHash": "92dfe0c6e61567496dd2ce5c545da682075f0c7ff02b880bfac1a2cd16402306",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-11T03:27:32+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of 'inner circle' in s4 is rendered as 'core circles', which deviates from the canonical term 'inner circle' used in the source text context.; The English translation of 'turn offs' in s3 is translated as 'turn-offs', but the Chinese text uses 'turnoff' (singular) consistently; while not a factual"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-15T07:58:12+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s3) states Buffett identified 'four people out of those hundred' as exceptional/wonderful and 'four people' as turnoffs due to arrogance/ego. The summary claims Buffett could identify 'four individuals who became turnoffs', omitting the count of four exceptional individuals.; The source text (s4) specifi"
     },
     "pabrai-0c3b0137fc117b": {
       "at": "2026-12-09T18:58:22+00:00",
@@ -1200,12 +1200,12 @@
       "reason": "ValueError: Bilingual editorial review: s1 text contains a factual error: it mentions 'DJ Khaled' and his song 'All I Do Is Win', but the context is clearly about Mohnish Pabrai (a value investor), not DJ Khaled. This appears to be an unrelated hallucination or copy-paste error in the source text.; s1 text contains a factual error: it mentions Mohnish paying '"
     },
     "pabrai-81c4cce972a1fc": {
-      "at": "2026-12-08T03:40:57+00:00",
+      "at": "2026-12-12T07:52:09+00:00",
       "status": "retry",
       "inputHash": "c6eb31aace805199b8cb0988f560d250618ac6a1582bbea056c83c915e635f0a",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T03:40:57+00:00",
-      "reason": "ValueError: Unsupported scaled numerical claim: 14"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T07:52:09+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 35"
     },
     "pabrai-1cc8f23bc132e8": {
       "at": "2026-12-11T06:56:10+00:00",
@@ -1216,11 +1216,11 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     },
     "pabrai-bf739bfbbb9612": {
-      "at": "2026-12-08T16:28:09+00:00",
+      "at": "2026-12-12T07:55:31+00:00",
       "status": "retry",
       "inputHash": "0d784da49c0062956ed2d27252d63a9b019aa3503d947486b17a16dc4d854083",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T16:28:09+00:00",
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T07:55:31+00:00",
       "reason": "ValueError: Unsupported numerical claim: 70%"
     },
     "pabrai-b08672fb88c12b": {
@@ -1320,12 +1320,12 @@
       "reason": "ValueError: Unsupported numerical claim: 5"
     },
     "pabrai-8a633b38cd8ccf": {
-      "at": "2026-12-08T16:09:27+00:00",
+      "at": "2026-12-12T07:59:46+00:00",
       "status": "retry",
       "inputHash": "af07bd382f547a181e858e4f731fce97baaf3cb3e2ea701fd3ac9b125112d35e",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T16:09:27+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s12) does not explicitly state that Pabrai's filtering is based on 'internal judgment rather than formal commitments'; this is an editorial interpretation added in the Chinese paragraph.; The source text (s13) mentions his father's quote as a general focus ('one good wife and one good friend'), but the C"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T07:59:46+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of 'Assam tea' is accurate; however, the phrase 'one-and-done' in the source text refers to interactions that do not lead to ongoing relationships, which the translation captures correctly as 'interactions often remain one-and-done'.; The Chinese text accurately reflects the nuance of Pabrai's fat"
     },
     "buffett-9b2d5fb57fd0af": {
       "at": "2026-12-11T06:39:47+00:00",
@@ -1480,12 +1480,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly attributes the observation about Bill Gates to Pabrai ('this perspective is grounded in... observing his father's bankruptcy at age thirteen'), whereas the source text only mentions Bill Gates as an example of someone who started early without linking it to Pabrai's own experience or h"
     },
     "pabrai-af56eda3b8814e": {
-      "at": "2026-12-09T02:21:32+00:00",
+      "at": "2026-12-12T07:58:59+00:00",
       "status": "retry",
       "inputHash": "dada15f38b99675a81412739bd958157247c15138f886e288b0c4422c877d102",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-12T02:21:32+00:00",
-      "reason": "ValueError: Unsupported scaled numerical claim: 2"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T07:58:59+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 2.4"
     },
     "pabrai-514a02fe7f32ad": {
       "at": "2026-12-09T18:41:27+00:00",
@@ -1696,11 +1696,11 @@
       "reason": "ValueError: Bilingual editorial review: Author name mismatch: Source uses 'Vinall', content uses 'Vinall' (consistent), but canonical list includes 'Rob Vinall'. The source text does not explicitly state the full name 'Rob', only 'I'. While 'Vinall' matches the canonical spelling, the attribution in the content ('Rob Vinall') adds a first name not present in t"
     },
     "pabrai-00ca7a03f93774": {
-      "at": "2026-12-08T16:30:05+00:00",
+      "at": "2026-12-12T07:50:08+00:00",
       "status": "retry",
       "inputHash": "7a780324a4c1dcbdcfc045aaa3611e3f567512c64585e7595819d72853e2e4e7",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T16:30:05+00:00",
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T07:50:08+00:00",
       "reason": "ValueError: Unsupported numerical claim: 0.625%"
     },
     "pabrai-1e84c0b65621b6": {
@@ -1776,11 +1776,11 @@
       "reason": "ValueError: Unsupported numerical claim: 1982"
     },
     "vinall-2f7ded18efd67f": {
-      "at": "2026-12-08T16:09:13+00:00",
+      "at": "2026-12-12T07:49:15+00:00",
       "status": "retry",
       "inputHash": "d81aca6d68ee81808c6d7be343561a04d30a30cc30b287e08d0110f0e9ed83fb",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T16:09:13+00:00",
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T07:49:15+00:00",
       "reason": "ValueError: Unsupported numerical claim: 12"
     },
     "pabrai-73536d0821810e": {
@@ -1800,11 +1800,11 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 10"
     },
     "pabrai-632419fca50123": {
-      "at": "2026-12-08T16:34:28+00:00",
+      "at": "2026-12-12T07:54:40+00:00",
       "status": "retry",
       "inputHash": "f32d1ad6908dad1d38b2f61b02dc4e1cc44972c2bb654b2211cf115f0c8b7955",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T16:34:28+00:00",
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T07:54:40+00:00",
       "reason": "ValueError: Unsupported scaled numerical claim: 1.09"
     },
     "pabrai-61e73f76e7f7e6": {
@@ -2258,12 +2258,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 6.69"
     },
     "akre-409d580b78682d": {
-      "at": "2026-12-09T02:14:12+00:00",
+      "at": "2026-12-12T07:52:32+00:00",
       "status": "retry",
       "inputHash": "36e267ef9ae8eef66d883fce2d4faaf9b3f9d8bdb4a9b57c924ba70cf4c8a1b4",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-12T02:14:12+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-15T07:52:32+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that reinvestment is 'not merely cash retention or holding' (i.e., it does not contain the phrase 'not merely... but rather'). The author defines it as retaining cash to invest for value increase, but the negative framing of what it is *not* is an editorial interpretation added i"
     },
     "buffett-c2573b3eeb21ad": {
       "at": "2026-12-09T18:35:24+00:00",
@@ -2274,11 +2274,11 @@
       "reason": "ValueError: Copied source passage"
     },
     "buffett-3970939bd1323c": {
-      "at": "2026-12-07T09:30:43+00:00",
+      "at": "2026-12-12T08:00:37+00:00",
       "status": "retry",
       "inputHash": "568f474877b7ae5fddd083ec6535540c13ed131cb560b4a249c627c6bd92cac8",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-10T09:30:43+00:00",
+      "failures": 11,
+      "nextAttemptAt": "2026-12-15T08:00:37+00:00",
       "reason": "ValueError: No audio obtained"
     },
     "buffett-ddaef07d238b97": {
@@ -2724,12 +2724,12 @@
       "reason": "JSONDecodeError: Extra data: line 3 column 1 (char 2507)"
     },
     "marks-d1a3b3f3442502": {
-      "at": "2026-12-08T16:18:35+00:00",
+      "at": "2026-12-12T07:58:35+00:00",
       "status": "retry",
       "inputHash": "8fb6ffa132589cd413f25ffbe743bdefa5c2f9540c2a78557a1de6819623a5c0",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T16:18:35+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'sometimes as low as 3s or even 2s' for bond yields. The source text (s1) says 'issuance taking place in the 3s and one bond issued in the 2s!', implying a single instance of a 2% yield, not a general range like the translation suggests.; The English translation misrepresents Ma"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T07:58:35+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 2021"
     },
     "marks-512fbdf85d929f": {
       "at": "2026-12-08T16:52:44+00:00",
@@ -2788,12 +2788,12 @@
       "reason": "ValueError: Unsupported numerical claim: 17"
     },
     "marks-db887d46ee15cf": {
-      "at": "2026-12-07T09:59:55+00:00",
+      "at": "2026-12-12T07:55:01+00:00",
       "status": "retry",
       "inputHash": "f28992fac96c32d765f38d2ffc9a579a883c8bf6865e8868237e6fd79f2e771a",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-10T09:59:55+00:00",
-      "reason": "JSONDecodeError: Expecting ',' delimiter: line 5 column 56 (char 582)"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-15T07:55:01+00:00",
+      "reason": "ValueError: Copied source passage"
     },
     "marks-c5212c233c1cbe": {
       "at": "2026-12-09T19:17:16+00:00",
@@ -2852,12 +2852,12 @@
       "reason": "ValueError: Unsupported numerical claim: 10"
     },
     "marks-e1667423e3df2b": {
-      "at": "2026-12-07T10:14:20+00:00",
+      "at": "2026-12-12T07:54:49+00:00",
       "status": "retry",
       "inputHash": "09d7b5357b85f87ed103d12dc32bc0d78c7bd00a009eaac0b44d0ad9d3c18f1e",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-10T10:14:20+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the content section contains a factual error: it states 'if a fund holds 4% in a stock closing at $40' whereas the source text (s8) specifies '4% of its portfolio', implying the total position size is 4%, not that the fund holds 4% *in* a specific stock. The phrasing suggests the entire fund's "
+      "failures": 11,
+      "nextAttemptAt": "2026-12-15T07:54:49+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it states the stock price increase is '25%', whereas the source text (s8) clearly states 'the 4% position in the stock' multiplied by a '1% NAV rise'. The math described is 25% * 4%, not 25% itself.; The English translation incorrectly claims the trader is 'implicitly buy"
     },
     "marks-49e0212382a26b": {
       "at": "2026-12-09T02:29:55+00:00",
@@ -2916,12 +2916,12 @@
       "reason": "ValueError: Unsupported numerical claim: 3"
     },
     "marks-c3270b71aecf96": {
-      "at": "2026-12-08T16:12:26+00:00",
+      "at": "2026-12-12T08:00:35+00:00",
       "status": "retry",
       "inputHash": "31b6d21a0a68d6e9a08dbc354d89f2af499cff71fe1047ef4db34dc4a0d77937",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T16:12:26+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Marks 'does not provide specific numerical predictions or historical data as support here,' which is an editorial interpretation not explicitly stated in the provided source text (s1-s3). The sources define the nature of investing but do not contain a meta-commentary on the absence of data.; The p"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T08:00:35+00:00",
+      "reason": "ValueError: Copied source passage"
     },
     "marks-61dd43b500f7b0": {
       "at": "2026-12-11T07:18:25+00:00",
@@ -3025,11 +3025,11 @@
       "reason": "ValueError: Unsupported numerical claim: 5.4%"
     },
     "mclemore-0be81e13a45531": {
-      "at": "2026-12-08T16:05:42+00:00",
+      "at": "2026-12-12T07:54:50+00:00",
       "status": "retry",
       "inputHash": "1c44d5bcef4cfc66ef4e3a6b29fddd7e95e1d87e48ab81b04bd3bea1f8b9e268",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T16:05:42+00:00",
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T07:54:50+00:00",
       "reason": "ValueError: No supported arguments in source"
     },
     "marks-03b5c3b2f8cbe5": {
@@ -3817,12 +3817,12 @@
       "reason": "ValueError: Unsupported numerical claim: 25%"
     },
     "mclemore-6c6c13266554d2": {
-      "at": "2026-12-08T17:07:24+00:00",
+      "at": "2026-12-12T07:53:22+00:00",
       "status": "retry",
       "inputHash": "d3526898e3a8908cb70851e2c6f0494da5872c8a6d9d71a50a26561a98733ca3",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T17:07:24+00:00",
-      "reason": "ValueError: Unsupported scaled numerical claim: 2.3"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T07:53:22+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 5"
     },
     "marks-335d41f318ca1e": {
       "at": "2026-12-11T07:25:48+00:00",
@@ -3881,12 +3881,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese content incorrectly attributes the date of the memo to December 31, 2000. The source text (s0) explicitly states the memo is from Howard Marks but does not specify a date in the header; the title metadata says '2000-12-31', but the body text describes events occurring in late 1999 and early 2000 without confi"
     },
     "mclemore-435757d6a2be73": {
-      "at": "2026-12-09T02:21:13+00:00",
+      "at": "2026-12-12T08:00:34+00:00",
       "status": "retry",
       "inputHash": "a1f9cdf65d716a445232b97a6455cfdd756683b0d3f51bb3a07622bec6922a4f",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-12T02:21:13+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the quote about bull markets being 'born on pessimism' to Sir John Templeton; the source (s3) explicitly states this is a favorite relevant quote from him, but does not verify the attribution in the provided text snippet. However, since the source text itself includes the quote and"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T08:00:34+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 3"
     },
     "marks-1dc8ee1ff847bc": {
       "at": "2026-12-11T07:05:56+00:00",
@@ -4161,12 +4161,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the author's name: it uses 'Marks' instead of the canonical 'Howard Marks'.; The phrase 'pittance you'd receive' is an interpretive addition not found in the source text (s21), which simply asks 'what you'd get for it'.; The translation a"
     },
     "marks-7344b034ec8674": {
-      "at": "2026-12-08T03:12:02+00:00",
+      "at": "2026-12-12T07:56:49+00:00",
       "status": "retry",
       "inputHash": "5c58de2b81d494135eda1d25841bb0d17387e197cab07f969356042c7b0f99f8",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-11T03:12:02+00:00",
-      "reason": "ValueError: Unsupported numerical claim: -7%"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-15T07:56:49+00:00",
+      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "marks-a7349c82108581": {
       "at": "2026-12-12T02:40:07+00:00",
@@ -4225,11 +4225,11 @@
       "reason": "ValueError: No supported arguments in source"
     },
     "mclemore-c2c16119457a28": {
-      "at": "2026-12-08T16:04:57+00:00",
+      "at": "2026-12-12T07:49:48+00:00",
       "status": "retry",
       "inputHash": "5f2722c3d1f166c159194b480cb29fd343974dbc6f1b085e73e18fc588f90608",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-11T16:04:57+00:00",
+      "failures": 11,
+      "nextAttemptAt": "2026-12-15T07:49:48+00:00",
       "reason": "ValueError: Unsupported numerical claim: 7"
     },
     "marks-5b6bd695670bcd": {
@@ -4297,12 +4297,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "mclemore-f7019c2b110482": {
-      "at": "2026-12-08T16:18:59+00:00",
+      "at": "2026-12-12T07:59:45+00:00",
       "status": "retry",
       "inputHash": "c21d1ccc2c72a752f253ade9abd7324ea8ed9e65ee16f367dbceb86ca0c84ec6",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-11T16:18:59+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of the paragraph contains factual inaccuracies regarding the source text. Specifically, it misattributes the conference host as 'Michael Mauboussin' (the source says 'Michael Mauboussin' is correct, but the context implies he hosts the forum, which is accurate). However, the translation introduces"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-15T07:59:45+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states the S&P 500 achieved a '221% total return' from Feb 28, 2009 to Q2 2015. The source (s2) says it achieved a '221% total return', but historically and contextually, this figure represents the cumulative return over that period (approx. 3x growth), not an annualized rate or a literal gai"
     },
     "marks-4ec6eeb131b75c": {
       "at": "2026-12-09T02:16:01+00:00",
@@ -4537,11 +4537,11 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'Rmb' (which is not a standard currency code) instead of 'RMB' or '¥' when referring to Chinese Yuan figures.; The English text uses the phrase 'means' in the context of 'success rates significantly higher than means', which is grammatically incorrect; it should be 'averages'.; The Eng"
     },
     "marks-60b6da1ebf415b": {
-      "at": "2026-12-09T02:16:31+00:00",
+      "at": "2026-12-12T07:49:50+00:00",
       "status": "retry",
       "inputHash": "7f89aacf4dcc81a417d61c68bd9342ab2c758bd1142751c42bbfb8fbf80b002f",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-12T02:16:31+00:00",
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T07:49:50+00:00",
       "reason": "ValueError: Unsupported numerical claim: 1995"
     },
     "marks-fe3c74ab153e7a": {
@@ -4582,12 +4582,12 @@
       "reason": "ValueError: Unsupported numerical claim: 100"
     },
     "mclemore-d10ee1cde69171": {
-      "at": "2026-12-09T02:21:17+00:00",
+      "at": "2026-12-12T07:54:05+00:00",
       "status": "retry",
       "inputHash": "962b83e5e26ba8796cbe192e84c9ac2165d10fdc968693993138c77e8b5e42e5",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-12T02:21:17+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 2035"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T07:54:05+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 20"
     },
     "mclemore-55cd43fef76dd0": {
       "at": "2026-12-09T19:02:02+00:00",
@@ -4662,20 +4662,20 @@
       "inputHash": "3983b71894e01770f8126c219e56ccc1b25b25a2bd1d763127c7ea46f2e2fdca"
     },
     "berkowitz-69d602a90f6af4": {
-      "at": "2026-12-09T02:16:40+00:00",
+      "at": "2026-12-12T07:53:50+00:00",
       "status": "retry",
       "inputHash": "22f64742432f61c7b03712f1b4bba7e3b7d17261807f71384f05b1ca96afb64d",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-12T02:16:40+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T07:53:50+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 11"
     },
     "pabrai-6c0b7ef252e6e1": {
-      "at": "2026-12-08T17:02:11+00:00",
+      "at": "2026-12-12T07:50:36+00:00",
       "status": "retry",
       "inputHash": "71dfdbbbf3314e4bd2eb193ab2f4d386a3527cd6a78197dec9bfdfc579a104ec",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T17:02:11+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s4) states: 'On the AI side, the men will eventually be separated from the boys.' The translation and interpretation in the content section claim this implies industry leaders will detach from ordinary investors. This is an unsupported editorial interpretation not found in the source; the phrase likely r"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T07:50:36+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s4) states: 'the men will eventually be separated from the boys.' The content claims this refers to 'head enterprise market caps' and implies 'irrational exuberance'. This is a misinterpretation; the quote specifically refers to AI developers ('men') being separated from non-AI peers ('boys'), not genera"
     },
     "mclemore-63c13891e48d9e": {
       "at": "2026-12-11T07:09:12+00:00",
@@ -4710,12 +4710,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     },
     "greenblatt-3465ddca95b656": {
-      "at": "2026-12-09T02:16:47+00:00",
+      "at": "2026-12-12T07:51:21+00:00",
       "status": "retry",
       "inputHash": "ff69240f46ec512634fd22179769c434a6023a677ef7a4d0caf9920632a86f82",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-12T02:16:47+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of the Chinese text contains factual errors regarding Joel Greenblatt's specific claims. The source (s8) states that '9 out of 10 families in the top fifth... have retirement savings' and '9 in 10 in the bottom fifth have none'. The translation incorrectly changes this to 'among the top fifth... 9"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-15T07:51:21+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s8) states that 'nearly half of all working-age families have zero retirement savings beyond what they might expect from social security', but the Chinese translation claims 'nearly half... don't have any retirement savings beyond that' which is accurate; however, the English translation in the content s"
     },
     "lilu-49cd89506a8f58": {
       "at": "2026-12-12T02:06:51+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Copied source passage"
     }
   },
-  "updatedAt": "2026-12-12T03:11:38+00:00"
+  "updatedAt": "2026-12-12T08:00:35+00:00"
 }
