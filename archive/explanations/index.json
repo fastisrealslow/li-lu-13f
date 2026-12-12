@@ -1120,12 +1120,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text contains a factual error: it states Pabrai gave his daughters 'American Express credit cards' with no limit. The source (s27) only specifies 'credit cards' and mentions the US context of tight allowances; it does not name the card brand.; The English text claims Pabrai's father found conventional parenti"
     },
     "lilu-f9c5b8c9904f52": {
-      "at": "2026-12-09T18:35:18+00:00",
+      "at": "2026-12-12T20:41:09+00:00",
       "status": "retry",
       "inputHash": "9addc758852c86ede5329bd7c0146e09e1bab7e0e9d1ba6f26deda417cd8015c",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-12T18:35:18+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the `content` section contains factual inaccuracies regarding Li Lu's early career. The source text (s4) states he 'didn't want to work in a big company because of the differences in language and culture,' but the translation claims he 'could not start companies due to language and cultural dif"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T20:41:09+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[1]` incorrectly states 'value investing is like an inoculation' as a direct quote from Warren Buffett without the attribution marker (e.g., 'Buffett said...') found in source `s4`, though the text does mention 'Warren used to say'.; The English translation claims Li Lu 'alwa"
     },
     "vinall-2cbcc40389a099": {
       "at": "2026-12-11T06:24:48+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T20:40:57+00:00"
+  "updatedAt": "2026-12-12T20:41:09+00:00"
 }
