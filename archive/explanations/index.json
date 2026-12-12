@@ -968,12 +968,12 @@
       "reason": "ValueError: Bilingual editorial review: The content claims evidence discusses 'insurance float' and 'regulatory environment', but the provided transcript (s27, s33, s34) exclusively addresses tax treatment of stock splits/conversions. This is a factual error regarding the source material.; The text states Buffett 'explicitly declared he was not providing tax a"
     },
     "pabrai-d51fbb24bf6958": {
-      "at": "2026-12-08T17:09:09+00:00",
+      "at": "2026-12-12T21:01:46+00:00",
       "status": "retry",
       "inputHash": "19593a7f3e4c6ac8fd30b1ecabd7c7a9f05c57c33e4da23b3d3bb7c5fe48bf04",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-11T17:09:09+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 1994"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-15T21:01:46+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text in the 'content' section contains factual errors regarding Warren Buffett's age and birth year. The source (s4) states Buffett was born in 1930 and was 64 years old when Pabrai heard about him in 1994, but the generated English text incorrectly claims he was 'sixty years old' at that time.; The English t"
     },
     "pabrai-cefd7c5b124db7": {
       "at": "2026-12-12T02:01:46+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T21:01:35+00:00"
+  "updatedAt": "2026-12-12T21:01:46+00:00"
 }
