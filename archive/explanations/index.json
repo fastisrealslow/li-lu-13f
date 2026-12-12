@@ -1720,12 +1720,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1%"
     },
     "pabrai-7b7fa2ae604775": {
-      "at": "2026-12-08T16:45:03+00:00",
+      "at": "2026-12-12T08:26:16+00:00",
       "status": "retry",
       "inputHash": "f58250303d97eb5facb233f7c8a0f1454ad019b17d5ae1335c529d052ecb891f",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T16:45:03+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly attributes the story of Ashok Kumar's JEE preparation and his rank of 63 to Mohnish Pabrai as a personal anecdote ('recounting the story of his alumnus'). The source text (s15) explicitly states, 'I remember that... one of our... alums,' which is part of Mohnis"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T08:26:16+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Ashok solved past papers for 'approximately 30 years twice', whereas the source text (s15) explicitly says he solved them for '30 years twice' without the qualifier 'approximately', and clarifies the gap was 'many weeks', not implying a "
     },
     "pabrai-6295b96a9b0552": {
       "at": "2026-12-12T08:19:26+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T08:25:18+00:00"
+  "updatedAt": "2026-12-12T08:26:16+00:00"
 }
