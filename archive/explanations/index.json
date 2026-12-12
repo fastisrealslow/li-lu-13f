@@ -4121,12 +4121,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of the content section contains significant factual errors not present in the source text (evidence s3, s4, s6).; The translation incorrectly attributes the story of Ed Thorp and blackjack to Howard Marks as his own assertion or a direct analogy used by him in 'A Case in Point'. The source text (s"
     },
     "mclemore-41dc37ba8f99c2": {
-      "at": "2026-12-09T18:57:12+00:00",
+      "at": "2026-12-12T20:51:36+00:00",
       "status": "retry",
       "inputHash": "1e55559a1c024e48da8706151a88ad1fe99258724b95833b9ec549f66525f94a",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-12T18:57:12+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'Apple unveiled their new Apple Watch' (using 'their' for a singular company name); it should be 'its'.; The English text uses 'F3Q14' without defining the acronym, whereas the source context implies this refers to Fiscal Q3 2014; adding a brief definition or expanding it improves clar"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T20:51:36+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the statement about Apple's revenue being 'slightly below Street expectations' to McLemore as a belief ('McLemore believes...'), whereas the source only states it as a fact. The phrase 'affecting investor confidence' is an editorial interpretation not found in the source.; The Chin"
     },
     "mclemore-9341e741c2e577": {
       "at": "2026-12-11T06:38:25+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T20:51:24+00:00"
+  "updatedAt": "2026-12-12T20:51:36+00:00"
 }
