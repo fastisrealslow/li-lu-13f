@@ -4710,12 +4710,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     },
     "greenblatt-3465ddca95b656": {
-      "at": "2026-12-09T02:16:47+00:00",
+      "at": "2026-12-12T07:51:21+00:00",
       "status": "retry",
       "inputHash": "ff69240f46ec512634fd22179769c434a6023a677ef7a4d0caf9920632a86f82",
-      "failures": 9,
-      "nextAttemptAt": "2026-12-12T02:16:47+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of the Chinese text contains factual errors regarding Joel Greenblatt's specific claims. The source (s8) states that '9 out of 10 families in the top fifth... have retirement savings' and '9 in 10 in the bottom fifth have none'. The translation incorrectly changes this to 'among the top fifth... 9"
+      "failures": 10,
+      "nextAttemptAt": "2026-12-15T07:51:21+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s8) states that 'nearly half of all working-age families have zero retirement savings beyond what they might expect from social security', but the Chinese translation claims 'nearly half... don't have any retirement savings beyond that' which is accurate; however, the English translation in the content s"
     },
     "lilu-49cd89506a8f58": {
       "at": "2026-12-12T02:06:51+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Copied source passage"
     }
   },
-  "updatedAt": "2026-12-12T07:50:36+00:00"
+  "updatedAt": "2026-12-12T07:51:21+00:00"
 }
