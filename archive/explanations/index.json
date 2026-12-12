@@ -840,12 +840,12 @@
       "reason": "ValueError: Bilingual editorial review: The text claims a script written for Saddam Hussein was read at the meeting. Source s1 states: 'we'll go through a script that was written by the speechwriter for Saddam Hussein.' This is clearly an error or fabrication in the source text itself (likely a transcription error or joke misinterpreted as fact), but the conte"
     },
     "buffett-d6f1a801f004df": {
-      "at": "2026-12-08T17:07:37+00:00",
+      "at": "2026-12-12T08:44:21+00:00",
       "status": "retry",
       "inputHash": "5e6f0af3b4f6b4986097903db9bab953daf45a3d009a0aabf2c838c01c2a8e57",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T17:07:37+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that the company was 'unwilling to pay dividends when stock prices were high'; it frames the question as confusion about why dividends aren't paid while cash is retained and shares are expensive. The paraphrase adds a causal link ('when stock prices were high') not directly suppo"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T08:44:21+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text contains a factual error regarding the source: it claims Buffett believes management can create value through 'available investment opportunities,' whereas the transcript (s544) states he creates value by 'investing' in general and specifically mentions repurchasing shares when stock is cheap. The phrasi"
     },
     "buffett-56163a42ef5133": {
       "at": "2026-12-08T16:52:39+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T08:43:33+00:00"
+  "updatedAt": "2026-12-12T08:44:21+00:00"
 }
