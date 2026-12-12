@@ -787,12 +787,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the content section contains a factual error: 'Mormon Group' is not mentioned in the source text (s2). The source states 'the Mormon Group has hundreds of businesses inside that', but this phrase appears to be a mistranslation or hallucination in the provided evidence. The original text says 'M"
     },
     "pabrai-802921b1b7af6e": {
-      "at": "2026-12-08T16:18:28+00:00",
+      "at": "2026-12-12T02:14:19+00:00",
       "status": "retry",
       "inputHash": "294647c39d11b15aa1d910b98938ba2ac8de2180e55c5c55932e26f63a4a9b17",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T16:18:28+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states that Vijay Vashee introduced Mohnish Arora to Satya Nadella's 'predecessors' (former executives), whereas the source only mentions meeting Satya and other people; it does not specify they were predecessors.; The Chinese text claims insiders dismissed Arora's advice because he was a 'va"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T02:14:19+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of 'oblivion' is incorrect; the source text uses 'oblivion', but the standard English term for this context is ' oblivion' (without the extra 'i').; The Chinese translation incorrectly translates 'satya nadella' as 'sa ti ya na de la'; the correct transliteration is 'sā tǐyà nà dé lā'.; The Englis"
     },
     "pabrai-bc7ec8286850d8": {
       "at": "2026-12-12T02:12:34+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-12T02:14:16+00:00"
+  "updatedAt": "2026-12-12T02:14:19+00:00"
 }
