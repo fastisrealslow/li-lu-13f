@@ -2250,12 +2250,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Buffett's share is roughly $25 million' regarding GEICO's loss; the source text says 'our share', referring to Berkshire's ownership stake in GEICO, not Buffett personally.; The English translation misrepresents the float cost data by stating costs were 'less than zero... from "
     },
     "buffett-7a7be582d1415f": {
-      "at": "2026-12-08T03:30:54+00:00",
+      "at": "2026-12-12T02:05:35+00:00",
       "status": "retry",
       "inputHash": "b4f8dd2b997fdb01cc1f5ea07a5414693e325b0b74761b1d1ccb0c4f255d8593",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T03:30:54+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'shareholder contributions' as a corporate expense included in operating earnings. Source s3 lists 'contributions of $15.4 million' but does not define them as an expense; they are likely capital injections or dividends paid out, not operational costs like overhead or interest.; The En"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T02:05:35+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 6.69"
     },
     "akre-409d580b78682d": {
       "at": "2026-12-09T02:14:12+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-12T02:05:13+00:00"
+  "updatedAt": "2026-12-12T02:05:35+00:00"
 }
