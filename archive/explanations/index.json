@@ -3729,12 +3729,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states that 'very few predicted a drop to $60' (while few predicted it), whereas the source (s6) explicitly says 'fewer still mentioned the possibility that we would see $60', implying an even smaller subset than those predicting $105-$120. The phrasing in the Chinese text is ambiguous and sl"
     },
     "marks-01e90dde9f9adf": {
-      "at": "2026-12-08T03:31:43+00:00",
+      "at": "2026-12-12T08:20:26+00:00",
       "status": "retry",
       "inputHash": "aadb2544d0290565d7c5439b82758647840cd5173a8e5cd6b3dd6cadbcd1e9c5",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-11T03:31:43+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s6) lists 'secular economic growth' as an area of uncertainty; the Chinese translation uses 'long-term economic growth', which is a valid paraphrase but slightly shifts the specific terminology from 'secular'.; The source text (s7) states 'prospective returns are just about the lowest they've ever been';"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-15T08:20:26+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Howard Marks warned that market participants overlook risks due to 'excessive optimism' leading to 'lagged reactions,' but this specific reasoning is not present in the provided source evidence (s6 and s7). The sources only list anomalies and note prices are high with few bargains; they do not con"
     },
     "marks-d02a84b5f6393d": {
       "at": "2026-12-08T16:31:37+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T08:19:57+00:00"
+  "updatedAt": "2026-12-12T08:20:26+00:00"
 }
