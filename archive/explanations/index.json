@@ -1264,12 +1264,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a critical factual error: it states 'surprisingly, prices take nine days to revert to intrinsic value'. The source text (s5) explicitly says 'they're actually surprised they expected it to be a lot shorter... because all the people they know basically invest at 10"
     },
     "pabrai-56b8c04cb25a32": {
-      "at": "2026-12-09T19:12:23+00:00",
+      "at": "2026-12-12T21:14:51+00:00",
       "status": "retry",
       "inputHash": "54b7c9fb9a8ee008ffe080419bc55ebd4052407d67bb0a004fe685545cb03e43",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-12T19:12:23+00:00",
-      "reason": "ValueError: Bilingual editorial review: Source s1 states Buffett collected 'winning tickets' (racing tickets) discarded by gamblers; the summary incorrectly identifies these as 'lottery tickets'.; Source s3 explicitly states Western Insurance had a '$15 million market cap'; the summary erroneously claims it was '$15 million' but then contradicts itself by sayi"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T21:14:51+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states Buffett's aunt Alice collected money from the racetrack window; source s1 says she collected winning tickets and gave them to Warren.; The English text claims Pabrai 'endorsed' quantitative screening, but sources only report his description of Buffett's methods without explicit endorse"
     },
     "pabrai-2dadcddfebe9d5": {
       "at": "2026-12-12T08:04:11+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T21:13:42+00:00"
+  "updatedAt": "2026-12-12T21:14:51+00:00"
 }
