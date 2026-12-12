@@ -3505,12 +3505,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly states that Delta's free cash flow yield is 'well over 100%'. The source text (e0) says it is 'well over 100% higher' than the average S&P industrial yield of 5%. This implies a yield around 105-120%, not a literal 100%+ yield. The translation omits the compara"
     },
     "marks-d39edc8226b5ec": {
-      "at": "2026-12-08T16:31:43+00:00",
+      "at": "2026-12-12T02:48:26+00:00",
       "status": "retry",
       "inputHash": "c6271ade474619d78e16e2e2a5530762855a24224d3aa4f02edebd5ee50c6a63",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T16:31:43+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes a quote to John Kenneth Galbraith. The source (s2) states: 'He said “We have two classes of forecasters: Those who don't know -- and those who don't know they don't know.”' However, this famous quote is widely attributed to Albert Einstein, not Galbraith. While the source text make"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T02:48:26+00:00",
+      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "mclemore-06adf7d58762c4": {
       "at": "2026-12-09T02:33:55+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-12T02:48:21+00:00"
+  "updatedAt": "2026-12-12T02:48:26+00:00"
 }
