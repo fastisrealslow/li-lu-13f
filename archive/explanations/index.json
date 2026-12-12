@@ -1376,12 +1376,12 @@
       "reason": "ValueError: Bilingual editorial review: Author attribution error: The source text (s15-s17) clearly identifies the speakers as 'Mohnish' and 'Meb', referring to Mohnish Pabrai and Meb Faber. However, the content section incorrectly states the dialogue is between 'Pabrai and Mohnish Faber' and refers to 'Faber' as the one citing Einstein and explaining Rule 72."
     },
     "pabrai-c9c2f45338a0ca": {
-      "at": "2026-12-09T19:15:42+00:00",
+      "at": "2026-12-12T21:19:13+00:00",
       "status": "retry",
       "inputHash": "f74e05d1fa5529a41df403090f7254455600cf786a5e55655368994358b1573c",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-12T19:15:42+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s2) states 'I still do not understand why humans have an aversion to cloning' and later repeats 'What I do understand is that humans have an aversion to cloning.' The content section claims Pabrai 'admits he still does not understand why humans generally resist cloning strategies,' which contradicts the "
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T21:19:13+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0].en` contains a factual error regarding the source text: it states 'Pabrai argues that most humans believe cloning is beneath them' and 'crave innovation', whereas the source (`s2`) explicitly says 'most humans do not want to clone, and most humans think cloning is beneath"
     },
     "pabrai-9152afaf247ee4": {
       "at": "2026-12-11T07:01:52+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T21:19:03+00:00"
+  "updatedAt": "2026-12-12T21:19:13+00:00"
 }
