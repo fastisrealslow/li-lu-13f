@@ -4049,12 +4049,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "marks-d7340ccf6b811f": {
-      "at": "2026-12-07T09:55:50+00:00",
+      "at": "2026-12-12T02:07:51+00:00",
       "status": "retry",
       "inputHash": "403e9b13a7471af39baea1bff1b04a29ec17255dbb84f76903847134fb71de84",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-10T09:55:50+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of 'Uthe opposite' in s0 is garbled and likely a typo for 'It's the opposite'; the source text does not contain the phrase 'Uthe opposite'.; The English translation of 'UneverU to tolerate' in s1 contains unnecessary characters ('U') that do not appear in the source text.; The Chinese content inco"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-15T02:07:51+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the source content incorrectly states 'four major tournaments' instead of 'three majors', contradicting the evidence in s1 which lists only three (U.S. Open, British Open, Masters, PGA Championship).; The Chinese text claims Marks explicitly rejects the view that being in the bottom 5% is a 'ne"
     },
     "marks-b86a61b70ef225": {
       "at": "2026-12-08T16:10:17+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-12T02:07:43+00:00"
+  "updatedAt": "2026-12-12T02:07:51+00:00"
 }
