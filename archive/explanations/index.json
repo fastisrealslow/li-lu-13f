@@ -3761,12 +3761,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text claims the S&P 500 'accumulated a total gain of 61%' since 2022. Source s0 states: 'the S&P 500 has advanced 61%', which refers to the period since the low in 2022, not necessarily an 'accumulated' total gain over that specific timeframe without further context.; The Chinese text claims the Opportunity E"
     },
     "marks-7c8c8b2a70295c": {
-      "at": "2026-12-08T03:03:31+00:00",
+      "at": "2026-12-12T02:15:16+00:00",
       "status": "retry",
       "inputHash": "9bcd2dec9801aee3d424853dd860e6c8197508e6e739afc7371f7b28ae7ec996",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-11T03:03:31+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Galbraith's quote is 'not explicitly named' in the source, but s0/s1 clearly state: 'favorite quote from John Kenneth Galbraith'.; The English text incorrectly states 'source text does not explicitly name the author', contradicting s1 which names Galbraith.; The Chinese text adds a parenthetical n"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-15T02:15:16+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s0) does not mention John Kenneth Galbraith or the quote 'There are two kinds of forecasters...'. This is a hallucination in s1 and the content section.; The source text (s0) does not contain the phrase 'off-color joke' regarding opinions; it only states 'there's an off-color joke to that effect', which "
     },
     "mclemore-8b93293153e790": {
       "at": "2026-12-11T07:03:23+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-12T02:14:40+00:00"
+  "updatedAt": "2026-12-12T02:15:16+00:00"
 }
