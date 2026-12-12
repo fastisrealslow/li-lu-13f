@@ -1168,12 +1168,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the source content incorrectly states 'Walmart spent billions on R&D' as a fact; the source (s26) attributes this to Microsoft ('Microsoft has spent billions of dollars on R&D'), not Walmart.; The English translation misquotes Buffett's statement. The source says 'Nothing comes from inside the "
     },
     "buffett-2d755ae6f4137c": {
-      "at": "2026-12-08T16:42:08+00:00",
+      "at": "2026-12-12T02:46:36+00:00",
       "status": "retry",
       "inputHash": "62fb8ead1e8e910db33c1c12750360c6d520fecbdbadf4dfb9b1c0b1f11b37ab",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T16:42:08+00:00",
-      "reason": "ValueError: Bilingual editorial review: The provided content claims a 'fundamental error' regarding the topic (Natural Disaster Risks vs. Shoe Industry), but the source evidence (s150-s152) explicitly discusses the shoe industry, management quality, and profitability, which contradicts the section title claiming it is about natural disaster risks.; The content"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T02:46:36+00:00",
+      "reason": "ValueError: Bilingual editorial review: The provided content is grounded in evidence s150-s152 regarding the shoe industry and management quality. However, the section title 'Natural Disaster Risks and Underwriting Capacity' (zh: 1994 1994 Berkshire Hathaway Annual Meeting) does not match the topic of the evidence or the content.; The content claims to address"
     },
     "pabrai-700b304a279285": {
       "at": "2026-12-09T02:25:35+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-12T02:44:53+00:00"
+  "updatedAt": "2026-12-12T02:46:36+00:00"
 }
