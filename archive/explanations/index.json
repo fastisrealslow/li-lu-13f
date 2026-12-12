@@ -2372,12 +2372,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'paragraphs' section contains a factual error regarding the dividend growth of American Express: it states dividends grew from $41 million to $302 million, whereas source s13 confirms this exact figure ($41M to $302M). However, the Chinese text correctly reflects the source data. The Englis"
     },
     "buffett-e9609ea16efe3e": {
-      "at": "2026-12-09T18:37:35+00:00",
+      "at": "2026-12-12T20:29:54+00:00",
       "status": "retry",
       "inputHash": "3e33aa7f680730bcb96887c414ebccfcdc9db933a8262eb3d4f50789a1f00c45",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-12T18:37:35+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it states 'float consists of money held but not owned by an insurer', whereas the source (s25) says 'money we hold but don't own' (referring to Berkshire's perspective), and later clarifies that premiums received before losses are paid create float. The phrasing 'not owne"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T20:29:54+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the content section incorrectly states 'float... which Buffett defines as money held but not owned by the insurer'. The source text (s25) attributes this definition to the author ('To begin with, float is money we hold but don't own'), not specifically to Buffett. While Buffett wrote the letter"
     },
     "buffett-1ea6f63056d762": {
       "at": "2026-12-09T02:33:33+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T20:29:45+00:00"
+  "updatedAt": "2026-12-12T20:29:54+00:00"
 }
