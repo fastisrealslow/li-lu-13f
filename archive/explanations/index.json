@@ -1664,12 +1664,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0]` incorrectly states 'approximately sixteen hundred businesses go out of business weekly' as a normal condition. Source `s6` says '1600 businesses a week... in normal times', but the context implies this is the baseline against which the current crisis (multiples of that) "
     },
     "pabrai-2ce3d6b3b0941e": {
-      "at": "2026-12-09T18:53:47+00:00",
+      "at": "2026-12-12T20:36:29+00:00",
       "status": "retry",
       "inputHash": "635dd25b0773874f07342654bdc55ab8a714718d41f2e00375a30955ce88184e",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-12T18:53:47+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'human weaknesses' (human weaknesses) in the context of Pabrai's philosophy; this is an editorial interpretation added by the content generator.; The source text states that no one in the room uses Excel ('no one in this room ever uses Excel'), but the content section claims Pabrai admitt"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T20:36:29+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s2) explicitly states: 'no one in this room ever uses Excel'. The content section claims the fourth commandment 'explicitly forbids using Excel for investment analysis', which contradicts the speaker's own words that no one in the audience uses it. The commandment is a rhetorical device, not a literal pr"
     },
     "pabrai-a0c9e522d9ad82": {
       "at": "2026-12-11T07:06:58+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T20:36:17+00:00"
+  "updatedAt": "2026-12-12T20:36:29+00:00"
 }
