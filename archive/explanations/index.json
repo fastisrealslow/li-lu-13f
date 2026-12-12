@@ -1240,12 +1240,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not mention 'industrial psychologists' performing tests; it states 'a couple of industrial psychologists do a bunch of tests on me', which is ambiguous and potentially inaccurate as the specific field isn't clearly established in the quote.; The phrase 'blue dot' is metaphorical for Earth, but the so"
     },
     "pabrai-a08413f47088be": {
-      "at": "2026-12-08T16:28:06+00:00",
+      "at": "2026-12-12T02:37:01+00:00",
       "status": "retry",
       "inputHash": "e0d728dcf1dbcdc0030a0a94b51d25b84925c064cdfcb68220445c8bb820881a",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T16:28:06+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly attributes the childhood Coke-selling story to Warren Buffett in the Chinese text ('...while attributing the childhood story of selling Coke to Warren Buffett...'), whereas the source (s1) explicitly states: 'His very first business was buying Cokes from his grandfather's store...' ref"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T02:37:01+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of 'buying Cokes' as 'Coca-Cola bottles' is slightly inaccurate; the source says 'Cokes', implying the product itself or the transaction involving them, not necessarily physical bottles.; The phrase 'minimally functional brain' in the English text corresponds to 'very minimally functional brain' i"
     },
     "pabrai-96a9fab5d602f9": {
       "at": "2026-12-11T07:01:02+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-12T02:35:11+00:00"
+  "updatedAt": "2026-12-12T02:37:01+00:00"
 }
