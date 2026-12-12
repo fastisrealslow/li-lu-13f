@@ -4041,12 +4041,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains factual errors regarding Howard Marks' actual arguments. Specifically, it incorrectly states that providers accelerate deployment by 'demanding less safety'. The source text (s5) explicitly says they will 'accept risks that others won't' and 'accept less of... saf"
     },
     "marks-9d7aef0141d4d1": {
-      "at": "2026-12-08T17:01:01+00:00",
+      "at": "2026-12-12T20:17:10+00:00",
       "status": "retry",
       "inputHash": "0cdf58c4bfadd7d347a8995a2791e4214bb164a4f7fe06044d7bf7eb7f681aa6",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T17:01:01+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T20:17:10+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of 'Amos Tversky' is incorrect; it should be 'Daniel Kahneman' or 'Amos Tversky' (if referring to the actual person), but the text cites Amos Tversky who did not make this specific quote about forecasting. The quote is actually attributed to John Kenneth Galbraith in the source text itself ('parap"
     },
     "marks-d7340ccf6b811f": {
       "at": "2026-12-12T02:07:51+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T20:16:52+00:00"
+  "updatedAt": "2026-12-12T20:17:10+00:00"
 }
