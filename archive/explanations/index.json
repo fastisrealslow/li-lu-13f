@@ -4385,12 +4385,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of the George Bernard Shaw quote is accurate to the source text's sentiment but omits the specific profession mentioned ('professions' vs 'conspiracies against the laity'), which is a minor contextual loss.; The English text states Fund A's capital was 'around $50', whereas the source text explici"
     },
     "mclemore-e2f1a12640c4d3": {
-      "at": "2026-12-09T18:44:42+00:00",
+      "at": "2026-12-12T21:20:49+00:00",
       "status": "retry",
       "inputHash": "34699a1d30b5ea3d40ff36369cd56a3837b23611f7f9a0c80b4c49a5d4ab42a8",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-12T18:44:42+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T21:20:49+00:00",
+      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "mclemore-3cfab01d768cef": {
       "at": "2026-12-12T20:43:50+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T21:19:57+00:00"
+  "updatedAt": "2026-12-12T21:20:49+00:00"
 }
