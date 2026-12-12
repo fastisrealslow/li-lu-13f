@@ -2892,12 +2892,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Selling Out' as the article title is incorrect; the actual title of Howard Marks' memo is 'Selling Out', but the content discusses 'Selling Traps Based on Psychology Rather Than Fundamental Analysis'. The provided text does not support the specific claim that the article's title is 'Selling Ou"
     },
     "marks-f0ad7ce26c845b": {
-      "at": "2026-12-09T19:10:17+00:00",
+      "at": "2026-12-12T20:53:17+00:00",
       "status": "retry",
       "inputHash": "7e4c2725d4b84796395ee0aaae68e263ea43e3fab59f5ac691cf8bde91968c71",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-12T19:10:17+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English paraphrase in the 'content' section contains a factual error: it states 'when rates are cut as consensus expects', but the source text (s7) says 'When the Fed cuts interest rates, as the consensus expects it to do soon'. The original implies the rate cut is happening or expected soon, not that the cut itself "
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T20:53:17+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[1]` incorrectly translates 'on-the-one-hand-but-on-the-other-hand' as 'contradictions', which is a generic filler and not faithful to the source text's specific phrasing about ambiguity.; The English translation omits the explicit mention of 'behavioral components' present i"
     },
     "marks-95f37ab6394745": {
       "at": "2026-12-12T08:15:44+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T20:53:00+00:00"
+  "updatedAt": "2026-12-12T20:53:17+00:00"
 }
