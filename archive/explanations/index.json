@@ -4718,12 +4718,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of the Chinese text contains factual errors regarding Joel Greenblatt's specific claims. The source (s8) states that '9 out of 10 families in the top fifth... have retirement savings' and '9 in 10 in the bottom fifth have none'. The translation incorrectly changes this to 'among the top fifth... 9"
     },
     "lilu-49cd89506a8f58": {
-      "at": "2026-12-07T10:07:39+00:00",
+      "at": "2026-12-12T02:06:51+00:00",
       "status": "retry",
       "inputHash": "7187a7c61a1f60b8ffe081c1285b25535e2b84c79f2ac4cc3d58ca3fc231613a",
-      "failures": 7,
-      "nextAttemptAt": "2026-12-10T10:07:39+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the timeline: it states Li Lu spent a year studying Buffett *before* borrowing money to buy his first stock, whereas the source text (s4) indicates he studied for a year and then bought the stock 'a year later', implying a two-year gap fr"
+      "failures": 8,
+      "nextAttemptAt": "2026-12-15T02:06:51+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the speaker's identity: it states 'Li Lu began his speech by recalling Warren Buffett's lecture', whereas the source text (s4) clearly indicates that 'Warren's lecture changed my life', implying the speaker is Li Lu reflecting on Buffett'"
     },
     "lilu-125203fafce23f": {
       "at": "2026-12-10T09:08:46+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-12T02:05:40+00:00"
+  "updatedAt": "2026-12-12T02:06:51+00:00"
 }
