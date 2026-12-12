@@ -646,12 +646,12 @@
       "reason": "ValueError: Bilingual editorial review: The content claims Buffett raised money for Hillary Clinton in the 2016 elections (s193), but the provided transcript excerpt only states he 'raised a lot of money' and 'spoke out... for Hillary', without explicitly confirming the donation aspect or the specific year 2016 within the visible text snippet. The translation "
     },
     "pabrai-80ac2772f94ba4": {
-      "at": "2026-12-09T02:23:58+00:00",
+      "at": "2026-12-12T08:51:33+00:00",
       "status": "retry",
       "inputHash": "13aa1ee6f43a048e56b259cfed50f497bc0e8337defe223690e99ece6d519885",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-12T02:23:58+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the '20-punch card' metaphor to Buffett; the source (s5) states 'Buffett talks about...', but the content section claims 'Pabrai references Buffett's metaphor', which is a misattribution of who proposed it. Pabrai did not invent this concept, and the source text clearly links it to"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T08:51:33+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains factual errors regarding the source text (s5). The source states John Arrillaga passed away 'two to three years ago', but the translation claims he is a friend of Charlie Munger's without verifying this specific relationship from the provided text, and more critic"
     },
     "vinall-c919ac8b6b58c4": {
       "at": "2026-12-12T02:14:40+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T08:51:12+00:00"
+  "updatedAt": "2026-12-12T08:51:33+00:00"
 }
