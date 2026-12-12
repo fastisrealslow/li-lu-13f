@@ -1080,12 +1080,12 @@
       "reason": "ValueError: Bilingual editorial review: The content section incorrectly claims Pabrai cited Enterprise Rent-A-Car's hiring strategy and GPA standards. The source text (s3, s4) mentions hiring smart students but does not reference 'GPA Standards' or explicitly state a 'hiring strategy' as the main point; it focuses on the mismatch between academic self-percepti"
     },
     "pabrai-a368a4ef14193f": {
-      "at": "2026-12-08T03:27:32+00:00",
+      "at": "2026-12-12T07:58:12+00:00",
       "status": "retry",
       "inputHash": "92dfe0c6e61567496dd2ce5c545da682075f0c7ff02b880bfac1a2cd16402306",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-11T03:27:32+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of 'inner circle' in s4 is rendered as 'core circles', which deviates from the canonical term 'inner circle' used in the source text context.; The English translation of 'turn offs' in s3 is translated as 'turn-offs', but the Chinese text uses 'turnoff' (singular) consistently; while not a factual"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-15T07:58:12+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s3) states Buffett identified 'four people out of those hundred' as exceptional/wonderful and 'four people' as turnoffs due to arrogance/ego. The summary claims Buffett could identify 'four individuals who became turnoffs', omitting the count of four exceptional individuals.; The source text (s4) specifi"
     },
     "pabrai-0c3b0137fc117b": {
       "at": "2026-12-09T18:58:22+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Copied source passage"
     }
   },
-  "updatedAt": "2026-12-12T07:56:49+00:00"
+  "updatedAt": "2026-12-12T07:58:12+00:00"
 }
