@@ -1192,12 +1192,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 100"
     },
     "pabrai-31dca9727a5159": {
-      "at": "2026-12-08T03:46:51+00:00",
+      "at": "2026-12-12T08:14:29+00:00",
       "status": "retry",
       "inputHash": "0a8e3c31f2753b01733ce418d4c919dbca9d007cf12dd69ee3b7817923bce61e",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-11T03:46:51+00:00",
-      "reason": "ValueError: Bilingual editorial review: s1 text contains a factual error: it mentions 'DJ Khaled' and his song 'All I Do Is Win', but the context is clearly about Mohnish Pabrai (a value investor), not DJ Khaled. This appears to be an unrelated hallucination or copy-paste error in the source text.; s1 text contains a factual error: it mentions Mohnish paying '"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-15T08:14:29+00:00",
+      "reason": "ValueError: Bilingual editorial review: s1 text contains a factual error: it mentions 'DJ Khaled' and his song 'All I Do Is Win', which is completely unrelated to the context of Mohnish Pabrai's appearance at Harvard Business School. The transcript should discuss Pabrai himself, not DJ Khaled.; s2 text is incomplete and cuts off mid-sentence ('He is'), making "
     },
     "pabrai-81c4cce972a1fc": {
       "at": "2026-12-12T07:52:09+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T08:14:01+00:00"
+  "updatedAt": "2026-12-12T08:14:29+00:00"
 }
