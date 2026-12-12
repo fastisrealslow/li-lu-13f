@@ -3737,12 +3737,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text claims Howard Marks warned that market participants overlook risks due to 'excessive optimism' leading to 'lagged reactions,' but this specific reasoning is not present in the provided source evidence (s6 and s7). The sources only list anomalies and note prices are high with few bargains; they do not con"
     },
     "marks-d02a84b5f6393d": {
-      "at": "2026-12-08T16:31:37+00:00",
+      "at": "2026-12-12T08:43:33+00:00",
       "status": "retry",
       "inputHash": "2915564da40cbde0264b335ffcc663501ec9cf2f19dc0808b60b42e18f5055e6",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T16:31:37+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text in `content.paragraphs[0]` incorrectly attributes a specific analogy to John Kenneth Galbraith ('without reliable methods for generating wealth, study would be intense...'). The source (`s1`, `s2`) only quotes Galbraith as saying 'There is nothing reliable to be learned about making money. If there were,"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T08:43:33+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of s0 contains a factual error: the source states Charlie Munger said 'It's not supposed to be easy', but the text incorrectly quotes it as 'It's not supposed to be easy. Anyone who finds it easy is stupid.' The second sentence is an interpretation, not a direct quote from Munger in this context.;"
     },
     "mclemore-db30e1e142df0a": {
       "at": "2026-12-09T18:41:33+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T08:43:09+00:00"
+  "updatedAt": "2026-12-12T08:43:33+00:00"
 }
