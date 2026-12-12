@@ -3745,12 +3745,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of s0 contains a factual error: the source states Charlie Munger said 'It's not supposed to be easy', but the text incorrectly quotes it as 'It's not supposed to be easy. Anyone who finds it easy is stupid.' The second sentence is an interpretation, not a direct quote from Munger in this context.;"
     },
     "mclemore-db30e1e142df0a": {
-      "at": "2026-12-09T18:41:33+00:00",
+      "at": "2026-12-12T20:38:21+00:00",
       "status": "retry",
       "inputHash": "07cc76962521672aeeb5153b47df025547262b62cbc19a879f30a4b9acb98058",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-12T18:41:33+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 2008"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T20:38:21+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English paraphrase incorrectly attributes the quote about 'weak economic data leads to financial turmoil...' to Anatole Kaletsky; the source text does not name the author of this specific summary.; The English paraphrase states that McLemore 'believes long-term prospects will benefit from reforms,' but the source onl"
     },
     "mclemore-1be34c42be484e": {
       "at": "2026-12-11T06:55:53+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T20:38:14+00:00"
+  "updatedAt": "2026-12-12T20:38:21+00:00"
 }
