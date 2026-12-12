@@ -3873,12 +3873,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'short selling carries extreme risks far exceeding its theoretical returns' as a direct argument; it describes the mechanics (unlimited losses vs. capped gains) and historical context without this explicit comparative conclusion.; The source text does not explicitly mention "
     },
     "marks-e20814ff0b86b8": {
-      "at": "2026-12-08T03:11:56+00:00",
+      "at": "2026-12-12T02:23:47+00:00",
       "status": "retry",
       "inputHash": "52e9abfa8198a2ead272705a76d49e8233f3a5896feeb85221512e6c617ad6e6",
-      "failures": 10,
-      "nextAttemptAt": "2026-12-11T03:11:56+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 11,
+      "nextAttemptAt": "2026-12-15T02:23:47+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese content incorrectly attributes the date of the memo to December 31, 2000. The source text (s0) explicitly states the memo is from Howard Marks but does not specify a date in the header; the title metadata says '2000-12-31', but the body text describes events occurring in late 1999 and early 2000 without confi"
     },
     "mclemore-435757d6a2be73": {
       "at": "2026-12-09T02:21:13+00:00",
@@ -4742,5 +4742,5 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     }
   },
-  "updatedAt": "2026-12-12T02:24:32+00:00"
+  "updatedAt": "2026-12-12T02:23:47+00:00"
 }
