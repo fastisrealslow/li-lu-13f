@@ -4113,12 +4113,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Iraq' as a cause for risk aversion; it only states 'concerns about the economy and Iraq', implying both were factors. The paraphrase correctly includes this but should be careful not to overstate the specific role of Iraq if the original is vague.; The source text says 'all securities co"
     },
     "marks-b834dc74a3b582": {
-      "at": "2026-12-08T17:04:03+00:00",
+      "at": "2026-12-12T20:38:48+00:00",
       "status": "retry",
       "inputHash": "9a7bd09212767de836cee7089b7b7563b0585013f886342624aac1a8fb82a7ef",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-11T17:04:03+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section invents a specific analogy between Ed Thorp's blackjack/card counting and convertible arbitrage that is not present in the provided source text (evidence s3, s4, s6). Source s4 mentions Thorp moving to convertible arbitrage but does not contain the detailed mechanistic com"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-15T20:38:48+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of the content section contains significant factual errors not present in the source text (evidence s3, s4, s6).; The translation incorrectly attributes the story of Ed Thorp and blackjack to Howard Marks as his own assertion or a direct analogy used by him in 'A Case in Point'. The source text (s"
     },
     "mclemore-41dc37ba8f99c2": {
       "at": "2026-12-09T18:57:12+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-12T20:38:47+00:00"
+  "updatedAt": "2026-12-12T20:38:48+00:00"
 }
