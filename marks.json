@@ -167474,7 +167474,7 @@
           "prevValue": 0
         },
         {
-          "ticker": "?LARKSPUR HEALTH ACQUISITION CORP",
+          "ticker": "LSPRU",
           "name": "LARKSPUR HEALTH ACQUISITION CORP",
           "cls": "COMMON STOCK",
           "cusip": "51724W206",
@@ -169948,7 +169948,7 @@
           "prevValue": 2328000
         },
         {
-          "ticker": "?LAVA MEDTECH ACQUISITION CORP",
+          "ticker": "LVAC",
           "name": "LAVA MEDTECH ACQUISITION CORP",
           "cls": "COMMON STOCK",
           "cusip": "519345102",
@@ -173164,7 +173164,7 @@
           "prevValue": 0
         },
         {
-          "ticker": "?LIBERTY RESOURCES ACQUISITION CORP",
+          "ticker": "LIBYW",
           "name": "LIBERTY RESOURCES ACQUISITION CORP",
           "cls": "WARRANT",
           "cusip": "53118A113",
@@ -454349,7 +454349,7 @@
         "source": "https://www.sec.gov/Archives/edgar/data/949509/0000949509-99-000002.txt",
         "filingDate": "1999-05-14",
         "sourceDigest": "1eeaea99ddf2addb0874fac2b6fc18db4d5df8c56e997b5d9ca128c16e7743fe",
-        "sourceHash": "92a967bf208b24c7812b94c215503aca9c409356e0f7c831fd071ce7306360a0",
+        "sourceHash": "7c017c5543f231f531a49ef20660a56691ec6e26f7a1a4e92c0c900ad5cedcbf",
         "status": "pending",
         "anchors": [
           {
@@ -454359,7 +454359,7 @@
             "price": 17.1875,
             "date": "1999-03-31",
             "currency": "USD",
-            "url": "https://query1.finance.yahoo.com/v8/finance/chart/EME?period1=0&period2=1797208420&interval=1d&events=splits",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/EME?period1=0&period2=1797241818&interval=1d&events=splits",
             "candidates": [
               1
             ]
@@ -454371,21 +454371,30 @@
             "price": 7.93759195804596,
             "date": "1999-03-31",
             "currency": "USD",
-            "url": "https://query1.finance.yahoo.com/v8/finance/chart/YZCAY?period1=0&period2=1797208420&interval=1d&events=splits",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/YZCAY?period1=0&period2=1797241818&interval=1d&events=splits",
             "candidates": [
               1
             ]
+          },
+          {
+            "ticker": "KEP",
+            "cusip": "500631106",
+            "filedPrice": 9.420408163265305,
+            "price": 12.6875,
+            "date": "1999-03-31",
+            "currency": "USD",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/KEP?period1=0&period2=1797241818&interval=1d&events=splits",
+            "candidates": []
           }
         ],
         "errors": [
           "LTVCQ: ValueError",
           "CDF: ValueError",
           "ULB: ValueError",
-          "SLI: ValueError",
-          "HMLD: ValueError",
-          "WAMUQ: ValueError"
+          "KCLC: ValueError",
+          "SLI: ValueError"
         ],
-        "normalizedHash": "92a967bf208b24c7812b94c215503aca9c409356e0f7c831fd071ce7306360a0"
+        "normalizedHash": "7c017c5543f231f531a49ef20660a56691ec6e26f7a1a4e92c0c900ad5cedcbf"
       },
       "1999 Q2": {
         "version": 1,
@@ -456063,7 +456072,7 @@
         "source": "https://www.sec.gov/Archives/edgar/data/949509/000094950922000001/4Q21_13F_OCMLP_XML.xml",
         "filingDate": "2022-02-14",
         "sourceDigest": "69654b94c7752763058c685f8bd6526dc22dbd3e0fcbdc84549b1ae0104ae657",
-        "sourceHash": "ebe1d4e0dadac5648ee70be4e12b747f841b41c09d094f28a35c12b92c5a1025",
+        "sourceHash": "2c85199c03da221a6c607e3d9a4f6b4450dce0b7a8d1d3219c2a02bbd421a739",
         "status": "verified",
         "factor": 1,
         "anchors": [
@@ -456131,7 +456140,7 @@
         "agreementCount": 5,
         "anchorCount": 5,
         "outlierTickers": [],
-        "normalizedHash": "ebe1d4e0dadac5648ee70be4e12b747f841b41c09d094f28a35c12b92c5a1025"
+        "normalizedHash": "2c85199c03da221a6c607e3d9a4f6b4450dce0b7a8d1d3219c2a02bbd421a739"
       },
       "2019 Q4": {
         "version": 1,
@@ -456772,11 +456781,11 @@
     "instrumentVerification": {
       "pendingQuarters": [],
       "errors": {},
-      "checkedAt": "2026-12-13T06:04:24.267235+00:00"
+      "checkedAt": "2026-12-13T09:50:15.210251+00:00"
     },
     "excludedValueQuarters": [],
     "coverage": {
-      "checkedAt": "2026-12-13T06:04:25Z",
+      "checkedAt": "2026-12-13T09:50:16Z",
       "missingQuarters": [
         "1999 Q3",
         "1999 Q4",
@@ -456802,15 +456811,15 @@
         "2008 Q2": "Legacy table reconciliation failed: 216/218 rows, $4249430000/$4290914000"
       },
       "attempts": {
-        "1999 Q3": 64,
-        "2001 Q3": 64,
+        "2005 Q4": 64,
+        "1999 Q4": 65,
         "2011 Q4": 64,
-        "2001 Q2": 64,
         "2004 Q2": 64,
-        "2008 Q2": 163,
-        "1999 Q4": 64,
-        "2003 Q3": 64,
-        "2005 Q4": 64
+        "1999 Q3": 65,
+        "2008 Q2": 164,
+        "2001 Q3": 64,
+        "2001 Q2": 65,
+        "2003 Q3": 64
       },
       "pendingRefreshQuarters": [
         "1999 Q1",
@@ -456848,7 +456857,7 @@
         "schemaVersion": 1,
         "cik": "949509",
         "checkedAt": "2026-12-12T07:49:01Z",
-        "attemptedAt": "2026-12-13T06:04:24Z",
+        "attemptedAt": "2026-12-13T09:50:15Z",
         "status": "checked",
         "indexes": {
           "2000/QTR2": {
@@ -457257,7 +457266,7 @@
       "VC",
       "XOP"
     ],
-    "lastUpdated": "2026-12-13T06:04:24Z",
+    "lastUpdated": "2026-12-13T09:50:15Z",
     "manager": "Oaktree Capital Management, L.P.",
     "notablePeople": [
       "Howard Marks"
