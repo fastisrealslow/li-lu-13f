@@ -702,12 +702,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "buffett-22ca2b1753bbf7": {
-      "at": "2026-12-09T18:57:21+00:00",
+      "at": "2026-12-13T09:44:38+00:00",
       "status": "retry",
       "inputHash": "c1511bc2269132e37165346e044bb5e43483a0c1aa2faa45ec1be2f4f6ec7608",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-12T18:57:21+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of s93 contains a factual error: it states Buffett consumes '26 or 2700' calories from foods that make him feel good. The source text (s93) actually says he gets his '26 or 2700 calories a day from things that make me feel good', implying the total daily intake is around 2,600-2,700 calories, with"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-16T09:44:38+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states Buffett consumes 700 calories from Coca-Cola 'daily' (daily), whereas the transcript (s91) only specifies this amount without a time frequency. The English translation mirrors this error.; The Chinese text claims the average person consumes 150 pounds of sugar 'annually' (yearly), but "
     },
     "buffett-b48d3fa3cf6de8": {
       "at": "2026-12-12T08:40:43+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the J.P. Morgan 2018 data to McLemore as her own finding ('J.P. Morgan 2018 data... she points out'), whereas the source (s1) presents this as an external fact cited by Lochstoer and Muir, not a direct observation by McLemore.; The Chinese text states 'despite an actual decline in "
     }
   },
-  "updatedAt": "2026-12-13T09:43:51+00:00"
+  "updatedAt": "2026-12-13T09:44:38+00:00"
 }
