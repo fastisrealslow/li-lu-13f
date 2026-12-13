@@ -4726,12 +4726,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the speaker's identity: it states 'Li Lu began his speech by recalling Warren Buffett's lecture', whereas the source text (s4) clearly indicates that 'Warren's lecture changed my life', implying the speaker is Li Lu reflecting on Buffett'"
     },
     "lilu-125203fafce23f": {
-      "at": "2026-12-10T09:08:46+00:00",
+      "at": "2026-12-13T09:02:05+00:00",
       "status": "retry",
       "inputHash": "9b691dbecc7b604c73fc804b72326f9077ccaad12a445dd269e2a555003432fa",
-      "failures": 5,
-      "nextAttemptAt": "2026-12-13T01:08:46+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 6,
+      "nextAttemptAt": "2026-12-16T09:02:05+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the death of Charlie Munger to Li Lu ('both Buffett and Munger passed away...'), whereas the source (s0) states 'Charlie and Warren both passed away', implying only Buffett's death is being referenced in the immediate context or misidentifying the deceased.; The English text claims"
     },
     "pabrai-2c0d2cffb6e74b": {
       "at": "2026-12-10T09:12:07+00:00",
@@ -4750,5 +4750,5 @@
       "reason": "ValueError: Unsupported numerical claim: 11"
     }
   },
-  "updatedAt": "2026-12-13T09:01:34+00:00"
+  "updatedAt": "2026-12-13T09:02:05+00:00"
 }
