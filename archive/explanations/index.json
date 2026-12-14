@@ -1352,12 +1352,12 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The text claims Agarwal clarified a misunderstanding by Pabrai about his own abilities, but the source (s3) shows Pabrai asking if Agarwal's skills are genetic; Agarwal answers 'No' and attributes his ability to upbringing, not correcting a prior misconception.; Factual error: The text states Agarwal exper"
     },
     "pabrai-18c92ff6cf0411": {
-      "at": "2026-12-11T06:34:48+00:00",
+      "at": "2026-12-14T22:07:27+00:00",
       "status": "retry",
       "inputHash": "7d10c52179c247f4c7294163bc2bbe9a2f7fc068aefe1f75c735cdc4d6b51c80",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-14T06:34:48+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a critical factual error: it states Buffett would 'bribe himself', whereas the source text (s3) clearly attributes the bribery to Warren Buffett ('Buffett was willingly taking bribes').; The English translation incorrectly claims Pabrai's net worth exceeded $80 mi"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-17T22:07:27+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 1700"
     },
     "pabrai-0fc40bd3353d10": {
       "at": "2026-12-12T02:55:15+00:00",
@@ -4758,5 +4758,5 @@
       "reason": "ValueError: No audio obtained"
     }
   },
-  "updatedAt": "2026-12-14T22:06:26+00:00"
+  "updatedAt": "2026-12-14T22:07:27+00:00"
 }
