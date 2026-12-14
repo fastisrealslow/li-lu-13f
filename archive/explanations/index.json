@@ -1104,12 +1104,12 @@
       "reason": "ValueError: Unsupported numerical claim: 500"
     },
     "pabrai-58b2cd1ba68941": {
-      "at": "2026-12-11T07:15:30+00:00",
+      "at": "2026-12-14T22:41:29+00:00",
       "status": "retry",
       "inputHash": "7df9309a6c69f755d883fd174544d687a4eba7aac6b667b98eb8876ce26c7493",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-14T07:15:30+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Rakesh Jhunjhunwala' or describe his 'split-brain' trading style; this is an invented example.; The source text does not contain the phrase 'high hit rate paradox'; this is an invented concept.; The source text does not state that See's Candies, Coca-Cola, etc., were 'non-rational no-bra"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-17T22:41:29+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'high hit rate paradox' (s10, s12, s13); the content describes a low hit rate (3%) and its implications, which contradicts the claim of a 'high hit rate'.; The source states Buffett's hit rate is 3% over ~400 bets (s10), but the summary claims it is 'far below what most would expect as a "
     },
     "pabrai-c601c5640111d6": {
       "at": "2026-12-11T06:50:34+00:00",
@@ -4758,5 +4758,5 @@
       "reason": "ValueError: No audio obtained"
     }
   },
-  "updatedAt": "2026-12-14T22:39:26+00:00"
+  "updatedAt": "2026-12-14T22:41:29+00:00"
 }
