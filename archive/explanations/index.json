@@ -452,12 +452,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly translates 'Swallow King' as 'Small Appliances brands like Swallow King'. The Chinese source says 'small appliances', but the brand name is explicitly 'Xiao Bang Wang' (Little King), not a generic description. While 'Xiao Bang Wang' is a known brand, translating it as 'Small Appliances brands"
     },
     "greenberg-6ffab78b7040e3": {
-      "at": "2026-12-11T06:19:26+00:00",
+      "at": "2026-12-14T21:50:52+00:00",
       "status": "retry",
       "inputHash": "b456036ff1b37cf34edfad5075c65e756686ff7a37ac1ebfd351701f188dfdc7",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-14T06:19:26+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-17T21:50:52+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'perhaps only one possible takeover event' whereas the source says 'maybe one takeover of a position we've owned', implying uncertainty about the specific count rather than describing it as 'possible'.; The phrase 'best revenge on the stock being neglected' is a direct translation of t"
     },
     "hawkins-4bfffa4e8bf77c": {
       "at": "2026-12-12T03:02:16+00:00",
@@ -4758,5 +4758,5 @@
       "reason": "ValueError: No audio obtained"
     }
   },
-  "updatedAt": "2026-12-14T21:50:49+00:00"
+  "updatedAt": "2026-12-14T21:50:52+00:00"
 }
