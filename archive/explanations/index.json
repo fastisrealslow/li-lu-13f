@@ -1936,12 +1936,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states '2013' as the year of the first Baidu investment, while the source (s0) explicitly says '2012'.; The English text incorrectly uses 'Vinall' instead of the canonical name 'Vinall' (which matches the provided canonical list, but the Chinese translation uses 2013 instead of 2012).; Correc"
     },
     "pabrai-1e956456cad67c": {
-      "at": "2026-12-11T07:11:36+00:00",
+      "at": "2026-12-14T22:43:48+00:00",
       "status": "retry",
       "inputHash": "067c627cd69870aa6bfc7d791a2ec58805940a9dbe1a08b37da77713f9f9c1e4",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-14T07:11:36+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'David Hawkins' or his theory regarding 'muscular reactions' to lying; it only mentions reading a book by 'a new age guy in Arizona, David Hawkins' without confirming the specific scientific claims attributed to him.; The source text does not explicitly state that the impact of lies versu"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-17T22:43:48+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s2, s3, s4) does not mention 'trust' as a core mental model; the content section incorrectly claims Pabrai focused on distinguishing lies from truth and cites Hawkins' theory regarding muscle weakness when lying. While the source discusses lies vs truth and Hawkins, it does not explicitly link this to 't"
     },
     "pabrai-d1dea134078fdc": {
       "at": "2026-12-12T08:38:38+00:00",
@@ -4758,5 +4758,5 @@
       "reason": "ValueError: No audio obtained"
     }
   },
-  "updatedAt": "2026-12-14T22:43:38+00:00"
+  "updatedAt": "2026-12-14T22:43:48+00:00"
 }
