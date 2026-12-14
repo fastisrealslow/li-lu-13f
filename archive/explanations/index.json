@@ -590,12 +590,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it states 'final price reached only $650,000' (implying the final bid was low), whereas the source text says the bidding ended at $650,000 which was 'less than one-third of our budget', implying the *bidder's* expectation was higher. The translation phrasing is slightly m"
     },
     "vinall-b8757c659b8401": {
-      "at": "2026-12-11T06:28:57+00:00",
+      "at": "2026-12-14T22:18:15+00:00",
       "status": "retry",
       "inputHash": "259588b8fb80deba3028e4c0bb289884be1df032ee261719c328e81644d70917",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-14T06:28:57+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-17T22:18:15+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese translation incorrectly attributes the quote about ACA-BP's profitability and dividend capability to 'Rob Vinall' as a direct statement of his logic, whereas the source text presents this as Rob Vinall's explanation (indirect speech). The phrasing 'In his letter... clarifies...' is accurate, but the subsequen"
     },
     "buffett-0dffc205cf0707": {
       "at": "2026-12-11T07:19:38+00:00",
@@ -4758,5 +4758,5 @@
       "reason": "ValueError: No audio obtained"
     }
   },
-  "updatedAt": "2026-12-14T22:18:05+00:00"
+  "updatedAt": "2026-12-14T22:18:15+00:00"
 }
