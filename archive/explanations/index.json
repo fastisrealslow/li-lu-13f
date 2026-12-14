@@ -2306,12 +2306,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 1.45"
     },
     "buffett-5ac84a1f6e89c4": {
-      "at": "2026-12-11T06:42:29+00:00",
+      "at": "2026-12-14T22:12:33+00:00",
       "status": "retry",
       "inputHash": "ef31d06c81472ba7b921f9efbc58c0edb39848d7b365ad990e252b3f3dcd2d52",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-14T06:42:29+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English paragraph contains factual errors regarding the source text: it misattributes the quote 'over time, however, stock prices and intrinsic value almost invariably converge' to Buffett when the source (s8) attributes this exact sentence to Charlie Munger ('I believe that has been true at Berkshire').; The English"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-17T22:12:33+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text contains a factual error regarding the S&P 500 return: it claims '9.9%' for the period 1965-2014, whereas Evidence s6 explicitly states this figure applies to the period starting in 1979 (when accounting rules changed). The source does not provide an S&P 500 figure for 1965-1978.; The Chinese text incorr"
     },
     "buffett-3d2de219cbd196": {
       "at": "2026-12-12T08:51:35+00:00",
@@ -4758,5 +4758,5 @@
       "reason": "ValueError: No audio obtained"
     }
   },
-  "updatedAt": "2026-12-14T22:11:49+00:00"
+  "updatedAt": "2026-12-14T22:12:33+00:00"
 }
