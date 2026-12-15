@@ -492,12 +492,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "buffett-7177025720de85": {
-      "at": "2026-12-12T02:04:49+00:00",
+      "at": "2026-12-15T16:55:48+00:00",
       "status": "retry",
       "inputHash": "69abb8c8071120fbb3e18b06656133c2bff3deaadf67b3f041f399ae4f5fadcd",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T02:04:49+00:00",
-      "reason": "ValueError: Bilingual editorial review: The content claims Buffett clarified the definition of operating earnings as 'approximately $8 billion' based on s6 and s8. However, s6 states he reported 'a little over $8 billion', while s8 says it 'came it at about $8 billion'. The Chinese text presents this as a single definitive clarification rather than reporting h"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-18T16:55:48+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states that the exclusion of capital gains is 'not mandated by GAAP but rather for the sake of their discussion'. Source s6 explicitly says this exclusion is 'required under GAAP', contradicting the claim that it is not a GAAP requirement.; The English text claims Buffett 'speculated' that ea"
     },
     "duan-f6089c3187bde2": {
       "at": "2026-10-18T01:38:43+00:00",
@@ -4758,5 +4758,5 @@
       "reason": "ValueError: No audio obtained"
     }
   },
-  "updatedAt": "2026-12-15T16:55:47+00:00"
+  "updatedAt": "2026-12-15T16:55:48+00:00"
 }
