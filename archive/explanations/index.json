@@ -1272,12 +1272,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states Buffett's aunt Alice collected money from the racetrack window; source s1 says she collected winning tickets and gave them to Warren.; The English text claims Pabrai 'endorsed' quantitative screening, but sources only report his description of Buffett's methods without explicit endorse"
     },
     "pabrai-2dadcddfebe9d5": {
-      "at": "2026-12-12T08:04:11+00:00",
+      "at": "2026-12-15T17:16:41+00:00",
       "status": "retry",
       "inputHash": "2c705de2bd89c5a4ab38a2e8ae4e80b62b957162a4a74675e8e7463c78d0f4f6",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T08:04:11+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s8) does not mention 'MasterCard' specifically; it uses 'a business like MasterCard' as a hypothetical example ('If you look at a business like MasterCard...'), implying the speaker is using it as an illustrative case rather than stating a fact about MasterCard's specific financial metrics. The summary p"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-18T17:16:41+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 50"
     },
     "pabrai-801d184237a3d3": {
       "at": "2026-12-14T22:47:15+00:00",
@@ -4758,5 +4758,5 @@
       "reason": "ValueError: No audio obtained"
     }
   },
-  "updatedAt": "2026-12-15T17:16:35+00:00"
+  "updatedAt": "2026-12-15T17:16:41+00:00"
 }
