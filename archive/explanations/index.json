@@ -1784,12 +1784,12 @@
       "reason": "ValueError: Unsupported numerical claim: 12"
     },
     "pabrai-73536d0821810e": {
-      "at": "2026-12-12T08:33:03+00:00",
+      "at": "2026-12-15T20:08:29+00:00",
       "status": "retry",
       "inputHash": "cff9da5391eb0f78812fb1f177e1863f064015009ae576142a2c23acc86e7704",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T08:33:03+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s2) does not mention 'Mr. Bhuwania' or attribute any role to him; only Mr. Dhanuka is thanked alongside Pabrai.; The source text (s2) states the mentors have persevered for '27 years', but the provided context does not explicitly define this duration as a specific fact requiring correction, though it is "
+      "failures": 13,
+      "nextAttemptAt": "2026-12-18T20:08:29+00:00",
+      "reason": "ValueError: Bilingual editorial review: The section claims 'the phrase cloning is good does not appear in this text', but evidence s2 explicitly states: 'Thank you, Mr. Pabrai, for the lessons we learned in Omaha, Circle of Competence and cloning is good.' This is a factual error regarding source content.; The section asserts 'cloning is good' is absent from t"
     },
     "pabrai-f5fcff5c4d79a8": {
       "at": "2026-12-15T17:15:22+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T20:08:28+00:00"
+  "updatedAt": "2026-12-15T20:08:29+00:00"
 }
