@@ -4065,12 +4065,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly translates 'strike out too often' as 'strike out too often' (redundant) and misinterprets the metaphor. The source says managers exit because they have 'too many losers', not that they literally strike out. The translation should clarify this is about having to"
     },
     "marks-bc1dda168f409b": {
-      "at": "2026-12-12T02:34:35+00:00",
+      "at": "2026-12-15T20:19:09+00:00",
       "status": "retry",
       "inputHash": "a82b6ae77a1064298bec32e481ebe0bff1534c5a9d5a2ea02421af3e019a77f9",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-15T02:34:35+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 2008"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-18T20:19:09+00:00",
+      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "mclemore-169ce8b084c870": {
       "at": "2026-12-12T20:42:26+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T20:17:57+00:00"
+  "updatedAt": "2026-12-15T20:19:09+00:00"
 }
