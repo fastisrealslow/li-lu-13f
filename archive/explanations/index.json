@@ -795,12 +795,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "pabrai-bc7ec8286850d8": {
-      "at": "2026-12-12T02:12:34+00:00",
+      "at": "2026-12-15T17:05:40+00:00",
       "status": "retry",
       "inputHash": "50f8d144e9779d0c6043ed45952a3d034c934d5f125463555e25b6d86031cbbb",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-15T02:12:34+00:00",
-      "reason": "ValueError: Unsupported scaled numerical claim: 5"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-18T17:05:40+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s4) ends abruptly at 'let us' without completing the sentence about investment returns; however, s5 begins with 'say 7 or 8% a year', which is consistent and does not constitute an invented claim.; The source text (s6) cuts off mid-sentence ('Other than me and a handful of people like Esther and Abhijit,"
     },
     "buffett-63e629862df341": {
       "at": "2026-12-12T21:12:37+00:00",
@@ -4758,5 +4758,5 @@
       "reason": "ValueError: No audio obtained"
     }
   },
-  "updatedAt": "2026-12-15T17:05:33+00:00"
+  "updatedAt": "2026-12-15T17:05:40+00:00"
 }
