@@ -4081,12 +4081,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'bargains' in the summary is accurate to the source text ('stocks are bargains'), but the Chinese translation uses ' bargain' (which implies a single item) instead of the plural form ' Bargain' or ' Bargain' to match the context of multiple stocks. However, since the instruction allows for styl"
     },
     "marks-05b38067d482db": {
-      "at": "2026-12-12T02:11:27+00:00",
+      "at": "2026-12-15T17:00:22+00:00",
       "status": "retry",
       "inputHash": "c059d951b763be37ac7080839d7e7324bce04c6610655c0e672c589837bb46f7",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-15T02:11:27+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English paraphrase incorrectly attributes the quote about 'improbable disasters' to Nassim Nicholas Taleb's 'Fooled by Randomness', whereas the source text (s25) only mentions this concept as Howard Marks' own definition ('what I call the “improbable disaster”') and cites Taleb separately.; The English paraphrase cla"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-18T17:00:22+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text contains a factual error in the final sentence: it states 'risk is neither quantifiable nor predictable prospectively', which contradicts the source (s27) that says risk is subjective and unquantifiable prospectively but implies predictability is the issue, not total impossibility of any prediction. The "
     },
     "marks-2b0acf3944f6ef": {
       "at": "2026-12-12T02:10:58+00:00",
@@ -4758,5 +4758,5 @@
       "reason": "ValueError: No audio obtained"
     }
   },
-  "updatedAt": "2026-12-15T16:59:58+00:00"
+  "updatedAt": "2026-12-15T17:00:22+00:00"
 }
