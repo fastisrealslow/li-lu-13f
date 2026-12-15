@@ -4057,12 +4057,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it states Tom Kite 'won over $7.2 million' but omits the critical context that this was his career total, not just up to the major win mentioned in the source text which highlights his record 'up to that time'.; The English translation incorrectly summarizes Marks' philos"
     },
     "marks-b86a61b70ef225": {
-      "at": "2026-12-12T08:43:09+00:00",
+      "at": "2026-12-15T17:59:58+00:00",
       "status": "retry",
       "inputHash": "7fc1e0d2f279a2694111c9f149468f552938f7025a4054c103dd8c3a70d34695",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-15T08:43:09+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese translation of 'high yield bonds' as '20 or 25 years ago' is a grammatical error; it should be 'when he first managed high-yield bonds 20 or 25 years ago'.; The phrase 'out of the game' in the English text is correctly translated, but the Chinese version uses 'game' twice ('loser's game', 'out of the game'), "
+      "failures": 12,
+      "nextAttemptAt": "2026-12-18T17:59:58+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly translates 'strike out too often' as 'strike out too often' (redundant) and misinterprets the metaphor. The source says managers exit because they have 'too many losers', not that they literally strike out. The translation should clarify this is about having to"
     },
     "marks-bc1dda168f409b": {
       "at": "2026-12-12T02:34:35+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T17:58:48+00:00"
+  "updatedAt": "2026-12-15T17:59:58+00:00"
 }
