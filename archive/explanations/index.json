@@ -3833,12 +3833,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of the date for 'You Can't Predict' is incorrect: it should be November 20, 2001, not just 'November 20, 2001' without context or formatting issues. However, the main issue is the misrepresentation of Marks' stance.; The content claims Marks 'opposes views stating bull markets do not last forever'"
     },
     "marks-3c656ae75a63ce": {
-      "at": "2026-12-12T02:21:45+00:00",
+      "at": "2026-12-15T20:05:37+00:00",
       "status": "retry",
       "inputHash": "27a1763d942be20c8c515e8ea1c00fc458757c054c81d339183150b07488eb2e",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-15T02:21:45+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English paragraph contains a factual error: it states Bogle's quote is 'after sixty years in business', but source s1 specifies 'after 60 years'. While numerically identical, the phrasing 'in business' is a slight deviation from the source's 'in the business', which could be flagged for strict fidelity.; The English "
+      "failures": 12,
+      "nextAttemptAt": "2026-12-18T20:05:37+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English paragraph contains factual inaccuracies regarding the source text. It claims Marks 'supports this claim by citing' a NYT article about Bogle as if Marks is the one making the primary argument based on that citation. In reality, Marks states his own observation ('That's a simple sentence but one with significa"
     },
     "marks-159247340c6388": {
       "at": "2026-12-14T22:28:12+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T20:05:18+00:00"
+  "updatedAt": "2026-12-15T20:05:37+00:00"
 }
