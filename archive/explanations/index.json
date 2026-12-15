@@ -718,12 +718,12 @@
       "reason": "ValueError: Unsupported numerical claim: 3%"
     },
     "buffett-93d809e47b192e": {
-      "at": "2026-12-12T08:57:28+00:00",
+      "at": "2026-12-15T20:36:42+00:00",
       "status": "retry",
       "inputHash": "5cb5bd7ff80bba09e4615146a3625e7af29086b53e5fdec573223c077739edef",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T08:57:28+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text claims the section records 'meeting proceedings' (meeting flow) rather than Buffett's direct opinions. This is factually incorrect based on s28 where Buffett directly quotes his own philosophy ('owner-partners', 'managing partners') and implicitly supports the partnership concept, which relates to the pr"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-18T20:36:42+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English paragraph contains factual errors regarding the source text: it claims Buffett 'reiterated' a shareholder rights structure and 'adhered to separation of control and operation' as if these were explicit statements by him in the provided transcript. The source (s28) only quotes Fried's description of the partne"
     },
     "buffett-5fd3188639a7cb": {
       "at": "2026-12-15T17:24:26+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T20:36:04+00:00"
+  "updatedAt": "2026-12-15T20:36:42+00:00"
 }
