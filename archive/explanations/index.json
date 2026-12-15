@@ -3041,12 +3041,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of the heading contains a factual error: it incorrectly states 'deterministic rules comparable to those in physics.' The source text (s3) explicitly contrasts economics with 'real' sciences like physics by noting that unlike physics, economics has 'no rules that one can count on to consistently pr"
     },
     "marks-feeacb8823121d": {
-      "at": "2026-12-12T08:03:59+00:00",
+      "at": "2026-12-15T20:07:10+00:00",
       "status": "retry",
       "inputHash": "e5e52bfa60452a421610cde2368773fbe847383ffa6fa5eaec9f62594787c44f",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T08:03:59+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the source content (paragraph) is significantly longer than the allowed limit of 160 characters per correction. The provided text exceeds this constraint by a large margin.; The Chinese translation contains specific interpretive phrases (e.g., 'capital exhaustion', 'upside infinity') that are n"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-18T20:07:10+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Marks warns that excessive leverage 'significantly reduces the likelihood of surviving downturns' (overstates the source's claim about probability reduction).; The Chinese text states investors may erroneously conclude risk assumptions were 'overly conservative', whereas the source says they appea"
     },
     "marks-6a1195ae7f8bbb": {
       "at": "2026-12-12T20:31:17+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T20:05:37+00:00"
+  "updatedAt": "2026-12-15T20:07:10+00:00"
 }
