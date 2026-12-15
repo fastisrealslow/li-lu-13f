@@ -4521,12 +4521,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'best-selling candy bar' incorrectly uses the hyphenated form 'best-selling' where standard usage prefers 'best-selling' as an adjective modifying a noun; however, the source text actually contains 'best-selling', so this is not an error. Re-evaluating: The phrase 'best-selling candy bar' is gr"
     },
     "marks-b11ef300a404cf": {
-      "at": "2026-12-12T03:03:32+00:00",
+      "at": "2026-12-15T20:41:55+00:00",
       "status": "retry",
       "inputHash": "d47eba5a290fa900f82fb967e7d802654a9f0d9d6546a10e16d2108826247164",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-15T03:03:32+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text in the 'paragraphs' section contains a factual error regarding the definition of incentive fees. The source (s4) states that fixed fees covered expenses and incentive fees were the 'hoped-for brass ring' (a metaphor for the ultimate goal), but the generated English text incorrectly defines incentive fees"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-18T20:41:55+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the content section misquotes the source text. The source (s4) states managers offered the 'hoped-for brass ring' as an incentive fee, not that it was a driver of returns for managers. The translation incorrectly frames this as performance bonuses being the critical drivers.; The English transl"
     },
     "mclemore-f83d00a61891f4": {
       "at": "2026-12-12T21:15:29+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T20:41:29+00:00"
+  "updatedAt": "2026-12-15T20:41:55+00:00"
 }
