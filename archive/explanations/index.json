@@ -4297,12 +4297,12 @@
       "reason": "ValueError: Unsupported numerical claim: -45%"
     },
     "mclemore-f7019c2b110482": {
-      "at": "2026-12-12T07:59:45+00:00",
+      "at": "2026-12-15T20:41:29+00:00",
       "status": "retry",
       "inputHash": "c21d1ccc2c72a752f253ade9abd7324ea8ed9e65ee16f367dbceb86ca0c84ec6",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-15T07:59:45+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states the S&P 500 achieved a '221% total return' from Feb 28, 2009 to Q2 2015. The source (s2) says it achieved a '221% total return', but historically and contextually, this figure represents the cumulative return over that period (approx. 3x growth), not an annualized rate or a literal gai"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-18T20:41:29+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text claims the S&P 500 achieved a '221% total return' from Feb 28, 2009 to the recent quarter end. The source (s2) states the S&P 500 achieved a '221% total return', but it does not explicitly link this percentage to the specific time period mentioned in the Chinese text ('from February 28, 2009 through the "
     },
     "marks-4ec6eeb131b75c": {
       "at": "2026-12-12T20:31:03+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T20:36:42+00:00"
+  "updatedAt": "2026-12-15T20:41:29+00:00"
 }
