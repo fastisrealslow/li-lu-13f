@@ -2234,12 +2234,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "hawkins-07ba7351c5c8c9": {
-      "at": "2026-12-12T08:56:37+00:00",
+      "at": "2026-12-15T20:05:01+00:00",
       "status": "retry",
       "inputHash": "28f771b0e61a10ef0244a7223b6669523c73b870af745ae71f6edbbd8c140f94",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T08:56:37+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states '1990s investment in the Washington Post Company' while the source (s6) indicates Graham Holdings invested in Washington Post in the mid-to-late 2000s and previously in the 1990s but specifically mentions investing in it back in the 1990s as a separate entity from the later Washington "
+      "failures": 13,
+      "nextAttemptAt": "2026-12-18T20:05:01+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that XFINITY's contribution is 'not detailed' or that only 'two main unlisted sources' are mentioned; it cuts off mid-sentence ('comes from two main things:'), making the claim about unlisted sources an over-interpretation.; The source states value comes from 'two main things' bu"
     },
     "buffett-a281a253c85fdf": {
       "at": "2026-12-13T09:02:48+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T20:04:03+00:00"
+  "updatedAt": "2026-12-15T20:05:01+00:00"
 }
