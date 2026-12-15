@@ -654,12 +654,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains factual errors regarding the source text (s5). The source states John Arrillaga passed away 'two to three years ago', but the translation claims he is a friend of Charlie Munger's without verifying this specific relationship from the provided text, and more critic"
     },
     "vinall-c919ac8b6b58c4": {
-      "at": "2026-12-12T02:14:40+00:00",
+      "at": "2026-12-15T16:59:49+00:00",
       "status": "retry",
       "inputHash": "5af4c68010fe5d16e180b31a59d9e58951db06672d9fbd70506aed811829e319",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T02:14:40+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 4"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-18T16:59:49+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'high-net-worth individuals' or the concept of 'efficiency'; this is an editorial interpretation not grounded in the ASR.; The source states Buffett's meeting was his 'final', but provides no evidence for why it is final (e.g., retirement), making the claim speculative without further con"
     },
     "buffett-d5e534b6a5c51f": {
       "at": "2026-12-15T16:57:57+00:00",
@@ -4758,5 +4758,5 @@
       "reason": "ValueError: No audio obtained"
     }
   },
-  "updatedAt": "2026-12-15T16:59:17+00:00"
+  "updatedAt": "2026-12-15T16:59:49+00:00"
 }
