@@ -1720,12 +1720,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1%"
     },
     "pabrai-7b7fa2ae604775": {
-      "at": "2026-12-12T08:26:16+00:00",
+      "at": "2026-12-15T20:01:03+00:00",
       "status": "retry",
       "inputHash": "f58250303d97eb5facb233f7c8a0f1454ad019b17d5ae1335c529d052ecb891f",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T08:26:16+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Ashok solved past papers for 'approximately 30 years twice', whereas the source text (s15) explicitly says he solved them for '30 years twice' without the qualifier 'approximately', and clarifies the gap was 'many weeks', not implying a "
+      "failures": 13,
+      "nextAttemptAt": "2026-12-18T20:01:03+00:00",
+      "reason": "ValueError: Bilingual editorial review: Factual error in s15: The source states Ashok solved papers over '30 years' (s15 ends with 'So he solved every past JEE paper for 30'), but the context implies a short gap before the 2010 exam, not three decades of study.; Factual error in s15: The source says Ashok spent 'eight hours or something' daily (s15), whereas t"
     },
     "pabrai-6295b96a9b0552": {
       "at": "2026-12-15T17:53:56+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T20:00:53+00:00"
+  "updatedAt": "2026-12-15T20:01:03+00:00"
 }
