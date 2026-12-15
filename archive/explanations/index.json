@@ -1928,12 +1928,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding Peter Lynch's book titles. It translates 'Up on Wall Street' and 'Beating the Street', but the source text (s6) explicitly states Mohnish read 'Wall Street' and 'Beating the Street'. The title 'Up on Wall Street' is incorrect based on the"
     },
     "vinall-c12bae3cc1e659": {
-      "at": "2026-12-11T06:21:18+00:00",
+      "at": "2026-12-15T16:53:19+00:00",
       "status": "retry",
       "inputHash": "4ca6e3a0857d06c74dde6a50b3aefc28e8ad8b399354f392f613d090278df977",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-14T06:21:18+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states '2013' as the year of the first Baidu investment, while the source (s0) explicitly says '2012'.; The English text incorrectly uses 'Vinall' instead of the canonical name 'Vinall' (which matches the provided canonical list, but the Chinese translation uses 2013 instead of 2012).; Correc"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-18T16:53:19+00:00",
+      "reason": "ValueError: Bilingual editorial review: Author name mismatch: Source s0 uses 'Rob Vinall', but content zh/en attributes to 'Rob Vinall' (correct) while the prompt's canonical list includes 'Rob Vinall'. However, the source text itself says 'Rob Vinall'. The content section repeats 'Vinall' in English but 'Rob Vinall' in Chinese. This is a minor inconsistency b"
     },
     "pabrai-1e956456cad67c": {
       "at": "2026-12-14T22:43:48+00:00",
@@ -4758,5 +4758,5 @@
       "reason": "ValueError: No audio obtained"
     }
   },
-  "updatedAt": "2026-12-15T16:53:08+00:00"
+  "updatedAt": "2026-12-15T16:53:19+00:00"
 }
