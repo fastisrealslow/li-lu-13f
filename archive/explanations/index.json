@@ -2668,12 +2668,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese content introduces the example of 'fire insurance' (e.g., 'with fire insurance as an example'), which is absent from all provided source texts (s0, s1, s2). The English content correctly limits examples to rent control.; The Chinese content contains a translation error: it translates 'occupants' as 'occupant'"
     },
     "marks-634492e880737b": {
-      "at": "2026-12-12T08:39:13+00:00",
+      "at": "2026-12-15T17:54:18+00:00",
       "status": "retry",
       "inputHash": "52be25d256367455039c27902eacf93f3a317c5103fe48fe6a3357ce5bdd691d",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-15T08:39:13+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text claims the core lesson is 'asset mismatch and digital interconnectivity' rather than Howard Marks' views. However, the source text (s1, s2, s7) does not mention Howard Marks or his arguments; this is an external attribution not found in the provided evidence.; The English text states SVB's deposits grew "
+      "failures": 12,
+      "nextAttemptAt": "2026-12-18T17:54:18+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it states the bond value fell by '$21 billion', whereas source s1 explicitly says 'down $21 billion' but the context implies this is the loss amount. However, the more critical issue is that the text claims SVB sold bonds to meet withdrawals, causing them to be reclassifi"
     },
     "marks-2bc1ddf3b547f3": {
       "at": "2026-12-15T17:06:46+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T17:54:15+00:00"
+  "updatedAt": "2026-12-15T17:54:18+00:00"
 }
