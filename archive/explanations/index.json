@@ -1168,12 +1168,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "buffett-2d755ae6f4137c": {
-      "at": "2026-12-12T02:46:36+00:00",
+      "at": "2026-12-15T17:53:03+00:00",
       "status": "retry",
       "inputHash": "62fb8ead1e8e910db33c1c12750360c6d520fecbdbadf4dfb9b1c0b1f11b37ab",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T02:46:36+00:00",
-      "reason": "ValueError: Bilingual editorial review: The provided content is grounded in evidence s150-s152 regarding the shoe industry and management quality. However, the section title 'Natural Disaster Risks and Underwriting Capacity' (zh: 1994 1994 Berkshire Hathaway Annual Meeting) does not match the topic of the evidence or the content.; The content claims to address"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-18T17:53:03+00:00",
+      "reason": "ValueError: Bilingual editorial review: The section title 'Natural Disaster Risks and Underwriting Capacity' is completely unrelated to the provided transcript content (shoe industry management), which constitutes a factual error in attribution.; The evidence IDs ['s150', 's151', 's152'] are correctly linked to the shoe industry discussion, but the section tit"
     },
     "pabrai-700b304a279285": {
       "at": "2026-12-12T21:13:02+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T17:52:59+00:00"
+  "updatedAt": "2026-12-15T17:53:03+00:00"
 }
