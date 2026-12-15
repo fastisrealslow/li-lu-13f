@@ -3497,12 +3497,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the radio commentator's quote to 'Oaktree Capital Management, L.P. All Rights Reserved' as part of the expert's speech; the source (s5) indicates this is a copyright notice for the article itself, not the expert's words.; The Chinese translation of s3 misrepresents the original tex"
     },
     "mclemore-91da59523b1f9c": {
-      "at": "2026-12-11T07:18:59+00:00",
+      "at": "2026-12-15T17:23:06+00:00",
       "status": "retry",
       "inputHash": "30bd13db233f614f681e7c6036d71e876d104a832e04b7fe28c509561be4ddb0",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-14T07:18:59+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly states that Delta's free cash flow yield is 'well over 100%'. The source text (e0) says it is 'well over 100% higher' than the average S&P industrial yield of 5%. This implies a yield around 105-120%, not a literal 100%+ yield. The translation omits the compara"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-18T17:23:06+00:00",
+      "reason": "JSONDecodeError: Expecting ',' delimiter: line 14 column 5 (char 5285)"
     },
     "marks-d39edc8226b5ec": {
       "at": "2026-12-12T02:48:26+00:00",
@@ -4758,5 +4758,5 @@
       "reason": "ValueError: No audio obtained"
     }
   },
-  "updatedAt": "2026-12-15T17:22:37+00:00"
+  "updatedAt": "2026-12-15T17:23:06+00:00"
 }
