@@ -1440,12 +1440,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section misrepresents Pabrai's criteria. The source text (s6) states he looks for a manager with assets co-invested alongside him ('large portion of their assets being co-invested alongside me'), but the translation claims he seeks managers who have 'a large portion of their own a"
     },
     "pabrai-eac064fbe28765": {
-      "at": "2026-12-12T02:41:09+00:00",
+      "at": "2026-12-15T20:01:08+00:00",
       "status": "retry",
       "inputHash": "cf7409aff80388f1feb9816981d9e5a9ed8862d59573258bb1ef916113d4f838",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-15T02:41:09+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly attributes the quote 'Everything I know is from Sol Price' to James Sinegal; the source text (s5) shows this quote was made by Sol Price himself in response to Sinegal's question.; The English translation misrepresents Pabrai's claim about Microsoft. The source states Microsoft did 'no"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-18T20:01:08+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 1970"
     },
     "vinall-f47e656603551a": {
       "at": "2026-12-14T22:27:51+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T20:01:03+00:00"
+  "updatedAt": "2026-12-15T20:01:08+00:00"
 }
