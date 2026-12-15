@@ -3737,12 +3737,12 @@
       "reason": "ValueError: Bilingual editorial review: The content incorrectly states there are 'three core anomalies' when the source text (s6) explicitly lists 'four most noteworthy components'.; The content falsely claims Marks does not list a fourth anomaly or assert a 'low risk premium', contradicting s6 which lists four specific areas of uncertainty.; The content adds "
     },
     "marks-d02a84b5f6393d": {
-      "at": "2026-12-12T08:43:33+00:00",
+      "at": "2026-12-15T17:58:46+00:00",
       "status": "retry",
       "inputHash": "2915564da40cbde0264b335ffcc663501ec9cf2f19dc0808b60b42e18f5055e6",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T08:43:33+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of s0 contains a factual error: the source states Charlie Munger said 'It's not supposed to be easy', but the text incorrectly quotes it as 'It's not supposed to be easy. Anyone who finds it easy is stupid.' The second sentence is an interpretation, not a direct quote from Munger in this context.;"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-18T17:58:46+00:00",
+      "reason": "ValueError: Copied source passage"
     },
     "mclemore-db30e1e142df0a": {
       "at": "2026-12-12T20:38:21+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T17:58:23+00:00"
+  "updatedAt": "2026-12-15T17:58:46+00:00"
 }
