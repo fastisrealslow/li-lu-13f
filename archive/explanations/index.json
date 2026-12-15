@@ -2900,12 +2900,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[1]` incorrectly translates 'on-the-one-hand-but-on-the-other-hand' as 'contradictions', which is a generic filler and not faithful to the source text's specific phrasing about ambiguity.; The English translation omits the explicit mention of 'behavioral components' present i"
     },
     "marks-95f37ab6394745": {
-      "at": "2026-12-12T08:15:44+00:00",
+      "at": "2026-12-15T17:42:41+00:00",
       "status": "retry",
       "inputHash": "6e6b18cf3560db53816f6af9a4c94fcd0ba3b2d8299635fd9bee7cab66aee270",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T08:15:44+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states the reserve fund was organized 'before clear signals indicated the crisis had reached its bottom,' whereas the source text explicitly says they invested 'prior to Lehman's bankruptcy' and that things 'had not' reached crisis proportions by mid-2008.; The English translation misa"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-18T17:42:41+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 9"
     },
     "marks-fca35f29cc0342": {
       "at": "2026-12-12T21:03:57+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T17:42:16+00:00"
+  "updatedAt": "2026-12-15T17:42:41+00:00"
 }
