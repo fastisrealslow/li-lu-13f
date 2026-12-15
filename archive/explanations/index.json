@@ -2985,12 +2985,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text contains a truncated sentence ending with '© OAKTREE CAPITAL MANAGEMENT, L.P. ALL RIGHTS RESERVED.' which appears to be an artifact or copyright notice accidentally included in the evidence block (s4). This breaks the grammatical flow of the paragraph regarding corporate balance sheets and market liquidit"
     },
     "marks-afaf50fd1a0d44": {
-      "at": "2026-12-12T02:18:23+00:00",
+      "at": "2026-12-15T17:42:07+00:00",
       "status": "retry",
       "inputHash": "1f08a37f5bd3b272c112115b089389911ea3b81e3e1b229b668dee26a214d92f",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T02:18:23+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly translates 'borrowers' as 'credentials' (qualifications) instead of 'creditors' or 'lenders', contradicting the source which states lenders retreat due to fear.; The Chinese text adds the phrase 'if anyone does' (if anyone does) which is not present in the English source, altering the meaning"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-18T17:42:07+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'low risk' where the source text clearly says 'high potential returns, low risk and excessive risk premiums'. The phrase 'low risk' contradicts the context of a credit crunch described in s13.; The Chinese summary claims Marks cites events from the past decade as a typical examp"
     },
     "marks-8271b6ed8c1a05": {
       "at": "2026-12-15T17:02:33+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T17:41:59+00:00"
+  "updatedAt": "2026-12-15T17:42:07+00:00"
 }
