@@ -1632,12 +1632,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 10"
     },
     "pabrai-a9fc9ab5dab038": {
-      "at": "2026-12-12T08:18:52+00:00",
+      "at": "2026-12-15T17:56:17+00:00",
       "status": "retry",
       "inputHash": "e1587c14e2544eb11829b09217e1f4d1a1815d07450cad971652b75c5b81e3b0",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T08:18:52+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text in the 'content' section contains a factual error: it states Usain Bolt's coach was an Olympic sprinter himself. The source (s4) says he 'was a sprinter in the Olympics before', which is ambiguous but does not explicitly confirm he competed as an Olympian; however, this is a minor inference and not a con"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-18T17:56:17+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of 'Dakshana system' is accurate as it refers to the specific talent identification model mentioned in the source.; The population comparison (Lucknow + Kanpur) is explicitly stated in the source text ('no more than the population of Lucknow and Kanpur combined').; The claim about 50,000 people at"
     },
     "pabrai-5e5f9600af5b36": {
       "at": "2026-12-14T22:19:00+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T17:55:18+00:00"
+  "updatedAt": "2026-12-15T17:56:17+00:00"
 }
