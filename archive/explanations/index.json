@@ -3417,12 +3417,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of the Chinese paragraph contains a factual error: it states 'any eventual recession need not be extreme' whereas the source text explicitly says 'it doesn't have to be extreme', which is consistent. However, the translation phrasing 'no boom means no bust' is a direct paraphrase of 'no boom, no b"
     },
     "marks-3048a0b4c05905": {
-      "at": "2026-12-11T07:25:47+00:00",
+      "at": "2026-12-15T17:14:12+00:00",
       "status": "retry",
       "inputHash": "e1b3ca02ff23ce604dcce51d81a499eb84ef40a876c08ff243fe592b420fe52f",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-14T07:25:47+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of 'Risk Revisited Again' does not match the canonical title provided in the source metadata ('Risk Revisited Again' vs. 'Risk Revisited Again').; The phrase 'known unknowns' is a generic concept not explicitly defined or supported by the source text, which only mentions 'intuition and known unkno"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-18T17:14:12+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 20"
     },
     "mclemore-d16097db687c13": {
       "at": "2026-12-14T22:49:28+00:00",
@@ -4758,5 +4758,5 @@
       "reason": "ValueError: No audio obtained"
     }
   },
-  "updatedAt": "2026-12-15T17:13:28+00:00"
+  "updatedAt": "2026-12-15T17:14:12+00:00"
 }
