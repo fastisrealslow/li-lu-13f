@@ -1080,12 +1080,12 @@
       "reason": "ValueError: Bilingual editorial review: The English content incorrectly states that candidates refused positions 'rather than due to a lack of willingness to join or academic performance issues,' which contradicts the source text. The source (s4) explicitly says they would not wash cars or drive because they claimed 'I didn't go to college to do that' and want"
     },
     "pabrai-a368a4ef14193f": {
-      "at": "2026-12-12T07:58:12+00:00",
+      "at": "2026-12-15T17:20:51+00:00",
       "status": "retry",
       "inputHash": "92dfe0c6e61567496dd2ce5c545da682075f0c7ff02b880bfac1a2cd16402306",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-15T07:58:12+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s3) states Buffett identified 'four people out of those hundred' as exceptional/wonderful and 'four people' as turnoffs due to arrogance/ego. The summary claims Buffett could identify 'four individuals who became turnoffs', omitting the count of four exceptional individuals.; The source text (s4) specifi"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-18T17:20:51+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s3) states Buffett would identify 'four people who were turnoffs because of their arrogance and ego' out of a hundred. The summary incorrectly claims these four are excluded while the other ninety-two are unjudged; it misses the critical instruction to exclude the arrogant ones.; The source text (s4) spe"
     },
     "pabrai-0c3b0137fc117b": {
       "at": "2026-12-12T20:33:34+00:00",
@@ -4758,5 +4758,5 @@
       "reason": "ValueError: No audio obtained"
     }
   },
-  "updatedAt": "2026-12-15T17:20:04+00:00"
+  "updatedAt": "2026-12-15T17:20:51+00:00"
 }
