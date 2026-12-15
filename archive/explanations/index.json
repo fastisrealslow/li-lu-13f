@@ -4742,12 +4742,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Gates never believed Microsoft could maintain dominance for more than 50 years.' The source text (s20) says Gates studied durability and noted GM's past dominance but did not explicitly state a belief about Microsoft lasting over 50 years; it only mentions he does not think we "
     },
     "mclemore-a4cd427fac7dff": {
-      "at": "2026-12-14T04:10:48+00:00",
+      "at": "2026-12-15T20:16:23+00:00",
       "status": "retry",
       "inputHash": "8418c39f6af816ff0515561d95e91c3567b260f23fb4af48070b588f908dae85",
-      "failures": 4,
-      "nextAttemptAt": "2026-12-15T12:10:48+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text contains the phrase 'underlying economic fundamentals' but uses the English word 'fundamentals' directly within the sentence ('...despite a decline in the volatility of underlying economic fundamentals.'), which is inconsistent with the surrounding Chinese translation style.; The Chinese text states '201"
+      "failures": 5,
+      "nextAttemptAt": "2026-12-18T12:16:23+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 11"
     },
     "duan-b91e50722f0757": {
       "at": "2026-12-14T04:01:52+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T20:15:01+00:00"
+  "updatedAt": "2026-12-15T20:16:23+00:00"
 }
