@@ -646,12 +646,12 @@
       "reason": "ValueError: Bilingual editorial review: The content claims Buffett raised money for Hillary Clinton in the 2016 elections (s193), but the provided transcript excerpt only states he 'raised a lot of money' and 'spoke out... for Hillary', without explicitly confirming the donation aspect or the specific year 2016 within the visible text snippet. The translation "
     },
     "pabrai-80ac2772f94ba4": {
-      "at": "2026-12-12T08:51:33+00:00",
+      "at": "2026-12-15T20:09:45+00:00",
       "status": "retry",
       "inputHash": "13aa1ee6f43a048e56b259cfed50f497bc0e8337defe223690e99ece6d519885",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T08:51:33+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains factual errors regarding the source text (s5). The source states John Arrillaga passed away 'two to three years ago', but the translation claims he is a friend of Charlie Munger's without verifying this specific relationship from the provided text, and more critic"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-18T20:09:45+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states '1 plus 1 equaling 11' and '1 plus 1 plus 1 plus 1 exceeding 1,000'. The source text (s3) uses the metaphorical phrasing 'becomes over 1,000', not a literal mathematical sum. Corrected to: 'results that are better than... or someone who is smarter than you' and '1 plus 1 becomes"
     },
     "vinall-c919ac8b6b58c4": {
       "at": "2026-12-15T16:59:49+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T20:09:44+00:00"
+  "updatedAt": "2026-12-15T20:09:45+00:00"
 }
