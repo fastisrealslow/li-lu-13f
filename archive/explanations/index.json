@@ -3881,12 +3881,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "mclemore-435757d6a2be73": {
-      "at": "2026-12-12T08:00:34+00:00",
+      "at": "2026-12-15T20:27:51+00:00",
       "status": "retry",
       "inputHash": "a1f9cdf65d716a445232b97a6455cfdd756683b0d3f51bb3a07622bec6922a4f",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T08:00:34+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 3"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-18T20:27:51+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the quote about sentiment cycles to 'John Templeton' without the title 'Sir', whereas the English source explicitly cites 'Sir John Templeton'.; The Chinese text states 'Samantha McLemore argues...', but the provided evidence (s3) does not contain her name; it only mentions 'Bill's"
     },
     "marks-1dc8ee1ff847bc": {
       "at": "2026-12-14T22:43:05+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T20:25:38+00:00"
+  "updatedAt": "2026-12-15T20:27:51+00:00"
 }
