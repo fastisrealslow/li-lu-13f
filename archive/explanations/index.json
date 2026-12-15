@@ -2676,12 +2676,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text claims the core lesson is 'asset mismatch and digital interconnectivity' rather than Howard Marks' views. However, the source text (s1, s2, s7) does not mention Howard Marks or his arguments; this is an external attribution not found in the provided evidence.; The English text states SVB's deposits grew "
     },
     "marks-2bc1ddf3b547f3": {
-      "at": "2026-12-12T02:05:13+00:00",
+      "at": "2026-12-15T17:06:46+00:00",
       "status": "retry",
       "inputHash": "d1e129a23913777ef0e580c3b9dffdbd16a5a6fe968b5dd071949f91b4f7fd18",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-15T02:05:13+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English paragraph contains a factual error: it states 'Howard Marks first cites skeptical views' but the source text (s4) attributes these views to 'Claude', not Howard himself. The text says 'According to Claude, the skeptics argue as follows'.; The English paragraph incorrectly claims 'Marks does not directly refut"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-18T17:06:46+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s5) does not explicitly state that 'Claude learned came from human-written text' as a premise for its own argument; it presents this as the skeptics' view. The summary in s4 correctly attributes this to 'the skeptics argue,' but the phrasing in the content section ('models like Claude can only rearrange."
     },
     "marks-8e0ec13e9cb837": {
       "at": "2026-12-11T07:27:08+00:00",
@@ -4758,5 +4758,5 @@
       "reason": "ValueError: No audio obtained"
     }
   },
-  "updatedAt": "2026-12-15T17:06:18+00:00"
+  "updatedAt": "2026-12-15T17:06:46+00:00"
 }
