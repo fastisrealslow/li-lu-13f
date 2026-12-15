@@ -4718,12 +4718,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s8) states that 'nearly half of all working-age families have zero retirement savings beyond what they might expect from social security', but the Chinese translation claims 'nearly half... don't have any retirement savings beyond that' which is accurate; however, the English translation in the content s"
     },
     "lilu-49cd89506a8f58": {
-      "at": "2026-12-12T02:06:51+00:00",
+      "at": "2026-12-15T16:54:56+00:00",
       "status": "retry",
       "inputHash": "7187a7c61a1f60b8ffe081c1285b25535e2b84c79f2ac4cc3d58ca3fc231613a",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-15T02:06:51+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the speaker's identity: it states 'Li Lu began his speech by recalling Warren Buffett's lecture', whereas the source text (s4) clearly indicates that 'Warren's lecture changed my life', implying the speaker is Li Lu reflecting on Buffett'"
+      "failures": 9,
+      "nextAttemptAt": "2026-12-18T16:54:56+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the timeline: it states Li Lu studied for a year and bought his first stock 'a year later', implying a two-year gap. The source text (s4) says he studied for a year and bought the stock 'a year later' relative to the lecture, which is con"
     },
     "lilu-125203fafce23f": {
       "at": "2026-12-13T09:02:05+00:00",
@@ -4758,5 +4758,5 @@
       "reason": "ValueError: No audio obtained"
     }
   },
-  "updatedAt": "2026-12-15T16:54:34+00:00"
+  "updatedAt": "2026-12-15T16:54:56+00:00"
 }
