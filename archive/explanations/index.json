@@ -3393,12 +3393,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "marks-790d38d2f071e8": {
-      "at": "2026-12-12T02:38:17+00:00",
+      "at": "2026-12-15T17:55:08+00:00",
       "status": "retry",
       "inputHash": "1d35cff1af0cdd8e652130a224735d86f9204a42f01be21030948526a70448f7",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T02:38:17+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-18T17:55:08+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the content section contains a factual error regarding the source text. The source (s2) states 'any bond can be triple-A at a price', but the translation renders it as 'any bond can be triple-A' without the crucial phrase 'at a price'. This omission distorts the meaning, which is that any bond "
     },
     "mclemore-19da9051365a28": {
       "at": "2026-12-15T17:31:55+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T17:54:18+00:00"
+  "updatedAt": "2026-12-15T17:55:08+00:00"
 }
