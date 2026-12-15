@@ -3441,12 +3441,12 @@
       "reason": "ValueError: Unsupported numerical claim: 2007"
     },
     "marks-ab7cd553cb9a51": {
-      "at": "2026-12-12T08:47:08+00:00",
+      "at": "2026-12-15T19:59:25+00:00",
       "status": "retry",
       "inputHash": "f372cd2cb42a65936b471daed87e97297f7d7e234966feec3144fbd50db71626",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T08:47:08+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the source content section misquotes Mark Twain's actual quote. The original text says: 'It ain't what you don't know that gets you into trouble. It's what you know for sure that just ain't so.' However, the widely accepted and accurate version of this famous Mark Twain quote is: 'It's not what"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-18T19:59:25+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not contain the phrase 'It's frightening to think that you might not know something' as stated in the Chinese translation; it actually states this is 'more frightening' than thinking the world is run by people who believe they know everything. The English paraphrase correctly reflects the original or"
     },
     "marks-29254e01a9df48": {
       "at": "2026-12-12T08:58:42+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-15T19:57:51+00:00"
+  "updatedAt": "2026-12-15T19:59:25+00:00"
 }
