@@ -1256,12 +1256,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text claims Pabrai 'did not directly quote Bezos on planting seeds and protecting saplings' (despite describing the model), whereas the English source (s9) explicitly states: 'A good example is the Bezos quote. ... if they are staying in day one requires you to experiment patiently, accept failures, plant see"
     },
     "pabrai-fe92dc8bae7992": {
-      "at": "2026-12-13T09:17:31+00:00",
+      "at": "2026-12-16T10:25:29+00:00",
       "status": "retry",
       "inputHash": "f46971eec03c33bed2847d9bb72763792d651d1a5a7e086c2b6f4b16f39b4315",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-16T09:17:31+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-19T10:25:29+00:00",
+      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "pabrai-56b8c04cb25a32": {
       "at": "2026-12-16T10:08:03+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains factual errors regarding the source text (evidence s4). The source states Susie was absent and Astrid had moved in ('There was a new woman in the home, Astrid'), but the translation incorrectly claims she 'had moved into the home', implying an action that contradi"
     }
   },
-  "updatedAt": "2026-12-16T10:24:39+00:00"
+  "updatedAt": "2026-12-16T10:25:29+00:00"
 }
