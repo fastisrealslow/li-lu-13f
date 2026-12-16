@@ -1968,12 +1968,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "pabrai-246965219e21a9": {
-      "at": "2026-12-13T09:43:51+00:00",
+      "at": "2026-12-16T21:44:46+00:00",
       "status": "retry",
       "inputHash": "eff8beef13d4c1d2c235f2683a1e0cf34733689e8501a9787e29eabae19f321e",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-16T09:43:51+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s14) states: 'Sam Walton... would not call him a brilliant man' and 'He was not someone who would've been blowing of IQ tests.' The translation claims Sam Walton 'was not a high-intelligence person,' which misinterprets the original meaning. The speaker is saying Sam Walton did not consider himself brill"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-19T21:44:46+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states Microsoft's revenue stems from 'Windows, a cloned platform.' Source s14 says Windows was 'cloned' (lifted from OS/2), but the text does not claim it is a 'platform' in this context.; The English translation claims Sam Walton was 'not an intelligent person by IQ standards,' which"
     },
     "pabrai-81ff2f9d531409": {
       "at": "2026-12-14T22:47:06+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is truncated and does not contain the phrase 'Astrid had moved into the home' or confirm her presence; it only states 'There was a new woman in the home, Astrid. Neither Warren nor Astrid', ending abruptly.; The content section incorrectly infers that Susie Buffett left based solely on Danley's obser"
     }
   },
-  "updatedAt": "2026-12-16T21:38:41+00:00"
+  "updatedAt": "2026-12-16T21:44:46+00:00"
 }
