@@ -1088,12 +1088,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s3) states Buffett would identify 'four people who were turnoffs because of their arrogance and ego' out of a hundred. The summary incorrectly claims these four are excluded while the other ninety-two are unjudged; it misses the critical instruction to exclude the arrogant ones.; The source text (s4) spe"
     },
     "pabrai-0c3b0137fc117b": {
-      "at": "2026-12-12T20:33:34+00:00",
+      "at": "2026-12-16T09:33:34+00:00",
       "status": "retry",
       "inputHash": "d920bdd63f02da0b3d18c94617678336364bf0951691b29fde9ce6a8048744ed",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T20:33:34+00:00",
-      "reason": "ValueError: Bilingual editorial review: The content section contains factual errors regarding the source text. The source (s2) states 'Microsoft Word... came from WordPerfect' and 'Excel... came from Lotus', but historically Microsoft acquired WordPerfect in 1983 and Lotus Development Corporation in 1983; while they were competitors, claiming Excel 'came from'"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-19T09:33:34+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('who has visited more'), so the claim that 'Walton would personally inspect passing stores' is an inference not fully supported by the provided evidence.; The source does not explicitly state that the Walton family is 'now the wealthiest in the world', only that they are rich"
     },
     "pabrai-656ae25b22f620": {
       "at": "2026-12-12T20:21:28+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-16T09:33:36+00:00"
+  "updatedAt": "2026-12-16T09:33:34+00:00"
 }
