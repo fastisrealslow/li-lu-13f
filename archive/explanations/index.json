@@ -4598,12 +4598,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text claims Tesla's operating margins are 'high single digits' (8-19%), but the source states 'high single digits (like legacy auto manufacturers)', which is ambiguous and potentially misleading as it doesn't specify a range or compare to specific legacy data points found in the source.; The Chinese text stat"
     },
     "mclemore-691d3d597a3576": {
-      "at": "2026-12-12T20:57:45+00:00",
+      "at": "2026-12-16T10:17:31+00:00",
       "status": "retry",
       "inputHash": "cce8671d947d0073105915354f408c392d976660ae2d8fe2b7f0bfaa66913ba1",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T20:57:45+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 150"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-19T10:17:31+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text states 'low multiple stocks... concluded their longest and worst period' while the English source says 'just ended'. The phrasing 'concluded' in Chinese implies a completed action that may be slightly less immediate than 'ended', but this is a minor stylistic nuance rather than a factual error.; The Chin"
     },
     "mclemore-31635267fe601b": {
       "at": "2026-10-29T04:31:38+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains factual errors regarding the source text (evidence s4). The source states Susie was absent and Astrid had moved in ('There was a new woman in the home, Astrid'), but the translation incorrectly claims she 'had moved into the home', implying an action that contradi"
     }
   },
-  "updatedAt": "2026-12-16T10:17:23+00:00"
+  "updatedAt": "2026-12-16T10:17:31+00:00"
 }
