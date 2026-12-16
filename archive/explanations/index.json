@@ -1264,12 +1264,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "pabrai-56b8c04cb25a32": {
-      "at": "2026-12-12T21:14:51+00:00",
+      "at": "2026-12-16T10:08:03+00:00",
       "status": "retry",
       "inputHash": "54b7c9fb9a8ee008ffe080419bc55ebd4052407d67bb0a004fe685545cb03e43",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T21:14:51+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states Buffett's aunt Alice collected money from the racetrack window; source s1 says she collected winning tickets and gave them to Warren.; The English text claims Pabrai 'endorsed' quantitative screening, but sources only report his description of Buffett's methods without explicit endorse"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-19T10:08:03+00:00",
+      "reason": "ValueError: Bilingual editorial review: s1: Incorrect location; source states racetrack was in Nebraska, not Oklahoma.; s2: Inaccurate page count estimate for a single manual; source says 'almost 1600 pages' total for Buffett's collection (approx. 10,000 pages), implying individual manuals are much thinner than 1600 pages each."
     },
     "pabrai-2dadcddfebe9d5": {
       "at": "2026-12-15T17:16:41+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains factual errors regarding the source text (evidence s4). The source states Susie was absent and Astrid had moved in ('There was a new woman in the home, Astrid'), but the translation incorrectly claims she 'had moved into the home', implying an action that contradi"
     }
   },
-  "updatedAt": "2026-12-16T10:07:51+00:00"
+  "updatedAt": "2026-12-16T10:08:03+00:00"
 }
