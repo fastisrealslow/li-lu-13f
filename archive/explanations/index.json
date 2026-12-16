@@ -1056,12 +1056,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1999"
     },
     "pabrai-1410746e64c5fd": {
-      "at": "2026-12-12T21:17:57+00:00",
+      "at": "2026-12-16T09:56:21+00:00",
       "status": "retry",
       "inputHash": "1f11cf62d1efe16e7efd29c8dc84a86a9d428dd71d3cace8e4f7a2e00a056dfa",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T21:17:57+00:00",
-      "reason": "ValueError: Bilingual editorial review: Factual error: The text incorrectly states 'TransDigg' (sic) instead of the correct company name 'TransDigm'.; Factual error: The text claims TransDigm's management adopted a 'predator' mindset from private equity players seeking short-term profits, which contradicts the source where Mohnish notes they were used to share"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-19T09:56:21+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s14) does not mention 'TransDigm' in the context of Chuck Akre's analysis; it only mentions that Mohnish read about Akre taking a pass on a business due to stock option incentives. The specific company name 'TransDigm' and the detailed scenario regarding Nick Holley are introduced by Ash in s13, but the "
     },
     "buffett-30a507095b61cd": {
       "at": "2026-12-12T21:21:57+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-16T09:55:38+00:00"
+  "updatedAt": "2026-12-16T09:56:21+00:00"
 }
