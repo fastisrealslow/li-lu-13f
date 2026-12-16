@@ -2961,12 +2961,12 @@
       "inputHash": "ff0fdc04069e3ce3d3c32e34c54d6653ba3cef07bc0143623b7a4eec7cc5e5ef"
     },
     "marks-024bc47d523dd8": {
-      "at": "2026-12-12T20:46:00+00:00",
+      "at": "2026-12-16T09:49:20+00:00",
       "status": "retry",
       "inputHash": "94b76cbc6f21b0f2379440caa243328ebb197196ec580809d0ef5303eff421ea",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T20:46:00+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the content section contains factual inaccuracies regarding the author's name. The source text and title use 'Howard Marks', but the content incorrectly refers to him as 'Howard Marks' while the Chinese text correctly identifies him as 'Howard Marks'. However, the provided canonical names list "
+      "failures": 13,
+      "nextAttemptAt": "2026-12-19T09:49:20+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 2008"
     },
     "marks-43a83bc1418080": {
       "at": "2026-12-14T22:25:01+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-16T09:49:16+00:00"
+  "updatedAt": "2026-12-16T09:49:20+00:00"
 }
