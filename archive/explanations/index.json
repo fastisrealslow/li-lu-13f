@@ -4590,12 +4590,12 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     },
     "mclemore-55cd43fef76dd0": {
-      "at": "2026-12-12T20:29:59+00:00",
+      "at": "2026-12-16T09:43:53+00:00",
       "status": "retry",
       "inputHash": "4c742ce23cba6141396c0f6d0283a6edb9923a7bc928e83d2bed8442aa07ecc2",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T20:29:59+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text states Tesla's operating margins are 'high single digits' (10-19%), but the source (s3) explicitly says 'high single digits (like legacy auto manufacturers)' while noting expectations require 22% terminal margins. The phrasing implies current margins are high single digits, which aligns with the source, "
+      "failures": 13,
+      "nextAttemptAt": "2026-12-19T09:43:53+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Tesla's operating margins are 'high single digits' (8-19%), but the source states 'high single digits (like legacy auto manufacturers)', which is ambiguous and potentially misleading as it doesn't specify a range or compare to specific legacy data points found in the source.; The Chinese text stat"
     },
     "mclemore-691d3d597a3576": {
       "at": "2026-12-12T20:57:45+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-16T09:42:53+00:00"
+  "updatedAt": "2026-12-16T09:43:53+00:00"
 }
