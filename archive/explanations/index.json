@@ -1136,12 +1136,12 @@
       "reason": "ValueError: Unsupported numerical claim: 6"
     },
     "pabrai-7f291e9d73d552": {
-      "at": "2026-12-12T20:29:45+00:00",
+      "at": "2026-12-16T10:21:05+00:00",
       "status": "retry",
       "inputHash": "e906ed4ac15d08ba3f984411274d28494360b6b82a74d1070761cde5eddda10c",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T20:29:45+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that '99.99% of businessmen fail' due to prioritizing profit; it states they are 'violating model number two.' The claim about failure is an inference, not a direct quote or explicit statement in the provided evidence.; The source text does not mention Google's founders having 'n"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-19T10:21:05+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s8) states '99% of businessmen... are violating model number two', but the summary claims 'approximately 99.99%', adding an extra digit not present in the evidence.; The source text (s60) states Google took 'two years after that' to figure out monetization, whereas the summary says 'took two years after "
     },
     "pabrai-e2b8759f740dd0": {
       "at": "2026-12-15T17:25:03+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains factual errors regarding the source text (evidence s4). The source states Susie was absent and Astrid had moved in ('There was a new woman in the home, Astrid'), but the translation incorrectly claims she 'had moved into the home', implying an action that contradi"
     }
   },
-  "updatedAt": "2026-12-16T10:20:26+00:00"
+  "updatedAt": "2026-12-16T10:21:05+00:00"
 }
