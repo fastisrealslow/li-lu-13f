@@ -3809,12 +3809,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s8-s10) does not mention 'Howard Marks' or 'Lines in the Sand'; these are editorial additions in the content section that contradict the provided evidence.; The source text defines IRR as 'dollar-weighted return on LP capital', but the content claims it reflects 'proportion of capital actually deployed',"
     },
     "mclemore-2d8e2bfcb0d305": {
-      "at": "2026-12-12T20:44:49+00:00",
+      "at": "2026-12-16T09:52:15+00:00",
       "status": "retry",
       "inputHash": "69a604c114621e844a074d4823a75f589b567a0688bd42a8c4a04b86c1541eab",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T20:44:49+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 2"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-19T09:52:15+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 25%"
     },
     "mclemore-6c6c13266554d2": {
       "at": "2026-12-15T20:20:13+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-16T09:51:13+00:00"
+  "updatedAt": "2026-12-16T09:52:15+00:00"
 }
