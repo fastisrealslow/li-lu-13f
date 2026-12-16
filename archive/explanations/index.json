@@ -2892,12 +2892,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of the title 'Selling Traps Based on Psychology Rather Than Fundamental Analysis' is not present in the source text; the source only provides the title 'Selling Out'.; The content claims Howard Marks wrote an article titled 'Selling Traps Based on Psychology Rather Than Fundamental Analysis', but "
     },
     "marks-f0ad7ce26c845b": {
-      "at": "2026-12-12T20:53:17+00:00",
+      "at": "2026-12-16T10:12:37+00:00",
       "status": "retry",
       "inputHash": "7e4c2725d4b84796395ee0aaae68e263ea43e3fab59f5ac691cf8bde91968c71",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T20:53:17+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[1]` incorrectly translates 'on-the-one-hand-but-on-the-other-hand' as 'contradictions', which is a generic filler and not faithful to the source text's specific phrasing about ambiguity.; The English translation omits the explicit mention of 'behavioral components' present i"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-19T10:12:37+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a significant factual error regarding Howard Marks' self-identification. The source text (s6) states: 'I'm not an economist... just a casual observer.' However, the provided translation claims he is 'positioning himself instead as a casual observer,' which implies"
     },
     "marks-95f37ab6394745": {
       "at": "2026-12-15T17:42:41+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains factual errors regarding the source text (evidence s4). The source states Susie was absent and Astrid had moved in ('There was a new woman in the home, Astrid'), but the translation incorrectly claims she 'had moved into the home', implying an action that contradi"
     }
   },
-  "updatedAt": "2026-12-16T10:11:29+00:00"
+  "updatedAt": "2026-12-16T10:12:37+00:00"
 }
