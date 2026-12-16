@@ -2372,12 +2372,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'so-so' is accurate but could be slightly more formal; however, it matches the source's tone and meaning.; The phrase 'flat-lined' in the context of an investment retaining its value is metaphorically acceptable but slightly imprecise; 'stagnated' or 'remained flat' might be clearer, yet the or"
     },
     "buffett-e9609ea16efe3e": {
-      "at": "2026-12-12T20:29:54+00:00",
+      "at": "2026-12-16T09:40:02+00:00",
       "status": "retry",
       "inputHash": "3e33aa7f680730bcb96887c414ebccfcdc9db933a8262eb3d4f50789a1f00c45",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T20:29:54+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the content section incorrectly states 'float... which Buffett defines as money held but not owned by the insurer'. The source text (s25) attributes this definition to the author ('To begin with, float is money we hold but don't own'), not specifically to Buffett. While Buffett wrote the letter"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-19T09:40:02+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English paragraph incorrectly states 'minus agent balances and prepaid acquisition costs' as if they are subtracted from reserves to calculate float; the source (s26) clarifies these items are subtracted *from* the sum of reserves to determine total float, not that they are part of the float definition itself. The ph"
     },
     "buffett-1ea6f63056d762": {
       "at": "2026-12-12T21:03:21+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-16T09:39:41+00:00"
+  "updatedAt": "2026-12-16T09:40:02+00:00"
 }
