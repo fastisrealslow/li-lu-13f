@@ -2388,12 +2388,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s18-s20) does not mention 'substantial wealth' or 'financial pressure'; it only states managers sold businesses for large sums and have no financial need to work. The paraphrase adds specific details not in the source.; The source text describes other companies' managers viewing their roles as a 'way sta"
     },
     "buffett-748aa6d4424b34": {
-      "at": "2026-12-12T20:59:54+00:00",
+      "at": "2026-12-16T10:00:08+00:00",
       "status": "retry",
       "inputHash": "064ba108f79fb9c7e47e9592adda3bd0790f5f9226d076c00b801da972a1e55a",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T20:59:54+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Blumkin had 'no formal education, even not at the grammar school level' (even if she knew no English), but the source (s7) states she had 'no formal education, not even at the grammar school level', which is consistent. However, the Chinese translation adds 'and knew no English' as a separate clau"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-19T10:00:08+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'American Furniture Mart' when the source (s8) only mentions 'the American Furniture Mart in Chicago' without confirming the specific name of that store; however, this is a minor stylistic preference and not a concrete material error per instructions.; The phrase 'managed to bypass a b"
     },
     "buffett-1f81bf7d43a974": {
       "at": "2026-12-15T17:39:27+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-16T09:59:28+00:00"
+  "updatedAt": "2026-12-16T10:00:08+00:00"
 }
