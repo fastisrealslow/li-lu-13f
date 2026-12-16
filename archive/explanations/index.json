@@ -1528,12 +1528,12 @@
       "reason": "ValueError: Unsupported numerical claim: 7,800"
     },
     "pabrai-04dcf10dc78aff": {
-      "at": "2026-12-12T21:41:56+00:00",
+      "at": "2026-12-16T10:23:21+00:00",
       "status": "retry",
       "inputHash": "86876fb89624f1db4b86921a83f58e7a61e36fba05cc2461f91d73e8973fd676",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-15T21:41:56+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 12,
+      "nextAttemptAt": "2026-12-19T10:23:21+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s30) ends abruptly with 'run a lot' and does not contain the phrase 'operate efficiently'. The content section incorrectly adds 'and operate efficiently' to summarize s30.; The source text (s29) states the deal was struck when air traffic was 'close to zero', but the content section claims it was during "
     },
     "vinall-469b9af861796c": {
       "at": "2026-12-14T21:51:29+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains factual errors regarding the source text (evidence s4). The source states Susie was absent and Astrid had moved in ('There was a new woman in the home, Astrid'), but the translation incorrectly claims she 'had moved into the home', implying an action that contradi"
     }
   },
-  "updatedAt": "2026-12-16T10:21:05+00:00"
+  "updatedAt": "2026-12-16T10:23:21+00:00"
 }
