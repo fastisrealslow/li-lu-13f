@@ -1376,12 +1376,12 @@
       "reason": "ValueError: Unsupported numerical claim: 2"
     },
     "pabrai-c9c2f45338a0ca": {
-      "at": "2026-12-12T21:19:13+00:00",
+      "at": "2026-12-16T10:29:06+00:00",
       "status": "retry",
       "inputHash": "f74e05d1fa5529a41df403090f7254455600cf786a5e55655368994358b1573c",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T21:19:13+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0].en` contains a factual error regarding the source text: it states 'Pabrai argues that most humans believe cloning is beneath them' and 'crave innovation', whereas the source (`s2`) explicitly says 'most humans do not want to clone, and most humans think cloning is beneath"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-19T10:29:06+00:00",
+      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "pabrai-9152afaf247ee4": {
       "at": "2026-12-14T22:47:50+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains factual errors regarding the source text (evidence s4). The source states Susie was absent and Astrid had moved in ('There was a new woman in the home, Astrid'), but the translation incorrectly claims she 'had moved into the home', implying an action that contradi"
     }
   },
-  "updatedAt": "2026-12-16T10:28:55+00:00"
+  "updatedAt": "2026-12-16T10:29:06+00:00"
 }
