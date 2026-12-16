@@ -1160,12 +1160,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1986"
     },
     "pabrai-e3679afc103fee": {
-      "at": "2026-12-12T20:22:21+00:00",
+      "at": "2026-12-16T09:29:39+00:00",
       "status": "retry",
       "inputHash": "7a6363d6f4a8ec61db067273da49ad4ac2cb28e804c536d44a0d888b2088bf66",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T20:22:21+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-19T09:29:39+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of s24 misattributes a direct quote to Sam Walton. The source text states 'Sam Walton himself used to say...' followed by the quote, but the quote content ('There is no human in history who has been on the inside of more retail stores...') describes his unique experience rather than being a genera"
     },
     "buffett-2d755ae6f4137c": {
       "at": "2026-12-15T17:53:03+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-16T09:29:38+00:00"
+  "updatedAt": "2026-12-16T09:29:39+00:00"
 }
