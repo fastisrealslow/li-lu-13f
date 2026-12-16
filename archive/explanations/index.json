@@ -2977,12 +2977,12 @@
       "reason": "ValueError: Bilingual editorial review: The content incorrectly attributes the definition of economics as 'the study of choice driven by scarcity' to Howard Marks in 'Economic Reality'. The provided source text (s1-s3) is a standard textbook excerpt from Rittenberg and Tregarthen, not from Howard Marks or his book 'Economic Reality'.; The content falsely claim"
     },
     "marks-37b489c9444212": {
-      "at": "2026-12-12T21:13:42+00:00",
+      "at": "2026-12-16T10:24:03+00:00",
       "status": "retry",
       "inputHash": "d21ebb799ed9a1475ec17c9b113e95eb4bb24f908ecf3b8faf741ee2228a2577",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T21:13:42+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text contains a truncated sentence ending with '© OAKTREE CAPITAL MANAGEMENT, L.P. ALL RIGHTS RESERVED.' which appears to be an artifact or copyright notice accidentally included in the evidence block (s4). This breaks the grammatical flow of the paragraph regarding corporate balance sheets and market liquidit"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-19T10:24:03+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s4) ends abruptly with '© OAKTREE CAPITAL MANAGEMENT, L.P. ALL RIGHTS RESERVED.' immediately after mentioning economies showing resilience. This appears to be a copyright notice accidentally included in the evidence text rather than part of the argument about economic resilience.; The Chinese translation"
     },
     "marks-afaf50fd1a0d44": {
       "at": "2026-12-15T17:42:07+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains factual errors regarding the source text (evidence s4). The source states Susie was absent and Astrid had moved in ('There was a new woman in the home, Astrid'), but the translation incorrectly claims she 'had moved into the home', implying an action that contradi"
     }
   },
-  "updatedAt": "2026-12-16T10:23:56+00:00"
+  "updatedAt": "2026-12-16T10:24:03+00:00"
 }
