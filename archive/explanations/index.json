@@ -4529,12 +4529,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the content section misquotes the source text. The source (s4) states managers offered the 'hoped-for brass ring' as an incentive fee, not that it was a driver of returns for managers. The translation incorrectly frames this as performance bonuses being the critical drivers.; The English transl"
     },
     "mclemore-f83d00a61891f4": {
-      "at": "2026-12-12T21:15:29+00:00",
+      "at": "2026-12-16T10:05:25+00:00",
       "status": "retry",
       "inputHash": "cee70f821473a70e7e3c25b2a65e1e51ad97e01717dc71af716a87d31e6044f9",
-      "failures": 11,
-      "nextAttemptAt": "2026-12-15T21:15:29+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the reduction of Jack Ma's stake in Alibaba from 6.4% to 4.8% to Samantha McLemore's analysis; the source (s12) states this as a factual disclosure by Jack Ma himself, not an observation by McLemore.; The Chinese text claims McLemore 'remains attracted' to Lemonade despite exiting "
+      "failures": 12,
+      "nextAttemptAt": "2026-12-19T10:05:25+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 4000"
     },
     "marks-60b6da1ebf415b": {
       "at": "2026-12-15T20:50:32+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-16T10:04:46+00:00"
+  "updatedAt": "2026-12-16T10:05:25+00:00"
 }
