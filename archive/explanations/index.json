@@ -2136,12 +2136,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states that Rob Vinall clarifies MIT is not a 'generic investment company' (‘Generic Investment Company’), whereas the source only mentions it as 'one of the largest universities in the world' and contrasts its behavior with 'large companies' generally. The specific phrase 'generic investment"
     },
     "lilu-a3cf37658bd8ce": {
-      "at": "2026-12-12T20:56:27+00:00",
+      "at": "2026-12-16T21:51:22+00:00",
       "status": "retry",
       "inputHash": "45d6c7a7835cef8eb907feccd6ec0229e1bd287edb6ec1d5f6194a3a3a777652",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T20:56:27+00:00",
-      "reason": "ValueError: Incomplete AI Write at 3200 tokens"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-19T21:51:22+00:00",
+      "reason": "JSONDecodeError: Expecting ',' delimiter: line 3 column 3 (char 1440)"
     },
     "vinall-c550c8c4eb0384": {
       "at": "2026-12-14T22:01:19+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is truncated and does not contain the phrase 'Astrid had moved into the home' or confirm her presence; it only states 'There was a new woman in the home, Astrid. Neither Warren nor Astrid', ending abruptly.; The content section incorrectly infers that Susie Buffett left based solely on Danley's obser"
     }
   },
-  "updatedAt": "2026-12-16T21:48:24+00:00"
+  "updatedAt": "2026-12-16T21:51:22+00:00"
 }
