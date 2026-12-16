@@ -2380,12 +2380,12 @@
       "reason": "ValueError: Bilingual editorial review: The English paragraph incorrectly states 'minus agent balances and prepaid acquisition costs' as if they are subtracted from reserves to calculate float; the source (s26) clarifies these items are subtracted *from* the sum of reserves to determine total float, not that they are part of the float definition itself. The ph"
     },
     "buffett-1ea6f63056d762": {
-      "at": "2026-12-12T21:03:21+00:00",
+      "at": "2026-12-16T09:59:25+00:00",
       "status": "retry",
       "inputHash": "e545d4228f11793ac74e9e2e8d2b07ea3128c5611d38a30cb7a3edd71fc453dc",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T21:03:21+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the content section contains a factual error: it states managers 'joined the company' when the source (s19) explicitly says they 'sold us their businesses', indicating acquisition rather than employment.; The English translation incorrectly claims these managers have 'no financial pressure to s"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-19T09:59:25+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s18-s20) does not mention 'substantial wealth' or 'financial pressure'; it only states managers sold businesses for large sums and have no financial need to work. The paraphrase adds specific details not in the source.; The source text describes other companies' managers viewing their roles as a 'way sta"
     },
     "buffett-748aa6d4424b34": {
       "at": "2026-12-12T20:59:54+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-16T09:59:21+00:00"
+  "updatedAt": "2026-12-16T09:59:25+00:00"
 }
