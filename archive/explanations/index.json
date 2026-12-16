@@ -4758,13 +4758,13 @@
       "reason": "ValueError: No audio obtained"
     },
     "pabrai-87c073c62ab312": {
-      "at": "2026-12-15T17:36:25+00:00",
+      "at": "2026-12-16T10:06:05+00:00",
       "status": "retry",
       "inputHash": "ffa46771b91390ea37e8cd7175e13ad83dcb62b054acc004086ed9901bcd1eaa",
-      "failures": 1,
-      "nextAttemptAt": "2026-12-15T21:36:25+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
+      "failures": 2,
+      "nextAttemptAt": "2026-12-16T18:06:05+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains factual errors regarding the source text (evidence s4). The source states Susie was absent and Astrid had moved in ('There was a new woman in the home, Astrid'), but the translation incorrectly claims she 'had moved into the home', implying an action that contradi"
     }
   },
-  "updatedAt": "2026-12-16T10:05:51+00:00"
+  "updatedAt": "2026-12-16T10:06:05+00:00"
 }
