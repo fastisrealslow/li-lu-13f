@@ -1072,12 +1072,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 20"
     },
     "pabrai-ebbacc9bcedbf3": {
-      "at": "2026-12-12T20:51:19+00:00",
+      "at": "2026-12-16T10:08:46+00:00",
       "status": "retry",
       "inputHash": "3a7152d63b46c3fe762c3d1404d21f8660b7951189ac1acc4d8acd2f1f8b511e",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T20:51:19+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English content incorrectly states that candidates refused positions 'rather than due to a lack of willingness to join or academic performance issues,' which contradicts the source text. The source (s4) explicitly says they would not wash cars or drive because they claimed 'I didn't go to college to do that' and want"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-19T10:08:46+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s4) does not mention 'GPA' or explicitly state that candidates were rejected due to high GPA standards; it only notes they refused manual tasks despite being hired. The claim about 'GPA standards' is an unwritten inference not supported by the provided evidence.; The source text (s3) states Enterprise Re"
     },
     "pabrai-a368a4ef14193f": {
       "at": "2026-12-15T17:20:51+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains factual errors regarding the source text (evidence s4). The source states Susie was absent and Astrid had moved in ('There was a new woman in the home, Astrid'), but the translation incorrectly claims she 'had moved into the home', implying an action that contradi"
     }
   },
-  "updatedAt": "2026-12-16T10:08:03+00:00"
+  "updatedAt": "2026-12-16T10:08:46+00:00"
 }
