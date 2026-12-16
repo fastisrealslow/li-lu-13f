@@ -928,12 +928,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states Buffett 'admitted to making investment mistakes' as a formal admission; the source shows him explaining his behavior rather than formally confessing errors.; The English text claims Munger noted Buffett 'intended to buy', but the source says he 'set out to buy', which implies an action"
     },
     "pabrai-8e99da8abadc1f": {
-      "at": "2026-12-12T21:10:23+00:00",
+      "at": "2026-12-16T09:50:10+00:00",
       "status": "retry",
       "inputHash": "18d37c20e9dfac159f4965dded424c0abb6992a728544aa710486aa7ded7c404",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T21:10:23+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 20"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-19T09:50:10+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 1999"
     },
     "pabrai-b518e0f932d19c": {
       "at": "2026-12-15T17:28:52+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-16T09:49:58+00:00"
+  "updatedAt": "2026-12-16T09:50:10+00:00"
 }
