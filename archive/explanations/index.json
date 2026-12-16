@@ -840,12 +840,12 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The text claims Buffett promised to answer questions 'until noon', but evidence s1 states they will answer 'until noon' only after completing the business portion (5-6 mins), then have a break; the Q&A continues until 3:30 PM per s2.; Factual error: The text implies Buffett confirmed no direct communicatio"
     },
     "buffett-d6f1a801f004df": {
-      "at": "2026-12-12T08:44:21+00:00",
+      "at": "2026-12-16T09:36:45+00:00",
       "status": "retry",
       "inputHash": "5e6f0af3b4f6b4986097903db9bab953daf45a3d009a0aabf2c838c01c2a8e57",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-15T08:44:21+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text contains a factual error regarding the source: it claims Buffett believes management can create value through 'available investment opportunities,' whereas the transcript (s544) states he creates value by 'investing' in general and specifically mentions repurchasing shares when stock is cheap. The phrasi"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-19T09:36:45+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the phrase 'perhaps unjustifiably' (possibly 'unjustifiably') to Buffett's feeling that he can create value. The transcript (s544) states: 'we feel, perhaps unjustifiably, but so far justified'. This implies the *feeling* of creating value might be unjustified, not that Buffett fee"
     },
     "buffett-56163a42ef5133": {
       "at": "2026-12-12T20:45:15+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('Neither Warren nor Astrid') and does not explicitly name 'Astrid' as a new woman; it only states there was a new woman in the home. The content section invents the specific name 'Astrid' based on external knowledge or hallucination, which contradicts the incomplete source te"
     }
   },
-  "updatedAt": "2026-12-16T09:36:09+00:00"
+  "updatedAt": "2026-12-16T09:36:45+00:00"
 }
