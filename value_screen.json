@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:12:30.129579+00:00",
+  "generatedAt": "2026-12-17T15:44:32.303113+00:00",
   "schemaVersion": 2,
   "ranking": "qualifying_holders_then_cost_gap",
   "candidates": [
@@ -98,9 +98,9 @@
       "cnName": "谷歌（Alphabet）",
       "sector": "互联网广告与云服务",
       "currency": "USD",
-      "mos": 15.1,
-      "price": 261.96,
-      "priceAsOf": "2026-12-16T21:00:01+00:00",
+      "mos": 11.9,
+      "price": 271.71,
+      "priceAsOf": "2026-12-17T15:25:22+00:00",
       "priceSource": "https://finance.yahoo.com/quote/GOOG/",
       "buy": 308.52,
       "atAvg": 125.34,
@@ -130,7 +130,7 @@
           "costLast": "2026 Q3",
           "buyQuarters": 14,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
-          "mos": 15.1,
+          "mos": 11.9,
           "qualifies": true
         },
         {
@@ -152,7 +152,7 @@
           "costLast": "2026 Q3",
           "buyQuarters": 2,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
-          "mos": 15.1,
+          "mos": 11.9,
           "qualifies": true
         },
         {
@@ -174,7 +174,7 @@
           "costLast": "2026 Q3",
           "buyQuarters": 11,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
-          "mos": 15.1,
+          "mos": 11.9,
           "qualifies": true
         }
       ],
@@ -198,7 +198,7 @@
           "costLast": "2026 Q3",
           "buyQuarters": 2,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000030/0002043585-26-000030-index.html",
-          "mos": -144.8,
+          "mos": -154.0,
           "qualifies": false
         },
         {
@@ -220,7 +220,7 @@
           "costLast": "2026 Q3",
           "buyQuarters": 18,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/0001759760-26-000008-index.html",
-          "mos": 7.9,
+          "mos": 4.4,
           "qualifies": false
         },
         {
@@ -242,7 +242,7 @@
           "costLast": "2026 Q3",
           "buyQuarters": 2,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
-          "mos": -200.9,
+          "mos": -212.1,
           "qualifies": false
         }
       ],
@@ -383,6 +383,73 @@
       "totalHolders": 2
     },
     {
+      "ticker": "LEN",
+      "name": "LENNAR CORP",
+      "cnName": "莱纳建筑",
+      "sector": "工业",
+      "currency": "USD",
+      "mos": 14.6,
+      "price": 66.8,
+      "priceAsOf": "2026-12-17T15:23:56+00:00",
+      "priceSource": "https://finance.yahoo.com/quote/LEN/",
+      "buy": 78.19,
+      "atAvg": null,
+      "referenceInvestorId": "buffett",
+      "referenceInvestor": "巴菲特",
+      "referenceInvestorEn": "Buffett",
+      "referenceQuarter": "2026 Q3",
+      "referenceSource": "yahoo",
+      "referenceKind": "buying_reference",
+      "investors": [
+        {
+          "id": "buffett",
+          "name": "巴菲特",
+          "nameEn": "Buffett",
+          "weight": 0.7,
+          "chg": "added",
+          "reportQuarter": "2026 Q3",
+          "shares": 26034436,
+          "previousShares": 13111741,
+          "shareChangePct": 98.558,
+          "buy": 78.19,
+          "buyQuarter": "2026 Q3",
+          "referenceKind": "buying_reference",
+          "referenceSource": "yahoo",
+          "atAvg": null,
+          "costFirst": null,
+          "costLast": null,
+          "buyQuarters": null,
+          "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
+          "mos": 14.6,
+          "qualifies": true
+        },
+        {
+          "id": "greenberg",
+          "name": "格伦·格林伯格",
+          "nameEn": "Glenn Greenberg",
+          "weight": 1.22,
+          "chg": "trimmed",
+          "reportQuarter": "2026 Q3",
+          "shares": 646040,
+          "previousShares": 2373177,
+          "shareChangePct": -72.777,
+          "buy": 108.13,
+          "buyQuarter": "2025 Q4",
+          "referenceKind": "buying_reference",
+          "referenceSource": "yahoo",
+          "atAvg": null,
+          "costFirst": null,
+          "costLast": null,
+          "buyQuarters": null,
+          "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
+          "mos": 38.2,
+          "qualifies": true
+        }
+      ],
+      "otherHolders": [],
+      "totalHolders": 2
+    },
+    {
       "ticker": "LEN/B",
       "name": "LENNAR CORP",
       "cnName": "LEN/B",
@@ -443,73 +510,6 @@
           "buyQuarters": null,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
           "mos": 14.9,
-          "qualifies": true
-        }
-      ],
-      "otherHolders": [],
-      "totalHolders": 2
-    },
-    {
-      "ticker": "LEN",
-      "name": "LENNAR CORP",
-      "cnName": "莱纳建筑",
-      "sector": "工业",
-      "currency": "USD",
-      "mos": 10.6,
-      "price": 69.93,
-      "priceAsOf": "2026-12-16T21:00:02+00:00",
-      "priceSource": "https://finance.yahoo.com/quote/LEN/",
-      "buy": 78.19,
-      "atAvg": null,
-      "referenceInvestorId": "buffett",
-      "referenceInvestor": "巴菲特",
-      "referenceInvestorEn": "Buffett",
-      "referenceQuarter": "2026 Q3",
-      "referenceSource": "yahoo",
-      "referenceKind": "buying_reference",
-      "investors": [
-        {
-          "id": "buffett",
-          "name": "巴菲特",
-          "nameEn": "Buffett",
-          "weight": 0.7,
-          "chg": "added",
-          "reportQuarter": "2026 Q3",
-          "shares": 26034436,
-          "previousShares": 13111741,
-          "shareChangePct": 98.558,
-          "buy": 78.19,
-          "buyQuarter": "2026 Q3",
-          "referenceKind": "buying_reference",
-          "referenceSource": "yahoo",
-          "atAvg": null,
-          "costFirst": null,
-          "costLast": null,
-          "buyQuarters": null,
-          "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
-          "mos": 10.6,
-          "qualifies": true
-        },
-        {
-          "id": "greenberg",
-          "name": "格伦·格林伯格",
-          "nameEn": "Glenn Greenberg",
-          "weight": 1.22,
-          "chg": "trimmed",
-          "reportQuarter": "2026 Q3",
-          "shares": 646040,
-          "previousShares": 2373177,
-          "shareChangePct": -72.777,
-          "buy": 108.13,
-          "buyQuarter": "2025 Q4",
-          "referenceKind": "buying_reference",
-          "referenceSource": "yahoo",
-          "atAvg": null,
-          "costFirst": null,
-          "costLast": null,
-          "buyQuarters": null,
-          "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
-          "mos": 35.3,
           "qualifies": true
         }
       ],
@@ -927,9 +927,9 @@
       "cnName": "Fidelity 国家信息服务",
       "sector": "金融服务",
       "currency": "USD",
-      "mos": 52.6,
-      "price": 22.98,
-      "priceAsOf": "2026-12-16T21:00:02+00:00",
+      "mos": 51.1,
+      "price": 23.66,
+      "priceAsOf": "2026-12-17T15:25:15+00:00",
       "priceSource": "https://finance.yahoo.com/quote/FIS/",
       "buy": 48.43,
       "atAvg": null,
@@ -959,7 +959,7 @@
           "costLast": null,
           "buyQuarters": null,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-          "mos": 52.6,
+          "mos": 51.1,
           "qualifies": true
         }
       ],
@@ -1665,6 +1665,51 @@
       "totalHolders": 1
     },
     {
+      "ticker": "MLCO",
+      "name": "MELCO RESORTS AND ENTMNT LTD",
+      "cnName": "美高梅",
+      "sector": "娱乐",
+      "currency": "USD",
+      "mos": 26.6,
+      "price": 3.62,
+      "priceAsOf": "2026-12-17T15:25:10+00:00",
+      "priceSource": "https://finance.yahoo.com/quote/MLCO/",
+      "buy": 4.93,
+      "atAvg": null,
+      "referenceInvestorId": "hawkins",
+      "referenceInvestor": "梅森·霍金斯",
+      "referenceInvestorEn": "Mason Hawkins",
+      "referenceQuarter": "2025 Q2",
+      "referenceSource": "yahoo",
+      "referenceKind": "buying_reference",
+      "investors": [
+        {
+          "id": "hawkins",
+          "name": "梅森·霍金斯",
+          "nameEn": "Mason Hawkins",
+          "weight": 0.4,
+          "chg": "hold",
+          "reportQuarter": "2026 Q3",
+          "shares": 1607854,
+          "previousShares": 1607854,
+          "shareChangePct": 0.0,
+          "buy": 4.93,
+          "buyQuarter": "2025 Q2",
+          "referenceKind": "buying_reference",
+          "referenceSource": "yahoo",
+          "atAvg": null,
+          "costFirst": null,
+          "costLast": null,
+          "buyQuarters": null,
+          "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
+          "mos": 26.6,
+          "qualifies": true
+        }
+      ],
+      "otherHolders": [],
+      "totalHolders": 1
+    },
+    {
       "ticker": "TRIP",
       "name": "TRIPADVISOR INC",
       "cnName": "Tripadvisor, Inc.",
@@ -1703,51 +1748,6 @@
           "buyQuarters": 4,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
           "mos": 26.6,
-          "qualifies": true
-        }
-      ],
-      "otherHolders": [],
-      "totalHolders": 1
-    },
-    {
-      "ticker": "MLCO",
-      "name": "MELCO RESORTS AND ENTMNT LTD",
-      "cnName": "美高梅",
-      "sector": "娱乐",
-      "currency": "USD",
-      "mos": 25.2,
-      "price": 3.69,
-      "priceAsOf": "2026-12-16T21:00:01+00:00",
-      "priceSource": "https://finance.yahoo.com/quote/MLCO/",
-      "buy": 4.93,
-      "atAvg": null,
-      "referenceInvestorId": "hawkins",
-      "referenceInvestor": "梅森·霍金斯",
-      "referenceInvestorEn": "Mason Hawkins",
-      "referenceQuarter": "2025 Q2",
-      "referenceSource": "yahoo",
-      "referenceKind": "buying_reference",
-      "investors": [
-        {
-          "id": "hawkins",
-          "name": "梅森·霍金斯",
-          "nameEn": "Mason Hawkins",
-          "weight": 0.4,
-          "chg": "hold",
-          "reportQuarter": "2026 Q3",
-          "shares": 1607854,
-          "previousShares": 1607854,
-          "shareChangePct": 0.0,
-          "buy": 4.93,
-          "buyQuarter": "2025 Q2",
-          "referenceKind": "buying_reference",
-          "referenceSource": "yahoo",
-          "atAvg": null,
-          "costFirst": null,
-          "costLast": null,
-          "buyQuarters": null,
-          "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-          "mos": 25.2,
           "qualifies": true
         }
       ],
@@ -1805,9 +1805,9 @@
       "cnName": "Matthews International Corporation",
       "sector": "工业",
       "currency": "USD",
-      "mos": 23.3,
-      "price": 19.4,
-      "priceAsOf": "2026-12-16T21:00:01+00:00",
+      "mos": 24.0,
+      "price": 19.22,
+      "priceAsOf": "2026-12-17T15:22:42+00:00",
       "priceSource": "https://finance.yahoo.com/quote/MATW/",
       "buy": 25.28,
       "atAvg": 25.28,
@@ -1837,7 +1837,7 @@
           "costLast": "2026 Q2",
           "buyQuarters": 1,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
-          "mos": 23.3,
+          "mos": 24.0,
           "qualifies": true
         }
       ],
@@ -2115,51 +2115,6 @@
       "totalHolders": 1
     },
     {
-      "ticker": "EXE",
-      "name": "EXPAND ENERGY CORP",
-      "cnName": "Expand Energy Corporation",
-      "sector": "能源",
-      "currency": "USD",
-      "mos": 20.5,
-      "price": 80.2,
-      "priceAsOf": "2026-12-16T21:00:01+00:00",
-      "priceSource": "https://finance.yahoo.com/quote/EXE/",
-      "buy": 100.88,
-      "atAvg": 43.7,
-      "referenceInvestorId": "marks",
-      "referenceInvestor": "霍华德·马克思",
-      "referenceInvestorEn": "Howard Marks",
-      "referenceQuarter": "2026 Q1",
-      "referenceSource": "yahoo",
-      "referenceKind": "buying_reference",
-      "investors": [
-        {
-          "id": "marks",
-          "name": "霍华德·马克思",
-          "nameEn": "Howard Marks",
-          "weight": 6.63,
-          "chg": "hold",
-          "reportQuarter": "2026 Q2",
-          "shares": 5237477,
-          "previousShares": 5237477,
-          "shareChangePct": 0.0,
-          "buy": 100.88,
-          "buyQuarter": "2026 Q1",
-          "referenceKind": "buying_reference",
-          "referenceSource": "yahoo",
-          "atAvg": 43.7,
-          "costFirst": "2021 Q1",
-          "costLast": "2026 Q2",
-          "buyQuarters": 4,
-          "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
-          "mos": 20.5,
-          "qualifies": true
-        }
-      ],
-      "otherHolders": [],
-      "totalHolders": 1
-    },
-    {
       "ticker": "CACC",
       "name": "CREDIT ACCEP CORP MICH",
       "cnName": "信贷承兑",
@@ -2243,6 +2198,51 @@
           "buyQuarters": null,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
           "mos": 20.1,
+          "qualifies": true
+        }
+      ],
+      "otherHolders": [],
+      "totalHolders": 1
+    },
+    {
+      "ticker": "EXE",
+      "name": "EXPAND ENERGY CORP",
+      "cnName": "Expand Energy Corporation",
+      "sector": "能源",
+      "currency": "USD",
+      "mos": 19.4,
+      "price": 81.27,
+      "priceAsOf": "2026-12-17T15:23:58+00:00",
+      "priceSource": "https://finance.yahoo.com/quote/EXE/",
+      "buy": 100.88,
+      "atAvg": 43.7,
+      "referenceInvestorId": "marks",
+      "referenceInvestor": "霍华德·马克思",
+      "referenceInvestorEn": "Howard Marks",
+      "referenceQuarter": "2026 Q1",
+      "referenceSource": "yahoo",
+      "referenceKind": "buying_reference",
+      "investors": [
+        {
+          "id": "marks",
+          "name": "霍华德·马克思",
+          "nameEn": "Howard Marks",
+          "weight": 6.63,
+          "chg": "hold",
+          "reportQuarter": "2026 Q2",
+          "shares": 5237477,
+          "previousShares": 5237477,
+          "shareChangePct": 0.0,
+          "buy": 100.88,
+          "buyQuarter": "2026 Q1",
+          "referenceKind": "buying_reference",
+          "referenceSource": "yahoo",
+          "atAvg": 43.7,
+          "costFirst": "2021 Q1",
+          "costLast": "2026 Q2",
+          "buyQuarters": 4,
+          "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
+          "mos": 19.4,
           "qualifies": true
         }
       ],
@@ -2475,6 +2475,51 @@
       "totalHolders": 1
     },
     {
+      "ticker": "FISV",
+      "name": "FISERV INC",
+      "cnName": "费城",
+      "sector": "金融服务",
+      "currency": "USD",
+      "mos": 15.6,
+      "price": 46.95,
+      "priceAsOf": "2026-12-17T15:24:59+00:00",
+      "priceSource": "https://finance.yahoo.com/quote/FISV/",
+      "buy": 55.6,
+      "atAvg": 58.6,
+      "referenceInvestorId": "mclemore",
+      "referenceInvestor": "萨曼莎·麦克勒莫尔",
+      "referenceInvestorEn": "Samantha McLemore",
+      "referenceQuarter": "2026 Q1",
+      "referenceSource": "yahoo",
+      "referenceKind": "buying_reference",
+      "investors": [
+        {
+          "id": "mclemore",
+          "name": "萨曼莎·麦克勒莫尔",
+          "nameEn": "Samantha McLemore",
+          "weight": 0.97,
+          "chg": "trimmed",
+          "reportQuarter": "2026 Q3",
+          "shares": 674201,
+          "previousShares": 953637,
+          "shareChangePct": -29.302,
+          "buy": 55.6,
+          "buyQuarter": "2026 Q1",
+          "referenceKind": "buying_reference",
+          "referenceSource": "yahoo",
+          "atAvg": 58.6,
+          "costFirst": "2025 Q4",
+          "costLast": "2026 Q3",
+          "buyQuarters": 2,
+          "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
+          "mos": 15.6,
+          "qualifies": true
+        }
+      ],
+      "otherHolders": [],
+      "totalHolders": 1
+    },
+    {
       "ticker": "KRC",
       "name": "KILROY REALTY CORP",
       "cnName": "Kilroy Realty Corporation",
@@ -2565,51 +2610,6 @@
       "totalHolders": 1
     },
     {
-      "ticker": "FISV",
-      "name": "FISERV INC",
-      "cnName": "费城",
-      "sector": "金融服务",
-      "currency": "USD",
-      "mos": 15.3,
-      "price": 47.12,
-      "priceAsOf": "2026-12-16T21:00:01+00:00",
-      "priceSource": "https://finance.yahoo.com/quote/FISV/",
-      "buy": 55.6,
-      "atAvg": 58.6,
-      "referenceInvestorId": "mclemore",
-      "referenceInvestor": "萨曼莎·麦克勒莫尔",
-      "referenceInvestorEn": "Samantha McLemore",
-      "referenceQuarter": "2026 Q1",
-      "referenceSource": "yahoo",
-      "referenceKind": "buying_reference",
-      "investors": [
-        {
-          "id": "mclemore",
-          "name": "萨曼莎·麦克勒莫尔",
-          "nameEn": "Samantha McLemore",
-          "weight": 0.97,
-          "chg": "trimmed",
-          "reportQuarter": "2026 Q3",
-          "shares": 674201,
-          "previousShares": 953637,
-          "shareChangePct": -29.302,
-          "buy": 55.6,
-          "buyQuarter": "2026 Q1",
-          "referenceKind": "buying_reference",
-          "referenceSource": "yahoo",
-          "atAvg": 58.6,
-          "costFirst": "2025 Q4",
-          "costLast": "2026 Q3",
-          "buyQuarters": 2,
-          "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
-          "mos": 15.3,
-          "qualifies": true
-        }
-      ],
-      "otherHolders": [],
-      "totalHolders": 1
-    },
-    {
       "ticker": "TDS",
       "name": "TELEPHONE AND DATA SYSTEMS INC",
       "cnName": "Telephone and Data Systems, Inc.",
@@ -2648,51 +2648,6 @@
           "buyQuarters": 3,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
           "mos": 15.3,
-          "qualifies": true
-        }
-      ],
-      "otherHolders": [],
-      "totalHolders": 1
-    },
-    {
-      "ticker": "M",
-      "name": "MACYS INC",
-      "cnName": "梅西百货",
-      "sector": "消费",
-      "currency": "USD",
-      "mos": 14.7,
-      "price": 17.75,
-      "priceAsOf": "2026-12-16T21:00:02+00:00",
-      "priceSource": "https://finance.yahoo.com/quote/M/",
-      "buy": 20.82,
-      "atAvg": 18.2,
-      "referenceInvestorId": "buffett",
-      "referenceInvestor": "巴菲特",
-      "referenceInvestorEn": "Buffett",
-      "referenceQuarter": "2026 Q3",
-      "referenceSource": "yahoo",
-      "referenceKind": "buying_reference",
-      "investors": [
-        {
-          "id": "buffett",
-          "name": "巴菲特",
-          "nameEn": "Buffett",
-          "weight": 0.06,
-          "chg": "added",
-          "reportQuarter": "2026 Q3",
-          "shares": 7538800,
-          "previousShares": 7347426,
-          "shareChangePct": 2.605,
-          "buy": 20.82,
-          "buyQuarter": "2026 Q3",
-          "referenceKind": "buying_reference",
-          "referenceSource": "yahoo",
-          "atAvg": 18.2,
-          "costFirst": "2026 Q1",
-          "costLast": "2026 Q3",
-          "buyQuarters": 3,
-          "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
-          "mos": 14.7,
           "qualifies": true
         }
       ],
@@ -2939,6 +2894,51 @@
           "buyQuarters": 2,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
           "mos": 13.9,
+          "qualifies": true
+        }
+      ],
+      "otherHolders": [],
+      "totalHolders": 1
+    },
+    {
+      "ticker": "M",
+      "name": "MACYS INC",
+      "cnName": "梅西百货",
+      "sector": "消费",
+      "currency": "USD",
+      "mos": 13.8,
+      "price": 17.95,
+      "priceAsOf": "2026-12-17T15:26:11+00:00",
+      "priceSource": "https://finance.yahoo.com/quote/M/",
+      "buy": 20.82,
+      "atAvg": 18.2,
+      "referenceInvestorId": "buffett",
+      "referenceInvestor": "巴菲特",
+      "referenceInvestorEn": "Buffett",
+      "referenceQuarter": "2026 Q3",
+      "referenceSource": "yahoo",
+      "referenceKind": "buying_reference",
+      "investors": [
+        {
+          "id": "buffett",
+          "name": "巴菲特",
+          "nameEn": "Buffett",
+          "weight": 0.06,
+          "chg": "added",
+          "reportQuarter": "2026 Q3",
+          "shares": 7538800,
+          "previousShares": 7347426,
+          "shareChangePct": 2.605,
+          "buy": 20.82,
+          "buyQuarter": "2026 Q3",
+          "referenceKind": "buying_reference",
+          "referenceSource": "yahoo",
+          "atAvg": 18.2,
+          "costFirst": "2026 Q1",
+          "costLast": "2026 Q3",
+          "buyQuarters": 3,
+          "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
+          "mos": 13.8,
           "qualifies": true
         }
       ],
@@ -3306,6 +3306,51 @@
       "totalHolders": 1
     },
     {
+      "ticker": "ACI",
+      "name": "ALBERTSONS COMPANIES INC",
+      "cnName": "阿尔伯特森斯",
+      "sector": "消费",
+      "currency": "USD",
+      "mos": 12.1,
+      "price": 10.03,
+      "priceAsOf": "2026-12-17T15:25:09+00:00",
+      "priceSource": "https://finance.yahoo.com/quote/ACI/",
+      "buy": 11.4,
+      "atAvg": null,
+      "referenceInvestorId": "hawkins",
+      "referenceInvestor": "梅森·霍金斯",
+      "referenceInvestorEn": "Mason Hawkins",
+      "referenceQuarter": "2026 Q3",
+      "referenceSource": "yahoo",
+      "referenceKind": "buying_reference",
+      "investors": [
+        {
+          "id": "hawkins",
+          "name": "梅森·霍金斯",
+          "nameEn": "Mason Hawkins",
+          "weight": 7.42,
+          "chg": "added",
+          "reportQuarter": "2026 Q3",
+          "shares": 11641088,
+          "previousShares": 8636262,
+          "shareChangePct": 34.793,
+          "buy": 11.4,
+          "buyQuarter": "2026 Q3",
+          "referenceKind": "buying_reference",
+          "referenceSource": "yahoo",
+          "atAvg": null,
+          "costFirst": null,
+          "costLast": null,
+          "buyQuarters": null,
+          "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
+          "mos": 12.1,
+          "qualifies": true
+        }
+      ],
+      "otherHolders": [],
+      "totalHolders": 1
+    },
+    {
       "ticker": "ABG",
       "name": "ASBURY AUTOMOTIVE GROUP INC",
       "cnName": "阿萨比汽车集团",
@@ -3396,51 +3441,6 @@
       "totalHolders": 1
     },
     {
-      "ticker": "ACI",
-      "name": "ALBERTSONS COMPANIES INC",
-      "cnName": "阿尔伯特森斯",
-      "sector": "消费",
-      "currency": "USD",
-      "mos": 10.9,
-      "price": 10.16,
-      "priceAsOf": "2026-12-16T21:00:02+00:00",
-      "priceSource": "https://finance.yahoo.com/quote/ACI/",
-      "buy": 11.4,
-      "atAvg": null,
-      "referenceInvestorId": "hawkins",
-      "referenceInvestor": "梅森·霍金斯",
-      "referenceInvestorEn": "Mason Hawkins",
-      "referenceQuarter": "2026 Q3",
-      "referenceSource": "yahoo",
-      "referenceKind": "buying_reference",
-      "investors": [
-        {
-          "id": "hawkins",
-          "name": "梅森·霍金斯",
-          "nameEn": "Mason Hawkins",
-          "weight": 7.42,
-          "chg": "added",
-          "reportQuarter": "2026 Q3",
-          "shares": 11641088,
-          "previousShares": 8636262,
-          "shareChangePct": 34.793,
-          "buy": 11.4,
-          "buyQuarter": "2026 Q3",
-          "referenceKind": "buying_reference",
-          "referenceSource": "yahoo",
-          "atAvg": null,
-          "costFirst": null,
-          "costLast": null,
-          "buyQuarters": null,
-          "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-          "mos": 10.9,
-          "qualifies": true
-        }
-      ],
-      "otherHolders": [],
-      "totalHolders": 1
-    },
-    {
       "ticker": "FICO",
       "name": "FAIR ISAAC CORP",
       "cnName": "公平信息公司",
@@ -3479,51 +3479,6 @@
           "buyQuarters": 5,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
           "mos": 10.9,
-          "qualifies": true
-        }
-      ],
-      "otherHolders": [],
-      "totalHolders": 1
-    },
-    {
-      "ticker": "PYPL",
-      "name": "PAYPAL HLDGS INC",
-      "cnName": "PayPal Holdings, Inc.",
-      "sector": "金融服务",
-      "currency": "USD",
-      "mos": 10.5,
-      "price": 53.67,
-      "priceAsOf": "2026-12-16T21:00:00+00:00",
-      "priceSource": "https://finance.yahoo.com/quote/PYPL/",
-      "buy": 59.95,
-      "atAvg": null,
-      "referenceInvestorId": "hawkins",
-      "referenceInvestor": "梅森·霍金斯",
-      "referenceInvestorEn": "Mason Hawkins",
-      "referenceQuarter": "2024 Q3",
-      "referenceSource": "yahoo",
-      "referenceKind": "buying_reference",
-      "investors": [
-        {
-          "id": "hawkins",
-          "name": "梅森·霍金斯",
-          "nameEn": "Mason Hawkins",
-          "weight": 0.06,
-          "chg": "hold",
-          "reportQuarter": "2026 Q3",
-          "shares": 22463,
-          "previousShares": 22463,
-          "shareChangePct": 0.0,
-          "buy": 59.95,
-          "buyQuarter": "2024 Q3",
-          "referenceKind": "buying_reference",
-          "referenceSource": "yahoo",
-          "atAvg": null,
-          "costFirst": null,
-          "costLast": null,
-          "buyQuarters": null,
-          "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-          "mos": 10.5,
           "qualifies": true
         }
       ],
@@ -3750,7 +3705,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000030/0002043585-26-000030-index.html",
-        "mos": -144.8,
+        "mos": -154.0,
         "qualifies": false
       },
       {
@@ -3774,7 +3729,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 18,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/0001759760-26-000008-index.html",
-        "mos": 7.9,
+        "mos": 4.4,
         "qualifies": false
       },
       {
@@ -3798,7 +3753,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
-        "mos": -200.9,
+        "mos": -212.1,
         "qualifies": false
       }
     ],
@@ -4396,7 +4351,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 5,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/0001759760-26-000008-index.html",
-        "mos": -29.9,
+        "mos": -30.4,
         "qualifies": false
       }
     ],
@@ -4422,7 +4377,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/0001759760-26-000008-index.html",
-        "mos": -26.2,
+        "mos": -28.2,
         "qualifies": false
       },
       {
@@ -4446,7 +4401,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
-        "mos": -12.7,
+        "mos": -14.4,
         "qualifies": false
       }
     ],
@@ -4676,7 +4631,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 6,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
-        "mos": -0.0,
+        "mos": -3.5,
         "qualifies": false
       }
     ],
@@ -5074,7 +5029,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
-        "mos": 8.2,
+        "mos": 3.7,
         "qualifies": false
       }
     ],
@@ -5304,7 +5259,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
-        "mos": -214.8,
+        "mos": -213.9,
         "qualifies": false
       }
     ],
@@ -5634,7 +5589,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 8,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
-        "mos": -55.5,
+        "mos": -55.0,
         "qualifies": false
       }
     ],
@@ -5868,7 +5823,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
-        "mos": 4.1,
+        "mos": 5.7,
         "qualifies": false
       },
       {
@@ -5892,7 +5847,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 5,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
-        "mos": 3.5,
+        "mos": 5.0,
         "qualifies": false
       }
     ],
@@ -5918,7 +5873,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 31,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
-        "mos": -85.1,
+        "mos": -85.8,
         "qualifies": false
       },
       {
@@ -5942,7 +5897,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
-        "mos": -35.4,
+        "mos": -35.8,
         "qualifies": false
       },
       {
@@ -5966,7 +5921,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/0001172661-26-005427-index.html",
-        "mos": -35.4,
+        "mos": -35.8,
         "qualifies": false
       }
     ],
@@ -6812,7 +6767,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
-        "mos": -154.3,
+        "mos": -158.6,
         "qualifies": false
       },
       {
@@ -6836,7 +6791,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 5,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
-        "mos": -125.3,
+        "mos": -129.1,
         "qualifies": false
       }
     ],
@@ -6938,7 +6893,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
-        "mos": -17.6,
+        "mos": -15.6,
         "qualifies": false
       }
     ],
@@ -7994,7 +7949,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 18,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1056831/000091957426008096/0000919574-26-008096-index.html",
-        "mos": 1.4,
+        "mos": 0.3,
         "qualifies": false
       }
     ],
@@ -8304,7 +8259,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": 2.7,
+        "mos": 0.7,
         "qualifies": false
       }
     ],
@@ -8330,7 +8285,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": 8.0,
+        "mos": 7.1,
         "qualifies": false
       }
     ],
@@ -8356,7 +8311,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": -7.8,
+        "mos": -7.1,
         "qualifies": false
       },
       {
@@ -8380,7 +8335,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
-        "mos": -15.5,
+        "mos": -14.8,
         "qualifies": false
       }
     ],
@@ -8458,7 +8413,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": -23.6,
+        "mos": -22.3,
         "qualifies": false
       }
     ],
@@ -8484,7 +8439,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": -2.5,
+        "mos": -5.0,
         "qualifies": false
       }
     ],
@@ -8562,7 +8517,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": -30.0,
+        "mos": -31.9,
         "qualifies": false
       }
     ],
@@ -8588,7 +8543,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": 5.6,
+        "mos": 3.2,
         "qualifies": false
       }
     ],
@@ -8614,7 +8569,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": 2.1,
+        "mos": 2.0,
         "qualifies": false
       }
     ],
@@ -8666,7 +8621,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": -15.7,
+        "mos": -15.6,
         "qualifies": false
       }
     ],
@@ -8692,7 +8647,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": -2.9,
+        "mos": -4.0,
         "qualifies": false
       }
     ],
@@ -8744,7 +8699,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": -59.3,
+        "mos": -59.7,
         "qualifies": false
       }
     ],
@@ -8796,7 +8751,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": -25.8,
+        "mos": -24.3,
         "qualifies": false
       }
     ],
@@ -8848,7 +8803,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": -3.2,
+        "mos": -2.6,
         "qualifies": false
       }
     ],
@@ -8874,7 +8829,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": -56.3,
+        "mos": -52.4,
         "qualifies": false
       }
     ],
@@ -8926,7 +8881,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": -179.2,
+        "mos": -182.3,
         "qualifies": false
       }
     ],
@@ -8978,7 +8933,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": -174.0,
+        "mos": -174.5,
         "qualifies": false
       }
     ],
@@ -9004,7 +8959,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": -190.3,
+        "mos": -197.4,
         "qualifies": false
       }
     ],
@@ -9030,7 +8985,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": -33.4,
+        "mos": -33.0,
         "qualifies": false
       }
     ],
@@ -9108,7 +9063,33 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": -141.3,
+        "mos": -146.0,
+        "qualifies": false
+      }
+    ],
+    "PYPL": [
+      {
+        "investor": "梅森·霍金斯",
+        "investorEn": "Mason Hawkins",
+        "id": "hawkins",
+        "name": "梅森·霍金斯",
+        "nameEn": "Mason Hawkins",
+        "weight": 0.06,
+        "chg": "hold",
+        "reportQuarter": "2026 Q3",
+        "shares": 22463,
+        "previousShares": 22463,
+        "shareChangePct": 0.0,
+        "buy": 59.95,
+        "buyQuarter": "2024 Q3",
+        "referenceKind": "buying_reference",
+        "referenceSource": "yahoo",
+        "atAvg": null,
+        "costFirst": null,
+        "costLast": null,
+        "buyQuarters": null,
+        "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
+        "mos": 10.0,
         "qualifies": false
       }
     ],
@@ -9134,7 +9115,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": -78.2,
+        "mos": -80.0,
         "qualifies": false
       }
     ],
@@ -9160,7 +9141,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": -49.7,
+        "mos": -51.7,
         "qualifies": false
       }
     ],
@@ -9186,7 +9167,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": -5.0,
+        "mos": -2.0,
         "qualifies": false
       }
     ],
@@ -9212,7 +9193,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": 8.0,
+        "mos": 7.7,
         "qualifies": false
       }
     ],
@@ -9238,7 +9219,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
-        "mos": -6.4,
+        "mos": -7.2,
         "qualifies": false
       }
     ],
@@ -9628,7 +9609,7 @@
         "costLast": null,
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
-        "mos": -15.6,
+        "mos": -17.9,
         "qualifies": false
       }
     ],
@@ -10174,7 +10155,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 7,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
-        "mos": 0.1,
+        "mos": -1.4,
         "qualifies": false
       }
     ],
@@ -10252,7 +10233,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
-        "mos": 8.5,
+        "mos": 9.7,
         "qualifies": false
       }
     ],
@@ -10434,7 +10415,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 6,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
-        "mos": -105.2,
+        "mos": -106.6,
         "qualifies": false
       }
     ],
@@ -10460,7 +10441,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 5,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
-        "mos": -198.1,
+        "mos": -200.4,
         "qualifies": false
       }
     ],
@@ -10486,7 +10467,7 @@
         "costLast": "2026 Q3",
         "buyQuarters": 6,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
-        "mos": -6.6,
+        "mos": -6.5,
         "qualifies": false
       }
     ],
