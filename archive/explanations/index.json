@@ -2080,12 +2080,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "vinall-e6b74c1e685c92": {
-      "at": "2026-12-14T21:59:56+00:00",
+      "at": "2026-12-18T06:10:41+00:00",
       "status": "retry",
       "inputHash": "4fc993cc64a187473a0dc1da7459d2f49095eedd9116bd076f97604650606826",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-17T21:59:56+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s1) states 'the way it has historically been implemented by investors has led them astray', but the content paraphrase attributes this to 'over-reliance on the margin of safety'. The source does not explicitly link the historical implementation method to over-reliance, only that the implementation itself"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-21T06:10:41+00:00",
+      "reason": "ValueError: Bilingual editorial review: The content section incorrectly attributes quotes from Warren Buffett (s1-s3) to Rob Vinall as his own arguments.; The text claims Vinall 'does not present core arguments' and is merely an interviewer, contradicting the task's requirement to review source-grounded bilingual content where he appears to be the speaker in t"
     },
     "vinall-bc7f6fa8dbf30a": {
       "at": "2026-12-14T22:03:41+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T06:10:13+00:00"
+  "updatedAt": "2026-12-18T06:10:41+00:00"
 }
