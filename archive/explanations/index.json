@@ -2250,12 +2250,12 @@
       "reason": "ValueError: Unsupported numerical claim: 32.4%"
     },
     "buffett-7a7be582d1415f": {
-      "at": "2026-12-15T17:00:30+00:00",
+      "at": "2026-12-18T20:57:55+00:00",
       "status": "retry",
       "inputHash": "b4f8dd2b997fdb01cc1f5ea07a5414693e325b0b74761b1d1ccb0c4f255d8593",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-18T17:00:30+00:00",
-      "reason": "ValueError: Bilingual editorial review: Factual error: Source s3 states '1967 $ 41' for Pre-tax EPS (Investments), but the Chinese text claims '$296.43 per share' for operating earnings in 1997 without matching the source's specific 1967 baseline figure correctly; the source explicitly links the $296.43 increase to the 1997 growth, not a standalone 1967 value."
+      "failures": 14,
+      "nextAttemptAt": "2026-12-21T20:57:55+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the content section contains factual errors regarding specific financial figures and terminology compared to the source text.; Specific Error 1: The source text states operating earnings grew from $1 million to $888 million. The translation incorrectly adds a zero, stating $888 million (which i"
     },
     "akre-409d580b78682d": {
       "at": "2026-12-18T20:54:36+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T20:57:41+00:00"
+  "updatedAt": "2026-12-18T20:57:55+00:00"
 }
