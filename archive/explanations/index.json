@@ -492,12 +492,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) states the investor puts up $500 for 500 shares at $1 each, but does not explicitly state the founder's contribution is 'goodwill' or that it equals $1,000; this valuation is an inference in s5 where Ackman claims the business is worth $1,500 because he 'came up with the idea,' implying the remaining"
     },
     "buffett-7177025720de85": {
-      "at": "2026-12-15T16:55:48+00:00",
+      "at": "2026-12-18T21:03:22+00:00",
       "status": "retry",
       "inputHash": "69abb8c8071120fbb3e18b06656133c2bff3deaadf67b3f041f399ae4f5fadcd",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-18T16:55:48+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states that the exclusion of capital gains is 'not mandated by GAAP but rather for the sake of their discussion'. Source s6 explicitly says this exclusion is 'required under GAAP', contradicting the claim that it is not a GAAP requirement.; The English text claims Buffett 'speculated' that ea"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-21T21:03:22+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English paragraph contains a factual error: it states Buffett 'did not explicitly confirm this prediction' regarding lower earnings, whereas the source (s8) quotes him saying 'perhaps the majority of our businesses will actually report lower earnings', which is an explicit confirmation of that possibility.; The Engli"
     },
     "duan-f6089c3187bde2": {
       "at": "2026-10-18T01:38:43+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T21:02:58+00:00"
+  "updatedAt": "2026-12-18T21:03:22+00:00"
 }
