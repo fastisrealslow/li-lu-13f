@@ -4617,12 +4617,12 @@
       "reason": "ValueError: Bilingual editorial review: The section contains a meta-commentary on validation feedback ('addressing the validation feedback... this section's interpretation "
     },
     "greenblatt-11a476109fb052": {
-      "at": "2026-12-15T16:56:43+00:00",
+      "at": "2026-12-18T20:56:40+00:00",
       "status": "retry",
       "inputHash": "11b5980f86175d1a6a0e2fc7c61ad4b90a0fafb7db4dff86a099c7403d96bd07",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-18T16:56:43+00:00",
-      "reason": "ValueError: Bilingual editorial review: The content incorrectly attributes the phrase 'long-term investors even value investors' to Joel Greenblatt in s7; the transcript actually says 'long-term investors have a different way of looking at things', and the claim about valuing other investors is an unwritten interpretation not supported by the text.; The conten"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-21T20:56:40+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly attributes the 'understanding of capital cycles' and 'true value creation requires accumulation over time' to Greenblatt; these are editorial inferences not present in the source ASR text.; The Chinese translation similarly adds unsupported claims about 'capital operation cycles' which"
     },
     "greenblatt-fa1bc818776c75": {
       "at": "2026-12-18T06:08:40+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T20:56:28+00:00"
+  "updatedAt": "2026-12-18T20:56:40+00:00"
 }
