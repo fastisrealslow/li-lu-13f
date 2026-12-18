@@ -4089,12 +4089,12 @@
       "reason": "ValueError: Bilingual editorial review: The English paraphrase in the content section contains a factual error regarding the author attribution. It states 'as Nassim Nicholas Taleb wrote in Fooled by Randomness', but the source text (s25) only quotes Taleb to support the definition of 'improbable disaster' without explicitly attributing the specific argument a"
     },
     "marks-2b0acf3944f6ef": {
-      "at": "2026-12-15T17:12:50+00:00",
+      "at": "2026-12-18T21:09:53+00:00",
       "status": "retry",
       "inputHash": "c636142f41179d8f622b08bb1db732fd9c6340e084246dd4f186f05a3343b0a1",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-18T17:12:50+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese content incorrectly attributes a specific argument ('market is undergoing a cyclical shift from seeking safety to chasing high-risk opportunities') that is not explicitly stated in the provided source text (evidence s2). The source only describes the two trends without synthesizing them into this specific 'sh"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T21:09:53+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text contains significant hallucinations not present in the source evidence (s2). It invents details such as 'investors react violently to minor rate hikes due to lack of preparation' and claims Marks aims to illustrate an 'inherent contradiction... planting seeds for future corrections,' which are absent fro"
     },
     "mclemore-fb12d1f663a2b3": {
       "at": "2026-12-15T20:17:57+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T21:08:42+00:00"
+  "updatedAt": "2026-12-18T21:09:53+00:00"
 }
