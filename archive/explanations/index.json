@@ -1920,12 +1920,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly attributes Patrick Gregory's observation about entrepreneurs lacking PhDs to Pabrai. The source text (s1) clearly states this is Patrick's note, while s4 contains Pabrai's speech on value/growth and Microsoft.; The English translation fails to accurately reflec"
     },
     "pabrai-7b63bdce3eef9a": {
-      "at": "2026-12-14T22:41:29+00:00",
+      "at": "2026-12-18T06:59:03+00:00",
       "status": "retry",
       "inputHash": "68d5f7c9f40789729bebada2a9716f4f437e424e0a4f8745b935f1986e2cd3ef",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-17T22:41:29+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding Peter Lynch's book titles. It translates 'Up on Wall Street' and 'Beating the Street', but the source text (s6) explicitly states Mohnish read 'Wall Street' and 'Beating the Street'. The title 'Up on Wall Street' is incorrect based on the"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T06:59:03+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 100,000"
     },
     "vinall-c12bae3cc1e659": {
       "at": "2026-12-15T16:53:19+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T06:58:48+00:00"
+  "updatedAt": "2026-12-18T06:59:03+00:00"
 }
