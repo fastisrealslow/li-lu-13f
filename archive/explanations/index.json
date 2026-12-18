@@ -864,12 +864,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1%"
     },
     "lilu-e7f97d240f730c": {
-      "at": "2026-12-15T17:16:32+00:00",
+      "at": "2026-12-18T21:21:27+00:00",
       "status": "retry",
       "inputHash": "7b41dfe01abd22c80a40620be7b66b5bea7859557ceadb3a77bb535436f199fa",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-18T17:16:32+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s0) states 'Li Liu', but the canonical author name is 'Li Lu'. The content section uses 'Li Lu' correctly.; The source text (s3) refers to 'Deng Xiaoping ordered to print a harsh editorial'. The content paraphrase changes this to 'Deng Xiaoping ordered a harsh editorial characterizing the movement...'. W"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T21:21:27+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it states Li Lu applied for asylum from 'seven countries including the United States,' whereas source s7 explicitly says he approached seven countries but was turned down by the US, and France was the only one to accept. The text incorrectly impli"
     },
     "buffett-e7d731459f5bc2": {
       "at": "2026-12-15T20:09:42+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T21:21:20+00:00"
+  "updatedAt": "2026-12-18T21:21:27+00:00"
 }
