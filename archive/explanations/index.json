@@ -646,12 +646,12 @@
       "reason": "ValueError: Bilingual editorial review: The content claims to address 'Shareholder Return Policy' but explicitly states it provides no evidence on dividends or repurchases; this is a contradiction requiring clarification.; The English translation of the paragraph incorrectly attributes the quote about raising money for Hillary Clinton to Buffett as if he were "
     },
     "pabrai-80ac2772f94ba4": {
-      "at": "2026-12-15T20:09:45+00:00",
+      "at": "2026-12-18T22:03:38+00:00",
       "status": "retry",
       "inputHash": "13aa1ee6f43a048e56b259cfed50f497bc0e8337defe223690e99ece6d519885",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-18T20:09:45+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states '1 plus 1 equaling 11' and '1 plus 1 plus 1 plus 1 exceeding 1,000'. The source text (s3) uses the metaphorical phrasing 'becomes over 1,000', not a literal mathematical sum. Corrected to: 'results that are better than... or someone who is smarter than you' and '1 plus 1 becomes"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-21T22:03:38+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s5) states John Arrillaga passed away 'two to three years ago' relative to the speech date. The provided content claims he started as a billionaire and married another, but the source does not mention his wife or her status as a 'billionaire to the power of billionaire'. This is an invented detail.; The "
     },
     "vinall-c919ac8b6b58c4": {
       "at": "2026-12-18T21:07:21+00:00",
@@ -811,12 +811,12 @@
       "reason": "ValueError: Unsupported numerical claim: 2"
     },
     "buffett-9a23c10a029cef": {
-      "at": "2026-12-15T20:01:59+00:00",
+      "at": "2026-12-18T21:59:10+00:00",
       "status": "retry",
       "inputHash": "3e5cb8c0b0e1c4dcf23b78d66f6b71b8982c98ca32fcef3ab0f3c6ced09ca8d6",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-18T20:01:59+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly defines 'negative votes' as 'withhold votes'. The source (s12) states: 'I won't give the affirmative votes, but the total... basically negative vote is a withhold vote', implying that withholding *is* the negative vote, not that negative votes are defined as withhold votes. The phrasing sugge"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-21T21:59:10+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English paragraph incorrectly states that Susie Beck received '1,000 negative votes' (against her), whereas the source text (s13) explicitly says she had '1,000 votes against her', which in this context means votes cast *for* her proposal (i.e., 1,000 affirmative votes). The phrase 'votes against her' is ambiguous; t"
     },
     "buffett-8a8f946f7a99e0": {
       "at": "2026-11-02T03:44:02+00:00",
@@ -1192,12 +1192,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 100"
     },
     "pabrai-31dca9727a5159": {
-      "at": "2026-12-15T17:31:57+00:00",
+      "at": "2026-12-18T22:01:24+00:00",
       "status": "retry",
       "inputHash": "0a8e3c31f2753b01733ce418d4c919dbca9d007cf12dd69ee3b7817923bce61e",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-18T17:31:57+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 10%"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T22:01:24+00:00",
+      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "pabrai-81c4cce972a1fc": {
       "at": "2026-12-18T21:15:08+00:00",
@@ -1600,11 +1600,11 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the number of players in the memory market. The source text (s5) states there are now 'three players', but the translation incorrectly claims 'three firms controlling roughly 95%'. While numerically consistent, the phrasing 'roughly 95%' "
     },
     "pabrai-6626f4a7337cb1": {
-      "at": "2026-12-15T17:50:31+00:00",
+      "at": "2026-12-18T22:02:16+00:00",
       "status": "retry",
       "inputHash": "5e1cf85223f3b54cf55c730d08e203c501203a2035ade0d1b3b933b371c8cc1f",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-18T17:50:31+00:00",
+      "failures": 14,
+      "nextAttemptAt": "2026-12-21T22:02:16+00:00",
       "reason": "ValueError: Unsupported numerical claim: 1994"
     },
     "pabrai-61590880adbe35": {
@@ -1872,12 +1872,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states Pabrai's fund is 'exceeding half a billion dollars' while the source (s0) says 'more than half a billion dollars', which is accurate; however, the Chinese translation uses '10  billion scale' for the hedge fund part, contradicting the source's 'half a billion'.; The English text lists "
     },
     "pabrai-9a0eba26aa2ca1": {
-      "at": "2026-12-15T20:15:01+00:00",
+      "at": "2026-12-18T22:03:27+00:00",
       "status": "retry",
       "inputHash": "64459bc9da3b1aabb44389afedb829c01c8b04c434c3a0ea9f5e54c3fedbbfff",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-18T20:15:01+00:00",
-      "reason": "ValueError: Unsupported scaled numerical claim: 1.5"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-21T22:03:27+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s1-s3) does not mention the term 'wide moat strategy' or the concept of a 'moat'. The Chinese summary incorrectly attributes this specific investment framework to Pabrai based on the provided transcript.; The source text states Pabrai invested in Satyam Computers, Blue Dart, Skypack, and a broker (Goldma"
     },
     "pabrai-59f6d87e592581": {
       "at": "2026-12-16T21:37:57+00:00",
@@ -2314,11 +2314,11 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     },
     "buffett-3d2de219cbd196": {
-      "at": "2026-12-15T20:09:47+00:00",
+      "at": "2026-12-18T22:03:40+00:00",
       "status": "retry",
       "inputHash": "450600d0084a4d1a182a886741622bc0f44bb2648090ee9dc2b06a748daa5d02",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-18T20:09:47+00:00",
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T22:03:40+00:00",
       "reason": "ValueError: No audio obtained"
     },
     "buffett-fdc44b835fd90b": {
@@ -2580,12 +2580,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 4.82"
     },
     "buffett-3eda688cd8a50f": {
-      "at": "2026-12-15T20:10:38+00:00",
+      "at": "2026-12-18T22:04:47+00:00",
       "status": "retry",
       "inputHash": "4adf803b1cf25dda6bc812081112dcfcf3ba633c5a8bccefdacc1f3aa2104355",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-18T20:10:38+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the 'Pinocchio' reference to Buffett's own prediction errors regarding loss liabilities (s54), whereas the source text uses it as a self-deprecating joke about his nose growing due to lying, unrelated to insurance data.; The English text contains a factual error by stating 'if phys"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T22:04:47+00:00",
+      "reason": "ValueError: Copied source passage"
     },
     "buffett-ba600cd7bd91ce": {
       "at": "2026-12-18T07:10:55+00:00",
@@ -2748,12 +2748,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "marks-bc5806f86a4042": {
-      "at": "2026-12-15T17:24:03+00:00",
+      "at": "2026-12-18T22:03:18+00:00",
       "status": "retry",
       "inputHash": "0d525c74a863ac22d994c7a662c8ecaf4e46b74b15e74c71334625c08d147196",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-18T17:24:03+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s1) contains a quote attributed to Benjamin Franklin from 1750: 'Justice will not be served until those who are unaffected are as outraged as those who are.' However, this is factually incorrect. The famous quote by Benjamin Franklin regarding outrage and justice is actually: 'Those who can give you infi"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-21T22:03:18+00:00",
+      "reason": "ValueError: Copied source passage"
     },
     "marks-dc039fc38e2232": {
       "at": "2026-12-18T21:13:13+00:00",
@@ -3121,12 +3121,12 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     },
     "marks-e185ee404c6a8c": {
-      "at": "2026-12-15T17:35:08+00:00",
+      "at": "2026-12-18T21:58:43+00:00",
       "status": "retry",
       "inputHash": "93ae4fd032f1aa45d872e9dc4c6ea1c15b421adf853c7f252efb1ebf377c6509",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-18T17:35:08+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the quote 'These days everyone has the same data regarding the present and the same ignorance regarding the future' to Howard Marks in the context of a pandemic memo. The source (s3) explicitly states this quote was made in an email to an Oaktree colleague, but the content section "
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T21:58:43+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Howard Marks 'addresses the core argument regarding the unknowability of pandemics' (s3, s4, s7) and states he argues that extrapolating from the past is a 'necessary strategy'. However, the source text (s3, s4, s7) does not mention pandemics at all; it discusses general investment cycles and the "
     },
     "marks-21f3e9ee0a6256": {
       "at": "2026-12-18T06:09:27+00:00",
@@ -3441,12 +3441,12 @@
       "reason": "ValueError: Unsupported numerical claim: 2007"
     },
     "marks-ab7cd553cb9a51": {
-      "at": "2026-12-15T19:59:25+00:00",
+      "at": "2026-12-18T22:00:23+00:00",
       "status": "retry",
       "inputHash": "f372cd2cb42a65936b471daed87e97297f7d7e234966feec3144fbd50db71626",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-18T19:59:25+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not contain the phrase 'It's frightening to think that you might not know something' as stated in the Chinese translation; it actually states this is 'more frightening' than thinking the world is run by people who believe they know everything. The English paraphrase correctly reflects the original or"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-21T22:00:23+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of the heading 'Admitting Uncertainty: More Dangerous Than Blind Certainty' is a generic paraphrase not found in the source text; the actual title provided in the metadata is 'It's All Good . . . Really?'.; The content section incorrectly attributes the Mark Twain quote to Bruce Newberg as his own"
     },
     "marks-29254e01a9df48": {
       "at": "2026-12-15T20:11:18+00:00",
@@ -3665,12 +3665,12 @@
       "reason": "ValueError: Unsupported numerical claim: 2023"
     },
     "marks-ed788f8b22d0f1": {
-      "at": "2026-12-15T20:01:57+00:00",
+      "at": "2026-12-18T22:00:01+00:00",
       "status": "retry",
       "inputHash": "0742e6c04a9d4563b88826a29a21158c7943c582bc2f67fd97d3f0d2eb127bd6",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-18T20:01:57+00:00",
-      "reason": "ValueError: Unsupported scaled numerical claim: 3500"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T22:00:01+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese translation of the £350 million figure in s14 is accurate (£3.5 billion total over a year, or £350 million weekly). However, the text states '£200 million per week' for the net figure, which aligns with the source's claim that the gross was £350m and the net closer to £200m. No factual error here.; The transl"
     },
     "mclemore-d125d606df3e41": {
       "at": "2026-12-18T06:10:09+00:00",
@@ -3905,11 +3905,11 @@
       "reason": "ValueError: Unsupported numerical claim: 25%"
     },
     "marks-f89cab08d781ec": {
-      "at": "2026-12-15T17:47:54+00:00",
+      "at": "2026-12-18T21:57:44+00:00",
       "status": "retry",
       "inputHash": "244283f5682fbf43caa07d1b22bfa13e6823c562d4c9f4f7ad17bb22549684f4",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-18T17:47:54+00:00",
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T21:57:44+00:00",
       "reason": "ValueError: Unsupported numerical claim: 20"
     },
     "mclemore-93070fe41d98ca": {
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T21:57:04+00:00"
+  "updatedAt": "2026-12-18T22:04:47+00:00"
 }
