@@ -1536,12 +1536,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s30) ends abruptly with 'run a lot' and does not contain the phrase 'operate efficiently'. The content section incorrectly adds 'and operate efficiently' to summarize s30.; The source text (s29) states the deal was struck when air traffic was 'close to zero', but the content section claims it was during "
     },
     "vinall-469b9af861796c": {
-      "at": "2026-12-14T21:51:29+00:00",
+      "at": "2026-12-18T06:03:17+00:00",
       "status": "retry",
       "inputHash": "04b912cfa579ed70f2a884ba3db6a3f8874717a2e60b6e0c23557713476f294b",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-17T21:51:29+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s5, s8, s9) does not mention 'freedom' or 'diversity' as core arguments; the content section incorrectly claims Rob Vinall argues against them.; The source states he is a Brit (s8), but the content section adds unsupported nuance about his perspective being 'cross-cultural comparison' without explicit te"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-21T06:03:17+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'freedom' or 'diversity'; these are invented concepts absent from the evidence.; The heading claims 'Diversity' is a core element, but the source explicitly describes US homogeneity and indistinguishable cities.; The content incorrectly states Rob Vinall compares the US to Paris and Londo"
     },
     "pabrai-bde4422fef8ed1": {
       "at": "2026-12-14T22:22:23+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T06:03:12+00:00"
+  "updatedAt": "2026-12-18T06:03:17+00:00"
 }
