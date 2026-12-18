@@ -795,12 +795,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the source content incorrectly translates 'oblivion' as 'disappearance' or implies a generic meaning; the source text uses 'oblivion' (a specific term for oblivion/erasure) which is correctly translated as 'oblivion' in the provided Chinese text but then paraphrased in the English section as 'd"
     },
     "pabrai-bc7ec8286850d8": {
-      "at": "2026-12-15T17:05:40+00:00",
+      "at": "2026-12-18T21:19:32+00:00",
       "status": "retry",
       "inputHash": "50f8d144e9779d0c6043ed45952a3d034c934d5f125463555e25b6d86031cbbb",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-18T17:05:40+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s4) ends abruptly at 'let us' without completing the sentence about investment returns; however, s5 begins with 'say 7 or 8% a year', which is consistent and does not constitute an invented claim.; The source text (s6) cuts off mid-sentence ('Other than me and a handful of people like Esther and Abhijit,"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T21:19:32+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 4000"
     },
     "buffett-63e629862df341": {
       "at": "2026-12-16T10:20:26+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T21:19:30+00:00"
+  "updatedAt": "2026-12-18T21:19:32+00:00"
 }
