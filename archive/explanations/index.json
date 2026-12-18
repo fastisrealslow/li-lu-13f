@@ -1240,12 +1240,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of the evidence section contains factual errors regarding the source text. Specifically, it misrepresents Mohnish Pabrai's statement about Warren Buffett and Charlie Munger by implying he became friends with them or that such friendships are 'not supposed to happen' in a way that contradicts known"
     },
     "pabrai-a08413f47088be": {
-      "at": "2026-12-15T17:43:24+00:00",
+      "at": "2026-12-18T21:30:39+00:00",
       "status": "retry",
       "inputHash": "e0d728dcf1dbcdc0030a0a94b51d25b84925c064cdfcb68220445c8bb820881a",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-18T17:43:24+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-21T21:30:39+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states Pabrai believes it is 'too late' for him to learn at 35; the source only says he hopes 11-year-olds are listening, not that he personally cannot learn.; The English translation adds 'due to physical constraints' which is not in the source text.; The Chinese text claims Pabrai encourage"
     },
     "pabrai-96a9fab5d602f9": {
       "at": "2026-12-18T21:19:30+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T21:30:35+00:00"
+  "updatedAt": "2026-12-18T21:30:39+00:00"
 }
