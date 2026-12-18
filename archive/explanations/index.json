@@ -1936,12 +1936,12 @@
       "reason": "ValueError: Bilingual editorial review: Author name mismatch: Source s0 uses 'Rob Vinall', but content zh/en attributes to 'Rob Vinall' (correct) while the prompt's canonical list includes 'Rob Vinall'. However, the source text itself says 'Rob Vinall'. The content section repeats 'Vinall' in English but 'Rob Vinall' in Chinese. This is a minor inconsistency b"
     },
     "pabrai-1e956456cad67c": {
-      "at": "2026-12-14T22:43:48+00:00",
+      "at": "2026-12-18T07:02:59+00:00",
       "status": "retry",
       "inputHash": "067c627cd69870aa6bfc7d791a2ec58805940a9dbe1a08b37da77713f9f9c1e4",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-17T22:43:48+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s2, s3, s4) does not mention 'trust' as a core mental model; the content section incorrectly claims Pabrai focused on distinguishing lies from truth and cites Hawkins' theory regarding muscle weakness when lying. While the source discusses lies vs truth and Hawkins, it does not explicitly link this to 't"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T07:02:59+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'David Hawkins' or his theory regarding subconscious physiological reactions to lying; it only mentions reading a book called 'Power Versus Force' by an author named David Hawkins without confirming the specific theoretical claims attributed to him.; The source text does not contain the c"
     },
     "pabrai-d1dea134078fdc": {
       "at": "2026-12-16T09:56:30+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T07:02:58+00:00"
+  "updatedAt": "2026-12-18T07:02:59+00:00"
 }
