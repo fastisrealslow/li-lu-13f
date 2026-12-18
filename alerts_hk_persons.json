@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:54:02Z",
+  "updatedAt": "2026-12-18T22:02:14Z",
   "knownStocks": {
     "duan": [
       "09992.HK"
@@ -5422,7 +5422,7 @@
   "verificationRuns": [
     {
       "investor": "abrams",
-      "checkedAt": "2026-12-18T19:51:37Z",
+      "checkedAt": "2026-12-18T21:59:47Z",
       "status": "checked",
       "queries": [
         {
@@ -5463,7 +5463,7 @@
     },
     {
       "investor": "ackman",
-      "checkedAt": "2026-12-18T19:51:26Z",
+      "checkedAt": "2026-12-18T21:59:37Z",
       "status": "checked",
       "queries": [
         {
@@ -5504,7 +5504,7 @@
     },
     {
       "investor": "akre",
-      "checkedAt": "2026-12-18T19:51:06Z",
+      "checkedAt": "2026-12-18T21:59:23Z",
       "status": "checked",
       "queries": [
         {
@@ -5545,7 +5545,7 @@
     },
     {
       "investor": "berkowitz",
-      "checkedAt": "2026-12-18T19:51:39Z",
+      "checkedAt": "2026-12-18T21:59:51Z",
       "status": "checked",
       "queries": [
         {
@@ -5586,7 +5586,7 @@
     },
     {
       "investor": "buffett",
-      "checkedAt": "2026-12-18T19:50:38Z",
+      "checkedAt": "2026-12-18T21:58:56Z",
       "status": "checked",
       "queries": [
         {
@@ -5627,7 +5627,7 @@
     },
     {
       "investor": "duan",
-      "checkedAt": "2026-12-18T19:50:10Z",
+      "checkedAt": "2026-12-18T21:58:33Z",
       "status": "checked",
       "queries": [
         {
@@ -5668,7 +5668,7 @@
     },
     {
       "investor": "greenberg",
-      "checkedAt": "2026-12-18T19:51:09Z",
+      "checkedAt": "2026-12-18T21:59:25Z",
       "status": "checked",
       "queries": [
         {
@@ -5709,8 +5709,8 @@
     },
     {
       "investor": "greenblatt",
-      "checkedAt": "2026-12-18T19:52:30Z",
-      "status": "partial",
+      "checkedAt": "2026-12-18T22:00:48Z",
+      "status": "checked",
       "queries": [
         {
           "query": "Gotham Asset Management",
@@ -5728,7 +5728,9 @@
         },
         {
           "query": "Gotham Asset Management",
-          "status": "failed",
+          "archive": "legacy",
+          "status": "ok",
+          "matchedSecurities": 0,
           "url": "https://di.hkex.com.hk/filing/di/NSSrchPersonList.aspx?sa1=pl&scsd=01%2F04%2F2003&sced=02%2F10%2F2017&pn=Gotham+Asset+Management&src=MAIN&lang=EN&g_lang=en"
         },
         {
@@ -5743,18 +5745,12 @@
       "verifiedSecurities": 0,
       "pendingSecurities": 0,
       "recordsFetched": 0,
-      "errors": [
-        {
-          "query": "Gotham Asset Management",
-          "url": "https://di.hkex.com.hk/filing/di/NSSrchPersonList.aspx?sa1=pl&scsd=01%2F04%2F2003&sced=02%2F10%2F2017&pn=Gotham+Asset+Management&src=MAIN&lang=EN&g_lang=en",
-          "reason": "HKEX fetch failed: Unrecognized HKEX result page (not an empty result)"
-        }
-      ],
+      "errors": [],
       "scope": "匹配已配置主体的公开多头权益披露；不等于完整投资组合或当前持仓"
     },
     {
       "investor": "hawkins",
-      "checkedAt": "2026-12-18T19:51:53Z",
+      "checkedAt": "2026-12-18T21:59:58Z",
       "status": "checked",
       "queries": [
         {
@@ -5795,7 +5791,7 @@
     },
     {
       "investor": "klarman",
-      "checkedAt": "2026-12-18T19:51:20Z",
+      "checkedAt": "2026-12-18T21:59:34Z",
       "status": "checked",
       "queries": [
         {
@@ -5836,7 +5832,7 @@
     },
     {
       "investor": "lilu",
-      "checkedAt": "2026-12-18T19:50:10Z",
+      "checkedAt": "2026-12-18T21:58:33Z",
       "status": "checked",
       "queries": [
         {
@@ -5877,8 +5873,8 @@
     },
     {
       "investor": "marks",
-      "checkedAt": "2026-12-18T19:52:19Z",
-      "status": "partial",
+      "checkedAt": "2026-12-18T22:00:27Z",
+      "status": "checked",
       "queries": [
         {
           "query": "Oaktree Capital",
@@ -5903,7 +5899,9 @@
         },
         {
           "query": "Howard Marks",
-          "status": "failed",
+          "archive": "legacy",
+          "status": "ok",
+          "matchedSecurities": 0,
           "url": "https://di.hkex.com.hk/filing/di/NSSrchPersonList.aspx?sa1=pl&scsd=01%2F04%2F2003&sced=02%2F10%2F2017&pn=Howard+Marks&src=MAIN&lang=EN&g_lang=en"
         }
       ],
@@ -5911,18 +5909,12 @@
       "verifiedSecurities": 4,
       "pendingSecurities": 0,
       "recordsFetched": 10,
-      "errors": [
-        {
-          "query": "Howard Marks",
-          "url": "https://di.hkex.com.hk/filing/di/NSSrchPersonList.aspx?sa1=pl&scsd=01%2F04%2F2003&sced=02%2F10%2F2017&pn=Howard+Marks&src=MAIN&lang=EN&g_lang=en",
-          "reason": "HKEX fetch failed: The read operation timed out"
-        }
-      ],
+      "errors": [],
       "scope": "匹配已配置主体的公开多头权益披露；不等于完整投资组合或当前持仓"
     },
     {
       "investor": "mclemore",
-      "checkedAt": "2026-12-18T19:52:55Z",
+      "checkedAt": "2026-12-18T22:00:50Z",
       "status": "checked",
       "queries": [
         {
@@ -5963,7 +5955,7 @@
     },
     {
       "investor": "pabrai",
-      "checkedAt": "2026-12-18T19:50:10Z",
+      "checkedAt": "2026-12-18T21:58:33Z",
       "status": "checked",
       "queries": [
         {
@@ -6004,7 +5996,7 @@
     },
     {
       "investor": "tepper",
-      "checkedAt": "2026-12-18T19:50:26Z",
+      "checkedAt": "2026-12-18T21:58:43Z",
       "status": "checked",
       "queries": [
         {
@@ -6045,7 +6037,7 @@
     },
     {
       "investor": "vinall",
-      "checkedAt": "2026-12-18T19:51:56Z",
+      "checkedAt": "2026-12-18T22:00:09Z",
       "status": "checked",
       "queries": [
         {
@@ -6100,7 +6092,7 @@
     },
     {
       "investor": "webb",
-      "checkedAt": "2026-12-18T19:50:28Z",
+      "checkedAt": "2026-12-18T21:58:49Z",
       "status": "checked",
       "queries": [
         {
