@@ -4694,12 +4694,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese heading claims the content discusses 'Chinese Public Perception' (Chinese public perception of AI), but the source text (s0-s2) explicitly states the author only spent one weekend in Shenzhen and the rest in Hong Kong, making it impossible to provide empirical data or observe 'public perception'. The source d"
     },
     "marks-3582a029e7c200": {
-      "at": "2026-12-14T22:18:24+00:00",
+      "at": "2026-12-18T06:24:38+00:00",
       "status": "retry",
       "inputHash": "1a845dca9addfdfe29ca516f82344bce7c4af1ea6d6337266479e861b249ce23",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-17T22:18:24+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T06:24:38+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not contain a specific numerical probability (e.g., '13%') for the combined success of four independent investment dimensions; it only states that if one assumes a 60% probability for each, the answer is 13%. The paraphrase presents this as a factual claim rather than a conditional calculation.; The "
     },
     "mclemore-f9530f786e15f6": {
       "at": "2026-12-16T21:55:09+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T06:23:36+00:00"
+  "updatedAt": "2026-12-18T06:24:38+00:00"
 }
