@@ -574,11 +574,11 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states Webb's cancer was in his 'entire skeletal system' (diffused to bones), whereas the source specifies it spread to 'whole body bones' (prostate cancer with bone metastasis).; The English text claims he suffered 'severe damage to his salivary glands', while the source uses the coll"
     },
     "buffett-8cfe0c548fe1a9": {
-      "at": "2026-12-14T22:51:24+00:00",
+      "at": "2026-12-18T15:30:46+00:00",
       "status": "retry",
       "inputHash": "5d15fbaa565e619d2e60d7bb81a079daa83d377e41acb604e3da464387f905e7",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-17T22:51:24+00:00",
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T15:30:46+00:00",
       "reason": "ValueError: No audio obtained"
     },
     "pabrai-902245e808126f": {
@@ -2000,12 +2000,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1972"
     },
     "pabrai-3c50faebea715c": {
-      "at": "2026-12-14T22:53:23+00:00",
+      "at": "2026-12-18T15:32:53+00:00",
       "status": "retry",
       "inputHash": "923884921b6f530b62b7d4644a7ddaebd2f8afe831a44e7d0572fb21e6cd507c",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-17T22:53:23+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s18) states Warren Buffett drinks about 40 ounces of Coke daily, but does not specify the remaining 24 ounces come from an 'unspecified source' or that he needs 64 ounces total; it only says his daughter doesn't know where the other 24 come from.; The source text (s18) mentions humans need about 64 ounce"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T15:32:53+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states the starting location of Coca-Cola as 'Rome, Georgia' (Rome, GA). The source text (s18) correctly identifies it as starting in 'Atlanta, Georgia'. This is a factual error regarding a concrete identity.; The Chinese text claims Buffett's daughter said he consumed about 40 ounces from Co"
     },
     "vinall-82e487d25fe162": {
       "at": "2026-12-18T06:18:51+00:00",
@@ -2660,12 +2660,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the quote about electrons having feelings to Richard Feynman as a direct statement of his view on physics difficulty; the source (s7) presents it as an analogy for unpredictability in economics, not a literal claim that physics would be harder if electrons had feelings.; The Chines"
     },
     "marks-bee01f7fefbaee": {
-      "at": "2026-12-14T22:51:20+00:00",
+      "at": "2026-12-18T15:30:43+00:00",
       "status": "retry",
       "inputHash": "6dd9da60809e39709c13e2eefad5cc4b015784f7627c46c27e9315488171fc4a",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-17T22:51:20+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese content introduces the example of 'fire insurance' (e.g., 'with fire insurance as an example'), which is absent from all provided source texts (s0, s1, s2). The English content correctly limits examples to rent control.; The Chinese content contains a translation error: it translates 'occupants' as 'occupant'"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-21T15:30:43+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English content does not match the source text (s0-s2). Source s0 discusses 'laws of economics' generally and mentions rent control only as a prime example discussed in the September memo. The English content incorrectly states that Marks argues governments enact rules to 'override fundamental economic laws' as a gen"
     },
     "marks-634492e880737b": {
       "at": "2026-12-15T17:54:18+00:00",
@@ -3705,11 +3705,11 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the content section misquotes the source text (s6). The original says 'Triple-A CDOs are as safe as triple-A corporate debt', but the translation adds 'but will deliver higher returns' which is not in the source.; The English translation incorrectly paraphrases s5. The source states following t"
     },
     "marks-0536029da7292f": {
-      "at": "2026-12-14T22:48:13+00:00",
+      "at": "2026-12-18T15:27:43+00:00",
       "status": "retry",
       "inputHash": "dc77d3a46b8ef9c9d43c14d90365c0e707d2db8122fa4d55fbf3db0dfa9f5c6b",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-17T22:48:13+00:00",
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T15:27:43+00:00",
       "reason": "ValueError: Unsupported scaled numerical claim: 30"
     },
     "mclemore-6c0b66d07d3c0a": {
@@ -3825,12 +3825,12 @@
       "reason": "ValueError: Unsupported numerical claim: 16.1%"
     },
     "marks-335d41f318ca1e": {
-      "at": "2026-12-14T22:54:03+00:00",
+      "at": "2026-12-18T15:35:44+00:00",
       "status": "retry",
       "inputHash": "e0299aefcd01dac30d43a165ba25aaac19c1aeb0714f2ab2151a3d9b99debce6",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-17T22:54:03+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of the date for 'You Can't Predict' is incorrect: it should be November 20, 2001, not just 'November 20, 2001' without context or formatting issues. However, the main issue is the misrepresentation of Marks' stance.; The content claims Marks 'opposes views stating bull markets do not last forever'"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T15:35:44+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states that the Dow Jones fell 30% in 1987; the source (s19) specifies this occurred 'in the next eight days' following a specific comment by Ms. Wallace, not as a general historical fact presented without context.; The Chinese text claims Marks cites the 1987 crash to illustrate sentiment sh"
     },
     "marks-3c656ae75a63ce": {
       "at": "2026-12-15T20:05:37+00:00",
@@ -4742,11 +4742,11 @@
       "reason": "ValueError: Unsupported numerical claim: 1950"
     },
     "mclemore-a4cd427fac7dff": {
-      "at": "2026-12-15T20:16:23+00:00",
+      "at": "2026-12-18T15:29:45+00:00",
       "status": "retry",
       "inputHash": "8418c39f6af816ff0515561d95e91c3567b260f23fb4af48070b588f908dae85",
-      "failures": 5,
-      "nextAttemptAt": "2026-12-18T12:16:23+00:00",
+      "failures": 6,
+      "nextAttemptAt": "2026-12-21T15:29:45+00:00",
       "reason": "ValueError: Unsupported numerical claim: 11"
     },
     "duan-b91e50722f0757": {
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T07:10:55+00:00"
+  "updatedAt": "2026-12-18T15:35:44+00:00"
 }
