@@ -1104,12 +1104,12 @@
       "reason": "ValueError: Unsupported numerical claim: 100,000"
     },
     "pabrai-58b2cd1ba68941": {
-      "at": "2026-12-14T22:41:29+00:00",
+      "at": "2026-12-18T06:45:13+00:00",
       "status": "retry",
       "inputHash": "7df9309a6c69f755d883fd174544d687a4eba7aac6b667b98eb8876ce26c7493",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-17T22:41:29+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'high hit rate paradox' (s10, s12, s13); the content describes a low hit rate (3%) and its implications, which contradicts the claim of a 'high hit rate'.; The source states Buffett's hit rate is 3% over ~400 bets (s10), but the summary claims it is 'far below what most would expect as a "
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T06:45:13+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 10"
     },
     "pabrai-c601c5640111d6": {
       "at": "2026-12-14T22:50:21+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T06:44:58+00:00"
+  "updatedAt": "2026-12-18T06:45:13+00:00"
 }
