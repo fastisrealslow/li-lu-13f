@@ -1168,12 +1168,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of s24 misattributes a direct quote to Sam Walton. The source text states 'Sam Walton himself used to say...' followed by the quote, but the quote content ('There is no human in history who has been on the inside of more retail stores...') describes his unique experience rather than being a genera"
     },
     "buffett-2d755ae6f4137c": {
-      "at": "2026-12-15T17:53:03+00:00",
+      "at": "2026-12-18T21:38:55+00:00",
       "status": "retry",
       "inputHash": "62fb8ead1e8e910db33c1c12750360c6d520fecbdbadf4dfb9b1c0b1f11b37ab",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-18T17:53:03+00:00",
-      "reason": "ValueError: Bilingual editorial review: The section title 'Natural Disaster Risks and Underwriting Capacity' is completely unrelated to the provided transcript content (shoe industry management), which constitutes a factual error in attribution.; The evidence IDs ['s150', 's151', 's152'] are correctly linked to the shoe industry discussion, but the section tit"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-21T21:38:55+00:00",
+      "reason": "ValueError: Bilingual editorial review: The provided content contains a factual error regarding the evidence IDs. The section titled 'Natural Disaster Risks and Underwriting Capacity' cites evidence IDs s150, s151, and s152, but the source data for these IDs explicitly discusses Warren Buffett's comments on the shoe industry (e.g., 'Zone 3', 'Frank Rooney', 'J"
     },
     "pabrai-700b304a279285": {
       "at": "2026-12-16T10:24:39+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T21:38:25+00:00"
+  "updatedAt": "2026-12-18T21:38:55+00:00"
 }
