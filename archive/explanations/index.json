@@ -787,12 +787,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that Greg Abel is 'more hands-on' than Warren Buffett; it only contrasts their approaches (Abel's delegation vs. Buffett's abdication), which the editor interprets as a preference rather than a factual claim of superiority in style.; The source text does not mention See's Candies"
     },
     "pabrai-802921b1b7af6e": {
-      "at": "2026-12-15T17:04:40+00:00",
+      "at": "2026-12-18T21:16:03+00:00",
       "status": "retry",
       "inputHash": "294647c39d11b15aa1d910b98938ba2ac8de2180e55c5c55932e26f63a4a9b17",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-18T17:04:40+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-21T21:16:03+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the source content incorrectly translates 'oblivion' as 'disappearance' or implies a generic meaning; the source text uses 'oblivion' (a specific term for oblivion/erasure) which is correctly translated as 'oblivion' in the provided Chinese text but then paraphrased in the English section as 'd"
     },
     "pabrai-bc7ec8286850d8": {
       "at": "2026-12-15T17:05:40+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T21:15:52+00:00"
+  "updatedAt": "2026-12-18T21:16:03+00:00"
 }
