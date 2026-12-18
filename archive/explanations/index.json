@@ -920,12 +920,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'trending' in section s5 is inaccurate; the source text uses 'trending' to mean 'moving on independently' or 'developing their own trajectory', not the social media meaning. A more faithful translation would be 'independent development' or 'self-sufficiency'.; The English translation of 'real e"
     },
     "buffett-98e90a4cbe9b9a": {
-      "at": "2026-12-15T17:09:53+00:00",
+      "at": "2026-12-18T21:11:15+00:00",
       "status": "retry",
       "inputHash": "4ca52cd078b7ec227bc345736c0dda40ed2ebb561b23f42bbae0dc5cc71c004b",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-18T17:09:53+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states Buffett 'admitted to making investment mistakes' as a formal admission; the source shows him explaining his behavior rather than formally confessing errors.; The English text claims Munger noted Buffett 'intended to buy', but the source says he 'set out to buy', which implies an action"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T21:11:15+00:00",
+      "reason": "JSONDecodeError: Expecting ',' delimiter: line 5 column 201 (char 349)"
     },
     "pabrai-8e99da8abadc1f": {
       "at": "2026-12-16T09:50:10+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T21:10:46+00:00"
+  "updatedAt": "2026-12-18T21:11:15+00:00"
 }
