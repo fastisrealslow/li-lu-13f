@@ -1648,12 +1648,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "pabrai-1ef3ab18d3d46e": {
-      "at": "2026-12-15T17:08:47+00:00",
+      "at": "2026-12-18T21:29:39+00:00",
       "status": "retry",
       "inputHash": "e74ec1d25d2195259c423bd7861c06bd5cb5428a7bdb0c089ccb7a542d7f772d",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-18T17:08:47+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T21:29:39+00:00",
+      "reason": "JSONDecodeError: Expecting ',' delimiter: line 4 column 100 (char 134)"
     },
     "pabrai-e1be2343625f85": {
       "at": "2026-12-18T06:41:42+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T21:29:27+00:00"
+  "updatedAt": "2026-12-18T21:29:39+00:00"
 }
