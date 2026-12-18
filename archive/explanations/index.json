@@ -1864,12 +1864,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that the saying is 'not definitively attributed to Einstein'; Mohnish only says he is 'not sure where he says that', which is a weaker claim than the paraphrase suggests.; The source states Buffett checked out the book in 1941 when he was 11, implying he was born around 1930. The"
     },
     "pabrai-c6c00d61fd5d75": {
-      "at": "2026-12-15T17:22:37+00:00",
+      "at": "2026-12-18T21:51:11+00:00",
       "status": "retry",
       "inputHash": "aa63454949e27bada43391194c2083fb90210d4cb72ff5c8428a62775235c6f3",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-18T17:22:37+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s0) states Vijay said Pabrai 'told me about the three things last night', but the content section claims he did not directly respond to this summary. The content incorrectly asserts a non-existent direct response by Pabrai.; The source text (s1) lists 'Kalyanji Dayabhai Bhindi' as an individual story, wh"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-21T21:51:11+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states Pabrai's fund is 'exceeding half a billion dollars' while the source (s0) says 'more than half a billion dollars', which is accurate; however, the Chinese translation uses '10  billion scale' for the hedge fund part, contradicting the source's 'half a billion'.; The English text lists "
     },
     "pabrai-9a0eba26aa2ca1": {
       "at": "2026-12-15T20:15:01+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T21:49:39+00:00"
+  "updatedAt": "2026-12-18T21:51:11+00:00"
 }
