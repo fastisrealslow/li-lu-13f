@@ -1344,12 +1344,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s7) states the company was trading at 'like one 10th of revenue', which implies a PE of 0.1. However, s8 clarifies that Rain Industries actually had a 'normal multiple' of '10 or 15 times earnings'. The claim in the content section that it involved screening for a 'Hidden PE' (implied by the title and th"
     },
     "pabrai-36450d370316ee": {
-      "at": "2026-12-15T17:27:10+00:00",
+      "at": "2026-12-18T21:53:03+00:00",
       "status": "retry",
       "inputHash": "ce433e0b519779154bc0bcf5dd15d2d5b324810bcc3336cdf79eff981d5030c1",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-18T17:27:10+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English summary incorrectly attributes the quote about Coca-Cola being 'thrown out' because they wanted to nationalize them to Pabrai; this specific detail appears in Mohnish's speech (s4), not Pabrai's. The summary conflates speakers.; The English summary states that Pabrai views the multinational DNA of Tencent and"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-21T21:53:03+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the source content incorrectly attributes the 'chaotic traffic' anecdote to Pabrai; the original text (s3) states Mohnish was picturing 'the two of you guys', implying both speakers, but the Chinese summary explicitly assigns this memory solely to Pabrai as his own experience.; The English tran"
     },
     "pabrai-18c92ff6cf0411": {
       "at": "2026-12-18T06:14:45+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T21:53:31+00:00"
+  "updatedAt": "2026-12-18T21:53:03+00:00"
 }
