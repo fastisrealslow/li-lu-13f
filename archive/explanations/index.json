@@ -646,12 +646,12 @@
       "reason": "ValueError: Bilingual editorial review: The content claims to address 'Shareholder Return Policy' but explicitly states it provides no evidence on dividends or repurchases; this is a contradiction requiring clarification.; The English translation of the paragraph incorrectly attributes the quote about raising money for Hillary Clinton to Buffett as if he were "
     },
     "pabrai-80ac2772f94ba4": {
-      "at": "2026-12-15T20:09:45+00:00",
+      "at": "2026-12-18T22:03:38+00:00",
       "status": "retry",
       "inputHash": "13aa1ee6f43a048e56b259cfed50f497bc0e8337defe223690e99ece6d519885",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-18T20:09:45+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states '1 plus 1 equaling 11' and '1 plus 1 plus 1 plus 1 exceeding 1,000'. The source text (s3) uses the metaphorical phrasing 'becomes over 1,000', not a literal mathematical sum. Corrected to: 'results that are better than... or someone who is smarter than you' and '1 plus 1 becomes"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-21T22:03:38+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s5) states John Arrillaga passed away 'two to three years ago' relative to the speech date. The provided content claims he started as a billionaire and married another, but the source does not mention his wife or her status as a 'billionaire to the power of billionaire'. This is an invented detail.; The "
     },
     "vinall-c919ac8b6b58c4": {
       "at": "2026-12-18T21:07:21+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T22:03:27+00:00"
+  "updatedAt": "2026-12-18T22:03:38+00:00"
 }
