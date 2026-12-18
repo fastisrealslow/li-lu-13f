@@ -1752,12 +1752,12 @@
       "reason": "JSONDecodeError: Expecting ',' delimiter: line 3 column 1 (char 700)"
     },
     "pabrai-87529cf106b12a": {
-      "at": "2026-12-15T17:13:28+00:00",
+      "at": "2026-12-18T21:38:25+00:00",
       "status": "retry",
       "inputHash": "ac633bc3786100b500ba0893eb8ed436234930d450cee71e509dc3ba9f588c83",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-18T17:13:28+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'non-venture-backed startups account for... 99.9% of human entrepreneurial endeavors' based on the source text which says '99.9% of humanity engages in'. The source defines the category by the population engaging in it, not a percentage of total startups.; The English translatio"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T21:38:25+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation contains a critical factual error: it states the team consists of four members who co-developed the product, whereas the source text explicitly says 'There are four of them who started this kind of beauty product stash startup' (referring to the founders), but does not confirm they all co-develope"
     },
     "pabrai-669ee549324b11": {
       "at": "2026-12-18T06:48:38+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T21:37:56+00:00"
+  "updatedAt": "2026-12-18T21:38:25+00:00"
 }
