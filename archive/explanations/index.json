@@ -2676,12 +2676,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it states the bond value fell by '$21 billion', whereas source s1 explicitly says 'down $21 billion' but the context implies this is the loss amount. However, the more critical issue is that the text claims SVB sold bonds to meet withdrawals, causing them to be reclassifi"
     },
     "marks-2bc1ddf3b547f3": {
-      "at": "2026-12-15T17:06:46+00:00",
+      "at": "2026-12-18T21:13:45+00:00",
       "status": "retry",
       "inputHash": "d1e129a23913777ef0e580c3b9dffdbd16a5a6fe968b5dd071949f91b4f7fd18",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-18T17:06:46+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s5) does not explicitly state that 'Claude learned came from human-written text' as a premise for its own argument; it presents this as the skeptics' view. The summary in s4 correctly attributes this to 'the skeptics argue,' but the phrasing in the content section ('models like Claude can only rearrange."
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T21:13:45+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the source content contains an untranslatable phrase 'genuinely novel and useful' which was not translated into Chinese, violating the requirement for faithful bilingual meaning.; The Chinese text incorrectly attributes the specific rebuttal about investment mentors (Graham, Buffett, etc.) to H"
     },
     "marks-8e0ec13e9cb837": {
       "at": "2026-12-15T17:10:26+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T21:13:39+00:00"
+  "updatedAt": "2026-12-18T21:13:45+00:00"
 }
