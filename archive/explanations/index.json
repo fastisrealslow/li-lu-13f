@@ -3129,12 +3129,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the quote 'These days everyone has the same data regarding the present and the same ignorance regarding the future' to Howard Marks in the context of a pandemic memo. The source (s3) explicitly states this quote was made in an email to an Oaktree colleague, but the content section "
     },
     "marks-21f3e9ee0a6256": {
-      "at": "2026-12-14T22:01:55+00:00",
+      "at": "2026-12-18T06:09:27+00:00",
       "status": "retry",
       "inputHash": "125ade9f6b47aa61ea6be7e425330538c307ca820c1ffee2112fcba4cb7a6c3a",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-17T22:01:55+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the source content incorrectly states 'lower lows' instead of 'higher lows', contradicting the Chinese text and the original evidence (s5) which describes 'progressively higher highs and higher lows'.; The English translation adds the phrase 'in India' to the elephant analogy, whereas the origi"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T06:09:27+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese translation of 'higher lows' in s5 is rendered as 'lower lows', which contradicts the source text's meaning of progressively higher highs and higher lows.; The English translation of 'macro-high' in s5 is translated back to Chinese as 'macro-level peril' in the summary, losing the specific term used in the so"
     },
     "mclemore-e425e2e25f97d6": {
       "at": "2026-12-15T17:45:44+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T06:09:13+00:00"
+  "updatedAt": "2026-12-18T06:09:27+00:00"
 }
