@@ -2258,12 +2258,12 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: Source s3 states '1967 $ 41' for Pre-tax EPS (Investments), but the Chinese text claims '$296.43 per share' for operating earnings in 1997 without matching the source's specific 1967 baseline figure correctly; the source explicitly links the $296.43 increase to the 1997 growth, not a standalone 1967 value."
     },
     "akre-409d580b78682d": {
-      "at": "2026-12-15T16:53:08+00:00",
+      "at": "2026-12-18T20:54:36+00:00",
       "status": "retry",
       "inputHash": "36e267ef9ae8eef66d883fce2d4faaf9b3f9d8bdb4a9b57c924ba70cf4c8a1b4",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-18T16:53:08+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'retaining cash' is the definition of reinvestment; it defines reinvestment as retaining cash *and investing it* to increase value. The Chinese translation omits the investment action, implying retention alone equals reinvestment.; The source states the rate of compounding w"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T20:54:36+00:00",
+      "reason": "ValueError: Copied source passage"
     },
     "buffett-c2573b3eeb21ad": {
       "at": "2026-12-16T09:29:19+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T20:53:38+00:00"
+  "updatedAt": "2026-12-18T20:54:36+00:00"
 }
