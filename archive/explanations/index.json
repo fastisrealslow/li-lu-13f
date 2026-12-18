@@ -1640,12 +1640,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Dakshana system' is accurate as it refers to the specific talent identification model mentioned in the source.; The population comparison (Lucknow + Kanpur) is explicitly stated in the source text ('no more than the population of Lucknow and Kanpur combined').; The claim about 50,000 people at"
     },
     "pabrai-5e5f9600af5b36": {
-      "at": "2026-12-14T22:19:00+00:00",
+      "at": "2026-12-18T06:41:06+00:00",
       "status": "retry",
       "inputHash": "25eef77ce1b3c536ad2975d97ba257dbf0174adf94cc7caf8e7031e99e51fb26",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-17T22:19:00+00:00",
-      "reason": "JSONDecodeError: Expecting ',' delimiter: line 3 column 1 (char 747)"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-21T06:41:06+00:00",
+      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "pabrai-1ef3ab18d3d46e": {
       "at": "2026-12-15T17:08:47+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T06:40:36+00:00"
+  "updatedAt": "2026-12-18T06:41:06+00:00"
 }
