@@ -1928,12 +1928,12 @@
       "reason": "ValueError: Unsupported numerical claim: 100,000"
     },
     "vinall-c12bae3cc1e659": {
-      "at": "2026-12-15T16:53:19+00:00",
+      "at": "2026-12-18T20:59:02+00:00",
       "status": "retry",
       "inputHash": "4ca6e3a0857d06c74dde6a50b3aefc28e8ad8b399354f392f613d090278df977",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-18T16:53:19+00:00",
-      "reason": "ValueError: Bilingual editorial review: Author name mismatch: Source s0 uses 'Rob Vinall', but content zh/en attributes to 'Rob Vinall' (correct) while the prompt's canonical list includes 'Rob Vinall'. However, the source text itself says 'Rob Vinall'. The content section repeats 'Vinall' in English but 'Rob Vinall' in Chinese. This is a minor inconsistency b"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-21T20:59:02+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Vinall 'persists in traveling to China annually' (persisting in annual travel), but the source (s0) only states he made his first trip in early July 2023 after a four-year gap and had traveled 'once a year on average since 2013'. The text does not confirm current or future annual habits, making th"
     },
     "pabrai-1e956456cad67c": {
       "at": "2026-12-18T07:02:59+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T20:57:55+00:00"
+  "updatedAt": "2026-12-18T20:59:02+00:00"
 }
