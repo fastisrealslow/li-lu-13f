@@ -654,12 +654,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states '1 plus 1 equaling 11' and '1 plus 1 plus 1 plus 1 exceeding 1,000'. The source text (s3) uses the metaphorical phrasing 'becomes over 1,000', not a literal mathematical sum. Corrected to: 'results that are better than... or someone who is smarter than you' and '1 plus 1 becomes"
     },
     "vinall-c919ac8b6b58c4": {
-      "at": "2026-12-15T16:59:49+00:00",
+      "at": "2026-12-18T21:07:21+00:00",
       "status": "retry",
       "inputHash": "5af4c68010fe5d16e180b31a59d9e58951db06672d9fbd70506aed811829e319",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-18T16:59:49+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'high-net-worth individuals' or the concept of 'efficiency'; this is an editorial interpretation not grounded in the ASR.; The source states Buffett's meeting was his 'final', but provides no evidence for why it is final (e.g., retirement), making the claim speculative without further con"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-21T21:07:21+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Germany' as a starting point; it only lists stops in China, Japan, and the US after April.; The source states the trip started in Germany but does not explicitly confirm the start location was Germany, only that it continued with stops there.; The source mentions 'spring break' but does "
     },
     "buffett-d5e534b6a5c51f": {
       "at": "2026-12-15T16:57:57+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T21:06:27+00:00"
+  "updatedAt": "2026-12-18T21:07:21+00:00"
 }
