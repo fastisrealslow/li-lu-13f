@@ -944,12 +944,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that Pabrai's approach is 'to avoid repetitive questions' as a primary goal; he notes repetition occurs but emphasizes avoiding boredom for himself and the audience. The claim that his aim is specifically to 'avoid repetitive questions' is an editorial interpretation rather than "
     },
     "vinall-467e0c3e85b252": {
-      "at": "2026-12-14T22:24:07+00:00",
+      "at": "2026-12-18T06:32:37+00:00",
       "status": "retry",
       "inputHash": "3c5008a532056a12133be0fedb68b589cd812015b73371bc08cb6d373af1e3c8",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-17T22:24:07+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s8) explicitly states 'you're gonna be in mining you and you're gonna be in oil and gas' referring to Luke and Lucas (two of four kids), but the content incorrectly identifies one as the father ('his father') and two as sons, contradicting the source's mention of four children.; The source text does not "
+      "failures": 14,
+      "nextAttemptAt": "2026-12-21T06:32:37+00:00",
+      "reason": "ValueError: Bilingual editorial review: Author name mismatch: Source uses 'Rob Vinall' (s6-s8), but content claims 'Rob Vinall' is the speaker. Canonical list includes 'Rob Vinall', so this is consistent with source data.; Factual error in s7 interpretation: Source says grandfather started with 'Wildcat Exploration' and had four kids including Ian, Lucas, and "
     },
     "buffett-87787b7bbb5dca": {
       "at": "2026-12-15T20:16:28+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-18T06:32:22+00:00"
+  "updatedAt": "2026-12-18T06:32:37+00:00"
 }
