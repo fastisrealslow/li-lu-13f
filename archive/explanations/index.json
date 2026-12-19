@@ -3617,12 +3617,12 @@
       "reason": "ValueError: Unsupported numerical claim: 2008"
     },
     "marks-8978a654280497": {
-      "at": "2026-12-16T10:18:53+00:00",
+      "at": "2026-12-19T17:57:09+00:00",
       "status": "retry",
       "inputHash": "1239471770aa2765ef4f86bf162dcb26591d651c902d5e6f98447e62db0f65ac",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-19T10:18:53+00:00",
-      "reason": "JSONDecodeError: Expecting ',' delimiter: line 4 column 510 (char 544)"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-22T17:57:09+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text in the 'paragraphs' section contains a hallucinated phrase: 'if everyone is selling while you attempt to sell'. The source (evidence s6 and s7) only discusses the scenario where 'everyone else wants to buy' vs. 'you want to sell', or 'everyone else wants to sell' vs. 'you want to buy'. It does not mentio"
     },
     "mclemore-27e48025ed61f3": {
       "at": "2026-12-18T06:27:42+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-19T17:55:46+00:00"
+  "updatedAt": "2026-12-19T17:57:09+00:00"
 }
