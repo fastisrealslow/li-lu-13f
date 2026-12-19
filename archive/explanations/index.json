@@ -1136,12 +1136,12 @@
       "reason": "ValueError: Unsupported numerical claim: 6"
     },
     "pabrai-7f291e9d73d552": {
-      "at": "2026-12-16T10:21:05+00:00",
+      "at": "2026-12-19T15:20:46+00:00",
       "status": "retry",
       "inputHash": "e906ed4ac15d08ba3f984411274d28494360b6b82a74d1070761cde5eddda10c",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-19T10:21:05+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s8) states '99% of businessmen... are violating model number two', but the summary claims 'approximately 99.99%', adding an extra digit not present in the evidence.; The source text (s60) states Google took 'two years after that' to figure out monetization, whereas the summary says 'took two years after "
+      "failures": 14,
+      "nextAttemptAt": "2026-12-22T15:20:46+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that the principle is 'absolute and unchallengeable' or 'akin to the Bhagavad Gita'; it only says 'It is like the Gita. It cannot be debated. It is absolute.' The paraphrase adds interpretive framing ('absolute and unchallengeable, akin to') which, while supported by the text's t"
     },
     "pabrai-e2b8759f740dd0": {
       "at": "2026-12-18T21:49:22+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-19T15:19:59+00:00"
+  "updatedAt": "2026-12-19T15:20:46+00:00"
 }
