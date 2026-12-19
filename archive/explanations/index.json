@@ -2868,12 +2868,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the quote 'All great investments begin in discomfort' to Howard Marks; evidence s13 explicitly states it is a Buffett quote.; The Chinese text claims Marks does not contrast his memos with Doug Kass's output. Evidence s13 actually contains this specific comparison: 'My roughly quar"
     },
     "marks-e85898c6125044": {
-      "at": "2026-12-16T10:06:52+00:00",
+      "at": "2026-12-19T17:47:00+00:00",
       "status": "retry",
       "inputHash": "8ddf39479f3b32eb95c5a717bb27fcbbe8da22a2185ecb2880c5f9337193b85e",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-19T10:06:52+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text in the 'content' section contains a factual error: it claims Henry Kaufman did not explicitly mention the 1970s bear market, whereas source s13 states he 'correctly called the bond bear market in the 1970s'.; The Chinese text incorrectly attributes to Marks the claim that 'bond devotees typically priorit"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-22T17:47:00+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text contains an unsupported factual claim: 'interest rates rose very rapidly last week following Trump's election' is presented as fact in the source (s12), but the Chinese translation adds interpretive framing ('rapidly') without explicit source grounding for the speed, whereas the English source says 'very"
     },
     "marks-31c5c4c7673de3": {
       "at": "2026-12-19T05:56:54+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-19T17:46:55+00:00"
+  "updatedAt": "2026-12-19T17:47:00+00:00"
 }
