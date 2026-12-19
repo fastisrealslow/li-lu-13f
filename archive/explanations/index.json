@@ -4121,12 +4121,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s3, s4, s6) does not mention 'Howard Marks' or his work 'A Case in Point'. The content section falsely attributes the entire passage to Howard Marks.; The source text mentions 'Ed Thorp' but never names him as 'Ed Thorp' in a way that links him to 'A Case in Point'; the attribution is fabricated.; The so"
     },
     "mclemore-41dc37ba8f99c2": {
-      "at": "2026-12-16T09:53:32+00:00",
+      "at": "2026-12-19T17:47:36+00:00",
       "status": "retry",
       "inputHash": "1e55559a1c024e48da8706151a88ad1fe99258724b95833b9ec549f66525f94a",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-19T09:53:32+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-22T17:47:36+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that Apple's revenue was 'slightly below Street expectations'; it only mentions a beat on EPS and strong gross margin. The Chinese translation adds this specific claim about revenue without direct textual support.; The source states the new iPhone 6 Plus could 'possibly cannibali"
     },
     "mclemore-9341e741c2e577": {
       "at": "2026-12-18T06:22:29+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-19T17:47:31+00:00"
+  "updatedAt": "2026-12-19T17:47:36+00:00"
 }
