@@ -4113,12 +4113,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "marks-b834dc74a3b582": {
-      "at": "2026-12-16T09:44:07+00:00",
+      "at": "2026-12-19T15:08:46+00:00",
       "status": "retry",
       "inputHash": "9a7bd09212767de836cee7089b7b7563b0585013f886342624aac1a8fb82a7ef",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-19T09:44:07+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the specific example of stock price $20 and conversion value $800 (implying a bond price of $1,000) to Ed Thorp's blackjack work; this numerical data is explicitly found only in section s6 regarding convertible bonds.; The English text falsely claims that 'Marks illustrates' the Th"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-22T15:08:46+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s3, s4, s6) does not mention 'Howard Marks' or his work 'A Case in Point'. The content section falsely attributes the entire passage to Howard Marks.; The source text mentions 'Ed Thorp' but never names him as 'Ed Thorp' in a way that links him to 'A Case in Point'; the attribution is fabricated.; The so"
     },
     "mclemore-41dc37ba8f99c2": {
       "at": "2026-12-16T09:53:32+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-19T15:07:00+00:00"
+  "updatedAt": "2026-12-19T15:08:46+00:00"
 }
