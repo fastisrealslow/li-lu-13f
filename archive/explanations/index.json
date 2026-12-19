@@ -638,12 +638,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 100"
     },
     "buffett-a01d917b8f91d1": {
-      "at": "2026-12-15T20:57:55+00:00",
+      "at": "2026-12-19T06:31:52+00:00",
       "status": "retry",
       "inputHash": "5a08f3a2546486a84442acd10cdd0002bb3380972b59b44b86eeb382b890c526",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-18T20:57:55+00:00",
-      "reason": "ValueError: Bilingual editorial review: The content claims to address 'Shareholder Return Policy' but explicitly states it provides no evidence on dividends or repurchases; this is a contradiction requiring clarification.; The English translation of the paragraph incorrectly attributes the quote about raising money for Hillary Clinton to Buffett as if he were "
+      "failures": 13,
+      "nextAttemptAt": "2026-12-22T06:31:52+00:00",
+      "reason": "ValueError: Bilingual editorial review: The content claims 'no actual discussion regarding shareholder return policy... occurred in the provided evidence' and states that the cited segments address political stance, not capital return strategies. However, the `evidenceIds` list includes s193, s194, and s196, which are explicitly defined in the source data as c"
     },
     "pabrai-80ac2772f94ba4": {
       "at": "2026-12-18T22:03:38+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-19T06:29:44+00:00"
+  "updatedAt": "2026-12-19T06:31:52+00:00"
 }
