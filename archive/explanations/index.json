@@ -2668,12 +2668,12 @@
       "reason": "ValueError: Bilingual editorial review: The English content does not match the source text (s0-s2). Source s0 discusses 'laws of economics' generally and mentions rent control only as a prime example discussed in the September memo. The English content incorrectly states that Marks argues governments enact rules to 'override fundamental economic laws' as a gen"
     },
     "marks-634492e880737b": {
-      "at": "2026-12-15T17:54:18+00:00",
+      "at": "2026-12-19T06:12:31+00:00",
       "status": "retry",
       "inputHash": "52be25d256367455039c27902eacf93f3a317c5103fe48fe6a3357ce5bdd691d",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-18T17:54:18+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it states the bond value fell by '$21 billion', whereas source s1 explicitly says 'down $21 billion' but the context implies this is the loss amount. However, the more critical issue is that the text claims SVB sold bonds to meet withdrawals, causing them to be reclassifi"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-22T06:12:31+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the quote about the 2% penalty and Northern Rock to Howard Marks. The source (s7) states 'I called my banker...', indicating the author is speaking in the first person ('I'), not reporting Howard Marks' experience as a third party. This contradicts the claim that 'Howard Marks iden"
     },
     "marks-2bc1ddf3b547f3": {
       "at": "2026-12-18T21:13:45+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-19T06:12:15+00:00"
+  "updatedAt": "2026-12-19T06:12:31+00:00"
 }
