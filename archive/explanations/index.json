@@ -3993,12 +3993,12 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text (s1) refers to 'Etorre's Observation' and 'O'Toole's Commentary', but the English title provided in the metadata is 'Etorre's Wisdom'. While 'Wisdom' might be a thematic summary, it contradicts the specific proper noun 'Observation' used in the quoted text.; Factual error: The source text ("
     },
     "marks-bbc89691ff2f77": {
-      "at": "2026-12-15T17:53:47+00:00",
+      "at": "2026-12-19T05:53:21+00:00",
       "status": "retry",
       "inputHash": "a0116eeea0708b6f143c9c1d0b8fc24186ee21dc4aa125e0474338d329dde9c4",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-18T17:53:47+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the author's name: it states 'In an article for Oaktree Capital', but the source text (s5-s7) is explicitly attributed to Howard Marks without mentioning 'Oaktree Capital' as the publication venue. The title metadata also lists 'Oaktree C"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-22T05:53:21+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text contains an unsupported editorial note claiming the original English refers to 'construction enthusiasm' instead of 'factory building'. The source (s7) explicitly states 'eagerness to build', which is ambiguous but not definitively translated as 'factory building'; this interpretation adds external meani"
     },
     "marks-fb59f6882d1313": {
       "at": "2026-12-16T21:32:22+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-19T05:53:13+00:00"
+  "updatedAt": "2026-12-19T05:53:21+00:00"
 }
