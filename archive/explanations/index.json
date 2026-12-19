@@ -1912,12 +1912,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not contain the phrase 'home runs' in the context of business performance; it uses the metaphor 'huge home runs' which is an idiom for major successes. While acceptable as a paraphrase, the source itself says 'huge home runs', so this is not an error but a direct quote.; The source text does not expl"
     },
     "pabrai-5940c7a73f82e5": {
-      "at": "2026-12-15T20:05:18+00:00",
+      "at": "2026-12-19T06:10:23+00:00",
       "status": "retry",
       "inputHash": "1766ad519fb200ff2185f226c34a4176070f7ee334d99a00e4b3a9502dfb1ac6",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-18T20:05:18+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly attributes Patrick Gregory's observation about entrepreneurs lacking PhDs to Pabrai. The source text (s1) clearly states this is Patrick's note, while s4 contains Pabrai's speech on value/growth and Microsoft.; The English translation fails to accurately reflec"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-22T06:10:23+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text in the 'content' section contains a fabricated quote attributed to Microsoft employees: 'if they continued going straight up in share price, there would be no reason to worry about the future.' This contradicts source s5, which records the actual dialogue as: 'well, what if you really don't understand te"
     },
     "pabrai-7b63bdce3eef9a": {
       "at": "2026-12-18T06:59:03+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-19T06:08:49+00:00"
+  "updatedAt": "2026-12-19T06:10:23+00:00"
 }
