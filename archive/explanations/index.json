@@ -1608,12 +1608,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1994"
     },
     "pabrai-61590880adbe35": {
-      "at": "2026-12-15T20:49:16+00:00",
+      "at": "2026-12-19T06:24:12+00:00",
       "status": "retry",
       "inputHash": "d397d5521d3490392f03dbe081317b8254539057e84db112a65dfebf2bf4eeb0",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-18T20:49:16+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Jay Seinfeld'; it refers to 'Seinfeld' (the show/author) without a first name. The content incorrectly adds the specific first name.; The source text states the book was done in 'about six months', but the content claims this practice validated the philosophy as if it were a proven rule,"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-22T06:24:12+00:00",
+      "reason": "JSONDecodeError: Expecting ',' delimiter: line 4 column 311 (char 346)"
     },
     "pabrai-4c377fa29a8e7e": {
       "at": "2026-12-18T06:38:16+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-19T06:23:57+00:00"
+  "updatedAt": "2026-12-19T06:24:12+00:00"
 }
