@@ -3569,12 +3569,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text claims the matrix shows 'three of four cells' represent satisfactory outcomes for 'average or better', while English s8 states 'three of the four cells... represent satisfactory outcomes' for that definition. This is accurate.; The Chinese text states 'only one cell qualifies' for 'superior' success, mat"
     },
     "mclemore-453b77693ecb95": {
-      "at": "2026-12-16T09:40:52+00:00",
+      "at": "2026-12-19T17:15:25+00:00",
       "status": "retry",
       "inputHash": "26b4e3009bd7ca0dab50b2749de38e714e11588182b3f6416a5d021dcd988a4a",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-19T09:40:52+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 3%"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-22T17:15:25+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states the acquisition price as '$102.43 per share' while omitting the 'cash' component mentioned in the source ('$50 in cash per share and 1 share of the combined company'). The total value calculation ($50 + $52.43) is not explicitly broken down in the English text, creating ambiguity about"
     },
     "marks-c79fd177e3b24a": {
       "at": "2026-12-18T07:02:47+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-19T17:15:12+00:00"
+  "updatedAt": "2026-12-19T17:15:25+00:00"
 }
