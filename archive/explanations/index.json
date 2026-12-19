@@ -3505,12 +3505,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that Doug Parker's compensation is 'entirely based on return on capital'; it only says he opted to be paid entirely (the sentence cuts off). The content section infers the basis as 'return on capital' from context ('incentives based on return on capital'), which is a reasonable i"
     },
     "marks-d39edc8226b5ec": {
-      "at": "2026-12-15T17:58:48+00:00",
+      "at": "2026-12-19T06:35:34+00:00",
       "status": "retry",
       "inputHash": "c6271ade474619d78e16e2e2a5530762855a24224d3aa4f02edebd5ee50c6a63",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-18T17:58:48+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-22T06:35:34+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0]` incorrectly attributes the quote about forecasters to John Kenneth Galbraith. The source text (`s2`) explicitly states 'I agree with John Kenneth Galbraith' before presenting the quote, but the actual quote ('We have two classes of forecasters...') is a well-known aphori"
     },
     "mclemore-06adf7d58762c4": {
       "at": "2026-12-16T09:27:56+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-19T06:32:23+00:00"
+  "updatedAt": "2026-12-19T06:35:34+00:00"
 }
