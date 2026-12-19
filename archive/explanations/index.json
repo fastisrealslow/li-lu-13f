@@ -2812,12 +2812,12 @@
       "reason": "ValueError: Bilingual editorial review: Section s15 contains a factual error: it states the 10-year Treasury yield fell to 1.449% from 1.509%, but the source text (s13) only mentions the yield falling over the last week and remaining low; it does not provide these specific figures.; Section s15 incorrectly attributes a quote or sentiment to Allison Schrager re"
     },
     "marks-1dfb5f6b217cd3": {
-      "at": "2026-12-15T18:00:40+00:00",
+      "at": "2026-12-19T06:18:27+00:00",
       "status": "retry",
       "inputHash": "a8252ac27c1b19cc22d45ba71f815a8141577653cc0e12971ec4586f64e45247",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-18T18:00:40+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 8"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-22T06:18:27+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of '1.9 trillion relief package' in s9 is factually inconsistent with the source text's context; the source explicitly states '$150 billion a month', which equals $1.8 trillion annually, but the Chinese text incorrectly claims the total is $1.9 trillion while simultaneously stating the monthly fig"
     },
     "marks-6e3354a3a71412": {
       "at": "2026-12-16T09:41:38+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-19T06:18:10+00:00"
+  "updatedAt": "2026-12-19T06:18:27+00:00"
 }
