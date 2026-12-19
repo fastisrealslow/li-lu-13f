@@ -4598,12 +4598,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Amazon's topline expectations seem too low' in the source text is grammatically incorrect; it should be 'seem too low' or 'are too low', not 'seem too low'.; The phrase 'We think its' competitive advantage period' contains a typo and should be 'its competitive advantage period' (removing the e"
     },
     "mclemore-691d3d597a3576": {
-      "at": "2026-12-16T10:17:31+00:00",
+      "at": "2026-12-19T17:43:04+00:00",
       "status": "retry",
       "inputHash": "cce8671d947d0073105915354f408c392d976660ae2d8fe2b7f0bfaa66913ba1",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-19T10:17:31+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text states 'low multiple stocks... concluded their longest and worst period' while the English source says 'just ended'. The phrasing 'concluded' in Chinese implies a completed action that may be slightly less immediate than 'ended', but this is a minor stylistic nuance rather than a factual error.; The Chin"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-22T17:43:04+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that low multiple stocks averaged returns exceeding 18% during past recoveries; it says they 'averaged 18%-plus annualized returns,' which is consistent but the phrasing in the summary adds interpretive weight not directly present as a standalone claim.; The quote from Sir John T"
     },
     "mclemore-31635267fe601b": {
       "at": "2026-10-29T04:31:38+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-19T17:43:02+00:00"
+  "updatedAt": "2026-12-19T17:43:04+00:00"
 }
