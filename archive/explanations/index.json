@@ -2892,12 +2892,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the content section misattributes the dialogue participants: it states 'Andrew insists against selling' and 'Marks emphasizes', whereas the source text (s9) clearly shows Andrew speaking first ('Dad, I've told you I'm not a seller') and Howard responding. The paragraph incorrectly frames Andrew"
     },
     "marks-f0ad7ce26c845b": {
-      "at": "2026-12-16T10:12:37+00:00",
+      "at": "2026-12-19T17:46:55+00:00",
       "status": "retry",
       "inputHash": "7e4c2725d4b84796395ee0aaae68e263ea43e3fab59f5ac691cf8bde91968c71",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-19T10:12:37+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a significant factual error regarding Howard Marks' self-identification. The source text (s6) states: 'I'm not an economist... just a casual observer.' However, the provided translation claims he is 'positioning himself instead as a casual observer,' which implies"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-22T17:46:55+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of 'On the One Hand But On The Other Hand' is grammatically incorrect and should be corrected to 'On the One Hand, but on the Other Hand'.; The phrase 'highly uncertain contradictions' in the Chinese summary is a mistranslation; the original text uses 'uncertainty and ambiguity', which does not im"
     },
     "marks-95f37ab6394745": {
       "at": "2026-12-18T21:38:58+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-19T17:46:18+00:00"
+  "updatedAt": "2026-12-19T17:46:55+00:00"
 }
