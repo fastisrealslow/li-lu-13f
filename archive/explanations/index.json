@@ -4529,12 +4529,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text in the 'paragraphs' section contains a significant factual error regarding Howard Marks' argument. The source (evidence s2-s4) describes how investors *insisted* on low fixed fees and high incentive fees ('brass ring') to align interests when capital was scarce. However, the English translation claims th"
     },
     "mclemore-f83d00a61891f4": {
-      "at": "2026-12-16T10:05:25+00:00",
+      "at": "2026-12-19T15:30:27+00:00",
       "status": "retry",
       "inputHash": "cee70f821473a70e7e3c25b2a65e1e51ad97e01717dc71af716a87d31e6044f9",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-19T10:05:25+00:00",
-      "reason": "ValueError: Unsupported scaled numerical claim: 4000"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-22T15:30:27+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text contains a factual error: it states 'Lemonade, Inc. (LMND) returned 106.5% during period as we both entered and exited the name.' However, the source text (s12) says 'We purchased the name on the IPO... so we decided to lock-in our return,' implying an exit at or near IPO, not a full entry-and-exit cycle"
     },
     "marks-60b6da1ebf415b": {
       "at": "2026-12-19T06:55:47+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-19T15:29:49+00:00"
+  "updatedAt": "2026-12-19T15:30:27+00:00"
 }
