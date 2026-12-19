@@ -1160,12 +1160,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1986"
     },
     "pabrai-e3679afc103fee": {
-      "at": "2026-12-16T09:29:39+00:00",
+      "at": "2026-12-19T17:08:59+00:00",
       "status": "retry",
       "inputHash": "7a6363d6f4a8ec61db067273da49ad4ac2cb28e804c536d44a0d888b2088bf66",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-19T09:29:39+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of s24 misattributes a direct quote to Sam Walton. The source text states 'Sam Walton himself used to say...' followed by the quote, but the quote content ('There is no human in history who has been on the inside of more retail stores...') describes his unique experience rather than being a genera"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-22T17:08:59+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly attributes the quote 'Nothing comes from inside the browser search' to Buffett; the source text (s26) explicitly states this was said by Pabrai himself ('He was telling me once...'), while referencing Buffett's earlier general statement about internal innovatio"
     },
     "buffett-2d755ae6f4137c": {
       "at": "2026-12-18T21:38:55+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-19T17:08:36+00:00"
+  "updatedAt": "2026-12-19T17:08:59+00:00"
 }
