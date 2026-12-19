@@ -4097,12 +4097,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text contains significant hallucinations not present in the source evidence (s2). It invents details such as 'investors react violently to minor rate hikes due to lack of preparation' and claims Marks aims to illustrate an 'inherent contradiction... planting seeds for future corrections,' which are absent fro"
     },
     "mclemore-fb12d1f663a2b3": {
-      "at": "2026-12-15T20:17:57+00:00",
+      "at": "2026-12-19T05:55:40+00:00",
       "status": "retry",
       "inputHash": "33e28d82fd17a7087235b0ad56596608991d9df7ab942408999b8ea5c2d4e3b9",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-18T20:17:57+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 4%"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-22T05:55:40+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text in s1 contains a grammatical error: 'We're now fortunate to \"toil... (to) build..a dream.\"' has inconsistent punctuation and spacing within the quoted phrase. It should be corrected to: 'We're now fortunate to \"toil... (to) build a dream.\"'; The English text in s2 contains a minor typo in the inflation d"
     },
     "marks-9befc7c45ab79c": {
       "at": "2026-12-18T21:13:08+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The provided 'content' section contains factual errors regarding the source text (evidence s4). The text explicitly states Susie Buffett was not there and a new woman named Astrid lived in the home; the content incorrectly claims Pabrai does not confirm this or offers an 'inferential interpretation'.; The content falsely"
     }
   },
-  "updatedAt": "2026-12-19T05:53:21+00:00"
+  "updatedAt": "2026-12-19T05:55:40+00:00"
 }
