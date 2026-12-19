@@ -2977,12 +2977,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1-s3) does not mention 'politics', 'value judgments', or 'ideology'. The claim that economics differs from politics in this way is an editorial interpretation not grounded in the provided evidence.; The source text does not explicitly state that scarcity is a 'root force' (fundamental condition/root cau"
     },
     "marks-37b489c9444212": {
-      "at": "2026-12-16T10:24:03+00:00",
+      "at": "2026-12-19T18:05:07+00:00",
       "status": "retry",
       "inputHash": "d21ebb799ed9a1475ec17c9b113e95eb4bb24f908ecf3b8faf741ee2228a2577",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-19T10:24:03+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s4) ends abruptly with '© OAKTREE CAPITAL MANAGEMENT, L.P. ALL RIGHTS RESERVED.' immediately after mentioning economies showing resilience. This appears to be a copyright notice accidentally included in the evidence text rather than part of the argument about economic resilience.; The Chinese translation"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-22T18:05:07+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s4) ends abruptly with a copyright notice ('© OAKTREE CAPITAL MANAGEMENT...') which is clearly not part of the substantive argument; this appears to be an artifact or error in the provided evidence block.; The Chinese summary incorrectly attributes the specific calculation details (5.7% yield, 0.7% loss)"
     },
     "marks-afaf50fd1a0d44": {
       "at": "2026-12-19T06:12:15+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-19T18:04:26+00:00"
+  "updatedAt": "2026-12-19T18:05:07+00:00"
 }
