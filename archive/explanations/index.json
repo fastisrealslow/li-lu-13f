@@ -1088,12 +1088,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "pabrai-0c3b0137fc117b": {
-      "at": "2026-12-16T09:33:34+00:00",
+      "at": "2026-12-19T17:15:12+00:00",
       "status": "retry",
       "inputHash": "d920bdd63f02da0b3d18c94617678336364bf0951691b29fde9ce6a8048744ed",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-19T09:33:34+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s4) is cut off mid-sentence ('who has visited more'), so the claim that 'Walton would personally inspect passing stores' is an inference not fully supported by the provided evidence.; The source does not explicitly state that the Walton family is 'now the wealthiest in the world', only that they are rich"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-22T17:15:12+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text claims 'Bing originated from Google', but the source (s2) states 'We look at Bing, which came from Google' in a context listing successful clones; however, historically Bing was acquired by Microsoft and rebranded, not directly cloned as a product line like Word/Excel. The source presents this as an exam"
     },
     "pabrai-656ae25b22f620": {
       "at": "2026-12-19T17:07:45+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-19T17:15:09+00:00"
+  "updatedAt": "2026-12-19T17:15:12+00:00"
 }
