@@ -2104,12 +2104,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s14) states Graham's definition falls short of Vinall's 'Compounder' definition, but s15 implies they are largely equivalent for the memo's purpose. The summary conflates these nuances by stating Vinall distinguishes them while simultaneously claiming he uses them interchangeably without clarifying the d"
     },
     "vinall-0316198ffd7198": {
-      "at": "2026-12-18T06:05:15+00:00",
+      "at": "2026-12-21T06:28:59+00:00",
       "status": "retry",
       "inputHash": "b79ed1640cbbc9c0f7dc5a1684a0c5c1e42081f7db0bc64378b2dc60f74efda3",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T06:05:15+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Rob Vinall 'flew with his team to their core business' (2024-12-30T10:00:00Z), but the ASR transcript (s81) only states he was 'flying with the team' and that they visited a reconditioning center; it does not explicitly state this was to visit their 'core business', which is an interpretive additi"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-24T06:28:59+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Carvana's stock dropped by 'approximately 98%', but the source (s74) states it lost 'probably sort of 98% of its value'. While close, the phrasing 'sort of' introduces uncertainty not fully captured as a precise approximation in the summary. However, given the context of near-collapse, this is a m"
     },
     "vinall-794ed52da6ee85": {
       "at": "2026-12-18T06:20:27+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-21T06:28:22+00:00"
+  "updatedAt": "2026-12-21T06:28:59+00:00"
 }
