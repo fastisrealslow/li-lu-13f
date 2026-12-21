@@ -1344,12 +1344,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Hidden PE' in the content section is inconsistent with the source text's usage; the source uses 'hidden PE of 1', while the translation renders it as 'undervalued \"Hidden PE\" Stocks' which changes the specific numerical context.; The Chinese translation omits the specific detail about Rain Ind"
     },
     "pabrai-36450d370316ee": {
-      "at": "2026-12-18T21:53:03+00:00",
+      "at": "2026-12-21T23:29:45+00:00",
       "status": "retry",
       "inputHash": "ce433e0b519779154bc0bcf5dd15d2d5b324810bcc3336cdf79eff981d5030c1",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T21:53:03+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the source content incorrectly attributes the 'chaotic traffic' anecdote to Pabrai; the original text (s3) states Mohnish was picturing 'the two of you guys', implying both speakers, but the Chinese summary explicitly assigns this memory solely to Pabrai as his own experience.; The English tran"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-24T23:29:45+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai first posits' when the source text (s3) is actually spoken by Alberto referring to Pabrai; the phrasing implies Pabrai made the analogy about himself and Green in a way that misrepresents the dialogue structure where Alberto is recounting the story.; The English translat"
     },
     "pabrai-18c92ff6cf0411": {
       "at": "2026-12-21T06:43:52+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-21T23:29:32+00:00"
+  "updatedAt": "2026-12-21T23:29:45+00:00"
 }
