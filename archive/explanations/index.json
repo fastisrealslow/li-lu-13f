@@ -1688,12 +1688,12 @@
       "reason": "ValueError: Unsupported numerical claim: 3"
     },
     "vinall-ac99a6ec8608a5": {
-      "at": "2026-12-18T06:03:47+00:00",
+      "at": "2026-12-21T06:31:40+00:00",
       "status": "retry",
       "inputHash": "cdff013dc10407a889c756ede9e92ffc1eae348de89054ae5ca4593410792268",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T06:03:47+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the painting to Warren Buffett's ideas as 'unashamedly lifted from', whereas the source (s14) states the criteria were 'lifted from Warren Buffett' but does not explicitly link them to 'classic value investing principles' in that exact phrasing; this is a mild interpretive addition"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-24T06:31:40+00:00",
+      "reason": "ValueError: Bilingual editorial review: Author name mismatch: Source uses 'Rob Vinall' (s12-s14), but content claims 'Vinall' while the canonical list includes 'Rob Vinall'. The source text itself is consistent with 'Vinall', so this is a minor inconsistency in the provided JSON structure, not a factual error in the source.; Factual claim verification: The sou"
     },
     "pabrai-00ca7a03f93774": {
       "at": "2026-12-18T21:22:59+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-21T06:31:21+00:00"
+  "updatedAt": "2026-12-21T06:31:40+00:00"
 }
