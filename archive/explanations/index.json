@@ -1008,12 +1008,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text claims 'long-short strategy used for several years' while evidence s10 specifies 'a couple of years'.; The English text states 'including their investment in BYD', but the source only mentions 'our investment in BYD' without specifying ownership.; The English text says 'eliminating typical hedge fund sho"
     },
     "vinall-407826a49480a2": {
-      "at": "2026-12-18T06:17:35+00:00",
+      "at": "2026-12-21T06:43:56+00:00",
       "status": "retry",
       "inputHash": "8f4974f5354db3278ec8cba3249c9413948390cca3dfe85e3051a13f78c119a6",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T06:17:35+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the name 'Rob Vinall' in parentheses as an alternative for 'Will Thorndike', whereas the canonical list only includes 'Rob Vinall' and 'Will Thorndike' as separate entities; the source ASR does not mention a 'Rob Vinall'.; The Chinese text uses '《《》》' (double angle brackets) in the"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-24T06:43:56+00:00",
+      "reason": "ValueError: Bilingual editorial review: Factual error: The author of 'The Outsiders' is not Rob Vinall; the book was written by Will Thorndike. The source text (s36-s42) attributes the discussion to Will Thorndike, but the content section incorrectly states that Rob Vinall did not sign the book and elaborated on its framework.; Factual error: The performance b"
     },
     "pabrai-9f46a7707898d1": {
       "at": "2026-12-18T06:37:50+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-21T06:43:52+00:00"
+  "updatedAt": "2026-12-21T06:43:56+00:00"
 }
