@@ -2024,12 +2024,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states '2% of their network wealth' instead of '2% of our network', misrepresenting the source's phrasing.; The English text claims the model is derived from Buffett donating to the Gates Foundation, whereas the source only mentions Buffett's 5% practice at the Gates Foundation without explic"
     },
     "vinall-0bc8d0cd361786": {
-      "at": "2026-12-18T06:02:06+00:00",
+      "at": "2026-12-21T06:28:22+00:00",
       "status": "retry",
       "inputHash": "f47d4ecc7b84b21ccf7510947a41b282d3eed02c47d46d4ec4c2f457ef0e4bb4",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T06:02:06+00:00",
-      "reason": "ValueError: Bilingual editorial review: Author name mismatch: Source uses 'Rob Vinall' (s34), but content claims 'Rob Vinall' with incorrect spelling. Canonical is 'Rob Vinall'.; Factual error: Content states revenue reached 'ninety' in April 2009, but source only mentions 'We got to 90 I think in April' without specifying percentage or context; claiming it el"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-24T06:28:22+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 4"
     },
     "vinall-fc32d3b55fba71": {
       "at": "2026-12-21T06:27:51+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-21T06:27:51+00:00"
+  "updatedAt": "2026-12-21T06:28:22+00:00"
 }
