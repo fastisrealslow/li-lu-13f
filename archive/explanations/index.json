@@ -1240,12 +1240,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s3) does not mention 'industrial psychologists' or their specific conclusions; Pabrai states they were 'a couple of industrial psychologists do a bunch of tests on me', but the evidence block s3 text provided in the input actually says: 'Mohnish: All right, well, let us get into it. Sonia: Where do we be"
     },
     "pabrai-a08413f47088be": {
-      "at": "2026-12-18T21:30:39+00:00",
+      "at": "2026-12-21T23:46:18+00:00",
       "status": "retry",
       "inputHash": "e0d728dcf1dbcdc0030a0a94b51d25b84925c064cdfcb68220445c8bb820881a",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T21:30:39+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states Pabrai believes it is 'too late' for him to learn at 35; the source only says he hopes 11-year-olds are listening, not that he personally cannot learn.; The English translation adds 'due to physical constraints' which is not in the source text.; The Chinese text claims Pabrai encourage"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-24T23:46:18+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states 'the fetus is not minimally functional due to birth canal constraints'. The source (s2) says humans are born with a 'very minimally functional brain' because the birth canal is narrow; it does not claim the fetus itself is non-functional.; The English text incorrectly claims Pabrai arg"
     },
     "pabrai-96a9fab5d602f9": {
       "at": "2026-12-21T23:17:53+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-21T23:39:58+00:00"
+  "updatedAt": "2026-12-21T23:46:18+00:00"
 }
