@@ -1112,12 +1112,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states Buffett generated 'only about 12 great investment ideas,' whereas the source (s10) says these ideas 'move the needle' without implying they are the only ones he had; the phrasing suggests exclusivity not present in the text.; The English translation claims Pabrai calls it the 'l"
     },
     "pabrai-c601c5640111d6": {
-      "at": "2026-12-18T07:03:44+00:00",
+      "at": "2026-12-21T22:57:21+00:00",
       "status": "retry",
       "inputHash": "e32bcdfbc843caa48fc9a723c3c99199d434cc9ba64e75c22a923297ef257ea6",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T07:03:44+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T22:57:21+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'withdraw money from their wallet' (s25) whereas the source says 'go to the purse and just take the money', implying access rather than withdrawal.; The English text claims Pabrai attributed the shift to his father's recognition that behavior met standards, but the source only suggests"
     },
     "lilu-f9c5b8c9904f52": {
       "at": "2026-12-19T14:49:22+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-21T22:53:32+00:00"
+  "updatedAt": "2026-12-21T22:57:21+00:00"
 }
