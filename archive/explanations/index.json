@@ -590,12 +590,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of the heading incorrectly uses 'Unloved' instead of the source's implied concept of 'overlooked' or 'unappreciated'; 'Unloved assets' is not supported by the text.; The English paragraph introduces specific figures ($26 million) and a rating scale ('perfect 10-point scale') that contradict the so"
     },
     "vinall-b8757c659b8401": {
-      "at": "2026-12-18T06:22:23+00:00",
+      "at": "2026-12-21T06:44:52+00:00",
       "status": "retry",
       "inputHash": "259588b8fb80deba3028e4c0bb289884be1df032ee261719c328e81644d70917",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T06:22:23+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (ASR) is truncated at [22:02] ('As the first company to successfully complete a'), making the specific milestone claim in the English content unsupported by available evidence. The Chinese content correctly notes this lack of detail but frames it as 'due to truncated text' rather than stating the fact tha"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-24T06:44:52+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state 'sustainably higher returns on capital' as a direct result of the alliance system; it says the model enables faster/cheaper development which 'should provide it with sustainably higher returns'. The phrasing in the content is slightly interpretative but acceptable.; The source me"
     },
     "buffett-0dffc205cf0707": {
       "at": "2026-12-18T06:58:31+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-21T06:43:56+00:00"
+  "updatedAt": "2026-12-21T06:44:52+00:00"
 }
