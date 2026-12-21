@@ -944,12 +944,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not mention 'informal interactions' as a formal category; it describes Mohnish Pabrai's personal preference for unscripted, spontaneous questioning. The term 'informal interactions' is an editorial interpretation rather than a direct paraphrase of the provided evidence.; The source states that Mohnis"
     },
     "vinall-467e0c3e85b252": {
-      "at": "2026-12-18T06:32:37+00:00",
+      "at": "2026-12-21T18:21:59+00:00",
       "status": "retry",
       "inputHash": "3c5008a532056a12133be0fedb68b589cd812015b73371bc08cb6d373af1e3c8",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T06:32:37+00:00",
-      "reason": "ValueError: Bilingual editorial review: Author name mismatch: Source uses 'Rob Vinall' (s6-s8), but content claims 'Rob Vinall' is the speaker. Canonical list includes 'Rob Vinall', so this is consistent with source data.; Factual error in s7 interpretation: Source says grandfather started with 'Wildcat Exploration' and had four kids including Ian, Lucas, and "
+      "failures": 15,
+      "nextAttemptAt": "2026-12-24T18:21:59+00:00",
+      "reason": "ValueError: Bilingual editorial review: Author name mismatch: Source ASR text refers to 'Ian' and 'Lucas' as sons of the grandfather, but the content section lists them alongside 'Luke'. The source does not explicitly confirm a third son named 'Luke' beyond the two mentioned by name; listing three specific names (Luke, Ian, Lucas) without explicit textual supp"
     },
     "buffett-87787b7bbb5dca": {
       "at": "2026-12-18T21:55:57+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-21T18:21:37+00:00"
+  "updatedAt": "2026-12-21T18:21:59+00:00"
 }
