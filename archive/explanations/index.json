@@ -694,12 +694,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s3-s5) does not mention 'fossil fuels' or 'macro energy policy'. The English paragraph incorrectly claims the discussion focuses on these topics rather than credit mechanisms.; The source text does not contain a question from an audience member asking 'how this works'. This is an invented element in the "
     },
     "lilu-1cde24ccac1bfb": {
-      "at": "2026-12-18T06:52:30+00:00",
+      "at": "2026-12-21T18:18:14+00:00",
       "status": "retry",
       "inputHash": "43d67f7984fe483669631f56c5b7f5dfb5b1cea0cae145ba015b33f6af9e63ab",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T06:52:30+00:00",
-      "reason": "ValueError: Bilingual editorial review: The content incorrectly attributes a quote to 'Li Peng' in evidence s17. The source text explicitly states 'Even as LI PENG spoke', but the context of the documentary 'The Gate of Heavenly Peace' and the surrounding discussion about May 19th (associated with Li Lu's commentary on the Tiananmen Square events) suggests thi"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-24T18:18:14+00:00",
+      "reason": "ValueError: Copied source passage"
     },
     "buffett-22ca2b1753bbf7": {
       "at": "2026-12-20T00:11:44+00:00",
@@ -832,12 +832,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Hurricane Katrina' in the context of the third quarter being a record; it only states that the third quarter was the record quarter back at the time of Katrina. The phrase 'as was the case during Hurricane Katrina' is an editorial addition not explicitly supported by the provided transcr"
     },
     "buffett-8788fc4c92b085": {
-      "at": "2026-12-18T06:31:33+00:00",
+      "at": "2026-12-21T18:26:07+00:00",
       "status": "retry",
       "inputHash": "966d590bfc2bf36ab4d3404c83801c4b71f12dbcc4a4d31e20411a687f4bc976",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:31:33+00:00",
-      "reason": "ValueError: Bilingual editorial review: The content claims a script by Saddam Hussein's speechwriter was read at the 1997 Berkshire Hathaway meeting. This is factually incorrect; no such event occurred in Buffett's actual speeches or transcripts.; The text states that staff would arrange questions 'in the order they were received,' but the source (s2) says the"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:26:07+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s1) states: 'script that was written by the speechwriter for Saddam Hussein.' This is a factual error in the transcript itself, not an invented claim by the editor. The content claims this script exists and was read at the meeting.; The paragraph incorrectly asserts 'there is no record of such a person o"
     },
     "buffett-d6f1a801f004df": {
       "at": "2026-12-19T14:50:24+00:00",
@@ -880,12 +880,12 @@
       "reason": "ValueError: Unsupported numerical claim: 120%"
     },
     "pabrai-c31cbca535cfa5": {
-      "at": "2026-12-18T06:29:14+00:00",
+      "at": "2026-12-21T18:23:20+00:00",
       "status": "retry",
       "inputHash": "2129d81726f7d78872c6e068da131aa69bbcd6eff8a88d15439bbc5135b6288c",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:29:14+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the quote 'Mohnish' to Pabrai; the source explicitly states 'Mohnish: Great to be here...'.; The Chinese translation adds interpretive phrases like 'original realization that things are not as they seemed' and 'decisive role of integrative thinking', which are not present in the so"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:23:20+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text in the 'content' section incorrectly attributes the quote about rereading Munger's work and the personal struggle to understand it to Pabrai. The source evidence (s1) clearly states: 'Mohnish: ... I try to reread it every year... Even though he tried to dumb it down for all of us, it still took me a whil"
     },
     "pabrai-c4e5dd4e66fada": {
       "at": "2026-12-19T06:07:57+00:00",
@@ -944,12 +944,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not mention 'informal interactions' as a formal category; it describes Mohnish Pabrai's personal preference for unscripted, spontaneous questioning. The term 'informal interactions' is an editorial interpretation rather than a direct paraphrase of the provided evidence.; The source states that Mohnis"
     },
     "vinall-467e0c3e85b252": {
-      "at": "2026-12-18T06:32:37+00:00",
+      "at": "2026-12-21T18:21:59+00:00",
       "status": "retry",
       "inputHash": "3c5008a532056a12133be0fedb68b589cd812015b73371bc08cb6d373af1e3c8",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T06:32:37+00:00",
-      "reason": "ValueError: Bilingual editorial review: Author name mismatch: Source uses 'Rob Vinall' (s6-s8), but content claims 'Rob Vinall' is the speaker. Canonical list includes 'Rob Vinall', so this is consistent with source data.; Factual error in s7 interpretation: Source says grandfather started with 'Wildcat Exploration' and had four kids including Ian, Lucas, and "
+      "failures": 15,
+      "nextAttemptAt": "2026-12-24T18:21:59+00:00",
+      "reason": "ValueError: Bilingual editorial review: Author name mismatch: Source ASR text refers to 'Ian' and 'Lucas' as sons of the grandfather, but the content section lists them alongside 'Luke'. The source does not explicitly confirm a third son named 'Luke' beyond the two mentioned by name; listing three specific names (Luke, Ian, Lucas) without explicit textual supp"
     },
     "buffett-87787b7bbb5dca": {
       "at": "2026-12-18T21:55:57+00:00",
@@ -1016,12 +1016,12 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The author of 'The Outsiders' is not Rob Vinall; the book was written by Will Thorndike. The source text (s36-s42) attributes the discussion to Will Thorndike, but the content section incorrectly states that Rob Vinall did not sign the book and elaborated on its framework.; Factual error: The performance b"
     },
     "pabrai-9f46a7707898d1": {
-      "at": "2026-12-18T06:37:50+00:00",
+      "at": "2026-12-21T18:30:25+00:00",
       "status": "retry",
       "inputHash": "4ea7f7e1666f036759fc89b7aefc7ba295fd837590039261ec3528593b8312b0",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:37:50+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 3%"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:30:25+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 6.5"
     },
     "pabrai-07edcbfd5c328f": {
       "at": "2026-12-19T14:48:15+00:00",
@@ -1288,12 +1288,12 @@
       "reason": "ValueError: Unsupported numerical claim: 3%"
     },
     "pabrai-d094a7f0cb80e3": {
-      "at": "2026-12-18T06:26:35+00:00",
+      "at": "2026-12-21T18:21:17+00:00",
       "status": "retry",
       "inputHash": "34a66e6c78df0fad16d49c7ad57b0a7e43788dfc29f1c7bc0622de445f9dcd1c",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:26:35+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s3) states Mohnish's net worth was $84 million in 2007 due to Buffett, Munger, and Graham. The content incorrectly attributes this wealth solely to Pabrai ('Although his net worth was approximately $84 million...') without clarifying it belongs to the firm or is a joint achievement.; The source text (s3)"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:21:17+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 250,000"
     },
     "pabrai-7bfbc5a1d4d5fb": {
       "at": "2026-12-19T15:26:02+00:00",
@@ -1408,11 +1408,11 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not contain the phrase 'continuous learning machine' or the specific definition of it as a 'key mechanism for surpassing individual differences and raw intelligence'; this is an editorial interpretation added in the content section.; The source text does not mention 'raw intelligence' or define 'tale"
     },
     "pabrai-276244f32cb972": {
-      "at": "2026-12-18T06:31:04+00:00",
+      "at": "2026-12-21T18:25:01+00:00",
       "status": "retry",
       "inputHash": "15f87973ed97eda7c62a1230a40dc2d547d3969d065cbc3de48aff6769f6d4e6",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:31:04+00:00",
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:25:01+00:00",
       "reason": "ValueError: Unsupported numerical claim: 3"
     },
     "pabrai-0060079ccab254": {
@@ -1448,11 +1448,11 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s5) does not explicitly state that Microsoft's research labs produced 'nothing' or that 'almost everything at Microsoft is cloned'; it only says 'Nothing has ever come out of that' referring to the billions spent on research labs, and lists examples of cloning competitors. The paraphrase generalizes this"
     },
     "vinall-f47e656603551a": {
-      "at": "2026-12-18T06:36:35+00:00",
+      "at": "2026-12-21T18:26:04+00:00",
       "status": "retry",
       "inputHash": "5097a53ae89ab9a32c8b3921ad080d43c9a7a4172505bcff79b45cd675befeef",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T06:36:35+00:00",
+      "failures": 15,
+      "nextAttemptAt": "2026-12-24T18:26:04+00:00",
       "reason": "ValueError: Unsupported numerical claim: 9"
     },
     "pabrai-0578ad73179b18": {
@@ -1464,12 +1464,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese translation contains a factual error: it states Pabrai 'initially selected commerce merely because he liked math and business' (s3), whereas the source text says he did commerce in 11th/12th grade because his father was a businessman and he thought he wanted to study business; liking math/commerce was seconda"
     },
     "pabrai-ac73782c4fb468": {
-      "at": "2026-12-18T06:30:56+00:00",
+      "at": "2026-12-21T18:22:17+00:00",
       "status": "retry",
       "inputHash": "646ba2637a95b22616e050913e38c54c44d16c05e5d3bd9160e1d091d30cc227",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:30:56+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English title claims a session date of April 22, 2025, which is in the future relative to current knowledge and contradicts the source text's context implying an established or past event.; The content section incorrectly attributes the concept of 'reciprocal altruism' (utilitarianism) to Pabrai's argument. The sourc"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:22:17+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English title 'Session with Ashoka Investment Club on April 22, 2025' is factually inconsistent with the source text. The source (s1) states it is 'early in the morning for you', implying a time difference, but does not specify the date as April 22, 2025. The title introduces a specific future date not present in the"
     },
     "pabrai-5b328b6415f6b0": {
       "at": "2026-12-18T21:15:52+00:00",
@@ -1504,12 +1504,12 @@
       "reason": "ValueError: Unsupported numerical claim: 60"
     },
     "pabrai-636da2e84a2df1": {
-      "at": "2026-12-18T06:27:46+00:00",
+      "at": "2026-12-21T18:23:14+00:00",
       "status": "retry",
       "inputHash": "9818d8800976d2faff0770df267ac6254f64d1b828dbc32efb65a4bb752ed2d1",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:27:46+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Rakesh' in the context of a portfolio asset growing to $2 billion; it refers to 'Rakesh's 3% of his portfolio', but no specific individual named Rakesh is identified as the owner of such an asset. The paraphrase incorrectly attributes ownership or implies a specific case study involving "
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:23:14+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the observation about substandard products persisting to the 'CFA Society of Mexico', whereas the source (s15) only mentions this phenomenon without citing any specific organization.; The Chinese text claims Pabrai's early investment was '3% of his portfolio' worth '$25 million to "
     },
     "pabrai-75b47c21fd6d84": {
       "at": "2026-12-18T21:31:24+00:00",
@@ -1520,11 +1520,11 @@
       "reason": "ValueError: Unsupported numerical claim: 500"
     },
     "pabrai-386c7195e5a2bb": {
-      "at": "2026-12-18T06:35:44+00:00",
+      "at": "2026-12-21T18:27:37+00:00",
       "status": "retry",
       "inputHash": "8ef457eaa42657dc7083381a4c9d48e880865a148610c4d49972eeaae48fddc5",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:35:44+00:00",
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:27:37+00:00",
       "reason": "ValueError: Unsupported numerical claim: 7,800"
     },
     "pabrai-04dcf10dc78aff": {
@@ -1544,11 +1544,11 @@
       "reason": "ValueError: Copied source passage"
     },
     "pabrai-bde4422fef8ed1": {
-      "at": "2026-12-18T06:30:22+00:00",
+      "at": "2026-12-21T18:25:50+00:00",
       "status": "retry",
       "inputHash": "f8949cf36d8767f309c39c64468eb0d4a611f77f9c6de7de013b012b5ad8dab2",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:30:22+00:00",
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:25:50+00:00",
       "reason": "ValueError: Unsupported numerical claim: 20"
     },
     "vinall-9b49eb99c16f0c": {
@@ -1640,12 +1640,12 @@
       "reason": "ValueError: Bilingual editorial review: The English paragraph incorrectly states 'schools across the entire island host numerous track and field competitions' as a general fact. Source s4 says: 'from the age of about 10 or 11 in the whole island and all the schools, they are running a lot of competitions for track and field.' The phrasing implies all schools r"
     },
     "pabrai-5e5f9600af5b36": {
-      "at": "2026-12-18T06:41:06+00:00",
+      "at": "2026-12-21T18:24:28+00:00",
       "status": "retry",
       "inputHash": "25eef77ce1b3c536ad2975d97ba257dbf0174adf94cc7caf8e7031e99e51fb26",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:41:06+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:24:28+00:00",
+      "reason": "JSONDecodeError: Expecting ',' delimiter: line 3 column 1 (char 1054)"
     },
     "pabrai-1ef3ab18d3d46e": {
       "at": "2026-12-18T21:29:39+00:00",
@@ -1760,12 +1760,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation contains a critical factual error: it states the team consists of four members who co-developed the product, whereas the source text explicitly says 'There are four of them who started this kind of beauty product stash startup' (referring to the founders), but does not confirm they all co-develope"
     },
     "pabrai-669ee549324b11": {
-      "at": "2026-12-18T06:48:38+00:00",
+      "at": "2026-12-21T18:31:21+00:00",
       "status": "retry",
       "inputHash": "3dcd814a226b27f9418794b72bf768569c96db3ad5cb45410116611497fef339",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:48:38+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s4-s6) does not contain the phrase 'control of key variables' or any mention of a theoretical framework involving such control. The user's provided Chinese heading and the generated English paragraph fabricate this concept.; The content claims Pabrai proposed a theory about controlling key variables, whi"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:31:21+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s4-s6) does not contain the phrase 'control of key variables' or mention a theoretical framework with that name; this is an invented concept in the translation.; The source states Pabrai predicted a 'sea change' and efficiency gains but did not explicitly state the sector is 'worth investing in' as a dir"
     },
     "pabrai-3e87834c3b997b": {
       "at": "2026-12-19T17:27:29+00:00",
@@ -2306,12 +2306,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 1.45"
     },
     "buffett-5ac84a1f6e89c4": {
-      "at": "2026-12-18T06:32:22+00:00",
+      "at": "2026-12-21T18:28:17+00:00",
       "status": "retry",
       "inputHash": "ef31d06c81472ba7b921f9efbc58c0edb39848d7b365ad990e252b3f3dcd2d52",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:32:22+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 20"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:28:17+00:00",
+      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "buffett-3d2de219cbd196": {
       "at": "2026-12-18T22:03:40+00:00",
@@ -2452,12 +2452,12 @@
       "reason": "ValueError: Unsupported numerical claim: 6"
     },
     "buffett-9c95e843e00d00": {
-      "at": "2026-12-18T06:35:45+00:00",
+      "at": "2026-12-21T18:31:49+00:00",
       "status": "retry",
       "inputHash": "90cdf85e3e14e271a5874cadb196f9b57d9aa2b73e48c8e6dfab3a1fec1d89f1",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T06:35:45+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 23.8%"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-24T18:31:49+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 23.6%"
     },
     "buffett-c7a8c84705ccbc": {
       "at": "2026-12-19T18:07:30+00:00",
@@ -2484,12 +2484,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     },
     "buffett-578f40d06138b1": {
-      "at": "2026-12-18T06:33:39+00:00",
+      "at": "2026-12-21T18:26:13+00:00",
       "status": "retry",
       "inputHash": "f4bba760709a6dd4ee4e22fd766f5f59c0cb555d744a0907002d4e9dd42d2a95",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:33:39+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states Buffett visited GEICO as a '20-year-old student' in January 1951; the source (s18) only mentions he was a '20-year-old student', omitting the specific month.; The English text claims the float grew to '$62 billion by the end of 2009'; while s16 says 'at the end of 2009', the phrasing '"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:26:13+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 1.6"
     },
     "buffett-da6e8edb27e7bb": {
       "at": "2026-12-20T00:13:12+00:00",
@@ -2548,11 +2548,11 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'outperformed their stocks' instead of 'overperformed their stocks', which is the precise term used in source s7.; The English translation omits the phrase 'coldly reevaluating Coke's future prospects' from source s8, losing a key descriptive element about market behavior.; The Chinese"
     },
     "buffett-a18ed90fc42670": {
-      "at": "2026-12-18T06:29:04+00:00",
+      "at": "2026-12-21T18:19:48+00:00",
       "status": "retry",
       "inputHash": "0cbe0d06ba075a0bc6f90ed52c4ee7f80443bc41eaaaa6f6d3e8556992297b65",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:29:04+00:00",
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:19:48+00:00",
       "reason": "ValueError: Unsupported numerical claim: 4000"
     },
     "webb-0ba17a64cdb8de": {
@@ -2772,12 +2772,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "marks-6d3a8f0f672f7e": {
-      "at": "2026-12-18T06:36:50+00:00",
+      "at": "2026-12-21T18:31:49+00:00",
       "status": "retry",
       "inputHash": "1a975bfbe1968dee8180f8d9005e8455486ebf64370591de7ec77dd00da48917",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:36:50+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of the heading 'The Zero-Sum Nature of Consensus and Alpha' is accurate to the source text's theme.; The paraphrase correctly identifies Howard Marks as the author and accurately reflects the core arguments regarding zero-sum nature, consensus pricing, and active betting risks.; No factual errors "
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:31:49+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states that Investor A sells bonds to overweight stocks; the source (s3) says Investor A sells bonds to overweight stocks, which is correct. However, the translation of 'overweight' as 'increased holding' in the context of selling bonds implies buying more stocks, but the phrasing 'selling bo"
     },
     "marks-d5c428885322b6": {
       "at": "2026-12-18T21:32:09+00:00",
@@ -3305,12 +3305,12 @@
       "reason": "ValueError: Unsupported numerical claim: 20"
     },
     "marks-c21c960d0844fd": {
-      "at": "2026-12-18T06:25:09+00:00",
+      "at": "2026-12-21T18:22:35+00:00",
       "status": "retry",
       "inputHash": "55839b6b6ce208fe8221cea61160071a2c82a1a500d3a9045d7131d3fe351a9d",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:25:09+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese summary incorrectly attributes the quote 'The farther backward you can look, the farther forward you can see' to Winston Churchill as a primary point, whereas the source text only uses it to illustrate foresight from history without explicitly claiming it is Churchill's in that specific sentence structure (th"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:22:35+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese translation in the 'content' section contains an unverified paraphrase of Howard Marks' original argument. The source text (s0, s1, s2) does not mention 'financial memory', 'spirit of skepticism', or explicitly contrast entertainment with investing using 'Peter Pan'. These are editorial additions not grounded"
     },
     "marks-88f102e1c2bfef": {
       "at": "2026-12-18T21:53:12+00:00",
@@ -3353,11 +3353,11 @@
       "reason": "ValueError: Unsupported numerical claim: 7"
     },
     "marks-969e63ca9662d0": {
-      "at": "2026-12-18T06:27:55+00:00",
+      "at": "2026-12-21T18:24:44+00:00",
       "status": "retry",
       "inputHash": "2974ec6b79818d2a22f8b2e75e43e9308abd8b3d1c4f2c5258c5d313ea40f29d",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:27:55+00:00",
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:24:44+00:00",
       "reason": "ValueError: Unsupported numerical claim: 5"
     },
     "mclemore-ca68d064124fcd": {
@@ -3585,11 +3585,11 @@
       "reason": "ValueError: Unsupported numerical claim: 20%"
     },
     "marks-215a0c3c70c96e": {
-      "at": "2026-12-18T06:26:21+00:00",
+      "at": "2026-12-21T18:19:01+00:00",
       "status": "retry",
       "inputHash": "582d7d1b01424200b88277d65e6a85a472c5baff381ba4590998363402205c0f",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T06:26:21+00:00",
+      "failures": 15,
+      "nextAttemptAt": "2026-12-24T18:19:01+00:00",
       "reason": "ValueError: Unsupported numerical claim: 12"
     },
     "marks-222b5aea48b9cf": {
@@ -3625,12 +3625,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text in the 'paragraphs' section contains a hallucinated phrase: 'if everyone is selling while you attempt to sell'. The source (evidence s6 and s7) only discusses the scenario where 'everyone else wants to buy' vs. 'you want to sell', or 'everyone else wants to sell' vs. 'you want to buy'. It does not mentio"
     },
     "mclemore-27e48025ed61f3": {
-      "at": "2026-12-18T06:27:42+00:00",
+      "at": "2026-12-21T18:21:35+00:00",
       "status": "retry",
       "inputHash": "ebe223faeb1c1f83a9ef3e8f7b646e2d49f31b35af42b313d2dc326150f47dc1",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T06:27:42+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the source content contains factual inaccuracies regarding the attribution of the quote to Warren Buffett. The text states: 'Although Warren Buffett once emphasized that investment risk is fundamentally the probability of causing a loss in purchasing power...' However, the original evidence (s0"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-24T18:21:35+00:00",
+      "reason": "ValueError: Copied source passage"
     },
     "mclemore-97a86175f75125": {
       "at": "2026-12-20T14:52:35+00:00",
@@ -3681,11 +3681,11 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the source content incorrectly states that 'five' healthcare companies gained more than 20%, whereas the original text explicitly says 'Six of our seven healthcare companies'.; The English translation adds the phrase 'open-source Chinese models', which is not present in the source text (s1); th"
     },
     "mclemore-d1590c8fd49264": {
-      "at": "2026-12-18T06:26:23+00:00",
+      "at": "2026-12-21T18:15:47+00:00",
       "status": "retry",
       "inputHash": "34b0b662738ba0a42026e3655b9e6211510105013ead142c325ec37698b19e09",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T06:26:23+00:00",
+      "failures": 15,
+      "nextAttemptAt": "2026-12-24T18:15:47+00:00",
       "reason": "ValueError: No supported arguments in source"
     },
     "mclemore-13b076ee4e21ff": {
@@ -3713,11 +3713,11 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 30"
     },
     "mclemore-6c0b66d07d3c0a": {
-      "at": "2026-12-18T06:29:46+00:00",
+      "at": "2026-12-21T18:24:05+00:00",
       "status": "retry",
       "inputHash": "22ef975260fa385aceeff3da6a6fd42c347b8f625de8b6b3cbbf64dee821a055",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T06:29:46+00:00",
+      "failures": 15,
+      "nextAttemptAt": "2026-12-24T18:24:05+00:00",
       "reason": "ValueError: Unsupported numerical claim: 2008"
     },
     "marks-c486459f5b341d": {
@@ -3753,11 +3753,11 @@
       "reason": "ValueError: Unsupported numerical claim: 2008"
     },
     "mclemore-1be34c42be484e": {
-      "at": "2026-12-18T06:31:09+00:00",
+      "at": "2026-12-21T18:26:06+00:00",
       "status": "retry",
       "inputHash": "aea0c32949b0d7a2724038169239a8e61bf9062296fc7fc43819bd2e3d2fdeb2",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T06:31:09+00:00",
+      "failures": 15,
+      "nextAttemptAt": "2026-12-24T18:26:06+00:00",
       "reason": "ValueError: Unsupported scaled numerical claim: 6.5"
     },
     "marks-7c8c8b2a70295c": {
@@ -3785,19 +3785,19 @@
       "reason": "ValueError: Bilingual editorial review: The English text in the content section incorrectly attributes the quote to Charlie Munger; source s0 explicitly states it is from Charlie Munger, but the surrounding context and attribution style suggest a potential misattribution or lack of clarity. However, since the source explicitly names Charlie Munger for this quo"
     },
     "marks-82b8d3d26c60a7": {
-      "at": "2026-12-18T06:26:52+00:00",
+      "at": "2026-12-21T18:17:42+00:00",
       "status": "retry",
       "inputHash": "2fbdc480f6f448a8be37dc14680188468b45f921c0a53c64658322689f6ec612",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:26:52+00:00",
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:17:42+00:00",
       "reason": "ValueError: Unsupported numerical claim: 4"
     },
     "mclemore-8ec7f217446ec8": {
-      "at": "2026-12-18T06:35:09+00:00",
+      "at": "2026-12-21T18:28:46+00:00",
       "status": "retry",
       "inputHash": "9c1f4458956355776ae1c7bdd8140e79ab17a7b975b8a2938adf0f36b2cfb0a4",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T06:35:09+00:00",
+      "failures": 15,
+      "nextAttemptAt": "2026-12-24T18:28:46+00:00",
       "reason": "ValueError: Unsupported numerical claim: 2008"
     },
     "marks-f9e0b29654a3d7": {
@@ -3841,12 +3841,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that Bogle's observation represents 'the worst time for investors he has ever seen' as a direct quote; it is presented as the author's summary of the quote ('This is the worst time...'). The paraphrase treats this as a direct assertion by Bogle.; The source text describes the bla"
     },
     "marks-159247340c6388": {
-      "at": "2026-12-18T06:33:52+00:00",
+      "at": "2026-12-21T18:21:37+00:00",
       "status": "retry",
       "inputHash": "2f65c3b39af38f2235052b249ec59467aa062fe593d45163f406df1bcccac84a",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:33:52+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:21:37+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of s36 misquotes the Random House Dictionary definition. The source text defines 'ad hominem' as appealing to prejudices/emotions rather than intellect/reason, but the provided dictionary quote in the source actually defines 'appeal to prejudice' (or similar) and uses 'ad hominem' differently or i"
     },
     "marks-9d549bcb95c052": {
       "at": "2026-12-19T06:18:10+00:00",
@@ -3889,12 +3889,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "marks-1dc8ee1ff847bc": {
-      "at": "2026-12-18T06:51:46+00:00",
+      "at": "2026-12-21T18:30:21+00:00",
       "status": "retry",
       "inputHash": "b450a99619f34418659224eb8ca705e708aa20e3ac813221cd04825f271afb44",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:51:46+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of 'John Q. Investor' is accurate to the source text (s1), though the Chinese version uses '“john q.  investor”' with inconsistent casing and quotation marks; corrected to standard capitalization.; The phrase 'memory short-sightedness' in the Chinese summary is a literal calque of 'financial memor"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:30:21+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of s1 misquotes Buffett's actual point; the source states 'inversely proportional to the amount of prudence being displayed by other investors,' but the text implies this is a reminder *about* that relationship, not necessarily the core of his advice which is usually framed as acting contrary to t"
     },
     "mclemore-7e32ab18209c03": {
       "at": "2026-12-19T17:40:27+00:00",
@@ -4145,12 +4145,12 @@
       "reason": "ValueError: Source contains too little coherent evidence"
     },
     "mclemore-884df225027818": {
-      "at": "2026-12-18T06:40:36+00:00",
+      "at": "2026-12-21T18:25:51+00:00",
       "status": "retry",
       "inputHash": "064bb470034a76721ac55141a6ba1dffade4a4da659c5460b65f1d2319e42075",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:40:36+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states the historical precedent: it claims 'no such case exists going back more than eight decades following a bear market' (referring to two consecutive positive years), whereas the source (s1) explicitly states there is 'no precedent... for negative returns in the second year following a po"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:25:51+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 80"
     },
     "marks-11862d6247a0d0": {
       "at": "2026-12-19T17:16:20+00:00",
@@ -4694,12 +4694,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "marks-3582a029e7c200": {
-      "at": "2026-12-18T06:24:38+00:00",
+      "at": "2026-12-21T18:21:18+00:00",
       "status": "retry",
       "inputHash": "1a845dca9addfdfe29ca516f82344bce7c4af1ea6d6337266479e861b249ce23",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:24:38+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not contain a specific numerical probability (e.g., '13%') for the combined success of four independent investment dimensions; it only states that if one assumes a 60% probability for each, the answer is 13%. The paraphrase presents this as a factual claim rather than a conditional calculation.; The "
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:21:18+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not state that 'capital is heavily concentrated within a single industry' as a direct consequence of borrowing; it describes the confluence of factors including massive desire to borrow, investor excitement, and willingness to lend. The causal link ('driving heavy concentration') is an editorial inte"
     },
     "mclemore-f9530f786e15f6": {
       "at": "2026-12-20T00:06:39+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-21T06:59:46+00:00"
+  "updatedAt": "2026-12-21T18:31:49+00:00"
 }
