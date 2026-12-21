@@ -1104,12 +1104,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) does not contain the specific phrase 'nooks and crevices' in English; this term appears only in the Chinese translation of s3. The English paraphrase incorrectly attributes this phrase to Pabrai's direct speech in s2.; The source text (s4) states that the S&P is overheated circa 2025, but it does not"
     },
     "pabrai-58b2cd1ba68941": {
-      "at": "2026-12-18T06:45:13+00:00",
+      "at": "2026-12-21T18:36:17+00:00",
       "status": "retry",
       "inputHash": "7df9309a6c69f755d883fd174544d687a4eba7aac6b667b98eb8876ce26c7493",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:45:13+00:00",
-      "reason": "ValueError: Unsupported scaled numerical claim: 10"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T18:36:17+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states Buffett generated 'only about 12 great investment ideas,' whereas the source (s10) says these ideas 'move the needle' without implying they are the only ones he had; the phrasing suggests exclusivity not present in the text.; The English translation claims Pabrai calls it the 'l"
     },
     "pabrai-c601c5640111d6": {
       "at": "2026-12-18T07:03:44+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-21T18:34:13+00:00"
+  "updatedAt": "2026-12-21T18:36:17+00:00"
 }
