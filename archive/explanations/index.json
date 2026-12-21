@@ -3129,12 +3129,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text claims Howard Marks 'addresses the core argument regarding the unknowability of pandemics' (s3, s4, s7) and states he argues that extrapolating from the past is a 'necessary strategy'. However, the source text (s3, s4, s7) does not mention pandemics at all; it discusses general investment cycles and the "
     },
     "marks-21f3e9ee0a6256": {
-      "at": "2026-12-18T06:09:27+00:00",
+      "at": "2026-12-21T06:37:05+00:00",
       "status": "retry",
       "inputHash": "125ade9f6b47aa61ea6be7e425330538c307ca820c1ffee2112fcba4cb7a6c3a",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:09:27+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese translation of 'higher lows' in s5 is rendered as 'lower lows', which contradicts the source text's meaning of progressively higher highs and higher lows.; The English translation of 'macro-high' in s5 is translated back to Chinese as 'macro-level peril' in the summary, losing the specific term used in the so"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-24T06:37:05+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese translation of 'higher lows' as 'lower lows' is factually incorrect; it should be 'higher highs and higher lows'.; The phrase 'holding great danger' in the English text is grammatically awkward and likely a mistranslation or poor phrasing from the original source, which probably intended 'held great danger' ("
     },
     "mclemore-e425e2e25f97d6": {
       "at": "2026-12-18T21:43:30+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Pabrai himself never claimed to be born in that year' (s3 says 'born the same year my dad was born, 1930', implying Pabrai was also born in 1930 or at least acknowledges his own birth year context; the source does not explicitly deny Pabrai's birth year but frames Buffett as sh"
     }
   },
-  "updatedAt": "2026-12-21T06:36:56+00:00"
+  "updatedAt": "2026-12-21T06:37:05+00:00"
 }
