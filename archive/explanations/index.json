@@ -4425,12 +4425,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the quote about 'competitive advantage' and 'moats' to Buffett in s8; the source (s4) contains this exact quote but does not explicitly name Buffett as its author, only stating 'As usual, Buffet puts it...'. While the attribution is a common historical fact, the provided source tex"
     },
     "mclemore-2ab9591831eb1d": {
-      "at": "2026-12-19T17:55:27+00:00",
+      "at": "2026-12-22T20:37:26+00:00",
       "status": "retry",
       "inputHash": "db33b03493c9439ad8647c9d02d9979c92a46db5c44da8c6a3c1a3e6d9cd3e58",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-22T17:55:27+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Samantha McLemore 'does not directly attribute specific valuation data... to her own article' (referring to s7), which contradicts the source where she explicitly states Farfetch's stock price (~$15) and Jose Neves' compensation terms. The text incorrectly frames these as external citations rather"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-25T20:37:26+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 2008"
     },
     "mclemore-24b0bf430a4f7b": {
       "at": "2026-12-22T20:24:48+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-22T20:37:22+00:00"
+  "updatedAt": "2026-12-22T20:37:26+00:00"
 }
