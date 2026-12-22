@@ -4153,12 +4153,12 @@
       "reason": "ValueError: Unsupported numerical claim: 80"
     },
     "marks-11862d6247a0d0": {
-      "at": "2026-12-19T17:16:20+00:00",
+      "at": "2026-12-22T19:58:18+00:00",
       "status": "retry",
       "inputHash": "8a54ce4367408a355610a551accece5191d93368a7e7fde43eff34491697a0be",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-22T17:16:20+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the specific institutions mentioned. The source text (s20) lists 'Goldman's price or Morgan's', implying Goldman Sachs and Morgan Stanley. However, the translation incorrectly substitutes 'Morgan Stanley' with 'Morgan Jie Da Tong' (Morgan"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-25T19:58:18+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation contains factual errors regarding specific entities: 'Morgan' is incorrectly translated as 'Morgan Stanley', and 'Lehman' as 'Lehman Brothers'. The source text only names 'Goldman's', 'Morgan's', and 'Lehman's'; adding full institutional names not present in the source constitutes an unwritten exp"
     },
     "marks-7344b034ec8674": {
       "at": "2026-12-22T03:42:24+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-22T19:58:10+00:00"
+  "updatedAt": "2026-12-22T19:58:18+00:00"
 }
