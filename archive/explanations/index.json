@@ -2372,12 +2372,12 @@
       "reason": "ValueError: Bilingual editorial review: The English paraphrase incorrectly states 'seven-year purchase' for Coca-Cola; the source text says 'seven-year purchase' but implies a long-term hold starting in 1994, not necessarily a fixed seven-year term. However, this is a minor interpretative nuance rather than a factual error.; The English paraphrase adds 'high-g"
     },
     "buffett-e9609ea16efe3e": {
-      "at": "2026-12-19T17:17:47+00:00",
+      "at": "2026-12-22T19:56:39+00:00",
       "status": "retry",
       "inputHash": "3e33aa7f680730bcb96887c414ebccfcdc9db933a8262eb3d4f50789a1f00c45",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-22T17:17:47+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text in the 'content' section contains a factual error regarding the number of consecutive years with underwriting profit. Source s26 states 'the last four', but the content paraphrase incorrectly claims 'last four consecutive years'. While 'four' implies consecutiveness, adding 'consecutive' is redundant and"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-25T19:56:39+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text in the 'content' section contains a factual error regarding the number of years with underwriting profit. Source s26 states 'the last four', but the translation claims 'last four years'. While numerically consistent, the phrasing 'generating negative float costs that effectively reward the company for ho"
     },
     "buffett-1ea6f63056d762": {
       "at": "2026-12-19T15:26:37+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-22T19:56:28+00:00"
+  "updatedAt": "2026-12-22T19:56:39+00:00"
 }
