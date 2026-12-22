@@ -840,12 +840,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states: 'script that was written by the speechwriter for Saddam Hussein.' This is a factual error in the transcript itself, not an invented claim by the editor. The content claims this script exists and was read at the meeting.; The paragraph incorrectly asserts 'there is no record of such a person o"
     },
     "buffett-d6f1a801f004df": {
-      "at": "2026-12-19T14:50:24+00:00",
+      "at": "2026-12-22T20:07:09+00:00",
       "status": "retry",
       "inputHash": "5e6f0af3b4f6b4986097903db9bab953daf45a3d009a0aabf2c838c01c2a8e57",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-22T14:50:24+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Buffett admitted his view might be 'unjustified' (unfairly), but the source says he felt it was 'perhaps unjustifiably, but so far justified'. The translation omits the crucial 'but so far justified' clause.; The English text uses 'unjustified' instead of the source's 'unjustifiably', missing the "
+      "failures": 15,
+      "nextAttemptAt": "2026-12-25T20:07:09+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text introduces 'rigid rules' (‘ rigid rules’), which is not in the source. The English text also adds 'misconception of', which is an editorial interpretation not explicitly stated as a misconception in the transcript.; The phrase 'perhaps unjustifiably but so far justified' in the Chinese translation (' per"
     },
     "buffett-56163a42ef5133": {
       "at": "2026-12-19T17:31:21+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-22T20:06:41+00:00"
+  "updatedAt": "2026-12-22T20:07:09+00:00"
 }
