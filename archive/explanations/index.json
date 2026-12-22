@@ -2226,12 +2226,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation contains factual errors regarding the specific management changes mentioned. The source (s10) states Ajit Jain was put in charge of 'all insurance activities' and Greg Abel over 'all other operations'. The text incorrectly specifies 'insurance operations' for Jain and 'all other activities' for Ab"
     },
     "buffett-8ece24e5bcaa17": {
-      "at": "2026-12-19T17:16:33+00:00",
+      "at": "2026-12-22T19:55:02+00:00",
       "status": "retry",
       "inputHash": "5b9d13691059eb5f50e216d57bba5de007132cc50eed858d38e19542317b69aa",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-22T17:16:33+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'unrealized profits in common stock holdings from 1989' instead of 'the 1989 increase in unrealized profits', misrepresenting the source's specific phrasing regarding the timing and nature of the reserve.; The Chinese text claims Buffett pointed out the $1.5 billion profit was realized"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-25T19:55:02+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 6"
     },
     "hawkins-07ba7351c5c8c9": {
       "at": "2026-12-22T02:38:55+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-22T19:54:50+00:00"
+  "updatedAt": "2026-12-22T19:55:02+00:00"
 }
