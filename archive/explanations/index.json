@@ -3425,12 +3425,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in 'content.paragraphs[0]' misquotes Bill Sharpe by omitting the word 'at least' ('It's dangerous... to think of risk as a single number'), whereas the source text (s12) includes it ('It's dangerous, at least in general...').; The English translation in 'content.paragraphs[0]' misquotes Keynes by "
     },
     "mclemore-d16097db687c13": {
-      "at": "2026-12-18T06:43:26+00:00",
+      "at": "2026-12-22T03:06:33+00:00",
       "status": "retry",
       "inputHash": "2631f7e7490bf65d3cec016fce2ba6c048127e005c9202c2bd212ace3f5d318e",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T06:43:26+00:00",
-      "reason": "ValueError: Unsupported scaled numerical claim: 2.23"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-25T03:06:33+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'leverage cash flow' instead of 'leveraging cash flow'.; The English text claims the settlement pushed net cash generation out 'another year beyond the original timeline', whereas the source (s2) only says it pushed it out 'another year' without specifying an original timeline.; The En"
     },
     "marks-291f5ca02350d0": {
       "at": "2026-12-22T02:58:49+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-22T03:05:46+00:00"
+  "updatedAt": "2026-12-22T03:06:33+00:00"
 }
