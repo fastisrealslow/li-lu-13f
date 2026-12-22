@@ -3049,12 +3049,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it misquotes Howard Marks' adage as 'never forget the six-foot-tall person who drowned crossing a stream that was five feet deep on average.' The source text (s4) states the person was 'six-foot-tall' and the stream was 'five feet deep', but the translation implies the dr"
     },
     "marks-6a1195ae7f8bbb": {
-      "at": "2026-12-19T14:47:15+00:00",
+      "at": "2026-12-22T19:46:06+00:00",
       "status": "retry",
       "inputHash": "f9da1a2ddb765e6673faf0216f98af4672edb18ae91bed5415a958414b98ed2e",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-22T14:47:15+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-25T19:46:06+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Howard Marks 'did not directly quote Templeton's metaphor about checks being mailed' (he did not borrow it), whereas s1 states he should treat the words with the same consideration as that metaphor. The text misrepresents the source's intent by implying a lack of connection rather than an analogy."
     },
     "marks-76d48589ef63f2": {
       "at": "2026-12-19T18:10:25+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-22T19:45:18+00:00"
+  "updatedAt": "2026-12-22T19:46:06+00:00"
 }
