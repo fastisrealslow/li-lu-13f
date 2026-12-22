@@ -2828,12 +2828,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not contain the phrase 'dumb deals' in the context of the credit window opening; it states 'meaning dumb deals get done', which is a direct quote from the memo. However, the Chinese translation uses ' stupid transactions' (implied by 'dumb deals'), which is accurate but could be phrased more naturall"
     },
     "marks-61f97f3ca472e4": {
-      "at": "2026-12-19T17:37:39+00:00",
+      "at": "2026-12-22T20:11:19+00:00",
       "status": "retry",
       "inputHash": "3ca5bb4a2496acea82820b99e8bd8b0bed5e9c61b820de80192b47088588790f",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-22T17:37:39+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-25T20:11:19+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the content section incorrectly attributes the quote about the mother leaving to 'Ashley' instead of Marks (s0: 'Ashley says... Ashley goes on to speak...', s1: 'He describes...' where 'He' refers to Ashley). However, the source text does not explicitly state that Marks used this specific examp"
     },
     "marks-beec2c7e25e1dc": {
       "at": "2026-12-19T17:36:12+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-22T20:10:44+00:00"
+  "updatedAt": "2026-12-22T20:11:19+00:00"
 }
