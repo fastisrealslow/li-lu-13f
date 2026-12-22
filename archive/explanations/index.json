@@ -2660,12 +2660,12 @@
       "reason": "ValueError: Bilingual editorial review: The English paraphrase incorrectly attributes the quote 'imagine how much harder physics would be if electrons had feelings' to Richard Feynman; the source text (s7) does not explicitly name him as the speaker of this specific analogy, though it mentions him in passing. The paraphrase presents this as a direct attributio"
     },
     "marks-bee01f7fefbaee": {
-      "at": "2026-12-18T15:30:43+00:00",
+      "at": "2026-12-22T02:56:16+00:00",
       "status": "retry",
       "inputHash": "6dd9da60809e39709c13e2eefad5cc4b015784f7627c46c27e9315488171fc4a",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T15:30:43+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English content does not match the source text (s0-s2). Source s0 discusses 'laws of economics' generally and mentions rent control only as a prime example discussed in the September memo. The English content incorrectly states that Marks argues governments enact rules to 'override fundamental economic laws' as a gen"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-25T02:56:16+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation misidentifies the source memo title as 'More on Repealing the Laws of Economics' instead of 'Shall We Repeal the Laws of Economics?' (s0).; The Chinese heading claims the examples are 'Rent Control and Fire Insurance', but the provided evidence (s0, s1, s2) contains no reference to fire insurance."
     },
     "marks-634492e880737b": {
       "at": "2026-12-19T06:12:31+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-22T02:56:03+00:00"
+  "updatedAt": "2026-12-22T02:56:16+00:00"
 }
