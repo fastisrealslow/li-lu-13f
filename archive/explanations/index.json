@@ -1872,12 +1872,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s0) states Pabrai 'started this very successful technology company and sold it' but does not specify the industry or name of the tech company; the summary's claim that he founded a 'successful technology company' is accurate to the source but lacks specific identity details present in the transcript.; Th"
     },
     "pabrai-9a0eba26aa2ca1": {
-      "at": "2026-12-18T22:03:27+00:00",
+      "at": "2026-12-22T03:41:23+00:00",
       "status": "retry",
       "inputHash": "64459bc9da3b1aabb44389afedb829c01c8b04c434c3a0ea9f5e54c3fedbbfff",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T22:03:27+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s1-s3) does not mention the term 'wide moat strategy' or the concept of a 'moat'. The Chinese summary incorrectly attributes this specific investment framework to Pabrai based on the provided transcript.; The source text states Pabrai invested in Satyam Computers, Blue Dart, Skypack, and a broker (Goldma"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-25T03:41:23+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 2"
     },
     "pabrai-59f6d87e592581": {
       "at": "2026-12-19T23:47:47+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-22T03:39:43+00:00"
+  "updatedAt": "2026-12-22T03:41:23+00:00"
 }
