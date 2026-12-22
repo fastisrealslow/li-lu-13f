@@ -4161,12 +4161,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the specific institutions mentioned. The source text (s20) lists 'Goldman's price or Morgan's', implying Goldman Sachs and Morgan Stanley. However, the translation incorrectly substitutes 'Morgan Stanley' with 'Morgan Jie Da Tong' (Morgan"
     },
     "marks-7344b034ec8674": {
-      "at": "2026-12-18T21:06:27+00:00",
+      "at": "2026-12-22T03:42:24+00:00",
       "status": "retry",
       "inputHash": "5c58de2b81d494135eda1d25841bb0d17387e197cab07f969356042c7b0f99f8",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T21:06:27+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'paragraphs' section contains a factual error regarding the capital market line's shape. The source text (s10) states the line is 'much flatter', but the translation claims it becomes 'flatter'. While semantically similar, the context of low rates typically flattens the curve, so this is li"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-25T03:42:24+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the content section incorrectly states 'buyouts' as 'buybacks' (implied by context) or misinterprets 'buyouts' as 'private equity (buyback)' which is factually incorrect; 'buyouts' refers to Leveraged Buyouts (LBOs), not buybacks. The source text clearly says 'buyouts'.; The English translation"
     },
     "marks-a7349c82108581": {
       "at": "2026-12-19T06:15:30+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-22T03:41:23+00:00"
+  "updatedAt": "2026-12-22T03:42:24+00:00"
 }
