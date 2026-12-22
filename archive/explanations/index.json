@@ -1096,12 +1096,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text claims 'Bing originated from Google', but the source (s2) states 'We look at Bing, which came from Google' in a context listing successful clones; however, historically Bing was acquired by Microsoft and rebranded, not directly cloned as a product line like Word/Excel. The source presents this as an exam"
     },
     "pabrai-656ae25b22f620": {
-      "at": "2026-12-19T17:07:45+00:00",
+      "at": "2026-12-22T19:59:09+00:00",
       "status": "retry",
       "inputHash": "17a6cb82183d71de20de077db9f78fa457349eec2c056d4ff31a4a1f2937af83",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-22T17:07:45+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s2) does not contain the specific phrase 'nooks and crevices' in English; this term appears only in the Chinese translation of s3. The English paraphrase incorrectly attributes this phrase to Pabrai's direct speech in s2.; The source text (s4) states that the S&P is overheated circa 2025, but it does not"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-25T19:59:09+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 500"
     },
     "pabrai-58b2cd1ba68941": {
       "at": "2026-12-21T18:36:17+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-22T19:58:39+00:00"
+  "updatedAt": "2026-12-22T19:59:09+00:00"
 }
