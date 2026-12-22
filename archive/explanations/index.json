@@ -2977,12 +2977,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text claims Howard Marks does not mention 'politics' or cite Oaktree Capital. This is a factual error: the title explicitly states 'Economic Reality', and the author's name is Howard Marks (canonical), but the claim that he doesn't cite his firm is an unwritten assertion not supported by s1-s3.; The Chinese t"
     },
     "marks-37b489c9444212": {
-      "at": "2026-12-19T18:05:07+00:00",
+      "at": "2026-12-22T20:37:09+00:00",
       "status": "retry",
       "inputHash": "d21ebb799ed9a1475ec17c9b113e95eb4bb24f908ecf3b8faf741ee2228a2577",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-22T18:05:07+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s4) ends abruptly with a copyright notice ('© OAKTREE CAPITAL MANAGEMENT...') which is clearly not part of the substantive argument; this appears to be an artifact or error in the provided evidence block.; The Chinese summary incorrectly attributes the specific calculation details (5.7% yield, 0.7% loss)"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-25T20:37:09+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text contains a truncated sentence ending with '© OAKTREE CAPITAL MANAGEMENT, L.P. ALL RIGHTS RESERVED.' which appears to be an accidental footer artifact rather than part of the argument; however, since it is present in the provided evidence block and does not constitute a factual error or invented content, i"
     },
     "marks-afaf50fd1a0d44": {
       "at": "2026-12-22T12:40:59+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-22T20:37:02+00:00"
+  "updatedAt": "2026-12-22T20:37:09+00:00"
 }
