@@ -2676,12 +2676,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the quote about the 2% penalty and Northern Rock to Howard Marks. The source (s7) states 'I called my banker...', indicating the author is speaking in the first person ('I'), not reporting Howard Marks' experience as a third party. This contradicts the claim that 'Howard Marks iden"
     },
     "marks-2bc1ddf3b547f3": {
-      "at": "2026-12-18T21:13:45+00:00",
+      "at": "2026-12-22T02:52:02+00:00",
       "status": "retry",
       "inputHash": "d1e129a23913777ef0e580c3b9dffdbd16a5a6fe968b5dd071949f91b4f7fd18",
-      "failures": 13,
-      "nextAttemptAt": "2026-12-21T21:13:45+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the source content contains an untranslatable phrase 'genuinely novel and useful' which was not translated into Chinese, violating the requirement for faithful bilingual meaning.; The Chinese text incorrectly attributes the specific rebuttal about investment mentors (Graham, Buffett, etc.) to H"
+      "failures": 14,
+      "nextAttemptAt": "2026-12-25T02:52:02+00:00",
+      "reason": "ValueError: Bilingual editorial review: Factual error: The source text (s4) states the skeptics argue 'Everything Claude learned came from human-written text', but the content section incorrectly attributes this claim to Claude itself ('According to Claude...').; Factual error: The source text (s5) refers to Howard Marks' own learning, not Claude's. The conten"
     },
     "marks-8e0ec13e9cb837": {
       "at": "2026-12-18T21:20:30+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-22T02:51:30+00:00"
+  "updatedAt": "2026-12-22T02:52:02+00:00"
 }
