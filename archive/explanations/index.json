@@ -1168,12 +1168,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly attributes the quote 'Nothing comes from inside the browser search' to Buffett; the source text (s26) explicitly states this was said by Pabrai himself ('He was telling me once...'), while referencing Buffett's earlier general statement about internal innovatio"
     },
     "buffett-2d755ae6f4137c": {
-      "at": "2026-12-18T21:38:55+00:00",
+      "at": "2026-12-22T02:31:57+00:00",
       "status": "retry",
       "inputHash": "62fb8ead1e8e910db33c1c12750360c6d520fecbdbadf4dfb9b1c0b1f11b37ab",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T21:38:55+00:00",
-      "reason": "ValueError: Bilingual editorial review: The provided content contains a factual error regarding the evidence IDs. The section titled 'Natural Disaster Risks and Underwriting Capacity' cites evidence IDs s150, s151, and s152, but the source data for these IDs explicitly discusses Warren Buffett's comments on the shoe industry (e.g., 'Zone 3', 'Frank Rooney', 'J"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-25T02:31:57+00:00",
+      "reason": "ValueError: Bilingual editorial review: The content claims evidence s150-s152 discusses 'economic characteristics of the shoe industry' and 'management performance', but the source text (s150) explicitly states Buffett did not hear the question about economic characteristics ('I didn't hear that'), and s151/s152 discuss profitability conditions and management "
     },
     "pabrai-700b304a279285": {
       "at": "2026-12-19T18:00:31+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-22T02:30:20+00:00"
+  "updatedAt": "2026-12-22T02:31:57+00:00"
 }
