@@ -646,12 +646,12 @@
       "reason": "ValueError: Bilingual editorial review: The content claims 'no actual discussion regarding shareholder return policy... occurred in the provided evidence' and states that the cited segments address political stance, not capital return strategies. However, the `evidenceIds` list includes s193, s194, and s196, which are explicitly defined in the source data as c"
     },
     "pabrai-80ac2772f94ba4": {
-      "at": "2026-12-18T22:03:38+00:00",
+      "at": "2026-12-22T13:07:31+00:00",
       "status": "retry",
       "inputHash": "13aa1ee6f43a048e56b259cfed50f497bc0e8337defe223690e99ece6d519885",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-21T22:03:38+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s5) states John Arrillaga passed away 'two to three years ago' relative to the speech date. The provided content claims he started as a billionaire and married another, but the source does not mention his wife or her status as a 'billionaire to the power of billionaire'. This is an invented detail.; The "
+      "failures": 15,
+      "nextAttemptAt": "2026-12-25T13:07:31+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s5) states John Arrillaga passed away 'two to three years ago' relative to the speech context. The title claims the event occurred on May 1, 2026. If the speech date is indeed 2026, then 'two to three years ago' implies a death date of 2023-2024, which contradicts the implied current time being in 2026 u"
     },
     "vinall-c919ac8b6b58c4": {
       "at": "2026-12-22T02:38:19+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-22T13:07:09+00:00"
+  "updatedAt": "2026-12-22T13:07:31+00:00"
 }
