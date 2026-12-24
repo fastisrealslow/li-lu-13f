@@ -1040,12 +1040,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s5) states 'I don't know how to call them educated' but does not explicitly use the phrase 'cannot be considered truly educated'. The paraphrase adds the word 'truly', which is an editorial interpretation rather than a direct claim from the source.; The source text says 'hundred or so great classics' whi"
     },
     "lilu-cd61a9ec3c93bd": {
-      "at": "2026-12-21T06:33:50+00:00",
+      "at": "2026-12-24T12:11:34+00:00",
       "status": "retry",
       "inputHash": "e133997104dd032f27765b0d1513b83e318c1f7c64db4ae0e04bf465ede2a9a3",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-24T06:33:50+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'natural hard ceiling' instead of 'natural hard ceiling' (redundant phrasing); corrected to 'natural hard ceiling'.; The English text claims the Keju system was invented by China 'based on Axial Age ideas', but the source only says it was inspired by them; changed to 'inspired by Axial"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-27T12:11:34+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'natural hard ceiling' as a direct quote; the source uses 'natural hard ceiling' but the phrasing in the summary is slightly interpretative. However, this is minor and acceptable as paraphrase.; The English text claims the Keju system 'excluded family background restrictions'. The sour"
     },
     "pabrai-d346f1bebb0f55": {
       "at": "2026-12-22T19:46:37+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-24T12:11:24+00:00"
+  "updatedAt": "2026-12-24T12:11:34+00:00"
 }
