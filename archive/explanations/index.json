@@ -2540,12 +2540,12 @@
       "reason": "ValueError: Bilingual editorial review: The English paragraph incorrectly attributes the phrase 'perceptible to shareholders' to the conversion of earnings; the source states earnings will be translated into tangible value for shareholders, not that the earnings themselves become perceptible.; The English text claims the relationship between market and busines"
     },
     "buffett-85b7099c08190e": {
-      "at": "2026-12-21T18:37:44+00:00",
+      "at": "2026-12-24T19:36:07+00:00",
       "status": "retry",
       "inputHash": "f62898e78280e64cd0a498450925dbaae39f864057c6984f393685245739c21a",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-24T18:37:44+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the quote 'In the short-run, the market is a voting machine...' to Buffett; the source (s8) explicitly states 'As Ben Graham said'.; The English translation of s8 correctly cites Benjamin Graham but omits his name in the final sentence ('Buffett used this to articulate...'), creati"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-27T19:36:07+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'Charlie Munger and he' as the subject of achieving the goal; it should be 'Charlie Munger and I' to match the source's attribution.; The English translation misquotes Ben Graham: 'voting-registration test' is not in the source, which only says 'reflecting a voter-registration test'.; "
     },
     "buffett-a18ed90fc42670": {
       "at": "2026-12-24T19:22:10+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-24T19:35:04+00:00"
+  "updatedAt": "2026-12-24T19:36:07+00:00"
 }
