@@ -2088,12 +2088,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "vinall-bc7f6fa8dbf30a": {
-      "at": "2026-12-21T06:33:10+00:00",
+      "at": "2026-12-24T12:12:23+00:00",
       "status": "retry",
       "inputHash": "e141d90bdefd77ece54e855a5dad79d8794fbe1ff9c06dbc62dbfa37c2d01a6e",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-24T06:33:10+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s9, s10) mentions Dennis Hong's parents were shopkeepers selling cigarettes and lottery tickets in Brampton, but it does not explicitly state they were 'smoke and alcohol' or 'liquor' sellers; the Chinese translation adds 'alcohol' which is not supported by the ASR text.; The source text (s9) states Denn"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-27T12:12:23+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of 'fairly roundabout way' is accurate to the source text (s9), but the Chinese translation uses '“fairly roundabout way”（fairly roundabout way）', which incorrectly repeats the English phrase within the Chinese quotation marks instead of translating it. It should be translated as 'quite indirect' "
     },
     "vinall-5d9ce22dd4537e": {
       "at": "2026-12-21T06:41:34+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-24T12:12:21+00:00"
+  "updatedAt": "2026-12-24T12:12:23+00:00"
 }
