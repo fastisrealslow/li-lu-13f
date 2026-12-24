@@ -4742,12 +4742,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Steve Ballmer eventually became richer than Gates' as a fact; the source text (s20) presents this as an observation ('The interesting thing is...') without confirming it as an established outcome at the time of speaking.; The Chinese translation claims Pabrai 'questions their e"
     },
     "mclemore-a4cd427fac7dff": {
-      "at": "2026-12-21T18:41:40+00:00",
+      "at": "2026-12-24T20:02:11+00:00",
       "status": "retry",
       "inputHash": "8418c39f6af816ff0515561d95e91c3567b260f23fb4af48070b588f908dae85",
-      "failures": 7,
-      "nextAttemptAt": "2026-12-24T18:41:40+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that the rise in volatility is 'not primarily driven by deteriorating economic fundamentals' (it says volatility of fundamentals declined), but rather that structural changes explain half the variance increase; however, this inference is logically sound based on the cited data.; "
+      "failures": 8,
+      "nextAttemptAt": "2026-12-27T20:02:11+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 11"
     },
     "duan-b91e50722f0757": {
       "at": "2026-12-23T01:31:35+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-24T19:57:47+00:00"
+  "updatedAt": "2026-12-24T20:02:11+00:00"
 }
