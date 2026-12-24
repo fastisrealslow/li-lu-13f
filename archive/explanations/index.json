@@ -3841,12 +3841,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s0) states: 'That's a simple sentence but one with significant implications.' The Chinese translation uses 'significant and far-reaching implications' ('significant and deep-reaching'), adding the adjective 'far-reaching' which is not explicitly in the English source.; The source text (s1) quotes Bogle s"
     },
     "marks-159247340c6388": {
-      "at": "2026-12-21T18:21:37+00:00",
+      "at": "2026-12-24T19:27:05+00:00",
       "status": "retry",
       "inputHash": "2f65c3b39af38f2235052b249ec59467aa062fe593d45163f406df1bcccac84a",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-24T18:21:37+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of s36 misquotes the Random House Dictionary definition. The source text defines 'ad hominem' as appealing to prejudices/emotions rather than intellect/reason, but the provided dictionary quote in the source actually defines 'appeal to prejudice' (or similar) and uses 'ad hominem' differently or i"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-27T19:27:05+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the quote about 'appealing to one's prejudices' to the Random House Dictionary as a definition of ad hominem; the source (s36) only quotes the dictionary for the full phrase regarding appeals to prejudice/emotions vs intellect/reason, not specifically defining 'ad hominem' that way"
     },
     "marks-9d549bcb95c052": {
       "at": "2026-12-22T12:41:34+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-24T19:26:21+00:00"
+  "updatedAt": "2026-12-24T19:27:05+00:00"
 }
