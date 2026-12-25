@@ -787,12 +787,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "pabrai-802921b1b7af6e": {
-      "at": "2026-12-21T23:08:42+00:00",
+      "at": "2026-12-25T01:11:14+00:00",
       "status": "retry",
       "inputHash": "294647c39d11b15aa1d910b98938ba2ac8de2180e55c5c55932e26f63a4a9b17",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-24T23:08:42+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s21) states Vijay Vashee introduced the author to Satya Nadella and others in early 2000. The content claims 'Satya' had a head full of hair at that time. This is factually incorrect; Satya Nadella was not CEO until 2014, and his public image as a young executive with long hair is associated with the mid"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-28T01:11:14+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of 'oblivion' in the Chinese text is incorrect; it should be ' oblivion' (meaning oblivion/obscurity), but the source text itself uses 'oblivion', which is a non-standard spelling. The editor must not correct canonical or stylistic preferences, only factual errors. However, the deeper issue is tha"
     },
     "pabrai-bc7ec8286850d8": {
       "at": "2026-12-22T03:13:03+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-25T01:07:44+00:00"
+  "updatedAt": "2026-12-25T01:11:14+00:00"
 }
