@@ -1720,12 +1720,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1%"
     },
     "pabrai-7b7fa2ae604775": {
-      "at": "2026-12-22T03:27:38+00:00",
+      "at": "2026-12-25T12:56:49+00:00",
       "status": "retry",
       "inputHash": "f58250303d97eb5facb233f7c8a0f1454ad019b17d5ae1335c529d052ecb891f",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T03:27:38+00:00",
-      "reason": "ValueError: Bilingual editorial review: Factual error in s15: The text states Ashok solved past papers for '30 years' (s15), but the context mentions he took the JEE in 2010 and there were weeks of gap after coaching. Solving papers for 30 years contradicts a single exam event in 2010; likely meant '30 days' or similar duration.; Factual error in s15: The text"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-28T12:56:49+00:00",
+      "reason": "ValueError: Bilingual editorial review: Factual error: Source s15 states Ashok solved past papers for '30' years before the 2010 JEE exam, but context implies a gap of weeks between coaching and the exam; '30 years' is likely a transcription error for '30 days' or similar duration. The source text itself contains this contradiction ('spent a whole PT thinking."
     },
     "pabrai-6295b96a9b0552": {
       "at": "2026-12-22T12:37:21+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T12:56:42+00:00"
+  "updatedAt": "2026-12-25T12:56:49+00:00"
 }
