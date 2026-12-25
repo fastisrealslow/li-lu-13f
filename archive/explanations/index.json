@@ -3505,12 +3505,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (evidence s0) explicitly states: 'a newly issued dividend that has more than doubled over the past two years.' The content section incorrectly claims this is not supported by evidence and lacks direct support. This contradicts the provided text which contains the exact phrase.; The source text cuts off mi"
     },
     "marks-d39edc8226b5ec": {
-      "at": "2026-12-22T13:11:36+00:00",
+      "at": "2026-12-25T20:10:24+00:00",
       "status": "retry",
       "inputHash": "c6271ade474619d78e16e2e2a5530762855a24224d3aa4f02edebd5ee50c6a63",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T13:11:36+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s2) contains a typo: 'UBut It's Hard to be Right' should be 'But It's Hard to be Right'. The editor notes this but does not rewrite the content as per instructions.; The source text (s3) begins with 'UBeing Right With Average Consistency Doesn't Help', which is clearly a typo for 'But Being Right...'. Ag"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-28T20:10:24+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the quote 'We have two classes of forecasters: Those who don't know -- and those who don't know they don't know' to John Kenneth Galbraith. The source (s2) explicitly states that Howard Marks agrees with this view, but does not name Galbraith as the originator; this is a common mis"
     },
     "mclemore-06adf7d58762c4": {
       "at": "2026-12-22T19:45:14+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T20:10:18+00:00"
+  "updatedAt": "2026-12-25T20:10:24+00:00"
 }
