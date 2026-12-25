@@ -558,12 +558,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of Zuckerberg's quote is inaccurate: the source text uses 'do not know' twice, but the translation repeats 'we do not know' while omitting the first instance. The correct phrasing should reflect the original structure.; The phrase 'road corpses' in the Chinese text is a literal and potentially off"
     },
     "vinall-2c8021ee8f5f62": {
-      "at": "2026-12-22T02:42:28+00:00",
+      "at": "2026-12-25T12:03:49+00:00",
       "status": "retry",
       "inputHash": "31008bb54652daf1224abce54b2998f44b943f9b08078fbd3365b56bca57362c",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T02:42:28+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'net annual rate of 16%' instead of the source's 'annual rate of 16% net of fees'.; The English text omits the specific date mentioned in the source ('August 17th, 2026') when stating the anniversary occurred.; The English text uses 'near 50% drawdown' which matches the source, but the"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-28T12:03:49+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 9"
     },
     "webb-38c6e1d522bcc3": {
       "at": "2026-12-24T12:22:14+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T12:03:36+00:00"
+  "updatedAt": "2026-12-25T12:03:49+00:00"
 }
