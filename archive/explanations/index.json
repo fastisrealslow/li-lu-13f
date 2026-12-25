@@ -654,12 +654,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s5) states John Arrillaga passed away 'two to three years ago' relative to the speech context. The title claims the event occurred on May 1, 2026. If the speech date is indeed 2026, then 'two to three years ago' implies a death date of 2023-2024, which contradicts the implied current time being in 2026 u"
     },
     "vinall-c919ac8b6b58c4": {
-      "at": "2026-12-22T02:38:19+00:00",
+      "at": "2026-12-25T12:10:35+00:00",
       "status": "retry",
       "inputHash": "5af4c68010fe5d16e180b31a59d9e58951db06672d9fbd70506aed811829e319",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T02:38:19+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states 'over spring break' (during spring break) in s1; the ASR says 'with my family, over spring break', implying the vacation happened during/around spring break, not that he traveled 'to spend spring break'. The phrasing 'spend spring break with his family' is slightly off from 'take a vac"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-28T12:10:35+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s0) states the recording date is 'Thursday, the 22nd of May, 2025', but does not explicitly confirm this day is a Thursday; while likely true in reality, the source itself only provides the date and day name without asserting it as a fact within the ASR transcript. The content section presents this as an"
     },
     "buffett-d5e534b6a5c51f": {
       "at": "2026-12-25T01:06:24+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T12:10:22+00:00"
+  "updatedAt": "2026-12-25T12:10:35+00:00"
 }
