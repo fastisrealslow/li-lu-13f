@@ -3417,12 +3417,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text claims the recovery 'accelerating rather than decelerating' ( accelerating rather than decelerating), but source s3 states it is 'chugging along' and implies steady progress without specifying acceleration. The phrase 'worldwide growth is now accelerating' adds a dynamic not explicitly supported by 'join"
     },
     "marks-3048a0b4c05905": {
-      "at": "2026-12-22T02:56:03+00:00",
+      "at": "2026-12-25T12:19:58+00:00",
       "status": "retry",
       "inputHash": "e1b3ca02ff23ce604dcce51d81a499eb84ef40a876c08ff243fe592b420fe52f",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-25T02:56:03+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in 'content.paragraphs[0]' misquotes Bill Sharpe by omitting the word 'at least' ('It's dangerous... to think of risk as a single number'), whereas the source text (s12) includes it ('It's dangerous, at least in general...').; The English translation in 'content.paragraphs[0]' misquotes Keynes by "
+      "failures": 15,
+      "nextAttemptAt": "2026-12-28T12:19:58+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text contains a factual error regarding the attribution of the quote from Bill Sharpe. The source (s12) attributes the quote 'It's dangerous... to think of risk as a number' to Bill Sharpe, but the Chinese translation incorrectly states 'He cites Bill Sharpe's observation that it is dangerous to think of risk"
     },
     "mclemore-d16097db687c13": {
       "at": "2026-12-22T03:06:33+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T12:19:45+00:00"
+  "updatedAt": "2026-12-25T12:19:58+00:00"
 }
