@@ -1752,12 +1752,12 @@
       "reason": "JSONDecodeError: Expecting ',' delimiter: line 2 column 1070 (char 1071)"
     },
     "pabrai-87529cf106b12a": {
-      "at": "2026-12-22T03:01:16+00:00",
+      "at": "2026-12-25T12:41:45+00:00",
       "status": "retry",
       "inputHash": "ac633bc3786100b500ba0893eb8ed436234930d450cee71e509dc3ba9f588c83",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-25T03:01:16+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s4) does not mention 'catastrophic failures' or 'downside risks'; it only mentions avoiding 'spectacular failures'.; The source text does not state that the product was 'successfully achieved its objectives'; it cuts off mid-sentence ('I think the product is').; The source text does not explicitly mentio"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-28T12:41:45+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of the evidence text is missing; only the Chinese paragraph is present in the source JSON.; The content section incorrectly claims Pabrai discussed 'founder cognitive biases' as a direct concept. The source text (s4) discusses risk minimization strategies and startup categories but does not explic"
     },
     "pabrai-669ee549324b11": {
       "at": "2026-12-24T19:36:56+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T12:39:52+00:00"
+  "updatedAt": "2026-12-25T12:41:45+00:00"
 }
