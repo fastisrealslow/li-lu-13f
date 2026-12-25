@@ -2668,12 +2668,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the content section misquotes Howard Marks' September memo title as 'Shall We Repeal the Laws of Economics?' when the source text (s0) explicitly states it is titled 'Shall We Repeal the Laws of Economics?'. While this appears identical, the Chinese heading provided ('《<u>we</u> should repeal.."
     },
     "marks-634492e880737b": {
-      "at": "2026-12-22T12:45:55+00:00",
+      "at": "2026-12-25T19:25:29+00:00",
       "status": "retry",
       "inputHash": "52be25d256367455039c27902eacf93f3a317c5103fe48fe6a3357ce5bdd691d",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-25T12:45:55+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-28T19:25:29+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 16"
     },
     "marks-2bc1ddf3b547f3": {
       "at": "2026-12-25T12:11:51+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T19:25:20+00:00"
+  "updatedAt": "2026-12-25T19:25:29+00:00"
 }
