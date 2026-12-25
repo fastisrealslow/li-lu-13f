@@ -2250,12 +2250,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states that GEICO's net loss was 'after reinsurance recoveries and tax savings' ($50M), while the source (s28) explicitly says this amount is 'after reinsurance recoveries and tax savings', implying the $50M figure already includes these adjustments. The phrasing in the summary is slightly am"
     },
     "buffett-7a7be582d1415f": {
-      "at": "2026-12-22T02:41:37+00:00",
+      "at": "2026-12-25T11:59:09+00:00",
       "status": "retry",
       "inputHash": "b4f8dd2b997fdb01cc1f5ea07a5414693e325b0b74761b1d1ccb0c4f255d8593",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T02:41:37+00:00",
-      "reason": "ValueError: Unsupported scaled numerical claim: 6.69"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-28T11:59:09+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states that float 'belongs to the company but is not owned by it,' which contradicts the source's definition ('money we hold but don't own').; The English text misattributes the specific growth rate figures (25.6% vs 24.2%) and year-over-year percentages (70.3% vs 33.5%) to the wrong segments"
     },
     "akre-409d580b78682d": {
       "at": "2026-12-25T11:55:50+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T11:58:13+00:00"
+  "updatedAt": "2026-12-25T11:59:09+00:00"
 }
