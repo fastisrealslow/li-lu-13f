@@ -1184,12 +1184,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Circle the wagons' is missing the necessary quotation marks around the phrase in the source text.; The English translation incorrectly translates 'retainer fee' as 'high retainer fee', adding an adjective not present in the source ('search fee they paid to hire Ajit Jain').; The English transl"
     },
     "pabrai-89c54f52c79a5d": {
-      "at": "2026-12-22T12:35:38+00:00",
+      "at": "2026-12-25T19:31:47+00:00",
       "status": "retry",
       "inputHash": "48c33f4bf55327b631f8d5edb8838d3382ff15898c5dc51d11a2f0b735a635da",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T12:35:38+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states Pabrai established a 'US 501(c)(3) family foundation' when the source (s3) explicitly says he started with a 'charitable trust in India' and only later created a US 501(c)(3) foundation after other folks contributed to Dakshana.; The English text claims Pabrai transitioned to public ch"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-28T19:31:47+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 100"
     },
     "pabrai-31dca9727a5159": {
       "at": "2026-12-25T12:56:42+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T19:31:24+00:00"
+  "updatedAt": "2026-12-25T19:31:47+00:00"
 }
