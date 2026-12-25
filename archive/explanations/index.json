@@ -1032,12 +1032,12 @@
       "reason": "ValueError: Incomplete AI Write at 3200 tokens"
     },
     "lilu-f461b1db08860a": {
-      "at": "2026-12-22T12:14:06+00:00",
+      "at": "2026-12-25T19:09:45+00:00",
       "status": "retry",
       "inputHash": "fe91358b1b252370a4dd769dcd3ebb85d02ab09ddb38e56614b6670717f30b3c",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T12:14:06+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s5) states 'I don't know how to call them educated' but does not explicitly use the phrase 'cannot be considered truly educated'. The paraphrase adds the word 'truly', which is an editorial interpretation rather than a direct claim from the source.; The source text says 'hundred or so great classics' whi"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-28T19:09:45+00:00",
+      "reason": "ValueError: Bilingual editorial review: The provided content contains a concrete factual error: the speech was delivered on March 7, 2013, not 2012.; The English text incorrectly attributes the phrase 'spiritual cornerstones' to Li Lu's explicit suggestion; the source only implies their function as educational foundations without using that specific terminolog"
     },
     "lilu-cd61a9ec3c93bd": {
       "at": "2026-12-24T12:11:34+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T19:08:50+00:00"
+  "updatedAt": "2026-12-25T19:09:45+00:00"
 }
