@@ -3393,12 +3393,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text claims 'last year's top contributors' (Restoration Hardware, Apple, Wayfair) used similar strategies involving long-term call options. Source s7 states these were top contributors 'Last year' but only explicitly mentions using long-term calls for Amazon and Netflix in the past; it does not confirm RH or "
     },
     "marks-790d38d2f071e8": {
-      "at": "2026-12-22T13:05:46+00:00",
+      "at": "2026-12-25T20:02:15+00:00",
       "status": "retry",
       "inputHash": "1d35cff1af0cdd8e652130a224735d86f9204a42f01be21030948526a70448f7",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T13:05:46+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text includes an invented quote: 'any bond can be triple-A at a price.' The source (s2) states 'any bond can be triple-A at a price' but the context implies it's a general saying about valuation relative to rating, not necessarily that a triple-A bond is inherently good regardless of price. However, the text "
+      "failures": 16,
+      "nextAttemptAt": "2026-12-28T20:02:15+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text contains an invented quotation: 'any bond can be triple-A at a price' is not present in source s2; the actual quote is 'any bond can be triple-A at a price.' (Note: The source actually says 'any bond can be triple-A at a price.' - wait, let me re-read carefully. Source s2 says: 'It's been said that \"any "
     },
     "mclemore-19da9051365a28": {
       "at": "2026-12-25T19:43:09+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T20:01:30+00:00"
+  "updatedAt": "2026-12-25T20:02:15+00:00"
 }
