@@ -3993,12 +3993,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states the author's name as 'Howard Marks' (correct) but refers to the article title as 'Etorre's Wisdom' in the first sentence, whereas the source material and the English title clearly indicate the work is about 'Etorre's Observation' or 'Etorre's Commentary', not 'Wisdom'. The source text "
     },
     "marks-bbc89691ff2f77": {
-      "at": "2026-12-22T12:49:12+00:00",
+      "at": "2026-12-25T19:51:45+00:00",
       "status": "retry",
       "inputHash": "a0116eeea0708b6f143c9c1d0b8fc24186ee21dc4aa125e0474338d329dde9c4",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-25T12:49:12+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the quote to 'Howard Marks' in the first sentence ('In his article... Howard Marks argues'), whereas the source evidence (s5) uses the first-person perspective ('I think', 'I want to make the point') without naming the author. While the English translation correctly identifies the "
+      "failures": 15,
+      "nextAttemptAt": "2026-12-28T19:51:45+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'as times improve and eventually become good' in s7. The source says 'In a while the times become less bad, and eventually even good.' The phrasing 'times improve' is redundant with 'become good' and misses the nuance of 'less bad'.; The English text omits the specific phrase 'pro form"
     },
     "marks-fb59f6882d1313": {
       "at": "2026-12-23T00:53:15+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T19:50:27+00:00"
+  "updatedAt": "2026-12-25T19:51:45+00:00"
 }
