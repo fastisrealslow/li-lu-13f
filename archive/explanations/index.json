@@ -492,12 +492,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that Bill Ackman 'retains' $1,000 of goodwill; it states the business is worth $1,500 total ($500 cash + $1,000 idea value), and later clarifies that after borrowing $250, shareholder equity remains $1,500. The phrasing 'retaining' implies an active decision not made in the text."
     },
     "buffett-7177025720de85": {
-      "at": "2026-12-21T23:01:28+00:00",
+      "at": "2026-12-25T01:04:05+00:00",
       "status": "retry",
       "inputHash": "69abb8c8071120fbb3e18b06656133c2bff3deaadf67b3f041f399ae4f5fadcd",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-24T23:01:28+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-28T01:04:05+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states Buffett 'did not characterize it as a catastrophic recession' (evidenceIds: s8), whereas the source text only mentions employment did not fall off a cliff and describes a different climate; there is no explicit claim about avoiding the label 'catastrophic recession'.; The Englis"
     },
     "duan-f6089c3187bde2": {
       "at": "2026-10-18T01:38:43+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: Factual error: The source text states Mohnish Pabrai was born in 1930 (s3), but the Chinese translation incorrectly claims he was 'born in 1930' while stating he attended high school with Buffett. Given Buffett was born in 1930, and Pabrai is a contemporary investor who met Buffett in his later years, claiming they were "
     }
   },
-  "updatedAt": "2026-12-25T00:59:17+00:00"
+  "updatedAt": "2026-12-25T01:04:05+00:00"
 }
