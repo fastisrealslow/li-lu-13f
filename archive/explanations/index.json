@@ -1928,12 +1928,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "vinall-c12bae3cc1e659": {
-      "at": "2026-12-22T02:32:40+00:00",
+      "at": "2026-12-25T12:05:24+00:00",
       "status": "retry",
       "inputHash": "4ca6e3a0857d06c74dde6a50b3aefc28e8ad8b399354f392f613d090278df977",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T02:32:40+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states Rob Vinall 'travels alone for one week' (he travels alone), but the source says he spends one week there; this is a minor phrasing issue not affecting meaning.; The Chinese text adds 'discussed in his 2012 investor letter' to describe the Baidu investment, which is accurate based on th"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-28T12:05:24+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of 'revability' (s4) is non-standard; the source text likely intended 'renewability' or 'resilience', but the ASR output 'Revability' was accepted as a specific term by the author. The editorial note correctly interprets this as resilience/renewability, which is faithful to the context of infrastr"
     },
     "pabrai-1e956456cad67c": {
       "at": "2026-12-22T02:54:22+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T12:04:01+00:00"
+  "updatedAt": "2026-12-25T12:05:24+00:00"
 }
