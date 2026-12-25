@@ -1920,12 +1920,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) explicitly states that Mohnish Pabrai is the managing partner of Pabrai Investment Funds, while Patrick Gregory is the managing director of the Babson College Fund. The content section incorrectly claims Pabrai manages the Babson College Fund and attributes fund-specific metrics (12% annualized retur"
     },
     "pabrai-7b63bdce3eef9a": {
-      "at": "2026-12-22T03:11:44+00:00",
+      "at": "2026-12-25T12:33:51+00:00",
       "status": "retry",
       "inputHash": "68d5f7c9f40789729bebada2a9716f4f437e424e0a4f8745b935f1986e2cd3ef",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-25T03:11:44+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-28T12:33:51+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s1) states TransTech was founded in 'about 1991' with assets of 'under a hundred thousand savings and credit card bearings'. The content claims the company had 'assets under management of less than one hundred thousand', which is an inaccurate paraphrase; the original refers to savings and credit card ac"
     },
     "vinall-c12bae3cc1e659": {
       "at": "2026-12-25T12:05:24+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T12:33:45+00:00"
+  "updatedAt": "2026-12-25T12:33:51+00:00"
 }
