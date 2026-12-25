@@ -795,12 +795,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'oblivion' in the Chinese text is incorrect; it should be ' oblivion' (meaning oblivion/obscurity), but the source text itself uses 'oblivion', which is a non-standard spelling. The editor must not correct canonical or stylistic preferences, only factual errors. However, the deeper issue is tha"
     },
     "pabrai-bc7ec8286850d8": {
-      "at": "2026-12-22T03:13:03+00:00",
+      "at": "2026-12-25T12:31:36+00:00",
       "status": "retry",
       "inputHash": "50f8d144e9779d0c6043ed45952a3d034c934d5f125463555e25b6d86031cbbb",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-25T03:13:03+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s4, s5, s6) does not mention 'Esther' or 'Abhijit' as specific individuals who know the rules; it only says 'a handful of people like Esther and Abhijit', which is vague and potentially misattributed without further context. The paraphrase presents them as known entities with a defined role, which exceed"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-28T12:31:36+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 7000"
     },
     "buffett-63e629862df341": {
       "at": "2026-12-23T00:52:37+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T12:31:35+00:00"
+  "updatedAt": "2026-12-25T12:31:36+00:00"
 }
