@@ -3401,12 +3401,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text includes an invented quote: 'any bond can be triple-A at a price.' The source (s2) states 'any bond can be triple-A at a price' but the context implies it's a general saying about valuation relative to rating, not necessarily that a triple-A bond is inherently good regardless of price. However, the text "
     },
     "mclemore-19da9051365a28": {
-      "at": "2026-12-22T12:25:19+00:00",
+      "at": "2026-12-25T19:43:09+00:00",
       "status": "retry",
       "inputHash": "4da7d2a54728af69f9a251add7bf9d5d3c92745808f923d1cfcd90eae2786433",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T12:25:19+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese translation of 'Bookings.com' as 'Booking.com' is factually incorrect; the source text refers to the travel company 'Bookings.com', not 'Booking.com'.; The Chinese translation incorrectly states that Workday's product is a 'software-as-a-service (SaaS)' leader, whereas the source text explicitly defines Workd"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-28T19:43:09+00:00",
+      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "marks-30e00062105852": {
       "at": "2026-12-25T12:16:16+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T19:42:56+00:00"
+  "updatedAt": "2026-12-25T19:43:09+00:00"
 }
