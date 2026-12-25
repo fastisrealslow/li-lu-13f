@@ -1080,12 +1080,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "pabrai-a368a4ef14193f": {
-      "at": "2026-12-22T03:28:19+00:00",
+      "at": "2026-12-25T12:44:36+00:00",
       "status": "retry",
       "inputHash": "92dfe0c6e61567496dd2ce5c545da682075f0c7ff02b880bfac1a2cd16402306",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-25T03:28:19+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the interview to 'Pabrai' (the author) instead of 'Mohnish Pabrai' (the guest). The source text quotes Mohnish speaking about his own experiences and Buffett's advice, yet the translation refers to 'Pabrai' as if he were the one recounting the story. This is a factual error in attr"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-28T12:44:36+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'ninety-two indistinguishable ones' and 'twenty-nine mostly went by the wayside', whereas the source (s3/s5) specifies '92... I probably would not be able to form an opinion about' and '29 mostly went by the wayside'. The phrase 'indistinguishable' is an editorial interpretation not ex"
     },
     "pabrai-0c3b0137fc117b": {
       "at": "2026-12-22T20:02:45+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T12:43:02+00:00"
+  "updatedAt": "2026-12-25T12:44:36+00:00"
 }
