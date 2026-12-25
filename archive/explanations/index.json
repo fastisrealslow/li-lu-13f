@@ -2985,12 +2985,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text contains a truncated sentence ending with '© OAKTREE CAPITAL MANAGEMENT, L.P. ALL RIGHTS RESERVED.' which appears to be an accidental footer artifact rather than part of the argument; however, since it is present in the provided evidence block and does not constitute a factual error or invented content, i"
     },
     "marks-afaf50fd1a0d44": {
-      "at": "2026-12-22T12:40:59+00:00",
+      "at": "2026-12-25T19:39:03+00:00",
       "status": "retry",
       "inputHash": "1f08a37f5bd3b272c112115b089389911ea3b81e3e1b229b668dee26a214d92f",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T12:40:59+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of 'bargain-basement prices' in the Chinese text is accurate to the source (s17), but the phrase 'great profit opportunities' is a paraphrase not explicitly present in s17; however, it is logically inferred from 'great profit opportunities' which IS present. No error found.; The attribution of the"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-28T19:39:03+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of 'bargain-basement prices' (s17) is accurate to the source text's metaphor; no correction needed.; The paraphrase correctly attributes the view to Howard Marks and accurately reflects the causal chain described in s9 regarding risk aversion, interest rates, and capital scarcity.; The summary fai"
     },
     "marks-8271b6ed8c1a05": {
       "at": "2026-12-25T12:07:23+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T19:38:26+00:00"
+  "updatedAt": "2026-12-25T19:39:03+00:00"
 }
