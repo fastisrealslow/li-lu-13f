@@ -1936,12 +1936,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'revability' (s4) is non-standard; the source text likely intended 'renewability' or 'resilience', but the ASR output 'Revability' was accepted as a specific term by the author. The editorial note correctly interprets this as resilience/renewability, which is faithful to the context of infrastr"
     },
     "pabrai-1e956456cad67c": {
-      "at": "2026-12-22T02:54:22+00:00",
+      "at": "2026-12-25T12:10:22+00:00",
       "status": "retry",
       "inputHash": "067c627cd69870aa6bfc7d791a2ec58805940a9dbe1a08b37da77713f9f9c1e4",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-25T02:54:22+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'millions of years' (millions/10^6) of evolution; it explicitly states 'millennia' (thousands of years/10^3).; The source text does not state that Pabrai did not establish trust as a foundation of business or provide commercial guides; this is an editorial interpretation not found in the "
+      "failures": 15,
+      "nextAttemptAt": "2026-12-28T12:10:22+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s2, s3, s4) does not mention 'logarithmic scale' or 'log scale'; it states Hawkins said there is a log scale in terms of lies versus truth, but the specific phrase 'logarithmic scale' is an editorial interpretation not explicitly defined as such in the text.; The source text (s3) mentions David Hawkins a"
     },
     "pabrai-d1dea134078fdc": {
       "at": "2026-12-22T20:21:56+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T12:09:28+00:00"
+  "updatedAt": "2026-12-25T12:10:22+00:00"
 }
