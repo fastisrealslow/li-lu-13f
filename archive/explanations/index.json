@@ -2580,12 +2580,12 @@
       "reason": "ValueError: Bilingual editorial review: The content incorrectly attributes specific data points to Buffett without explicit textual support. The text states that when capital was $20 million, a $1 million profit added five percentage points to return; however, the source (s1) only says it 'added five percentage points' without specifying the exact capital amou"
     },
     "buffett-3eda688cd8a50f": {
-      "at": "2026-12-22T12:24:48+00:00",
+      "at": "2026-12-25T19:12:34+00:00",
       "status": "retry",
       "inputHash": "4adf803b1cf25dda6bc812081112dcfcf3ba633c5a8bccefdacc1f3aa2104355",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-25T12:24:48+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly identifies 'GEICO' as the subject of the performance discussion. The source text (s49) discusses 'Our own insurance operation' and attributes success to Mike Goldberg; GEICO is not mentioned in this context.; The English translation misinterprets the Pinocchio reference in s54. It clai"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-28T19:12:34+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the letter's content to 'Warren Buffett' as the manager of insurance operations; the source (s49) explicitly states that Mike Goldberg is the manager, not Buffett himself.; The English text misrepresents the Pinocchio reference by implying it was a joke about 1985 predictions made "
     },
     "buffett-ba600cd7bd91ce": {
       "at": "2026-12-25T12:07:45+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T19:12:30+00:00"
+  "updatedAt": "2026-12-25T19:12:34+00:00"
 }
