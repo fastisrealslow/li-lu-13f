@@ -646,12 +646,12 @@
       "reason": "ValueError: Bilingual editorial review: The content claims the evidence discusses 'Shareholder Return Policy' (dividends/repurchases), but s193-s196 exclusively address Buffett's political views and fundraising for Hillary Clinton. There is no mention of dividends or share repurchases in the provided text.; The Chinese paragraph incorrectly states that Buffett"
     },
     "pabrai-80ac2772f94ba4": {
-      "at": "2026-12-22T13:07:31+00:00",
+      "at": "2026-12-25T20:12:19+00:00",
       "status": "retry",
       "inputHash": "13aa1ee6f43a048e56b259cfed50f497bc0e8337defe223690e99ece6d519885",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T13:07:31+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s5) states John Arrillaga passed away 'two to three years ago' relative to the speech context. The title claims the event occurred on May 1, 2026. If the speech date is indeed 2026, then 'two to three years ago' implies a death date of 2023-2024, which contradicts the implied current time being in 2026 u"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-28T20:12:19+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text claims '1+1+1+1>1000' and results exceeding '1,000 times', which contradicts the source (s3) stating 'over 1,000' as a result of overlaying models but does not explicitly define the mathematical formula '1+1+1+1>1000'. The source says '1 plus 1 plus 1 plus 1 becomes over 1,000', implying the sum of four "
     },
     "vinall-c919ac8b6b58c4": {
       "at": "2026-12-25T12:10:35+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T20:10:24+00:00"
+  "updatedAt": "2026-12-25T20:12:19+00:00"
 }
