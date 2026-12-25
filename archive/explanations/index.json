@@ -1168,12 +1168,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of the quote 'Nothing comes from inside the browser search' is inaccurate; the source text attributes this to Buffett and links it to Bing/Google, but the Chinese text misattributes the concept to Pabrai regarding Microsoft's cloning without clear textual support for that specific phrasing in the "
     },
     "buffett-2d755ae6f4137c": {
-      "at": "2026-12-22T02:31:57+00:00",
+      "at": "2026-12-25T12:11:37+00:00",
       "status": "retry",
       "inputHash": "62fb8ead1e8e910db33c1c12750360c6d520fecbdbadf4dfb9b1c0b1f11b37ab",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T02:31:57+00:00",
-      "reason": "ValueError: Bilingual editorial review: The content claims evidence s150-s152 discusses 'economic characteristics of the shoe industry' and 'management performance', but the source text (s150) explicitly states Buffett did not hear the question about economic characteristics ('I didn't hear that'), and s151/s152 discuss profitability conditions and management "
+      "failures": 16,
+      "nextAttemptAt": "2026-12-28T12:11:37+00:00",
+      "reason": "ValueError: Bilingual editorial review: The content section contains a concrete factual error: it claims Buffett mentioned 'Zone 3' and discussed 'natural disaster risks' or 'underwriting capacity'. The transcript (s150) shows Buffett said 'Zone 3', but the audience question was about the 'shoe industry's economic characteristics', not natural disasters. There"
     },
     "pabrai-700b304a279285": {
       "at": "2026-12-22T20:40:08+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T12:11:19+00:00"
+  "updatedAt": "2026-12-25T12:11:37+00:00"
 }
