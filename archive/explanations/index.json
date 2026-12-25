@@ -4161,12 +4161,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation contains factual errors regarding specific entities: 'Morgan' is incorrectly translated as 'Morgan Stanley', and 'Lehman' as 'Lehman Brothers'. The source text only names 'Goldman's', 'Morgan's', and 'Lehman's'; adding full institutional names not present in the source constitutes an unwritten exp"
     },
     "marks-7344b034ec8674": {
-      "at": "2026-12-22T03:42:24+00:00",
+      "at": "2026-12-25T12:59:43+00:00",
       "status": "retry",
       "inputHash": "5c58de2b81d494135eda1d25841bb0d17387e197cab07f969356042c7b0f99f8",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-25T03:42:24+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the content section incorrectly states 'buyouts' as 'buybacks' (implied by context) or misinterprets 'buyouts' as 'private equity (buyback)' which is factually incorrect; 'buyouts' refers to Leveraged Buyouts (LBOs), not buybacks. The source text clearly says 'buyouts'.; The English translation"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-28T12:59:43+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that venture capital requires a 30% return; it says '30% to induce me to go for venture capital', which implies the required return *for VC* is 30%, but the phrasing could be interpreted as the hurdle rate needed *to invest in VC*. The paraphrase assumes this direction clearly.; "
     },
     "marks-a7349c82108581": {
       "at": "2026-12-22T12:30:13+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T12:56:53+00:00"
+  "updatedAt": "2026-12-25T12:59:43+00:00"
 }
