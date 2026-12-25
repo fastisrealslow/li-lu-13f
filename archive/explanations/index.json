@@ -598,12 +598,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation contains significant factual errors regarding the source text (ASR). The source states 'a young lady' ignited the ceiling; the translation incorrectly claims this reveals flaws in mechanisms 'failing to identify and prevent such high-risk combinations,' which is an invented interpretation not supp"
     },
     "buffett-0dffc205cf0707": {
-      "at": "2026-12-22T02:50:50+00:00",
+      "at": "2026-12-25T12:14:57+00:00",
       "status": "retry",
       "inputHash": "1d76788f6afc3705ee7312a9df35d32e151aa4a046a084d5a6cdc80fb154b0d8",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-25T02:50:50+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English paragraph contains unsupported factual claims not present in the source text: 'due to the absence of his long-time partner, Charlie Munger' (source only says he is not sitting up there), 'the audience missed out on what many truly came to hear: Munger's insights' (source says people come to listen to Charlie,"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-28T12:14:57+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English paraphrase incorrectly attributes the phrase 'stepping over a peanut' to Buffett's own technological lag. Source s1 states: 'he's just skipped right by me technologically... It's more like... stepping over a peanut or something,' implying Munger (who is ahead) stepped over the peanut, not Buffett.; The Englis"
     },
     "pabrai-7cdabeb4fe63b6": {
       "at": "2026-12-22T03:37:13+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T12:14:09+00:00"
+  "updatedAt": "2026-12-25T12:14:57+00:00"
 }
