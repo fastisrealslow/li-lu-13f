@@ -3041,12 +3041,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation contains a grammatical error: 'Which crisis you've lived through does this one most resemble?' should be 'Which of the crises you've lived through does this one most resemble?'.; The Chinese text includes an editorial interpretation stating 'Marks does not list specific historical cases... to subs"
     },
     "marks-feeacb8823121d": {
-      "at": "2026-12-22T02:53:39+00:00",
+      "at": "2026-12-25T12:39:37+00:00",
       "status": "retry",
       "inputHash": "e5e52bfa60452a421610cde2368773fbe847383ffa6fa5eaec9f62594787c44f",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T02:53:39+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it misquotes Howard Marks' adage as 'never forget the six-foot-tall person who drowned crossing a stream that was five feet deep on average.' The source text (s4) states the person was 'six-foot-tall' and the stream was 'five feet deep', but the translation implies the dr"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-28T12:39:37+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the content section contains a factual error regarding the author's name: it uses 'Howard Marks' instead of the canonical 'Howard Marks'. While this is technically correct, the source text does not explicitly state the name, and the task requires checking supported author attribution. However, "
     },
     "marks-6a1195ae7f8bbb": {
       "at": "2026-12-22T19:46:06+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T12:39:32+00:00"
+  "updatedAt": "2026-12-25T12:39:37+00:00"
 }
