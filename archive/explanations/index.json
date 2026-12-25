@@ -3761,12 +3761,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 6.5"
     },
     "marks-7c8c8b2a70295c": {
-      "at": "2026-12-22T03:17:59+00:00",
+      "at": "2026-12-25T12:38:45+00:00",
       "status": "retry",
       "inputHash": "9bcd2dec9801aee3d424853dd860e6c8197508e6e739afc7371f7b28ae7ec996",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-25T03:17:59+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error: it attributes the quote to 'Kenneth Galbraith' instead of 'John Kenneth Galbraith'. The source text (s1) explicitly states 'John Kenneth Galbraith', and while 'Kenneth Galbraith' is a common shorthand, the full name provided in the source should b"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-28T12:38:45+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the quote to John Kenneth Galbraith; the source (s1) does not name the author, and the quote is widely associated with Howard Marks himself or misattributed in general discourse. The instruction requires faithful meaning based on the source, which omits the attribution.; The Chines"
     },
     "mclemore-8b93293153e790": {
       "at": "2026-12-24T19:26:16+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-25T12:38:07+00:00"
+  "updatedAt": "2026-12-25T12:38:45+00:00"
 }
