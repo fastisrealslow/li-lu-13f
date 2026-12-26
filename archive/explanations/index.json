@@ -960,12 +960,12 @@
       "reason": "ValueError: No audio obtained"
     },
     "buffett-bb93f8bbc85d5d": {
-      "at": "2026-12-22T20:29:53+00:00",
+      "at": "2026-12-26T01:13:26+00:00",
       "status": "retry",
       "inputHash": "2a82e76d96aa7f98c256c2ae219a37c69a867bb384a631ea2a87c30560d4ab1a",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-25T20:29:53+00:00",
-      "reason": "ValueError: Bilingual editorial review: The section title 'Taxation Issues and the Regulatory Environment of Insurance Float' is factually incorrect based on the provided transcript evidence (s27, s33, s34), which contains no mention of insurance float or regulatory environments.; The Chinese paragraph incorrectly claims Buffett discussed 'insurance float' and"
+      "failures": 15,
+      "nextAttemptAt": "2026-12-29T01:13:26+00:00",
+      "reason": "ValueError: Bilingual editorial review: Evidence s34 contains '[14:02]' but the text does not match the timestamp in the source; the actual content of s34 starts at [13:36] and continues to [14:02], yet the paragraph incorrectly labels a segment as 'In s4' instead of referencing s34.; The English translation misidentifies evidence ID 's4' in the second paragra"
     },
     "pabrai-d51fbb24bf6958": {
       "at": "2026-12-22T20:27:42+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-26T01:13:10+00:00"
+  "updatedAt": "2026-12-26T01:13:26+00:00"
 }
