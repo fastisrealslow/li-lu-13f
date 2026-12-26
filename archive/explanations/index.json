@@ -1160,12 +1160,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1986"
     },
     "pabrai-e3679afc103fee": {
-      "at": "2026-12-22T19:48:23+00:00",
+      "at": "2026-12-26T00:47:37+00:00",
       "status": "retry",
       "inputHash": "7a6363d6f4a8ec61db067273da49ad4ac2cb28e804c536d44a0d888b2088bf66",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T19:48:23+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of the quote 'Nothing comes from inside the browser search' is inaccurate; the source text attributes this to Buffett and links it to Bing/Google, but the Chinese text misattributes the concept to Pabrai regarding Microsoft's cloning without clear textual support for that specific phrasing in the "
+      "failures": 16,
+      "nextAttemptAt": "2026-12-29T00:47:37+00:00",
+      "reason": "JSONDecodeError: Expecting ',' delimiter: line 9 column 123 (char 2511)"
     },
     "buffett-2d755ae6f4137c": {
       "at": "2026-12-25T12:11:37+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-26T00:45:59+00:00"
+  "updatedAt": "2026-12-26T00:47:37+00:00"
 }
