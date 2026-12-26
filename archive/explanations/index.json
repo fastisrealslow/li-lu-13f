@@ -1264,12 +1264,12 @@
       "reason": "ValueError: Unsupported numerical claim: 2"
     },
     "pabrai-56b8c04cb25a32": {
-      "at": "2026-12-22T20:54:55+00:00",
+      "at": "2026-12-26T07:01:03+00:00",
       "status": "retry",
       "inputHash": "54b7c9fb9a8ee008ffe080419bc55ebd4052407d67bb0a004fe685545cb03e43",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T20:54:55+00:00",
-      "reason": "ValueError: Bilingual editorial review: s1: 'he'd get paid' is factually incorrect; Buffett collected winning tickets to sell them for profit, not to be paid by the racetrack.; s2: 'Value Line' is a generic financial publication name not mentioned in the source text and cannot be verified as a comparison point.; s3: The claim that Pabrai won a lunch opportunit"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-29T07:01:03+00:00",
+      "reason": "JSONDecodeError: Expecting ',' delimiter: line 6 column 63 (char 491)"
     },
     "pabrai-2dadcddfebe9d5": {
       "at": "2026-12-25T01:26:12+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-26T07:00:01+00:00"
+  "updatedAt": "2026-12-26T07:01:03+00:00"
 }
