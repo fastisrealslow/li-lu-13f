@@ -2388,12 +2388,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the content section misinterprets the source text (s20). The original states managers at other companies view their current role as a 'way station' and hope to climb higher, whereas the translation incorrectly claims they view it as a 'destination'. This is a factual error regarding the meaning"
     },
     "buffett-748aa6d4424b34": {
-      "at": "2026-12-22T20:43:55+00:00",
+      "at": "2026-12-26T06:50:40+00:00",
       "status": "retry",
       "inputHash": "064ba108f79fb9c7e47e9592adda3bd0790f5f9226d076c00b801da972a1e55a",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T20:43:55+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of 'grammar school level' is inaccurate; it should be 'primary school level' as grammar schools are UK-specific institutions not applicable to the US context described.; The phrase 'christen her dream' is a mistranslation of 'name her dream'; 'christen' means to baptize, which does not fit the con"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-29T06:50:40+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s6) does not contain the phrase 'adrenaline-soaked minds'; this is an editorial interpretation added in the English translation of s6.; The source text (s7) states she knew no English upon arrival; the claim that her daughter taught her words learned at school during the day is a paraphrase, but the spec"
     },
     "buffett-1f81bf7d43a974": {
       "at": "2026-12-25T19:12:30+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-26T06:48:58+00:00"
+  "updatedAt": "2026-12-26T06:50:40+00:00"
 }
