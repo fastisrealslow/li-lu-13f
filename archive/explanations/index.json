@@ -4529,12 +4529,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it states 'managers to secure risky investments' whereas the source text (s2) says 'risky investments to be undertaken', implying the market or investors undertake them, not managers securing them. Corrected phrasing: 'compelling managers to undertake risky investments on"
     },
     "mclemore-f83d00a61891f4": {
-      "at": "2026-12-22T20:45:23+00:00",
+      "at": "2026-12-26T01:21:05+00:00",
       "status": "retry",
       "inputHash": "cee70f821473a70e7e3c25b2a65e1e51ad97e01717dc71af716a87d31e6044f9",
-      "failures": 14,
-      "nextAttemptAt": "2026-12-25T20:45:23+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text contains a factual error regarding CVS Health's status: it states the company was 'exited during the pandemic to deploy capital elsewhere' (CVS Health 2020-10-30), whereas the source (s9) indicates the fund was exited from CVS *earlier* ('a name we owned earlier but exited in the COVID hit') to redeploy "
+      "failures": 15,
+      "nextAttemptAt": "2026-12-29T01:21:05+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 1.6%"
     },
     "marks-60b6da1ebf415b": {
       "at": "2026-12-25T19:59:35+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-26T01:20:55+00:00"
+  "updatedAt": "2026-12-26T01:21:05+00:00"
 }
