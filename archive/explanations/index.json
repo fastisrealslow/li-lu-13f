@@ -2892,12 +2892,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the content section contains a factual error: it refers to Howard Marks' son as 'Andrew', but the source text (s9) explicitly identifies him as 'Dad' speaking to 'A', and the context of the article 'Selling Out' by Howard Marks does not mention a son named Andrew. The source text discusses disc"
     },
     "marks-f0ad7ce26c845b": {
-      "at": "2026-12-22T20:41:21+00:00",
+      "at": "2026-12-26T01:20:55+00:00",
       "status": "retry",
       "inputHash": "7e4c2725d4b84796395ee0aaae68e263ea43e3fab59f5ac691cf8bde91968c71",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T20:41:21+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-29T01:20:55+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the `content` section contains a significant factual error: it states 'While he does not deny that the Fed cuts rates in anticipation of economic weakness to ward it off,' which contradicts the source text (s8) where Marks explicitly asks 'Why is the Fed cutting rates?' and implies this linear "
     },
     "marks-95f37ab6394745": {
       "at": "2026-12-25T12:33:45+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-26T01:20:45+00:00"
+  "updatedAt": "2026-12-26T01:20:55+00:00"
 }
