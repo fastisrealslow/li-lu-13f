@@ -1088,12 +1088,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'ninety-two indistinguishable ones' and 'twenty-nine mostly went by the wayside', whereas the source (s3/s5) specifies '92... I probably would not be able to form an opinion about' and '29 mostly went by the wayside'. The phrase 'indistinguishable' is an editorial interpretation not ex"
     },
     "pabrai-0c3b0137fc117b": {
-      "at": "2026-12-22T20:02:45+00:00",
+      "at": "2026-12-26T00:54:56+00:00",
       "status": "retry",
       "inputHash": "d920bdd63f02da0b3d18c94617678336364bf0951691b29fde9ce6a8048744ed",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T20:02:45+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text contains a factual error regarding the origin of Bing: it claims 'Bing came from Google', whereas evidence s2 states 'We look at Bing, which came from Google' in the context of Microsoft products (Microsoft Bing was acquired by Microsoft and rebranded; the original search engine was not created by Google"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-29T00:54:56+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s4) is truncated and does not contain the phrase 'identify improvement opportunities' or 'meticulously inspect'; this phrase in the English translation is an editorial addition not grounded in the provided evidence.; The Chinese translation of s4 ends abruptly ('who has visited more') without completing "
     },
     "pabrai-656ae25b22f620": {
       "at": "2026-12-26T00:48:44+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-26T00:54:28+00:00"
+  "updatedAt": "2026-12-26T00:54:56+00:00"
 }
