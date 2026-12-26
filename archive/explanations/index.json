@@ -1176,12 +1176,12 @@
       "reason": "ValueError: Bilingual editorial review: The content section contains a concrete factual error: it claims Buffett mentioned 'Zone 3' and discussed 'natural disaster risks' or 'underwriting capacity'. The transcript (s150) shows Buffett said 'Zone 3', but the audience question was about the 'shoe industry's economic characteristics', not natural disasters. There"
     },
     "pabrai-700b304a279285": {
-      "at": "2026-12-22T20:40:08+00:00",
+      "at": "2026-12-26T06:53:06+00:00",
       "status": "retry",
       "inputHash": "2d59b3cd06731bb13712a5036c180d95356edf0246b69733e358dee41b0f102f",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T20:40:08+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of 'Circle the wagons' is missing the necessary quotation marks around the phrase in the source text.; The English translation incorrectly translates 'retainer fee' as 'high retainer fee', adding an adjective not present in the source ('search fee they paid to hire Ajit Jain').; The English transl"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-29T06:53:06+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 1965"
     },
     "pabrai-89c54f52c79a5d": {
       "at": "2026-12-25T19:31:47+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-26T06:52:08+00:00"
+  "updatedAt": "2026-12-26T06:53:06+00:00"
 }
