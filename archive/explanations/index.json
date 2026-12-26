@@ -1584,12 +1584,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "pabrai-fc099d6ba1ac88": {
-      "at": "2026-12-22T19:49:52+00:00",
+      "at": "2026-12-26T00:50:52+00:00",
       "status": "retry",
       "inputHash": "cd6bbae9552dfc90beea8daa56d3beb3bda1d6cea2f4ce950c06d521d2e16a72",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T19:49:52+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s7) states Charlie Munger will be 100 on January 1st, but does not specify the year. The content section assumes '2023' based on the title metadata ('June 28, 2023'), which is an external inference not explicitly in the evidence text itself.; The source (s7) mentions Munger's previous invitations to his "
+      "failures": 16,
+      "nextAttemptAt": "2026-12-29T00:50:52+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Pabrai 'stressed' the importance of rationality after the 2018 interview; however, s7 states that Charlie Munger stressed this point during his own interview with reporters. The source attributes the stress to Munger, not Pabrai.; The English text incorrectly states that Munger 'highlighted that r"
     },
     "pabrai-99a0eff7272af5": {
       "at": "2026-12-23T19:30:42+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-26T00:49:55+00:00"
+  "updatedAt": "2026-12-26T00:50:52+00:00"
 }
