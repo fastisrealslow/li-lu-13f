@@ -1424,12 +1424,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 600"
     },
     "pabrai-890538700bb512": {
-      "at": "2026-12-22T20:44:54+00:00",
+      "at": "2026-12-26T01:24:01+00:00",
       "status": "retry",
       "inputHash": "30f3e5564c03eb730615821a68a8fa602e8365e07ef182e5e80dfce1c1290856",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T20:44:54+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states the location as 'JNV Rangareddy (not Kottayam)' while the title explicitly claims the event was at 'JNV Kottayam'. The evidence (s3) confirms Ashok is from JNV Rangareddy, but the title's assertion of Kottayam contradicts the provided metadata and creates a factual inconsistency in the"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-29T01:24:01+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'less than four years ago' instead of the source's 'just under four years ago', which is a minor phrasing issue but acceptable; however, the translation of 'no longer in this world' as 'passed away' for both parents is accurate.; The English text omits the specific question asked by Sh"
     },
     "pabrai-341e9bdd1f2352": {
       "at": "2026-12-25T19:17:22+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-26T01:23:40+00:00"
+  "updatedAt": "2026-12-26T01:24:01+00:00"
 }
