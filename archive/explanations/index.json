@@ -2136,12 +2136,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of the heading contains a factual error: 'MITIMCo' is not mentioned in the source text; the speaker discusses MIT's Endowment. The original Chinese title also incorrectly links Joel Cohen to MITIMCo based on this section.; The paragraph claims Vinall did not discuss his own investment philosophy, "
     },
     "lilu-a3cf37658bd8ce": {
-      "at": "2026-12-23T01:19:25+00:00",
+      "at": "2026-12-26T07:16:58+00:00",
       "status": "retry",
       "inputHash": "45d6c7a7835cef8eb907feccd6ec0229e1bd287edb6ec1d5f6194a3a3a777652",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-26T01:19:25+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of 'Made in China 2025' is accurate; no correction needed.; The figure '165 trillion RMB' for savings deposits matches the source text's '165  trillion  yuan'.; The percentage decline figures (40% real estate, 60-70% wealth) are correctly cited from s10."
+      "failures": 16,
+      "nextAttemptAt": "2026-12-29T07:16:58+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 16.5"
     },
     "vinall-c550c8c4eb0384": {
       "at": "2026-12-24T12:20:31+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-26T07:16:16+00:00"
+  "updatedAt": "2026-12-26T07:16:58+00:00"
 }
