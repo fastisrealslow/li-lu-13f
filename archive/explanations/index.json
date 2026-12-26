@@ -4153,12 +4153,12 @@
       "reason": "ValueError: Unsupported numerical claim: 80"
     },
     "marks-11862d6247a0d0": {
-      "at": "2026-12-22T19:58:18+00:00",
+      "at": "2026-12-26T00:57:34+00:00",
       "status": "retry",
       "inputHash": "8a54ce4367408a355610a551accece5191d93368a7e7fde43eff34491697a0be",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T19:58:18+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation contains factual errors regarding specific entities: 'Morgan' is incorrectly translated as 'Morgan Stanley', and 'Lehman' as 'Lehman Brothers'. The source text only names 'Goldman's', 'Morgan's', and 'Lehman's'; adding full institutional names not present in the source constitutes an unwritten exp"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-29T00:57:34+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0]` incorrectly translates 'vicious circle' as 'supply and demand to supplant fundamentals', whereas the source (s23) explicitly links this to 'mark-to-market accounting' causing understated values and overstated writeoffs.; The English translation omits the critical point t"
     },
     "marks-7344b034ec8674": {
       "at": "2026-12-25T12:59:43+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-26T00:56:43+00:00"
+  "updatedAt": "2026-12-26T00:57:34+00:00"
 }
