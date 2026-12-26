@@ -4121,12 +4121,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the content section misrepresents the source text (s3) regarding Thorp's work; it claims he 'codified a basic strategy for splitting, doubling, or hitting' which is an addition not found in s3. The source only states he codified the strategy to decide when to split, double down, hit, or stick.;"
     },
     "mclemore-41dc37ba8f99c2": {
-      "at": "2026-12-22T20:37:02+00:00",
+      "at": "2026-12-26T01:49:53+00:00",
       "status": "retry",
       "inputHash": "1e55559a1c024e48da8706151a88ad1fe99258724b95833b9ec549f66525f94a",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-25T20:37:02+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states 'EPS beat' as a positive outcome when the source data shows revenue missing expectations while EPS was $1.28 vs expected $1.23; technically this is an EPS miss if revenue missed, or neutral if EPS matched exactly, but the phrasing implies a clear positive 'beat' which contradicts the c"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-29T01:49:53+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 9"
     },
     "mclemore-9341e741c2e577": {
       "at": "2026-12-24T12:24:05+00:00",
@@ -4766,5 +4766,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Astrid' is incorrect; the source text says 'Neither Warren nor Astrid', implying she was present but not mentioned further in that sentence fragment. The Chinese text incorrectly states she was a 'new woman' replacing Susie absent from the meeting, which contradicts the literal meaning of the "
     }
   },
-  "updatedAt": "2026-12-26T01:49:38+00:00"
+  "updatedAt": "2026-12-26T01:49:53+00:00"
 }
