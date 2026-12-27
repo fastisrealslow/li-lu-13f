@@ -2024,12 +2024,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Pierre Amanda' is incorrect; the source text refers to Pierre Omidyar (founder of eBay), not 'Amanda'.; The phrase 'capital stockages' in the English section is awkward and likely a mistranslation of 'capital preservation'; 'stockages' implies storage, whereas the context is about preserving c"
     },
     "vinall-0bc8d0cd361786": {
-      "at": "2026-12-24T12:03:48+00:00",
+      "at": "2026-12-27T15:46:35+00:00",
       "status": "retry",
       "inputHash": "f47d4ecc7b84b21ccf7510947a41b282d3eed02c47d46d4ec4c2f457ef0e4bb4",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T12:03:48+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it translates '90' as 'ninety dollars', which contradicts the context of company scale and is not supported by the source text (which only says '90').; The Chinese text includes an unsupported interpretation ('allowed numeric literal 90') that adds external reasoning not "
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T15:46:35+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 4"
     },
     "vinall-fc32d3b55fba71": {
       "at": "2026-12-24T12:02:16+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0]` incorrectly states Buffett's wish was for people to say 'Man, he was old' upon his corpse. Source s2 quotes Buffett saying: 'When they look at my corpse, they should say, Man, he was old.' The translation omits the conditional 'should', changing the meaning from a desire"
     }
   },
-  "updatedAt": "2026-12-27T15:42:03+00:00"
+  "updatedAt": "2026-12-27T15:46:35+00:00"
 }
