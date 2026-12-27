@@ -2484,12 +2484,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     },
     "buffett-578f40d06138b1": {
-      "at": "2026-12-24T19:26:21+00:00",
+      "at": "2026-12-27T20:05:44+00:00",
       "status": "retry",
       "inputHash": "f4bba760709a6dd4ee4e22fd766f5f59c0cb555d744a0907002d4e9dd42d2a95",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-27T19:26:21+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'GEICO' in section s18; it only discusses GEICO in the context of Wall Street jokes and mentions 'XYZ stock'. The specific claim about GEICO being the sixth-largest auto insurer in 1995 and third-largest today, along with float growth from $2.7 billion to $9.6 billion and underwriting pro"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-30T20:05:44+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English paragraph incorrectly states 'book float' instead of 'float', which is the term used in the source text (s15).; The English paragraph claims the amount remains stable relative to premium volume as the business grows, whereas the source (s15) says the amount of float remains remarkably stable in relation to pr"
     },
     "buffett-da6e8edb27e7bb": {
       "at": "2026-12-26T07:29:02+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-27T20:05:10+00:00"
+  "updatedAt": "2026-12-27T20:05:44+00:00"
 }
