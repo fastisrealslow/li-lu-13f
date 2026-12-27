@@ -263,6 +263,50 @@ def split_column_tables(source):
     return [{**row,**{k:q[key(row)][k] for k in ('shares','shareType','putCall')}} for row in values]
 
 
+# Appaloosa's 2010 Q2/Q3 filings use whole dollars on the cover
+# and thousands in the table. Both also truncate this warrant CUSIP.
+# Restrict corrections to the attested SEC submission and exact source row.
+_APPALOOSA_2010 = {
+    "0001006438-10-000003": ("20100630", 56, 2872234000, 2872235000, "3,896", "254,979", "2010q2"),
+    "0001006438-10-000004": ("20100930", 73, 3352881000, 3352881000, "1,931", "136,959", "2010q3"),
+}
+
+
+def verified_legacy_source_fix(source, header):
+    accession = re.search(r"^ACCESSION NUMBER:[ \t]*(\S+)[ \t]*\r?$", header, re.M)
+    record = _APPALOOSA_2010.get(accession[1]) if accession else None
+    if not record:
+        return source, None
+    if "</SEC-HEADER>" not in source:
+        raise ValueError("Verified historical submission missing SEC header boundary")
+    period, count, total, table_total, value, quantity, security_list = record
+    if not (
+        re.search(r"^[ \t]*CENTRAL INDEX KEY:[ \t]*0*1006438[ \t]*\r?$", header, re.M)
+        and re.search(r"^CONFORMED PERIOD OF REPORT:[ \t]*"+period+r"[ \t]*\r?$",header,re.M)
+        and re.search(r"^CONFORMED SUBMISSION TYPE:[ \t]*13F-HR[ \t]*\r?$",header,re.M)
+    ):
+        raise ValueError("Verified historical submission header identity changed")
+    cover_date = period[4:6]+"/"+period[6:8]+"/"+period[:4]
+    if not re.search(r"Quarter Ended:[ \t]*"+cover_date+r"[ \t]*\r?$",source,re.M):
+        raise ValueError("Verified historical warrant submission cover period changed")
+    row = (
+        r"(^Capital One Financial Corp[ \t]+\*W EXP 11/14/201[ \t]+)"
+        r"14040H13(?=[ \t]+"+re.escape(value)+r"[ \t]+"+re.escape(quantity)+r"[ \t]+x\b)"
+    )
+    corrected, n = re.subn(row, r"\g<1>14040H139", source, flags=re.M)
+    if n != 1:
+        raise ValueError("Verified historical warrant source row changed or ambiguous")
+    return corrected, {
+        "accession": accession[1], "reportedEntries": count, "reportedValue": total, "expectedTableValue": table_total,
+        "coverValueUnit": "USD", "tableValueUnit": "USD_thousands",
+        "identifierCorrections": [{
+            "issuer": "Capital One Financial Corp", "class": "warrant",
+            "rawCusip": "14040H13", "cusip": "14040H139",
+            "evidence": "https://www.sec.gov/files/divisions/investment/13f/13flist"+security_list+".pdf",
+        }],
+    }
+
+
 def parse_legacy(raw, *, retain_source_discrepancies=False, _use_fixed=True):
     source=raw.decode('utf-8',errors='replace')
     header = source.split('</SEC-HEADER>', 1)[0]
@@ -283,6 +327,7 @@ def parse_legacy(raw, *, retain_source_discrepancies=False, _use_fixed=True):
     total=re.search(r'Table\s+Value\s+Total(?:\s*\([^)]*\))?\s*:[.\s]*\$?\s*('+NUMBER+')',text,re.I)
     if (not count or not total) and not retain_source_discrepancies:
         raise ValueError('Legacy cover does not declare both entry count and value total')
+    source, correction = verified_legacy_source_fix(source, header)
     rows=pipe_tables(source) or split_column_tables(source)
     for tr in ([] if rows else soup.find_all('tr')):
         if tr.find('tr'):continue
@@ -348,7 +393,10 @@ def parse_legacy(raw, *, retain_source_discrepancies=False, _use_fixed=True):
         if not row.get('putCall') and re.search(r'\b(?:CLL|CALL|PUT)\s+OPT',row['name']+' '+row['cls'],re.I):
             row['putCall']='Put' if re.search(r'\bPUT\s+OPT',row['name']+' '+row['cls'],re.I) else 'Call'
     expected_count=int(amount(count[1])) if count else None
-    expected_total=int(amount(total[1])*1000) if total else None
+    scale = 1 if correction else 1000
+    expected_total=int(amount(total[1])*scale) if total else None
+    if correction and (expected_count, expected_total) != (correction["reportedEntries"], correction["reportedValue"]):
+        raise ValueError("Verified historical cover entry count or value changed")
     identities={(h['cusip'] or h['name'],h['shareType'],h['putCall']) for h in rows}
     actual_total=sum(h['value'] for h in rows)
     count_matches=expected_count is None or expected_count in (len(rows),len(identities))
@@ -361,6 +409,8 @@ def parse_legacy(raw, *, retain_source_discrepancies=False, _use_fixed=True):
         if retain_source_discrepancies and not count_matches:
             try:return parse_legacy(raw,retain_source_discrepancies=True,_use_fixed=False)
             except ValueError:pass
+    if correction and (len(rows), actual_total) != (correction["reportedEntries"], correction["expectedTableValue"]):
+        raise ValueError("Verified historical raw table count or value changed")
     count_discrepancy_proven = retain_source_discrepancies and fixed is not None and total_matches
     if (not count_matches and not count_discrepancy_proven) or (not total_matches and not retain_source_discrepancies):
         raise ValueError(f'Legacy table reconciliation failed: {len(rows)}/{expected_count} rows, ${sum(h["value"] for h in rows)}/${expected_total}')
@@ -371,4 +421,5 @@ def parse_legacy(raw, *, retain_source_discrepancies=False, _use_fixed=True):
     return LegacyHoldings(rows, {'status':'cover_count_mismatch' if not count_matches else 'reconciled' if total_matches and expected_count is not None else 'missing_cover_totals' if expected_count is None or expected_total is None else 'cover_total_mismatch',
                                 'reportedEntries':expected_count, 'parsedEntries':len(rows),
                                 'reportedValue':expected_total, 'tableValue':actual_total,
-                                'difference':actual_total-expected_total if expected_total is not None else None})
+                                'difference':actual_total-expected_total if expected_total is not None else None,
+                                **({'sourceCorrection': correction} if correction else {})})
