@@ -4633,12 +4633,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error regarding the source text. The source (s13) states 'Cyber and rivalry is always good', but the translation renders this as 'competition regarding his brother's enrollment'. The source does not mention 'cyber' (likely a transcription error for 'career') nor does it explicit"
     },
     "akre-98d708d2727ef5": {
-      "at": "2026-12-24T12:16:29+00:00",
+      "at": "2026-12-27T16:05:48+00:00",
       "status": "retry",
       "inputHash": "de28f90c78a9f1fc6c4016ca336a9c87eed46839598d73ebce2ba0e7662a6e85",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T12:16:29+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 0.50"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T16:05:48+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes Warren Buffett's learning of the balance sheet method to Columbia University; the source states Buffett was a student of Ben Graham at Columbia, but does not explicitly state Buffett learned the method *at* Columbia as the primary location for Akre's claim, and more critically, the"
     },
     "berkowitz-7aacda9994cc0c": {
       "at": "2026-12-25T19:22:25+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0]` incorrectly states Buffett's wish was for people to say 'Man, he was old' upon his corpse. Source s2 quotes Buffett saying: 'When they look at my corpse, they should say, Man, he was old.' The translation omits the conditional 'should', changing the meaning from a desire"
     }
   },
-  "updatedAt": "2026-12-27T16:01:15+00:00"
+  "updatedAt": "2026-12-27T16:05:48+00:00"
 }
