@@ -3889,12 +3889,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text claims Samantha McLemore argues Peloton is an example of a company priced for unachievable growth (s5), but the English translation notes this is 'though not mentioned in s3'. However, the source text (s5) explicitly states: 'We recently exited Peloton... We bought Peloton in the low $20's...'. The Chine"
     },
     "marks-1dc8ee1ff847bc": {
-      "at": "2026-12-24T19:43:49+00:00",
+      "at": "2026-12-27T20:10:47+00:00",
       "status": "retry",
       "inputHash": "b450a99619f34418659224eb8ca705e708aa20e3ac813221cd04825f271afb44",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-27T19:43:49+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it attributes the quote 'History doesn't repeat itself, but it rhymes' to Mark Twain as if he were the original author or primary proponent. While Marks may have used this phrasing, the famous attribution of this specific rhyme is widely associated with Mark Twain himself"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-30T20:10:47+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly attributes the quote 'History doesn't repeat itself, but it rhymes' to Mark Twain; the source text (s3) explicitly states 'As Mark Twain said', so this attribution is correct and requires no correction.; The phrase 'memory short-sightedness' in the English tran"
     },
     "mclemore-7e32ab18209c03": {
       "at": "2026-12-26T01:09:13+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-27T20:09:48+00:00"
+  "updatedAt": "2026-12-27T20:10:47+00:00"
 }
