@@ -1040,12 +1040,12 @@
       "reason": "ValueError: Bilingual editorial review: The provided content contains a concrete factual error: the speech was delivered on March 7, 2013, not 2012.; The English text incorrectly attributes the phrase 'spiritual cornerstones' to Li Lu's explicit suggestion; the source only implies their function as educational foundations without using that specific terminolog"
     },
     "lilu-cd61a9ec3c93bd": {
-      "at": "2026-12-24T12:11:34+00:00",
+      "at": "2026-12-27T15:55:17+00:00",
       "status": "retry",
       "inputHash": "e133997104dd032f27765b0d1513b83e318c1f7c64db4ae0e04bf465ede2a9a3",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-27T12:11:34+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'natural hard ceiling' as a direct quote; the source uses 'natural hard ceiling' but the phrasing in the summary is slightly interpretative. However, this is minor and acceptable as paraphrase.; The English text claims the Keju system 'excluded family background restrictions'. The sour"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-30T15:55:17+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of 'natural hard ceiling' as 'natural resource ceilings' is slightly imprecise; the source text emphasizes 'finite resources' as the limiting factor rather than a specific 'ceiling'.; The phrase 'diverged significantly from the West' in the English paragraph is an editorial interpretation not expl"
     },
     "pabrai-d346f1bebb0f55": {
       "at": "2026-12-26T00:44:55+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0]` incorrectly states Buffett's wish was for people to say 'Man, he was old' upon his corpse. Source s2 quotes Buffett saying: 'When they look at my corpse, they should say, Man, he was old.' The translation omits the conditional 'should', changing the meaning from a desire"
     }
   },
-  "updatedAt": "2026-12-27T15:55:44+00:00"
+  "updatedAt": "2026-12-27T15:55:17+00:00"
 }
