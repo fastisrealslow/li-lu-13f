@@ -2104,12 +2104,12 @@
       "reason": "ValueError: Bilingual editorial review: Source s16 explicitly states Graham's rhetorical question is in 'Chapter 6', but the content claims it is in 'Chapter 1'.; The source text does not mention modern technology companies, P/E ratios, or innovation-driven sectors; these are editorial additions.; The source text does not explain what the two catches are; the "
     },
     "vinall-0316198ffd7198": {
-      "at": "2026-12-24T12:07:35+00:00",
+      "at": "2026-12-27T15:53:43+00:00",
       "status": "retry",
       "inputHash": "b79ed1640cbbc9c0f7dc5a1684a0c5c1e42081f7db0bc64378b2dc60f74efda3",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T12:07:35+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s74) states 'probably lost sort of 98% of its value', but the content section claims this was a 'market consensus' ('complete utter consensus'). The ASR evidence does not explicitly state that the 98% figure represented a consensus, only that Rob Vinall recalled the situation where the stock had likely l"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T15:53:43+00:00",
+      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "vinall-794ed52da6ee85": {
       "at": "2026-12-24T12:19:56+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0]` incorrectly states Buffett's wish was for people to say 'Man, he was old' upon his corpse. Source s2 quotes Buffett saying: 'When they look at my corpse, they should say, Man, he was old.' The translation omits the conditional 'should', changing the meaning from a desire"
     }
   },
-  "updatedAt": "2026-12-27T15:53:36+00:00"
+  "updatedAt": "2026-12-27T15:53:43+00:00"
 }
