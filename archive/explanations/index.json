@@ -590,12 +590,12 @@
       "reason": "ValueError: Bilingual editorial review: The English paragraph contains factual errors regarding the source text: it incorrectly states Eric Schmidt 'left immediately if exceeded' (source says he left at 1 hour 1 minute) and misrepresents Pabrai's rating as 'possibly even lower' when the source explicitly says 'It might be 1 out of 10'.; The English paragraph i"
     },
     "vinall-b8757c659b8401": {
-      "at": "2026-12-24T12:32:42+00:00",
+      "at": "2026-12-27T15:55:44+00:00",
       "status": "retry",
       "inputHash": "259588b8fb80deba3028e4c0bb289884be1df032ee261719c328e81644d70917",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T12:32:42+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation contains significant factual errors regarding the source text (ASR). The source states 'a young lady' ignited the ceiling; the translation incorrectly claims this reveals flaws in mechanisms 'failing to identify and prevent such high-risk combinations,' which is an invented interpretation not supp"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T15:55:44+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states 'children were present' while the source (s83) explicitly says 'Children were in the bar who should not have been', implying minors; however, the English translation uses 'children' which is consistent with the source. The major error is in the Chinese sentence: '...because escape rout"
     },
     "buffett-0dffc205cf0707": {
       "at": "2026-12-25T12:14:57+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0]` incorrectly states Buffett's wish was for people to say 'Man, he was old' upon his corpse. Source s2 quotes Buffett saying: 'When they look at my corpse, they should say, Man, he was old.' The translation omits the conditional 'should', changing the meaning from a desire"
     }
   },
-  "updatedAt": "2026-12-27T15:54:26+00:00"
+  "updatedAt": "2026-12-27T15:55:44+00:00"
 }
