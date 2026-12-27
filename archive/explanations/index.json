@@ -420,11 +420,11 @@
       "inputHash": "cf449ddd33916dfcbe6fa4d2bbf3088a2c92a4b03bc93c5166d1813f9593be28"
     },
     "akre-2215a13c870884": {
-      "at": "2026-12-24T12:02:43+00:00",
+      "at": "2026-12-27T15:42:03+00:00",
       "status": "retry",
       "inputHash": "74bc55a285ce586e24ecf746784578f598618ef42506ec5d27fbbe41238fa949",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T12:02:43+00:00",
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T15:42:03+00:00",
       "reason": "ValueError: No supported arguments in source"
     },
     "berkowitz-c60a89666ffbc0": {
@@ -484,12 +484,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1992"
     },
     "ackman-918af90dea38d8": {
-      "at": "2026-12-24T12:07:57+00:00",
+      "at": "2026-12-27T15:48:32+00:00",
       "status": "retry",
       "inputHash": "47fa63450520730afba6b4dad46abbf3dd4dbc7d689321f44bde935db2157aa5",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T12:07:57+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that Bill Ackman 'retains' $1,000 of goodwill; it states the business is worth $1,500 total ($500 cash + $1,000 idea value), and later clarifies that after borrowing $250, shareholder equity remains $1,500. The phrasing 'retaining' implies an active decision not made in the text."
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T15:48:32+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s4) states that investors put up $500 for 500 shares at $1 each, but the Chinese summary incorrectly claims '500 shares are sold... raising $500' while implying the remaining 500 shares represent goodwill. The source explicitly says: 'We're going to start our business with 1,000 shares of stock... sell 5"
     },
     "buffett-7177025720de85": {
       "at": "2026-12-25T01:04:05+00:00",
@@ -1536,12 +1536,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states the acquisition price as 'forty million dollars' (40M) instead of the source's '$400 million'.; The English text omits the $250 million capital expenditure mentioned in the source, listing only the acquisition cost.; The English text misrepresents the valuation multiple: it claims the "
     },
     "vinall-469b9af861796c": {
-      "at": "2026-12-24T12:06:46+00:00",
+      "at": "2026-12-27T15:49:44+00:00",
       "status": "retry",
       "inputHash": "04b912cfa579ed70f2a884ba3db6a3f8874717a2e60b6e0c23557713476f294b",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T12:06:46+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of the title 'My 2024 Postcard from the USA' does not match the source ASR text which refers to a road trip starting in Atlanta and ending in London; the title implies a single postcard rather than a trans-Atlantic journey.; The content claims Rob Vinall argues that American soft power is based on"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T15:49:44+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese heading claims 'diversity' (Diversity) as a core element of American soft power, but the source text (s5, s8, s9) explicitly argues for 'homogeneity' and 'uniformity', not diversity. This is a factual contradiction.; The Chinese paragraph incorrectly states that shops and restaurants are 'indistinguishable' d"
     },
     "pabrai-bde4422fef8ed1": {
       "at": "2026-12-24T19:24:17+00:00",
@@ -1688,12 +1688,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'approximately $13 million' as if it were a result of avoiding the bubble; the source text says he had $1 million then grew to $13 million during that period.; The English translation omits the specific detail that Berkshire Hathaway hit a multi-year low on March 9, 2000, which "
     },
     "vinall-ac99a6ec8608a5": {
-      "at": "2026-12-24T12:03:37+00:00",
+      "at": "2026-12-27T15:52:36+00:00",
       "status": "retry",
       "inputHash": "cdff013dc10407a889c756ede9e92ffc1eae348de89054ae5ca4593410792268",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T12:03:37+00:00",
-      "reason": "ValueError: Bilingual editorial review: The content incorrectly attributes 'Five Moat Myths' as the title of this specific section; the provided text discusses investment philosophy and a painting, not moats.; The content falsely claims Rob Vinall is responding to inquiries about his investment philosophy when the source (s12-s14) only shows him discussing reg"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T15:52:36+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the content section contains factual errors regarding the source text (s12-s14).; The phrase 'having relevant flags' is a mistranslation of 'the flag is a big plus'. The context indicates a literal or metaphorical flag (likely related to data protection standards like GDPR), not abstract 'relev"
     },
     "pabrai-00ca7a03f93774": {
       "at": "2026-12-25T12:28:46+00:00",
@@ -1736,12 +1736,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1938"
     },
     "pabrai-fc0a63fa428d8f": {
-      "at": "2026-12-24T12:05:06+00:00",
+      "at": "2026-12-27T15:46:40+00:00",
       "status": "retry",
       "inputHash": "c0fb986138033cce8fcb6cf8160b5edcc702590874f1151e70f85bb736b3e983",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-27T12:05:06+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 90%"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-30T15:46:40+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 20"
     },
     "pabrai-d5fc50447fd953": {
       "at": "2026-12-25T12:35:05+00:00",
@@ -2024,19 +2024,19 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Pierre Amanda' is incorrect; the source text refers to Pierre Omidyar (founder of eBay), not 'Amanda'.; The phrase 'capital stockages' in the English section is awkward and likely a mistranslation of 'capital preservation'; 'stockages' implies storage, whereas the context is about preserving c"
     },
     "vinall-0bc8d0cd361786": {
-      "at": "2026-12-24T12:03:48+00:00",
+      "at": "2026-12-27T15:46:35+00:00",
       "status": "retry",
       "inputHash": "f47d4ecc7b84b21ccf7510947a41b282d3eed02c47d46d4ec4c2f457ef0e4bb4",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T12:03:48+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it translates '90' as 'ninety dollars', which contradicts the context of company scale and is not supported by the source text (which only says '90').; The Chinese text includes an unsupported interpretation ('allowed numeric literal 90') that adds external reasoning not "
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T15:46:35+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 4"
     },
     "vinall-fc32d3b55fba71": {
-      "at": "2026-12-24T12:02:16+00:00",
+      "at": "2026-12-27T15:46:49+00:00",
       "status": "retry",
       "inputHash": "c62b1b9f893412b8f807ebfbe1581d9fe03160f0fc9f7f75bfa887d13694d77d",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T12:02:16+00:00",
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T15:46:49+00:00",
       "reason": "ValueError: Copied source passage"
     },
     "pabrai-d4447e08f97b61": {
@@ -2056,35 +2056,35 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s3) does not mention 'book value multiples' as a specific shortcut used by the Mayors and Powers Fund; it only lists general types of shortcuts like PE or cash flow multiples.; The source text (s4) states Munger's example involves owning parts of four assets in Peoria, Illinois, but does not specify that"
     },
     "vinall-e7152280e09201": {
-      "at": "2026-12-24T12:06:18+00:00",
+      "at": "2026-12-27T15:49:45+00:00",
       "status": "retry",
       "inputHash": "2ad49bd1e1000da0b4d3a205753de4ee39f193efb4f7e77769f26756a16b547e",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T12:06:18+00:00",
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T15:49:45+00:00",
       "reason": "ValueError: Unsupported numerical claim: 6"
     },
     "vinall-1a696674979425": {
-      "at": "2026-12-24T12:07:10+00:00",
+      "at": "2026-12-27T15:51:16+00:00",
       "status": "retry",
       "inputHash": "e3360c561be849039ee2d06823adbfd7fbd3f47c0f6c4abdb1883ed42bababe6",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T12:07:10+00:00",
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T15:51:16+00:00",
       "reason": "ValueError: Copied source passage"
     },
     "vinall-2fe1a33a372fd2": {
-      "at": "2026-12-24T12:09:46+00:00",
+      "at": "2026-12-27T15:51:22+00:00",
       "status": "retry",
       "inputHash": "f1c6691050b1d5dd3491c119e6d0765fc03ad80d6e65a8963b415fd8d108f81a",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T12:09:46+00:00",
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T15:51:22+00:00",
       "reason": "ValueError: Copied source passage"
     },
     "vinall-e6b74c1e685c92": {
-      "at": "2026-12-24T12:09:33+00:00",
+      "at": "2026-12-27T15:53:53+00:00",
       "status": "retry",
       "inputHash": "4fc993cc64a187473a0dc1da7459d2f49095eedd9116bd076f97604650606826",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T12:09:33+00:00",
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T15:53:53+00:00",
       "reason": "ValueError: Copied source passage"
     },
     "vinall-bc7f6fa8dbf30a": {
@@ -2104,12 +2104,12 @@
       "reason": "ValueError: Bilingual editorial review: Source s16 explicitly states Graham's rhetorical question is in 'Chapter 6', but the content claims it is in 'Chapter 1'.; The source text does not mention modern technology companies, P/E ratios, or innovation-driven sectors; these are editorial additions.; The source text does not explain what the two catches are; the "
     },
     "vinall-0316198ffd7198": {
-      "at": "2026-12-24T12:07:35+00:00",
+      "at": "2026-12-27T15:53:43+00:00",
       "status": "retry",
       "inputHash": "b79ed1640cbbc9c0f7dc5a1684a0c5c1e42081f7db0bc64378b2dc60f74efda3",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T12:07:35+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s74) states 'probably lost sort of 98% of its value', but the content section claims this was a 'market consensus' ('complete utter consensus'). The ASR evidence does not explicitly state that the 98% figure represented a consensus, only that Rob Vinall recalled the situation where the stock had likely l"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T15:53:43+00:00",
+      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "vinall-794ed52da6ee85": {
       "at": "2026-12-24T12:19:56+00:00",
@@ -2120,11 +2120,11 @@
       "reason": "ValueError: Unsupported numerical claim: 9"
     },
     "vinall-df59d376d9122d": {
-      "at": "2026-12-24T12:03:05+00:00",
+      "at": "2026-12-27T15:46:37+00:00",
       "status": "retry",
       "inputHash": "221e8fa138aadd9cd0023125183457ae5b1b1d861654c64861d43e501d7ef38c",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T12:03:05+00:00",
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T15:46:37+00:00",
       "reason": "ValueError: Unsupported numerical claim: 12"
     },
     "vinall-53f42cca11bfa3": {
@@ -2152,12 +2152,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1990"
     },
     "webb-d8610db2454149": {
-      "at": "2026-12-24T12:03:05+00:00",
+      "at": "2026-12-27T15:47:11+00:00",
       "status": "retry",
       "inputHash": "a384ea2797a33d7ae3d5ca0a3005389257e06b5769de13274f8d2a3857ab543f",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-27T12:03:05+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text in the evidence block (s0) contains a non-Chinese word 'deliberate' inserted without translation or context ('constitutes deliberate cultural infiltration'), breaking the bilingual consistency.; The Chinese text in the content section attributes specific views to 'Webb' regarding the Santa Claus activiti"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-30T15:47:11+00:00",
+      "reason": "ValueError: Copied source passage"
     },
     "webb-d31dfedd345c79": {
       "at": "2026-12-24T12:21:19+00:00",
@@ -2412,12 +2412,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of the quote by Woody Allen is factually incorrect. The original quote is: 'The real advantage of being bisexual is that it doubles your chances for a date on Saturday night.' However, the provided source text (s2) attributes this to Woody Allen, which is a known misattribution in popular culture;"
     },
     "buffett-7b71380e8c8636": {
-      "at": "2026-12-24T12:04:42+00:00",
+      "at": "2026-12-27T15:47:33+00:00",
       "status": "retry",
       "inputHash": "5404e8a75438671c080f70ed839b841d11e90c8e2311043cbc02b0da1fcb79b4",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-27T12:04:42+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 129.3%"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-30T15:47:33+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 49.5%"
     },
     "buffett-5d9a7887401185": {
       "at": "2026-12-26T01:12:54+00:00",
@@ -2476,11 +2476,11 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not mention 'social inflation' as a broadening definition by society and juries; it only mentions 'social inflation' as a broadening definition by society and juries of what is covered by insurance policies. The phrase 'continuous re-evaluation of human injury and property repair costs' is an interpr"
     },
     "webb-179567759f28d7": {
-      "at": "2026-12-24T12:20:21+00:00",
+      "at": "2026-12-27T15:51:01+00:00",
       "status": "retry",
       "inputHash": "cf7d6d95503a5cb885d73aa79828e5c44d5557eefdc3a6ba7177bbbcd30f94f0",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-27T12:20:21+00:00",
+      "failures": 16,
+      "nextAttemptAt": "2026-12-30T15:51:01+00:00",
       "reason": "ValueError: Unsupported numerical claim: 1"
     },
     "buffett-578f40d06138b1": {
@@ -3129,12 +3129,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "marks-21f3e9ee0a6256": {
-      "at": "2026-12-24T12:10:59+00:00",
+      "at": "2026-12-27T15:54:26+00:00",
       "status": "retry",
       "inputHash": "125ade9f6b47aa61ea6be7e425330538c307ca820c1ffee2112fcba4cb7a6c3a",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-27T12:10:59+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states 'lower lows' (which implies rising lows) instead of 'higher lows' as per source s5.; The Chinese text omits the specific years '1973-74' and '1981' mentioned in source s5, listing only a subset of historical periods.; The English text incorrectly translates 'lower lows' as 'lower lows'"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-30T15:54:26+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 2002"
     },
     "mclemore-e425e2e25f97d6": {
       "at": "2026-12-25T19:37:38+00:00",
@@ -3673,12 +3673,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "mclemore-d125d606df3e41": {
-      "at": "2026-12-24T12:10:49+00:00",
+      "at": "2026-12-27T15:50:21+00:00",
       "status": "retry",
       "inputHash": "25b6ea58d57896faeba0529e6608706510e1398cb4c087ab50cfc79927b1d4b8",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T12:10:49+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 30%"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T15:50:21+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the claim that 'technology has been the market's primary driver for over a decade' to Samantha McLemore; the source (s1) states this as an objective fact ('We've managed to outperform despite being underweight technology... the market's main driver'), not her personal argument.; Th"
     },
     "mclemore-d1590c8fd49264": {
       "at": "2026-12-24T19:16:57+00:00",
@@ -3721,12 +3721,12 @@
       "reason": "ValueError: Unsupported numerical claim: 2008"
     },
     "marks-c486459f5b341d": {
-      "at": "2026-12-24T12:05:05+00:00",
+      "at": "2026-12-27T15:47:15+00:00",
       "status": "retry",
       "inputHash": "f821b3d52d3309518175ca94ddd28f4a730c129889cfcb05d89768d2936fa37b",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-27T12:05:05+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 8"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-30T15:47:15+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s21) does not mention 'Byron Wien' or 'Blackstone'; it refers to a 'consensus of the participants' without naming specific individuals. The attribution of Byron Wien and Blackstone is an invention.; The source text (s21) does not state that the failure was due to a 'lack of imagination'. It only notes th"
     },
     "marks-01e90dde9f9adf": {
       "at": "2026-12-25T19:32:26+00:00",
@@ -4625,12 +4625,12 @@
       "reason": "ValueError: Bilingual editorial review: The English content misrepresents the source by claiming Greenblatt 'argues' a fundamental difference in how investors view issues; the ASR only states he 'thought' long-term investors have a different way of looking at things (s7), which is presented as his personal observation, not a general argument.; The English cont"
     },
     "greenblatt-fa1bc818776c75": {
-      "at": "2026-12-24T12:10:16+00:00",
+      "at": "2026-12-27T15:53:36+00:00",
       "status": "retry",
       "inputHash": "34b9c685e1aeb066573ff80e3642750b561929b928e33b3d90a58d2b9e282312",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T12:10:16+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of 'deeply rooted in his bones' is accurate but slightly literal; 'deeply ingrained in his DNA' or 'fundamental to his nature' might be stylistically smoother while retaining the original metaphor's weight.; The phrase 'competitive pressure as his brother also planned to attend the same school' ac"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T15:53:36+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error regarding the source text. The source (s13) states 'Cyber and rivalry is always good', but the translation renders this as 'competition regarding his brother's enrollment'. The source does not mention 'cyber' (likely a transcription error for 'career') nor does it explicit"
     },
     "akre-98d708d2727ef5": {
       "at": "2026-12-24T12:16:29+00:00",
@@ -4649,11 +4649,11 @@
       "reason": "ValueError: Unsupported numerical claim: 12"
     },
     "berkowitz-5e514b72ec1a07": {
-      "at": "2026-12-24T12:08:23+00:00",
+      "at": "2026-12-27T15:54:21+00:00",
       "status": "retry",
       "inputHash": "036dfda4748be20ba63b00b748f0aecd12760944d0df10686617e515bb7c0da6",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T12:08:23+00:00",
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T15:54:21+00:00",
       "reason": "ValueError: Unsupported numerical claim: 5"
     },
     "duan-e7bae9383a7dea": {
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0]` incorrectly states Buffett's wish was for people to say 'Man, he was old' upon his corpse. Source s2 quotes Buffett saying: 'When they look at my corpse, they should say, Man, he was old.' The translation omits the conditional 'should', changing the meaning from a desire"
     }
   },
-  "updatedAt": "2026-12-27T06:46:04+00:00"
+  "updatedAt": "2026-12-27T15:54:26+00:00"
 }
