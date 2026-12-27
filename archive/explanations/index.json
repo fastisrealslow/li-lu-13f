@@ -2540,12 +2540,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'Blue Chip Stamps' owns 80% of Wesco Financial Corporation.' Source s38 says 'Berkshire owns about 60% of Blue Chip Stamps which, in turn, owns 80% of Wesco Financial Corporation.' The ownership chain is Berkshire -> 60% BCStamps -> 80% Wesco. The text implies BCStamps owns 80% of Wesc"
     },
     "buffett-85b7099c08190e": {
-      "at": "2026-12-24T19:36:07+00:00",
+      "at": "2026-12-27T20:11:29+00:00",
       "status": "retry",
       "inputHash": "f62898e78280e64cd0a498450925dbaae39f864057c6984f393685245739c21a",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-27T19:36:07+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'Charlie Munger and he' as the subject of achieving the goal; it should be 'Charlie Munger and I' to match the source's attribution.; The English translation misquotes Ben Graham: 'voting-registration test' is not in the source, which only says 'reflecting a voter-registration test'.; "
+      "failures": 16,
+      "nextAttemptAt": "2026-12-30T20:11:29+00:00",
+      "reason": "ValueError: Copied source passage"
     },
     "buffett-a18ed90fc42670": {
       "at": "2026-12-24T19:22:10+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-27T20:11:01+00:00"
+  "updatedAt": "2026-12-27T20:11:29+00:00"
 }
