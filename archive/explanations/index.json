@@ -1760,12 +1760,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of the evidence text is missing; only the Chinese paragraph is present in the source JSON.; The content section incorrectly claims Pabrai discussed 'founder cognitive biases' as a direct concept. The source text (s4) discusses risk minimization strategies and startup categories but does not explic"
     },
     "pabrai-669ee549324b11": {
-      "at": "2026-12-24T19:36:56+00:00",
+      "at": "2026-12-27T20:27:31+00:00",
       "status": "retry",
       "inputHash": "3dcd814a226b27f9418794b72bf768569c96db3ad5cb45410116611497fef339",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-27T19:36:56+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly attributes Pabrai's specific observations about food delivery (cloud kitchens, DoorDash inefficiency, Pizza Hut pooling) to his response regarding 'the value of hands-on business experience for investors'. The source text shows these delivery industry details a"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-30T20:27:31+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s4-s6) does not contain any content regarding 'investment philosophy', 'MBA students' career advice', or the specific question about 'hands-on experience'. The provided English translation in the `content` section fabricates a narrative claiming Pabrai discussed these topics, which contradicts the actual"
     },
     "pabrai-3e87834c3b997b": {
       "at": "2026-12-26T01:03:44+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-27T20:22:00+00:00"
+  "updatedAt": "2026-12-27T20:27:31+00:00"
 }
