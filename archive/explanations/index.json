@@ -1408,11 +1408,11 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a significant factual error regarding the source text: it states Pabrai asked if students are missing Bengali food and fish. The source text (evidence s2) only mentions this as part of Mohnish's opening question ('Are you missing Bengali food? Are you missing the "
     },
     "pabrai-276244f32cb972": {
-      "at": "2026-12-24T19:25:58+00:00",
+      "at": "2026-12-27T19:56:01+00:00",
       "status": "retry",
       "inputHash": "15f87973ed97eda7c62a1230a40dc2d547d3969d065cbc3de48aff6769f6d4e6",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-27T19:25:58+00:00",
+      "failures": 16,
+      "nextAttemptAt": "2026-12-30T19:56:01+00:00",
       "reason": "ValueError: Unsupported numerical claim: 3"
     },
     "pabrai-0060079ccab254": {
@@ -1448,11 +1448,11 @@
       "reason": "ValueError: Unsupported numerical claim: 1970"
     },
     "vinall-f47e656603551a": {
-      "at": "2026-12-24T19:25:22+00:00",
+      "at": "2026-12-27T19:56:19+00:00",
       "status": "retry",
       "inputHash": "5097a53ae89ab9a32c8b3921ad080d43c9a7a4172505bcff79b45cd675befeef",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T19:25:22+00:00",
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T19:56:19+00:00",
       "reason": "ValueError: Unsupported numerical claim: 9"
     },
     "pabrai-0578ad73179b18": {
@@ -2772,12 +2772,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "marks-6d3a8f0f672f7e": {
-      "at": "2026-12-24T19:37:24+00:00",
+      "at": "2026-12-27T19:57:04+00:00",
       "status": "retry",
       "inputHash": "1a975bfbe1968dee8180f8d9005e8455486ebf64370591de7ec77dd00da48917",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-27T19:37:24+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text claims 'total dollars earned collectively... is fixed' (fixed amount), but the English source (s2) states it is a 'function of fundamentals and sentiment', implying variability based on economic conditions, not a fixed sum regardless of fundamentals.; The Chinese text states 'when one investor profits fr"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-30T19:57:04+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese translation incorrectly states 'one party is right while the other is wrong' as if it applies universally to every active trade. The source text (s4) explicitly clarifies that in each specific case of opposing views (e.g., Investor X vs Y), one is right and the other wrong, but does not claim this binary outc"
     },
     "marks-d5c428885322b6": {
       "at": "2026-12-25T12:29:04+00:00",
@@ -3841,12 +3841,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that Bogle considers it the 'worst time for investors he has ever seen' as a direct quote; this is an editorial interpretation of his statement ('This is the worst time...') which is acceptable but noted.; The phrase 'unlikely yet apocalyptic occurrence' in the English paragraph "
     },
     "marks-159247340c6388": {
-      "at": "2026-12-24T19:27:05+00:00",
+      "at": "2026-12-27T19:55:55+00:00",
       "status": "retry",
       "inputHash": "2f65c3b39af38f2235052b249ec59467aa062fe593d45163f406df1bcccac84a",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-27T19:27:05+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the quote about 'appealing to one's prejudices' to the Random House Dictionary as a definition of ad hominem; the source (s36) only quotes the dictionary for the full phrase regarding appeals to prejudice/emotions vs intellect/reason, not specifically defining 'ad hominem' that way"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-30T19:55:55+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text contains a grammatical error in the phrase 'two-year terms mean members are never done running for re-election', which should be corrected to 'mean that members are never done running' or similar for clarity and flow.; The English text incorrectly states 'Citibank obtained coverage for $301 billion of mo"
     },
     "marks-9d549bcb95c052": {
       "at": "2026-12-25T20:05:00+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-27T19:55:39+00:00"
+  "updatedAt": "2026-12-27T19:57:04+00:00"
 }
