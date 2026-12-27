@@ -452,12 +452,12 @@
       "reason": "ValueError: Bilingual editorial review: The English paragraph incorrectly states NetEase lost '230 million RMB' in 2001; the source (s3) specifies '2.3 billion yuan' (2.3  billion), not 230 million.; The English text claims Duan invested 'two million dollars' in NetEase, but the source (s3) states he invested 'two million US dollars' only after seeing cash flo"
     },
     "greenberg-6ffab78b7040e3": {
-      "at": "2026-12-24T12:06:21+00:00",
+      "at": "2026-12-27T16:01:15+00:00",
       "status": "retry",
       "inputHash": "b456036ff1b37cf34edfad5075c65e756686ff7a37ac1ebfd351701f188dfdc7",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T12:06:21+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the quote about 'one takeover' to Shapiro as a direct rebuttal to the merger boom; the source only states Shapiro's count without framing it as a refutation of the boom's effect on identity.; The English text invents the phrase 'effectively rewarding shareholders' which is not in t"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T16:01:15+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'revenge' (best revenge) in the context of share retirement; it states this is 'the best way for management to retire shares' or implies it as a mechanism. The phrase 'best revenge on the stock being neglected' appears to be an editorial interpretation or misquote, as the original quote s"
     },
     "hawkins-4bfffa4e8bf77c": {
       "at": "2026-12-25T12:39:39+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0]` incorrectly states Buffett's wish was for people to say 'Man, he was old' upon his corpse. Source s2 quotes Buffett saying: 'When they look at my corpse, they should say, Man, he was old.' The translation omits the conditional 'should', changing the meaning from a desire"
     }
   },
-  "updatedAt": "2026-12-27T15:57:41+00:00"
+  "updatedAt": "2026-12-27T16:01:15+00:00"
 }
