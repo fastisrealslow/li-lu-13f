@@ -1400,12 +1400,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1999"
     },
     "pabrai-f3593335049251": {
-      "at": "2026-12-24T12:16:38+00:00",
+      "at": "2026-12-27T20:03:34+00:00",
       "status": "retry",
       "inputHash": "282f660b324229fd9e891811e33df4630c2991ccc5a2240d92a5a2a6165ca686",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-27T12:16:38+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a significant factual error regarding the source text: it states Pabrai asked if students are missing Bengali food and fish. The source text (evidence s2) only mentions this as part of Mohnish's opening question ('Are you missing Bengali food? Are you missing the "
+      "failures": 16,
+      "nextAttemptAt": "2026-12-30T20:03:34+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (evidence s2) does not contain the phrase 'continuous learning machine' or the specific metaphor of 'fingers of different lengths' as described in the content section; these appear to be hallucinated additions.; The source text ends abruptly ('the people who') and does not support claims about peers being"
     },
     "pabrai-276244f32cb972": {
       "at": "2026-12-27T19:56:01+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-27T20:02:48+00:00"
+  "updatedAt": "2026-12-27T20:03:34+00:00"
 }
