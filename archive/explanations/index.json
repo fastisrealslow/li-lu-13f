@@ -1536,12 +1536,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states the acquisition price as 'forty million dollars' (40M) instead of the source's '$400 million'.; The English text omits the $250 million capital expenditure mentioned in the source, listing only the acquisition cost.; The English text misrepresents the valuation multiple: it claims the "
     },
     "vinall-469b9af861796c": {
-      "at": "2026-12-24T12:06:46+00:00",
+      "at": "2026-12-27T15:49:44+00:00",
       "status": "retry",
       "inputHash": "04b912cfa579ed70f2a884ba3db6a3f8874717a2e60b6e0c23557713476f294b",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-27T12:06:46+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of the title 'My 2024 Postcard from the USA' does not match the source ASR text which refers to a road trip starting in Atlanta and ending in London; the title implies a single postcard rather than a trans-Atlantic journey.; The content claims Rob Vinall argues that American soft power is based on"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-30T15:49:44+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese heading claims 'diversity' (Diversity) as a core element of American soft power, but the source text (s5, s8, s9) explicitly argues for 'homogeneity' and 'uniformity', not diversity. This is a factual contradiction.; The Chinese paragraph incorrectly states that shops and restaurants are 'indistinguishable' d"
     },
     "pabrai-bde4422fef8ed1": {
       "at": "2026-12-24T19:24:17+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0]` incorrectly states Buffett's wish was for people to say 'Man, he was old' upon his corpse. Source s2 quotes Buffett saying: 'When they look at my corpse, they should say, Man, he was old.' The translation omits the conditional 'should', changing the meaning from a desire"
     }
   },
-  "updatedAt": "2026-12-27T15:48:32+00:00"
+  "updatedAt": "2026-12-27T15:49:44+00:00"
 }
