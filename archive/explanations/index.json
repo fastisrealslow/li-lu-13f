@@ -1720,12 +1720,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1%"
     },
     "pabrai-7b7fa2ae604775": {
-      "at": "2026-12-25T12:56:49+00:00",
+      "at": "2026-12-28T20:11:39+00:00",
       "status": "retry",
       "inputHash": "f58250303d97eb5facb233f7c8a0f1454ad019b17d5ae1335c529d052ecb891f",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T12:56:49+00:00",
-      "reason": "ValueError: Bilingual editorial review: Factual error: Source s15 states Ashok solved past papers for '30' years before the 2010 JEE exam, but context implies a gap of weeks between coaching and the exam; '30 years' is likely a transcription error for '30 days' or similar duration. The source text itself contains this contradiction ('spent a whole PT thinking."
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T20:11:39+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text claims Ashok Kumar spent '30 years' reviewing past papers (2010 exam + 30 years of prep), whereas the source states he solved papers for '30 years twice' after a gap between coaching and the 2010 exam, implying a total duration of roughly 60 years or an indefinite repetition over decades, not a single 30"
     },
     "pabrai-6295b96a9b0552": {
       "at": "2026-12-25T19:23:16+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-28T20:07:30+00:00"
+  "updatedAt": "2026-12-28T20:11:39+00:00"
 }
