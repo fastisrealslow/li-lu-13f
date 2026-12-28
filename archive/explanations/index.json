@@ -2572,12 +2572,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states TTI's sales increased 'up 12.4% from 2010', whereas the source (s43) specifies 'up 12.4% from 2010' is correct but implies a comparison to the previous year; however, the phrasing 'from 2010' in the summary might be misinterpreted as a base year rather than a comparative year-over-year"
     },
     "buffett-d128d716ef8cc7": {
-      "at": "2026-12-25T12:01:17+00:00",
+      "at": "2026-12-28T19:37:37+00:00",
       "status": "retry",
       "inputHash": "6811a474c9de6f9e6ed168dd46ee5ffaa3ccf6c2b0fe3ce823e2737dff901e3e",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-28T12:01:17+00:00",
-      "reason": "ValueError: Bilingual editorial review: The content incorrectly attributes specific data points to Buffett without explicit textual support. The text states that when capital was $20 million, a $1 million profit added five percentage points to return; however, the source (s1) only says it 'added five percentage points' without specifying the exact capital amou"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-31T19:37:37+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 67.72"
     },
     "buffett-3eda688cd8a50f": {
       "at": "2026-12-25T19:12:34+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-28T19:37:21+00:00"
+  "updatedAt": "2026-12-28T19:37:37+00:00"
 }
