@@ -492,12 +492,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) states that investors put up $500 for 500 shares at $1 each, but the Chinese summary incorrectly claims '500 shares are sold... raising $500' while implying the remaining 500 shares represent goodwill. The source explicitly says: 'We're going to start our business with 1,000 shares of stock... sell 5"
     },
     "buffett-7177025720de85": {
-      "at": "2026-12-25T01:04:05+00:00",
+      "at": "2026-12-28T07:49:03+00:00",
       "status": "retry",
       "inputHash": "69abb8c8071120fbb3e18b06656133c2bff3deaadf67b3f041f399ae4f5fadcd",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T01:04:05+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states Buffett 'did not characterize it as a catastrophic recession' (evidenceIds: s8), whereas the source text only mentions employment did not fall off a cliff and describes a different climate; there is no explicit claim about avoiding the label 'catastrophic recession'.; The Englis"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T07:49:03+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s6) states operating earnings are 'a little over $8 billion', but the content claims they were 'slightly over $8 billion'. While semantically similar, the content adds an unnecessary adjective ('slightly') not present in the source.; The source text (s6) says stock prices move 'capriciously' and that ove"
     },
     "duan-f6089c3187bde2": {
       "at": "2026-10-18T01:38:43+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-28T07:47:14+00:00"
+  "updatedAt": "2026-12-28T07:49:03+00:00"
 }
