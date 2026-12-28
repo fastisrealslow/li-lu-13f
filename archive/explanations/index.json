@@ -444,12 +444,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (evidence s86) does not contain the claim that Buffett 'elaborated extensively' on AI risks or infrastructure investment; it only records his admission of a mistake and a promise to return later. The content section incorrectly asserts factual inaccuracies regarding the existence of such elaboration, whic"
     },
     "duan-d7212008ca9cb0": {
-      "at": "2026-12-25T12:03:19+00:00",
+      "at": "2026-12-28T19:40:21+00:00",
       "status": "retry",
       "inputHash": "810a3b2f8d5187262731841344f42e605af7008d3c96b30a47d7a05a465596bd",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T12:03:19+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English paragraph incorrectly states NetEase lost '230 million RMB' in 2001; the source (s3) specifies '2.3 billion yuan' (2.3  billion), not 230 million.; The English text claims Duan invested 'two million dollars' in NetEase, but the source (s3) states he invested 'two million US dollars' only after seeing cash flo"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T19:40:21+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 200"
     },
     "greenberg-6ffab78b7040e3": {
       "at": "2026-12-27T16:01:15+00:00",
@@ -582,12 +582,12 @@
       "reason": "ValueError: No audio obtained"
     },
     "pabrai-902245e808126f": {
-      "at": "2026-12-25T12:04:01+00:00",
+      "at": "2026-12-28T19:44:44+00:00",
       "status": "retry",
       "inputHash": "0380768a64240b20e08d0cff333d2d15a7d69f41e9e400dbf4e64f53a93603ea",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-28T12:04:01+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English paragraph contains factual errors regarding the source text: it incorrectly states Eric Schmidt 'left immediately if exceeded' (source says he left at 1 hour 1 minute) and misrepresents Pabrai's rating as 'possibly even lower' when the source explicitly says 'It might be 1 out of 10'.; The English paragraph i"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-31T19:44:44+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of the heading contains a factual error: it translates 'Market Sentiment' as 'Unloved Assets', which misrepresents the original concept. The correct term should be 'Market Sentiment'.; The English text incorrectly states that Buffett's lunch cost '$26 million' when the source (s6) only mentions Pa"
     },
     "vinall-b8757c659b8401": {
       "at": "2026-12-27T15:55:44+00:00",
@@ -614,11 +614,11 @@
       "reason": "ValueError: Unsupported numerical claim: 90%"
     },
     "vinall-29124350f57833": {
-      "at": "2026-12-25T11:57:04+00:00",
+      "at": "2026-12-28T19:34:01+00:00",
       "status": "retry",
       "inputHash": "47994a4cc8c74d2cc15701ff8a19de77c088681d3a426d80011aba881380ab45",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T11:57:04+00:00",
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T19:34:01+00:00",
       "reason": "ValueError: Unsupported numerical claim: 6"
     },
     "lilu-26e7f20245e789": {
@@ -654,12 +654,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text claims '1+1+1+1>1000' and results exceeding '1,000 times', which contradicts the source (s3) stating 'over 1,000' as a result of overlaying models but does not explicitly define the mathematical formula '1+1+1+1>1000'. The source says '1 plus 1 plus 1 plus 1 becomes over 1,000', implying the sum of four "
     },
     "vinall-c919ac8b6b58c4": {
-      "at": "2026-12-25T12:10:35+00:00",
+      "at": "2026-12-28T19:43:19+00:00",
       "status": "retry",
       "inputHash": "5af4c68010fe5d16e180b31a59d9e58951db06672d9fbd70506aed811829e319",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T12:10:35+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s0) states the recording date is 'Thursday, the 22nd of May, 2025', but does not explicitly confirm this day is a Thursday; while likely true in reality, the source itself only provides the date and day name without asserting it as a fact within the ASR transcript. The content section presents this as an"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T19:43:19+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Omaha, Nebraska'; it only says 'Omaha'. Adding the state name is an unwritten addition.; The source text states he visited 'companies' in China; the content claims he visited 'our companies', implying ownership. The source uses a generic plural without specifying ownership or number beyo"
     },
     "buffett-d5e534b6a5c51f": {
       "at": "2026-12-28T07:52:13+00:00",
@@ -678,11 +678,11 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that the 'overlap effect' generates power 'far exceeding the sum of individuals'; it only says 'one plus one becomes 11', which is a specific example, not a general definition of the effect's magnitude.; The source text mentions '30 models' as a hypothetical count ('I am going to"
     },
     "vinall-aa78d92144efef": {
-      "at": "2026-12-25T12:03:36+00:00",
+      "at": "2026-12-28T19:41:38+00:00",
       "status": "retry",
       "inputHash": "8029151633c986717e90f90e687bfeeb1853a16a6225d3a0968b242d3ccb50f0",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T12:03:36+00:00",
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T19:41:38+00:00",
       "reason": "ValueError: Unsupported numerical claim: 12"
     },
     "vinall-7630ddfba8bfe7": {
@@ -1200,12 +1200,12 @@
       "reason": "ValueError: Unsupported numerical claim: 10%"
     },
     "pabrai-81c4cce972a1fc": {
-      "at": "2026-12-25T12:20:39+00:00",
+      "at": "2026-12-28T19:45:10+00:00",
       "status": "retry",
       "inputHash": "c6eb31aace805199b8cb0988f560d250618ac6a1582bbea056c83c915e635f0a",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T12:20:39+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 16%"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T19:45:10+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 3.3"
     },
     "pabrai-1cc8f23bc132e8": {
       "at": "2026-12-28T08:15:08+00:00",
@@ -1240,12 +1240,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Forrest Gump' is incorrect; it should be 'Forrest Gump', not 'Forrest Gump'.; The English translation misidentifies the character: Pabrai compares himself to Forrest Gump (who befriended Charlie Munger), but the text says 'I feel like Forrest Gump... I became friends with Charlie'. The transla"
     },
     "pabrai-a08413f47088be": {
-      "at": "2026-12-25T11:58:03+00:00",
+      "at": "2026-12-28T19:43:07+00:00",
       "status": "retry",
       "inputHash": "e0d728dcf1dbcdc0030a0a94b51d25b84925c064cdfcb68220445c8bb820881a",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T11:58:03+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the source content incorrectly states 'buying Coca-Cola bottles wholesale for five cents and selling them retail for ten cents'. The original text (s1) specifies buying at a nickel (5 cents) and selling at a dime (10 cents), but the phrasing 'bottles' is an unwarranted addition not present in t"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T19:43:07+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s2) states neuron connections grow exponentially from age 11 to 20; the summary incorrectly claims this is when they are 'pruned and solidified' as if that were the primary mechanism of growth in that specific window.; The source text (s3) ends with Shaan asking what Warren was doing, without mentioning "
     },
     "pabrai-96a9fab5d602f9": {
       "at": "2026-12-28T08:22:45+00:00",
@@ -1656,12 +1656,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'Jesse Oven's son' in s2 correctly identifies Jesse Owens (the sprinter) as per the source text's context, though the name spelling matches the source exactly; no correction needed.; The Chinese translation accurately reflects the metaphor about starting a 100-meter dash from the 40-meter line "
     },
     "pabrai-e1be2343625f85": {
-      "at": "2026-12-25T11:56:42+00:00",
+      "at": "2026-12-28T19:34:25+00:00",
       "status": "retry",
       "inputHash": "72da30ea733dbabf2c35378a14ff791a6bf8fd042b7d59ba74938527a3f4bb21",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-28T11:56:42+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 7%"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-31T19:34:25+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the unemployment rate prediction. The source text (s7) states Pabrai predicts unemployment will be between 7%, 8%, or 9% ('I think we will get back to maybe 7, 8, 9% unemployment people a year'), but the translation incorrectly phrases th"
     },
     "pabrai-2ce3d6b3b0941e": {
       "at": "2026-12-26T00:56:43+00:00",
@@ -1776,11 +1776,11 @@
       "reason": "ValueError: Unsupported numerical claim: 1982"
     },
     "vinall-2f7ded18efd67f": {
-      "at": "2026-12-25T12:14:09+00:00",
+      "at": "2026-12-28T19:45:44+00:00",
       "status": "retry",
       "inputHash": "d81aca6d68ee81808c6d7be343561a04d30a30cc30b287e08d0110f0e9ed83fb",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T12:14:09+00:00",
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T19:45:44+00:00",
       "reason": "ValueError: Unsupported numerical claim: 12"
     },
     "pabrai-73536d0821810e": {
@@ -1856,12 +1856,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "pabrai-ebc459cca804c1": {
-      "at": "2026-12-25T12:02:54+00:00",
+      "at": "2026-12-28T19:43:36+00:00",
       "status": "retry",
       "inputHash": "6194868b9b88bd39ec48cff0733bc03f5f3e81e1ed00cfa537560472cfa6d8c2",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-28T12:02:54+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not confirm Einstein as the author of the quote; the speaker explicitly states uncertainty about the origin. The summary's phrasing 'citing the saying... (though noting he is unsure of its origin)' correctly reflects this lack of attribution.; The source states the book was published in 1936 and chec"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-31T19:43:36+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not mention Einstein; Mohnish Pabrai refers to a saying but explicitly states he is 'not sure where he says that', contradicting the claim of citing an alleged Einstein quote.; The source text identifies the speaker as Warren (Buffett), not Arvind. The English transcript shows Alex asking Arvind for "
     },
     "pabrai-c6c00d61fd5d75": {
       "at": "2026-12-25T12:53:04+00:00",
@@ -1928,12 +1928,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states TransTech was founded in 'about 1991' with assets of 'under a hundred thousand savings and credit card bearings'. The content claims the company had 'assets under management of less than one hundred thousand', which is an inaccurate paraphrase; the original refers to savings and credit card ac"
     },
     "vinall-c12bae3cc1e659": {
-      "at": "2026-12-25T12:05:24+00:00",
+      "at": "2026-12-28T19:40:57+00:00",
       "status": "retry",
       "inputHash": "4ca6e3a0857d06c74dde6a50b3aefc28e8ad8b399354f392f613d090278df977",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T12:05:24+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of 'revability' (s4) is non-standard; the source text likely intended 'renewability' or 'resilience', but the ASR output 'Revability' was accepted as a specific term by the author. The editorial note correctly interprets this as resilience/renewability, which is faithful to the context of infrastr"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T19:40:57+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Western issues' or an 'absence of Western issues'; this claim is invented.; The source text does not contain any analysis of 'economic levels' or 'deep economic analysis'; this claim is invented.; The source text does not state that the author 'refrains from addressing' these topics; thi"
     },
     "pabrai-1e956456cad67c": {
       "at": "2026-12-25T12:10:22+00:00",
@@ -2234,12 +2234,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states Buffett and Munger were 'unashamed about replicating such financial expansion publicly even on unfavorable days', contradicting the Chinese source which says they are 'not the least bit shy' (meaning not shy at all) but the context implies they do NOT think of Berkshire as a bacterium,"
     },
     "hawkins-07ba7351c5c8c9": {
-      "at": "2026-12-25T12:01:17+00:00",
+      "at": "2026-12-28T19:45:50+00:00",
       "status": "retry",
       "inputHash": "28f771b0e61a10ef0244a7223b6669523c73b870af745ae71f6edbbd8c140f94",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T12:01:17+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English paragraph incorrectly attributes the 'Business, People, Price' framework to Mason Hawkins; the source text (s14) states this is 'Most people listening now' who use it, while Hawkins only mentions familiarity with Comcast's assets and people.; The English paragraph claims the cable division's value comes from "
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T19:45:50+00:00",
+      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "buffett-a281a253c85fdf": {
       "at": "2026-12-26T07:06:33+00:00",
@@ -2250,20 +2250,20 @@
       "reason": "ValueError: Bilingual editorial review: The proverb translation 'you only know who's been swimming naked when the tide goes out' is a literal word-for-word translation of the Chinese idiom 'tidal recession reveals naked swimmers', but it fails to convey the intended meaning. The correct English equivalent should be 'When the tide goes out, you learn who's been"
     },
     "buffett-7a7be582d1415f": {
-      "at": "2026-12-25T11:59:09+00:00",
+      "at": "2026-12-28T19:34:45+00:00",
       "status": "retry",
       "inputHash": "b4f8dd2b997fdb01cc1f5ea07a5414693e325b0b74761b1d1ccb0c4f255d8593",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T11:59:09+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states that float 'belongs to the company but is not owned by it,' which contradicts the source's definition ('money we hold but don't own').; The English text misattributes the specific growth rate figures (25.6% vs 24.2%) and year-over-year percentages (70.3% vs 33.5%) to the wrong segments"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T19:34:45+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'GEICO's underwriting gain' as a specific reason for the 1997 operating earnings being better than anticipated; it only states GEICO was flying and its gain was above expectations generally.; The source text does not explicitly state that Berkshire's insurance business has been a 'huge wi"
     },
     "akre-409d580b78682d": {
-      "at": "2026-12-25T11:55:50+00:00",
+      "at": "2026-12-28T19:33:28+00:00",
       "status": "retry",
       "inputHash": "36e267ef9ae8eef66d883fce2d4faaf9b3f9d8bdb4a9b57c924ba70cf4c8a1b4",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-28T11:55:50+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that Chuck Akre defines reinvestment as 'retaining cash for value creation' in those exact words; it describes the concept and attributes the definition to him implicitly. The phrasing 'retaining cash for value creation' is a paraphrase, not a direct quote or explicit definition "
+      "failures": 16,
+      "nextAttemptAt": "2026-12-31T19:33:28+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that 'dividends cannot generate further growth'; it only contrasts reinvestment with dividends. The claim that dividends 'cannot generate further growth' is an unwritten inference not directly supported by the provided evidence.; The phrase 'initiates a cycle of value creation' i"
     },
     "buffett-c2573b3eeb21ad": {
       "at": "2026-12-26T01:19:40+00:00",
@@ -2348,12 +2348,12 @@
       "reason": "ValueError: No audio obtained"
     },
     "buffett-73e9bc446eaf23": {
-      "at": "2026-12-25T12:07:33+00:00",
+      "at": "2026-12-28T19:41:14+00:00",
       "status": "retry",
       "inputHash": "bce2170bf871470c790a799157404d3f93b86c1e19135cd8d675c683ac53b52b",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T12:07:33+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states that 'Berkshire's reported net earnings match its GAAP audited total' while simultaneously claiming the presentation is flawed under GAAP. Source s3 clarifies that the *total* net earnings shown are identical to GAAP totals, but the *presentation method* (excluding goodwill amortizatio"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T19:41:14+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 327,048"
     },
     "buffett-370a78e78c73ea": {
       "at": "2026-12-27T21:14:57+00:00",
@@ -2516,12 +2516,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states LTV's book value as $652 million; source s1 says $652 million for LTV and $397 million for Baldwin-United, but the text implies both are counterexamples without clearly distinguishing them as separate entities with distinct values. However, this is a minor phrasing issue rather than a "
     },
     "buffett-3f57382d485003": {
-      "at": "2026-12-25T11:56:04+00:00",
+      "at": "2026-12-28T19:39:44+00:00",
       "status": "retry",
       "inputHash": "352f7c6df7ba949ff9af50423f888fbb7ea19c0daeb99bc5de4678868204aa9f",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T11:56:04+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 5.5%"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T19:39:44+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 23.8%"
     },
     "buffett-a8cc7c4a7e73c5": {
       "at": "2026-12-27T20:06:59+00:00",
@@ -2556,11 +2556,11 @@
       "reason": "ValueError: Copied source passage"
     },
     "webb-0ba17a64cdb8de": {
-      "at": "2026-12-25T11:56:08+00:00",
+      "at": "2026-12-28T19:33:54+00:00",
       "status": "retry",
       "inputHash": "0001c12e5e95f69b91beb74f161aa40226e07ebc2f9b8c81554f739975f92478",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-28T11:56:08+00:00",
+      "failures": 16,
+      "nextAttemptAt": "2026-12-31T19:33:54+00:00",
       "reason": "ValueError: Unsupported numerical claim: 2"
     },
     "buffett-9169b59ba08b0c": {
@@ -2572,12 +2572,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states TTI's sales increased 'up 12.4% from 2010', whereas the source (s43) specifies 'up 12.4% from 2010' is correct but implies a comparison to the previous year; however, the phrasing 'from 2010' in the summary might be misinterpreted as a base year rather than a comparative year-over-year"
     },
     "buffett-d128d716ef8cc7": {
-      "at": "2026-12-25T12:01:17+00:00",
+      "at": "2026-12-28T19:37:37+00:00",
       "status": "retry",
       "inputHash": "6811a474c9de6f9e6ed168dd46ee5ffaa3ccf6c2b0fe3ce823e2737dff901e3e",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-28T12:01:17+00:00",
-      "reason": "ValueError: Bilingual editorial review: The content incorrectly attributes specific data points to Buffett without explicit textual support. The text states that when capital was $20 million, a $1 million profit added five percentage points to return; however, the source (s1) only says it 'added five percentage points' without specifying the exact capital amou"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-31T19:37:37+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 67.72"
     },
     "buffett-3eda688cd8a50f": {
       "at": "2026-12-25T19:12:34+00:00",
@@ -2636,12 +2636,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of the heading 'Inherent Limitations of Macro-Forecasting and Randomness' is accurate but slightly redundant; the source text does not explicitly use the phrase 'inherent limitations,' though the concept is implied by the argument against absolute certainty.; The English paraphrase in the content "
     },
     "mclemore-a9cd8c7a92e47d": {
-      "at": "2026-12-25T12:05:48+00:00",
+      "at": "2026-12-28T19:35:47+00:00",
       "status": "retry",
       "inputHash": "5122a46ce25a5f88ab7705a0d6e9d8f2383163deed8c5aefcd5c811c014fad9c",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T12:05:48+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 6"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T19:35:47+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 7"
     },
     "marks-93eb0a116a164b": {
       "at": "2026-12-26T00:54:22+00:00",
@@ -2969,12 +2969,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the content section incorrectly attributes the phrase 'cash for clunkers' to Howard Marks. The source text (s7) mentions this program only as a rhetorical question ('What would 2009 auto sales have been without...?'), implying it was an external factor, not necessarily something Marks is advoca"
     },
     "marks-43a83bc1418080": {
-      "at": "2026-12-25T12:05:47+00:00",
+      "at": "2026-12-28T19:40:35+00:00",
       "status": "retry",
       "inputHash": "c5911e39dcc24cef0faa8de8cd007bca9d18c05206afed52469ea55af8982f21",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-28T12:05:47+00:00",
-      "reason": "ValueError: Bilingual editorial review: The content incorrectly attributes a specific definition of scarcity to 'Macroeconomics Principles' by Rittenberg and Tregarthen; the provided source (s3) only states the definition without citing this book.; The text claims Howard Marks did not apply the theory to investment strategies, yet his title is 'Economic Realit"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-31T19:40:35+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the quote about 'unlimited wants colliding with limited resources' to Howard Marks. The source (s3) explicitly cites this as a paraphrase from 'Macroeconomics Principles' by Libby Rittenberg and Tim Tregarthen.; The English text makes the same error, attributing the scarcity defini"
     },
     "marks-37b489c9444212": {
       "at": "2026-12-26T01:46:21+00:00",
@@ -2993,11 +2993,11 @@
       "reason": "ValueError: Bilingual editorial review: The English translation of 'bargain-basement prices' (s17) is accurate to the source text's metaphor; no correction needed.; The paraphrase correctly attributes the view to Howard Marks and accurately reflects the causal chain described in s9 regarding risk aversion, interest rates, and capital scarcity.; The summary fai"
     },
     "marks-8271b6ed8c1a05": {
-      "at": "2026-12-25T12:07:23+00:00",
+      "at": "2026-12-28T19:47:44+00:00",
       "status": "retry",
       "inputHash": "acbc23e8b0dfd58b321deb7bbac1b736dc41264d04aaf3746fdc8b62a793e22e",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-28T12:07:23+00:00",
+      "failures": 16,
+      "nextAttemptAt": "2026-12-31T19:47:44+00:00",
       "reason": "ValueError: Unsupported numerical claim: 2"
     },
     "marks-827f8ac1bdac2c": {
@@ -3065,19 +3065,19 @@
       "reason": "ValueError: Unsupported numerical claim: 18"
     },
     "marks-3becefd0c7c602": {
-      "at": "2026-12-25T11:59:29+00:00",
+      "at": "2026-12-28T19:34:22+00:00",
       "status": "retry",
       "inputHash": "2a10602fa1da6133dac99eb31ff4a4c39b48781f61443cdf9bfa66b26b43a469",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-28T11:59:29+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 30%"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-31T19:34:22+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 47%"
     },
     "marks-ee290d45ce93e1": {
-      "at": "2026-12-25T12:09:28+00:00",
+      "at": "2026-12-28T19:45:05+00:00",
       "status": "retry",
       "inputHash": "3dede5fec012b746c3088bf496da6b60547b1ba07ec49e4c4847b279d9a35108",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-28T12:09:28+00:00",
+      "failures": 16,
+      "nextAttemptAt": "2026-12-31T19:45:05+00:00",
       "reason": "ValueError: Unsupported numerical claim: 20"
     },
     "marks-65169a554c4158": {
@@ -3233,11 +3233,11 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states that Howard Marks initially suggested depositing the money, then realized it would lose value, and consequently advised against putting it in the bank. The source (s5) shows the exact opposite: Marks first said 'Put it in the bank', then upon realizing the negative rate implication ('l"
     },
     "marks-a8162651bb160c": {
-      "at": "2026-12-25T12:03:53+00:00",
+      "at": "2026-12-28T19:39:00+00:00",
       "status": "retry",
       "inputHash": "bfc42d192d872273d32a6560ce2f702fb703641f052308fe54e6beb906f504ab",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-28T12:03:53+00:00",
+      "failures": 16,
+      "nextAttemptAt": "2026-12-31T19:39:00+00:00",
       "reason": "ValueError: Copied source passage"
     },
     "mclemore-aef9e9f4818acd": {
@@ -3409,12 +3409,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "marks-30e00062105852": {
-      "at": "2026-12-25T12:16:16+00:00",
+      "at": "2026-12-28T19:46:29+00:00",
       "status": "retry",
       "inputHash": "10c0dae83e3602ee404ee0e2c6ebbf3ee2106b313c4f8a05120743e3cf35b642",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-28T12:16:16+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text claims the recovery 'accelerating rather than decelerating' ( accelerating rather than decelerating), but source s3 states it is 'chugging along' and implies steady progress without specifying acceleration. The phrase 'worldwide growth is now accelerating' adds a dynamic not explicitly supported by 'join"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-31T19:46:29+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese translation incorrectly attributes the quote 'Howard Marks says it's time to get out' as a direct report of what Marks said; the source text states this was reported by a TV commentator, not Marks himself. The translation presents it as if Marks made the statement.; The Chinese translation adds interpretive p"
     },
     "marks-3048a0b4c05905": {
       "at": "2026-12-25T12:19:58+00:00",
@@ -4617,12 +4617,12 @@
       "reason": "ValueError: Bilingual editorial review: The section contains a meta-commentary on validation feedback ('addressing the validation feedback... this section's interpretation "
     },
     "greenblatt-11a476109fb052": {
-      "at": "2026-12-25T11:58:13+00:00",
+      "at": "2026-12-28T19:37:21+00:00",
       "status": "retry",
       "inputHash": "11b5980f86175d1a6a0e2fc7c61ad4b90a0fafb7db4dff86a099c7403d96bd07",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T11:58:13+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English content misrepresents the source by claiming Greenblatt 'argues' a fundamental difference in how investors view issues; the ASR only states he 'thought' long-term investors have a different way of looking at things (s7), which is presented as his personal observation, not a general argument.; The English cont"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T19:37:21+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English content incorrectly states Joel Greenblatt is discussing 'structural capitalist problems such as inequality and systemic flaws'. The transcript (s8) mentions 'certain problems with capitalism and inequality' but does not use the specific phrase 'systemic flaws', which is an editorial interpretation not presen"
     },
     "greenblatt-fa1bc818776c75": {
       "at": "2026-12-27T15:53:36+00:00",
@@ -4641,11 +4641,11 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes Warren Buffett's learning of the balance sheet method to Columbia University; the source states Buffett was a student of Ben Graham at Columbia, but does not explicitly state Buffett learned the method *at* Columbia as the primary location for Akre's claim, and more critically, the"
     },
     "berkowitz-7aacda9994cc0c": {
-      "at": "2026-12-25T19:22:25+00:00",
+      "at": "2026-12-28T19:40:35+00:00",
       "status": "retry",
       "inputHash": "7d8a2e2629f6bcaa257d638a062459f24201354dd1c5420697f0d3e2b4cb1eca",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T19:22:25+00:00",
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T19:40:35+00:00",
       "reason": "ValueError: Unsupported numerical claim: 12"
     },
     "berkowitz-5e514b72ec1a07": {
@@ -4718,12 +4718,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "lilu-49cd89506a8f58": {
-      "at": "2026-12-25T12:02:06+00:00",
+      "at": "2026-12-28T19:37:05+00:00",
       "status": "retry",
       "inputHash": "7187a7c61a1f60b8ffe081c1285b25535e2b84c79f2ac4cc3d58ca3fc231613a",
-      "failures": 12,
-      "nextAttemptAt": "2026-12-28T12:02:06+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the timeline: it states Li Lu did nothing else for 'twenty-five or twenty-six years' after buying his first stock, whereas the source text (s4) explicitly says he has never done anything else for the past '25 or 26 years', implying the du"
+      "failures": 13,
+      "nextAttemptAt": "2026-12-31T19:37:05+00:00",
+      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "lilu-125203fafce23f": {
       "at": "2026-12-26T00:43:55+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-28T08:39:00+00:00"
+  "updatedAt": "2026-12-28T19:47:44+00:00"
 }
