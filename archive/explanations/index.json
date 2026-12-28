@@ -3409,12 +3409,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "marks-30e00062105852": {
-      "at": "2026-12-25T12:16:16+00:00",
+      "at": "2026-12-28T19:46:29+00:00",
       "status": "retry",
       "inputHash": "10c0dae83e3602ee404ee0e2c6ebbf3ee2106b313c4f8a05120743e3cf35b642",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-28T12:16:16+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text claims the recovery 'accelerating rather than decelerating' ( accelerating rather than decelerating), but source s3 states it is 'chugging along' and implies steady progress without specifying acceleration. The phrase 'worldwide growth is now accelerating' adds a dynamic not explicitly supported by 'join"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-31T19:46:29+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese translation incorrectly attributes the quote 'Howard Marks says it's time to get out' as a direct report of what Marks said; the source text states this was reported by a TV commentator, not Marks himself. The translation presents it as if Marks made the statement.; The Chinese translation adds interpretive p"
     },
     "marks-3048a0b4c05905": {
       "at": "2026-12-25T12:19:58+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-28T19:45:50+00:00"
+  "updatedAt": "2026-12-28T19:46:29+00:00"
 }
