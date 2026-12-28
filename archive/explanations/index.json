@@ -1928,12 +1928,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states TransTech was founded in 'about 1991' with assets of 'under a hundred thousand savings and credit card bearings'. The content claims the company had 'assets under management of less than one hundred thousand', which is an inaccurate paraphrase; the original refers to savings and credit card ac"
     },
     "vinall-c12bae3cc1e659": {
-      "at": "2026-12-25T12:05:24+00:00",
+      "at": "2026-12-28T19:40:57+00:00",
       "status": "retry",
       "inputHash": "4ca6e3a0857d06c74dde6a50b3aefc28e8ad8b399354f392f613d090278df977",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T12:05:24+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of 'revability' (s4) is non-standard; the source text likely intended 'renewability' or 'resilience', but the ASR output 'Revability' was accepted as a specific term by the author. The editorial note correctly interprets this as resilience/renewability, which is faithful to the context of infrastr"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T19:40:57+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Western issues' or an 'absence of Western issues'; this claim is invented.; The source text does not contain any analysis of 'economic levels' or 'deep economic analysis'; this claim is invented.; The source text does not state that the author 'refrains from addressing' these topics; thi"
     },
     "pabrai-1e956456cad67c": {
       "at": "2026-12-25T12:10:22+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-28T19:40:35+00:00"
+  "updatedAt": "2026-12-28T19:40:57+00:00"
 }
