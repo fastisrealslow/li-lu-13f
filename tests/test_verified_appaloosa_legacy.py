@@ -73,3 +73,74 @@ class VerifiedAppaloosaLegacyTests(unittest.TestCase):
             self.assertIn('sourceCorrection', d['history']['filing_sources'][quarter]['sourceReconciliation'])
         self.assertEqual(d['history']['coverage']['missingQuarters'], [])
         self.assertEqual(d['history']['holdings']['2010 Q4'], [])
+
+class VerifiedAppaloosa1999Q4Tests(unittest.TestCase):
+    def test_exact_source_rows_and_reconciliation(self):
+        raw = (FIXTURES / 'appaloosa-1999-q4.txt').read_bytes()
+        rows = parse_legacy(raw)
+        expected = [
+            ('Beverly Enterprises Inc.', 'COM NEW', '087851309', 10019, 2290000),
+            ('C.I.T. Group Inc.', 'CL A', '125577106', 66544, 3150000),
+            ('CK Witco Corp.', 'COM', '12562C108', 10994, 822000),
+            ('Grand Union Co.', 'COM', '386532402', 18174, 1889400),
+            ('Great Atlantic & Pacific', 'COM', '390064103', 2648, 95000),
+            ('Inamed Corp.', 'COM', '453235103', 191585, 5458256),
+            ('Korea Telecom Corp.', 'SPONSORED ADR', '50063P103', 12281, 164300),
+            ('Mentor Corp.', 'COM', '587188103', 9553, 370120),
+            ('Mesabi Trust UBI', 'CFT BEN IN', '590672101', 1539, 502500),
+            ('Noble Affiliates Inc.', 'COM', '654894104', 8373, 390600),
+            ('Ocean Energy Inc.', 'COM NEW', '67481E106', 15829, 2042500),
+            ('Pepsi Bottling Group Inc.', 'COM', '713409100', 15734, 950000),
+            ('Quantum corp.-Hard Disk', 'COM HDDG', '747906303', 7527, 1085000),
+            ('Republic Services Inc.', 'COM', '760759100', 6056, 425000),
+            ('Snyder Communications Inc.', 'COM', '832914105', 13642, 708700),
+            ('Tenet Healthcare Corp.', 'COM', '88033G100', 32783, 1395000),
+            ('Ventas Inc.', 'COM', '92276F100', 9475, 2262800),
+            ('Vitro SA ADR', 'SPONS ADR', '928502301', 6600, 1200000),
+            ('Waste Management Inc.', 'COM', '94106L109', 86367, 5025000),
+        ]
+        self.assertEqual([(x['name'], x['cls'], x['cusip'], x['value'], x['shares']) for x in rows],
+                         [(n, c, cusip, v * 1000, q) for n, c, cusip, v, q in expected])
+        self.assertEqual(rows.reconciliation['reportedEntries'], 19)
+        self.assertEqual(rows.reconciliation['reportedValue'], 525725788)
+        self.assertEqual(rows.reconciliation['tableValue'], 525723000)
+        self.assertEqual(rows.reconciliation['difference'], -2788)
+        self.assertEqual(rows.reconciliation['status'], 'reconciled')
+        self.assertEqual(rows.reconciliation['sourceCorrection']['identifierCorrections'][0]['rawCusip'], '747906204')
+
+    def test_refuses_unattested_change_even_if_table_total_unchanged(self):
+        raw = (FIXTURES / 'appaloosa-1999-q4.txt').read_bytes()
+        for old, new in [
+            (b'0001006438\n', b'0001006439\n'),
+            (b'525,725,788', b'525,725,789'),
+            (b'12/31/99', b'09/30/99'),
+            (b'747906204', b'747906205'),
+            (b'1,085,000', b'1,085,001'),
+            (b'50063P103', b'50063P104'),
+            (b'Quantum corp.-Hard Disk', b'Quantum corp.-Solid Disk'),
+        ]:
+            with self.subTest(old=old):
+                self.assertIn(old, raw)
+                with self.assertRaises(ValueError):
+                    parse_legacy(raw.replace(old, new), retain_source_discrepancies=True)
+
+    def test_backfill_retains_reported_cover_and_security_identity(self):
+        import fetch_13f_all as fetch
+        from unittest.mock import patch
+        filing = {'accession': '000100643800000005', 'accessionDashed': '0001006438-00-000005',
+                  'reportDate': '1999-12-31', 'filingDate': '2000-02-10'}
+        raw = (FIXTURES / 'appaloosa-1999-q4.txt').read_bytes()
+        d = {'history': {'quarters': ['1999 Q3','2000 Q1'], 'values': [100,200],
+                         'holdings': {'1999 Q3': [], '2000 Q1': []}}}
+        with patch.object(fetch, 'find_info_table_xml', return_value='/Archives/0001006438-00-000005.txt'), \
+             patch.object(fetch, 'sec_fetch', return_value=raw), \
+             patch('audit_13f_history.discover_restatements', return_value={}):
+            fetch.backfill_history_gaps('1006438', d, [filing])
+        q = d['history']['holdings']['1999 Q4']
+        self.assertEqual(len(q), 19)
+        self.assertEqual(sum(x['value'] for x in q), 525723000)
+        self.assertIn('747906303', [x['cusip'] for x in q])
+        self.assertNotIn('747906204', [x['cusip'] for x in q])
+        rec = d['history']['filing_sources']['1999 Q4']['sourceReconciliation']
+        self.assertEqual(rec['difference'], -2788)
+        self.assertEqual(rec['reportedValue'], 525725788)
