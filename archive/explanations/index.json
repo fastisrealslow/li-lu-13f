@@ -654,12 +654,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text claims '1+1+1+1>1000' and results exceeding '1,000 times', which contradicts the source (s3) stating 'over 1,000' as a result of overlaying models but does not explicitly define the mathematical formula '1+1+1+1>1000'. The source says '1 plus 1 plus 1 plus 1 becomes over 1,000', implying the sum of four "
     },
     "vinall-c919ac8b6b58c4": {
-      "at": "2026-12-25T12:10:35+00:00",
+      "at": "2026-12-28T19:43:19+00:00",
       "status": "retry",
       "inputHash": "5af4c68010fe5d16e180b31a59d9e58951db06672d9fbd70506aed811829e319",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T12:10:35+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s0) states the recording date is 'Thursday, the 22nd of May, 2025', but does not explicitly confirm this day is a Thursday; while likely true in reality, the source itself only provides the date and day name without asserting it as a fact within the ASR transcript. The content section presents this as an"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T19:43:19+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Omaha, Nebraska'; it only says 'Omaha'. Adding the state name is an unwritten addition.; The source text states he visited 'companies' in China; the content claims he visited 'our companies', implying ownership. The source uses a generic plural without specifying ownership or number beyo"
     },
     "buffett-d5e534b6a5c51f": {
       "at": "2026-12-28T07:52:13+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-28T19:43:07+00:00"
+  "updatedAt": "2026-12-28T19:43:19+00:00"
 }
