@@ -1752,12 +1752,12 @@
       "reason": "JSONDecodeError: Expecting ',' delimiter: line 2 column 1070 (char 1071)"
     },
     "pabrai-87529cf106b12a": {
-      "at": "2026-12-25T12:41:45+00:00",
+      "at": "2026-12-28T20:23:58+00:00",
       "status": "retry",
       "inputHash": "ac633bc3786100b500ba0893eb8ed436234930d450cee71e509dc3ba9f588c83",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-28T12:41:45+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of the evidence text is missing; only the Chinese paragraph is present in the source JSON.; The content section incorrectly claims Pabrai discussed 'founder cognitive biases' as a direct concept. The source text (s4) discusses risk minimization strategies and startup categories but does not explic"
+      "failures": 16,
+      "nextAttemptAt": "2026-12-31T20:23:58+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (evidence s4) does not mention 'four exceptionally gifted entrepreneurs' or that the stash comes from a startup founded by 'one of them who is a very gifted chemist'; it states there are four people in the startup and one is a gifted chemist, but the phrasing implies the founder is the chemist, not that s"
     },
     "pabrai-669ee549324b11": {
       "at": "2026-12-27T20:27:31+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-28T20:19:21+00:00"
+  "updatedAt": "2026-12-28T20:23:58+00:00"
 }
