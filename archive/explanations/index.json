@@ -1872,12 +1872,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'over $1 billion in assets' for Pabrai's fund; source s0 says 'more than half a billion dollars'.; The Chinese text claims the foundation was co-founded with his wife Harina, but source s0 only mentions her name without stating she co-founded it.; The English text refers to figures lik"
     },
     "pabrai-9a0eba26aa2ca1": {
-      "at": "2026-12-25T19:11:43+00:00",
+      "at": "2026-12-28T20:24:15+00:00",
       "status": "retry",
       "inputHash": "64459bc9da3b1aabb44389afedb829c01c8b04c434c3a0ea9f5e54c3fedbbfff",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T19:11:43+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Satyam Computers' as the largest portion of the Indian allocation; it states Satyam was approximately half of the pie (50%), while the other three investments were split between two courier companies ($13,000 total) and a broker ($1,500). The summary incorrectly implies Satyam was the on"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T20:24:15+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly states Pabrai invested $1,500 in a broker where Goldman Sachs held a **20%** stake. The source text (s3) explicitly says Goldman Sachs took a **20% stake** in the courier companies (Blue Dart and Skypack), not the broker. The $1,500 investment was in the broker"
     },
     "pabrai-59f6d87e592581": {
       "at": "2026-12-26T07:12:55+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-28T20:23:58+00:00"
+  "updatedAt": "2026-12-28T20:24:15+00:00"
 }
