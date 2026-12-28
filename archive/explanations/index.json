@@ -444,12 +444,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (evidence s86) does not contain the claim that Buffett 'elaborated extensively' on AI risks or infrastructure investment; it only records his admission of a mistake and a promise to return later. The content section incorrectly asserts factual inaccuracies regarding the existence of such elaboration, whic"
     },
     "duan-d7212008ca9cb0": {
-      "at": "2026-12-25T12:03:19+00:00",
+      "at": "2026-12-28T19:40:21+00:00",
       "status": "retry",
       "inputHash": "810a3b2f8d5187262731841344f42e605af7008d3c96b30a47d7a05a465596bd",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T12:03:19+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English paragraph incorrectly states NetEase lost '230 million RMB' in 2001; the source (s3) specifies '2.3 billion yuan' (2.3  billion), not 230 million.; The English text claims Duan invested 'two million dollars' in NetEase, but the source (s3) states he invested 'two million US dollars' only after seeing cash flo"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T19:40:21+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 200"
     },
     "greenberg-6ffab78b7040e3": {
       "at": "2026-12-27T16:01:15+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-28T19:39:44+00:00"
+  "updatedAt": "2026-12-28T19:40:21+00:00"
 }
