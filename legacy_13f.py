@@ -3,6 +3,7 @@
 Legacy forms report values in thousands. Both the unconsolidated entry count
 and declared value total must reconcile before a table can enter history.
 """
+import hashlib
 import re
 from decimal import Decimal
 from bs4 import BeautifulSoup
@@ -272,8 +273,56 @@ _APPALOOSA_2010 = {
 }
 
 
+def verified_appaloosa_1999_q4(source, header):
+    if hashlib.sha256(source.encode("utf-8")).hexdigest() != (
+        "cf6955a6b1e72649c31fc4ba88b25a70b43b4303d3f494b921229a36fafeb754"
+    ):
+        raise ValueError("Verified Appaloosa 1999 Q4 source changed")
+    if not (
+        "</SEC-HEADER>" in source
+        and re.search(r"^[ \t]*CENTRAL INDEX KEY:[ \t]*0*1006438[ \t]*$", header, re.M)
+        and re.search(r"^CONFORMED PERIOD OF REPORT:[ \t]*19991231[ \t]*$", header, re.M)
+        and re.search(r"^CONFORMED SUBMISSION TYPE:[ \t]*13F-HR[ \t]*$", header, re.M)
+        and re.search(r"^[ \t]*SEC FILE NUMBER:[ \t]*028-05908[ \t]*$", header, re.M)
+        and "Report for the Calendar Year or Quarter Ended: 12/31/99" in source
+    ):
+        raise ValueError("Verified Appaloosa 1999 Q4 header identity changed")
+    raw_quantum = "Quantum corp.-Hard Disk COM HDDG\t747906204\t7,527\t \t1,085,000 \tx 1,085,000"
+    new_quantum = raw_quantum.replace(
+        "Hard Disk COM HDDG\t747906204", "Hard Disk  COM HDDG\t747906303"
+    )
+    raw_korea = "Korea Telecom Corp. SP ADR\tSPONSORED ADR \t50063P103\t12,281\t164,300 \t\t 164,300"
+    new_korea = raw_korea.replace("Corp. SP ADR\t", "Corp.\t")
+    if source.count(raw_quantum) != 1 or source.count(raw_korea) != 1:
+        raise ValueError("Verified Appaloosa 1999 Q4 rows changed or ambiguous")
+    return source.replace(raw_quantum, new_quantum).replace(raw_korea, new_korea), {
+        "accession": "0001006438-00-000005",
+        "reportedEntries": 19,
+        "reportedValue": 525725788,
+        "expectedTableValue": 525723000,
+        "coverValueUnit": "USD",
+        "tableValueUnit": "USD_thousands",
+        "sourceDigest": "cf6955a6b1e72649c31fc4ba88b25a70b43b4303d3f494b921229a36fafeb754",
+        "identifierCorrections": [{
+            "issuer": "Quantum corp.-Hard Disk", "class": "COM HDDG",
+            "rawCusip": "747906204", "cusip": "747906303",
+            "evidence": "https://www.sec.gov/divisions/investment/13f/13flist1999q4.pdf#page=240",
+        }],
+        "rowNormalizations": [{
+            "rawIssuer": "Korea Telecom Corp. SP ADR", "issuer": "Korea Telecom Corp.",
+            "class": "SPONSORED ADR", "cusip": "50063P103",
+            "evidence": "https://www.sec.gov/divisions/investment/13f/13flist1999q4.pdf#page=166",
+        }],
+    }
+
+
 def verified_legacy_source_fix(source, header):
     accession = re.search(r"^ACCESSION NUMBER:[ \t]*(\S+)[ \t]*\r?$", header, re.M)
+    # The 1999 Q4 original also uses dollars on its cover, but the
+    # HDDG tracking stock was printed with the DSSG tracking stock's CUSIP.
+    # Bind this correction to the independently checked, exact SEC original.
+    if accession and accession[1] == "0001006438-00-000005":
+        return verified_appaloosa_1999_q4(source, header)
     record = _APPALOOSA_2010.get(accession[1]) if accession else None
     if not record:
         return source, None
