@@ -4686,12 +4686,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the $215 million estimate to 'Samantha McLemore' as if it were her personal forecast; however, the source states this was 'Our initial full-year estimate,' implying a team or firm-level projection rather than an individual one. While not a factual error in identity (she is still th"
     },
     "vinall-9841a594da96d9": {
-      "at": "2026-12-25T12:11:00+00:00",
+      "at": "2026-12-28T19:48:31+00:00",
       "status": "retry",
       "inputHash": "904d036646eb217f3ee2cfb7cf2fa881c5d17b20ad25dcdec5a8a7df88bb4a83",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T12:11:00+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 17,
+      "nextAttemptAt": "2026-12-31T19:48:31+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English title 'Rob's 2026 Postcard from China' does not match the ASR text which states the postcard is titled 'Rob's 2026 postcard from China' (missing 's').; The Chinese heading claims the shift occurred in 'Chinese Public Perception of AI', whereas the source (s0, s1) explicitly describes a shift in 'Western perce"
     },
     "marks-3582a029e7c200": {
       "at": "2026-12-27T19:59:27+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-28T19:47:44+00:00"
+  "updatedAt": "2026-12-28T19:48:31+00:00"
 }
