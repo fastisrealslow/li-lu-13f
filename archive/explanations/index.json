@@ -2660,12 +2660,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the content section contains a factual error: it states 'reciprocal tariffs are unlikely to produce positive net effects' whereas the source text (s8) says they are 'unlikely to accomplish anything positive on balance'. The phrase 'positive net effects' implies a net gain, which contradicts the"
     },
     "marks-bee01f7fefbaee": {
-      "at": "2026-12-25T12:12:12+00:00",
+      "at": "2026-12-29T02:34:10+00:00",
       "status": "retry",
       "inputHash": "6dd9da60809e39709c13e2eefad5cc4b015784f7627c46c27e9315488171fc4a",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T12:12:12+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the content section misquotes Howard Marks' September memo title as 'Shall We Repeal the Laws of Economics?' when the source text (s0) explicitly states it is titled 'Shall We Repeal the Laws of Economics?'. While this appears identical, the Chinese heading provided ('《<u>we</u> should repeal.."
+      "failures": 17,
+      "nextAttemptAt": "2027-01-01T02:34:10+00:00",
+      "reason": "ValueError: Bilingual editorial review: The content claims Howard Marks wrote a memo titled 'Shall We Repeal the Laws of Economics?' on June 18, 2025. However, the source text (s0) only states he wrote a memo titled 'Shall We Repeal the Laws of Economics?' in 'Last September' relative to the PDF date of June 18, 2025, which implies the memo was written in Sept"
     },
     "marks-634492e880737b": {
       "at": "2026-12-25T19:25:29+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-29T02:33:43+00:00"
+  "updatedAt": "2026-12-29T02:34:10+00:00"
 }
