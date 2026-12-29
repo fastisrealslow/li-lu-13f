@@ -646,12 +646,12 @@
       "reason": "ValueError: Bilingual editorial review: The provided content claims a 'fundamental misalignment' between evidence and the section title, asserting that the topic is entirely unrelated to shareholder return policies.; This assertion contradicts the source material's actual context: while the specific quotes (s193-s196) discuss political donations, they are part"
     },
     "pabrai-80ac2772f94ba4": {
-      "at": "2026-12-25T20:12:19+00:00",
+      "at": "2026-12-29T03:48:44+00:00",
       "status": "retry",
       "inputHash": "13aa1ee6f43a048e56b259cfed50f497bc0e8337defe223690e99ece6d519885",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T20:12:19+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text claims '1+1+1+1>1000' and results exceeding '1,000 times', which contradicts the source (s3) stating 'over 1,000' as a result of overlaying models but does not explicitly define the mathematical formula '1+1+1+1>1000'. The source says '1 plus 1 plus 1 plus 1 becomes over 1,000', implying the sum of four "
+      "failures": 17,
+      "nextAttemptAt": "2027-01-01T03:48:44+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the '20-punch card' metaphor to Pabrai; it is actually attributed to Buffett in the source (s5), yet the Chinese translation states 'Pabrai uses Buffett's metaphor', which is factually accurate but the English section implies Pabrai is the primary speaker of this specific analogy w"
     },
     "vinall-c919ac8b6b58c4": {
       "at": "2026-12-28T19:43:19+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-29T03:48:00+00:00"
+  "updatedAt": "2026-12-29T03:48:44+00:00"
 }
