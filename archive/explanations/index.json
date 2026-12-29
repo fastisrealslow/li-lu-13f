@@ -3425,12 +3425,12 @@
       "reason": "ValueError: Bilingual editorial review: The English paraphrase incorrectly attributes the quote to Bill Sharpe as 'It's dangerous... to think of risk as a number', whereas the source text presents this as Marks' own summary or thought ('As Bill Sharpe put it to me recently...') rather than a direct quotation from Sharpe. The actual quote attributed to Keynes i"
     },
     "mclemore-d16097db687c13": {
-      "at": "2026-12-25T12:28:54+00:00",
+      "at": "2026-12-29T02:20:53+00:00",
       "status": "retry",
       "inputHash": "2631f7e7490bf65d3cec016fce2ba6c048127e005c9202c2bd212ace3f5d318e",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-28T12:28:54+00:00",
-      "reason": "ValueError: Bilingual editorial review: The content introduces factual claims not present in the source text, specifically regarding Valeant's sale of Dendreon (source s2 mentions it but does not explicitly link the cash from this sale to the $811M debt paydown; source s8 states the company paid down $811M following the closure of the sale of Dendreon, which i"
+      "failures": 16,
+      "nextAttemptAt": "2027-01-01T02:20:53+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text states Valeant 'plans asset sales' (plan to sell assets), but the source text only mentions 'Cash from operations plus additional asset sales will help pay down debt' as a future mechanism without specifying if these are planned or hypothetical. The phrasing implies a concrete plan not explicitly detaile"
     },
     "marks-291f5ca02350d0": {
       "at": "2026-12-29T02:03:32+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-29T02:20:43+00:00"
+  "updatedAt": "2026-12-29T02:20:53+00:00"
 }
