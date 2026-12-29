@@ -3801,12 +3801,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text in the 'content' section contains a factual error regarding Celgene's acquisition. The source (evidence s4) states 'Celgene was acquired by Bristol Myers', but historically, Bristol-Myers Squibb acquired Celgene Corporation. While 'Bristol Myers' is a common shorthand, the source explicitly names it as t"
     },
     "marks-f9e0b29654a3d7": {
-      "at": "2026-12-25T19:38:26+00:00",
+      "at": "2026-12-29T02:23:51+00:00",
       "status": "retry",
       "inputHash": "640a9a31e262fc38a3379c32275876bbda3c3ff4e78543918def573398aaf831",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-28T19:38:26+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 16,
+      "nextAttemptAt": "2027-01-01T02:23:51+00:00",
+      "reason": "JSONDecodeError: Extra data: line 22 column 1 (char 6690)"
     },
     "mclemore-2d8e2bfcb0d305": {
       "at": "2026-12-26T01:02:48+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-29T02:23:39+00:00"
+  "updatedAt": "2026-12-29T02:23:51+00:00"
 }
