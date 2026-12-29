@@ -3577,12 +3577,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states the acquisition price as '$50 in cash per share plus one share of the combined company' without specifying that the second component is a stock swap (shares of BMY), whereas the source clarifies it is '1 share of the combined company'.; The English text misattributes the cause of RH's "
     },
     "marks-c79fd177e3b24a": {
-      "at": "2026-12-25T12:23:28+00:00",
+      "at": "2026-12-29T02:07:39+00:00",
       "status": "retry",
       "inputHash": "5f3c22727eb465467cbfce67ce2edd3ed72edc6710c44c6d0e6d016052322089",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-28T12:23:28+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 20%"
+      "failures": 16,
+      "nextAttemptAt": "2027-01-01T02:07:39+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states the default amount as 'twenty-one' (20/1) instead of 'twenty percent' (20%), contradicting the source's explicit 'Twenty percent'.; The Chinese text misquotes the recovery rate as 'two-thirds' but then calculates $4 million from a $6 million loss, which implies a 33% recovery, not 66%."
     },
     "marks-215a0c3c70c96e": {
       "at": "2026-12-27T20:04:30+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-29T02:07:32+00:00"
+  "updatedAt": "2026-12-29T02:07:39+00:00"
 }
