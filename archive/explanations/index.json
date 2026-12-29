@@ -3505,12 +3505,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'less than one times its EBITDA', whereas the source text specifies 'pre-interest, pre-tax profit' (EBIT), not EBITDA.; The English translation claims a free cash flow yield of 'over 12%', while the source text explicitly states 'a 12% free cash flow yield'.; The Chinese content"
     },
     "marks-d39edc8226b5ec": {
-      "at": "2026-12-25T20:10:24+00:00",
+      "at": "2026-12-29T02:52:07+00:00",
       "status": "retry",
       "inputHash": "c6271ade474619d78e16e2e2a5530762855a24224d3aa4f02edebd5ee50c6a63",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T20:10:24+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes the quote 'We have two classes of forecasters: Those who don't know -- and those who don't know they don't know' to John Kenneth Galbraith. The source (s2) explicitly states that Howard Marks agrees with this view, but does not name Galbraith as the originator; this is a common mis"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-01T02:52:07+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of s2 misquotes Galbraith: source says 'those who don't know -- and those who don't know they don't know', but text claims 'those who do not know and those who do not know they do not know'.; The English translation of s3 incorrectly states 'if their predictions are not right' instead of the sourc"
     },
     "mclemore-06adf7d58762c4": {
       "at": "2026-12-29T02:33:36+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-29T02:51:55+00:00"
+  "updatedAt": "2026-12-29T02:52:07+00:00"
 }
