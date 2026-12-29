@@ -3001,12 +3001,12 @@
       "reason": "ValueError: Unsupported numerical claim: 2"
     },
     "marks-827f8ac1bdac2c": {
-      "at": "2026-12-25T12:37:06+00:00",
+      "at": "2026-12-29T02:20:16+00:00",
       "status": "retry",
       "inputHash": "48312ec04f8acc9fe651e0261cbfca7476c6d003445b1c9d085a2134c18fe610",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T12:37:06+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English paraphrase incorrectly attributes the quote 'the best prophet is the best guesser' to Thomas Hobbes; source s2 states 'Thomas Hobbes once wrote, is the best guesser', implying the full quote is likely 'The best prophet is the best guesser' but the attribution in the paraphrase is slightly misquoted as 'best g"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-01T02:20:16+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English paraphrase in the 'content' section is a faithful summary of source s1-s3 but does not contain any concrete corrections to the original text; it merely restates the content. The task requires identifying specific errors in the provided source material (e.g., factual inaccuracies, misattributions, or incorrect"
     },
     "marks-a118789c16f302": {
       "at": "2026-12-25T19:43:40+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-29T02:19:41+00:00"
+  "updatedAt": "2026-12-29T02:20:16+00:00"
 }
