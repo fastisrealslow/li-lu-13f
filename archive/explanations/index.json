@@ -2961,12 +2961,12 @@
       "inputHash": "ff0fdc04069e3ce3d3c32e34c54d6653ba3cef07bc0143623b7a4eec7cc5e5ef"
     },
     "marks-024bc47d523dd8": {
-      "at": "2026-12-26T00:59:58+00:00",
+      "at": "2026-12-29T02:14:10+00:00",
       "status": "retry",
       "inputHash": "94b76cbc6f21b0f2379440caa243328ebb197196ec580809d0ef5303eff421ea",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-29T00:59:58+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the content section incorrectly attributes the phrase 'cash for clunkers' to Howard Marks. The source text (s7) mentions this program only as a rhetorical question ('What would 2009 auto sales have been without...?'), implying it was an external factor, not necessarily something Marks is advoca"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-01T02:14:10+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[1]` incorrectly attributes Bernanke's efforts to the Great Depression context; s5 and s6 refer to the post-2008 crisis (Bernanke was Chair of the Fed from 2006–2014), not the 1930s. This is a factual error in the source text itself, but the translation repeats it faithfully."
     },
     "marks-43a83bc1418080": {
       "at": "2026-12-28T19:40:35+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-29T02:13:52+00:00"
+  "updatedAt": "2026-12-29T02:14:10+00:00"
 }
