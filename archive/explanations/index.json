@@ -2564,12 +2564,12 @@
       "reason": "ValueError: Unsupported numerical claim: 2"
     },
     "buffett-9169b59ba08b0c": {
-      "at": "2026-12-25T12:02:20+00:00",
+      "at": "2026-12-29T02:09:22+00:00",
       "status": "retry",
       "inputHash": "74619a29f0f9fa1dd96e9a2bdbb552e4d4da631557e1d4f971d3f20cd49b4ee1",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T12:02:20+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states TTI's sales increased 'up 12.4% from 2010', whereas the source (s43) specifies 'up 12.4% from 2010' is correct but implies a comparison to the previous year; however, the phrasing 'from 2010' in the summary might be misinterpreted as a base year rather than a comparative year-over-year"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-01T02:09:22+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states that TTI's earnings rose 127% since the 2007 purchase; source s43 says earnings hit a record up 127% from 2007 (implying comparison to 2007), not cumulative growth since 2007.; The Chinese text claims TTI sales grew 12.4% from 2010, but source s43 says 'up 12.4% from 2010' without spec"
     },
     "buffett-d128d716ef8cc7": {
       "at": "2026-12-28T19:37:37+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-29T02:08:06+00:00"
+  "updatedAt": "2026-12-29T02:09:22+00:00"
 }
