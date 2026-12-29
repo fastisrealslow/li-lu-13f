@@ -1168,12 +1168,12 @@
       "reason": "JSONDecodeError: Expecting ',' delimiter: line 9 column 123 (char 2511)"
     },
     "buffett-2d755ae6f4137c": {
-      "at": "2026-12-25T12:11:37+00:00",
+      "at": "2026-12-29T01:59:06+00:00",
       "status": "retry",
       "inputHash": "62fb8ead1e8e910db33c1c12750360c6d520fecbdbadf4dfb9b1c0b1f11b37ab",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T12:11:37+00:00",
-      "reason": "ValueError: Bilingual editorial review: The content section contains a concrete factual error: it claims Buffett mentioned 'Zone 3' and discussed 'natural disaster risks' or 'underwriting capacity'. The transcript (s150) shows Buffett said 'Zone 3', but the audience question was about the 'shoe industry's economic characteristics', not natural disasters. There"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-01T01:59:06+00:00",
+      "reason": "ValueError: Bilingual editorial review: The provided content incorrectly claims the section discusses 'Natural Disaster Risks and Underwriting Capacity' (evidenceIds: s150-s152). The transcript evidence (s150-s152) is about Warren Buffett discussing the shoe industry's profitability and management quality, not natural disasters or underwriting capacity. This i"
     },
     "pabrai-700b304a279285": {
       "at": "2026-12-26T06:53:06+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-29T01:58:12+00:00"
+  "updatedAt": "2026-12-29T01:59:06+00:00"
 }
