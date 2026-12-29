@@ -1146,12 +1146,12 @@
       "reason": "ValueError: Unsupported numerical claim: 6"
     },
     "pabrai-7f291e9d73d552": {
-      "at": "2026-12-26T01:46:04+00:00",
+      "at": "2026-12-29T13:43:35+00:00",
       "status": "retry",
       "inputHash": "e906ed4ac15d08ba3f984411274d28494360b6b82a74d1070761cde5eddda10c",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-29T01:46:04+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s8) states '99% of businessmen... are violating model number two', but the content claims '99.99%'. This is a factual error in the provided translation.; The source text (s9) mentions 'most 95%' regarding business failure, while the content simplifies this to 'approximately 95% of businesses ultimately f"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-01T13:43:35+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s8) states '99% of businessmen... are violating model number two', but the content incorrectly generalizes this to 'approximately 99.99% of businessmen'.; The source text (s9) states 'Most of those businesses—most 95%—will fail because it's a violation of model number two', but the content conflates thes"
     },
     "pabrai-e2b8759f740dd0": {
       "at": "2026-12-29T03:06:00+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett passed away at age 96, but does not explicitly state he 'lived to be' 96; this is a minor phrasing difference rather than a factual error.; The source text (s2) says Buffett 'did not want to live a long time because he liked hanging out with us,' implying he wanted more time for compou"
     }
   },
-  "updatedAt": "2026-12-29T13:41:09+00:00"
+  "updatedAt": "2026-12-29T13:43:35+00:00"
 }
