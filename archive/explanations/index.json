@@ -888,12 +888,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not mention 'SXSW 2026' or a date of March 16, 2026; the event and date are invented.; The source text does not mention 'Charlie Munger's ideas regarding the psychology of human misjudgment'; it only references his talk at Harvard titled 'The Psychology of Human Misjudgment'.; The source text does no"
     },
     "pabrai-c4e5dd4e66fada": {
-      "at": "2026-12-25T19:56:33+00:00",
+      "at": "2026-12-29T03:55:31+00:00",
       "status": "retry",
       "inputHash": "c8703afa637ba881a27abe4ae0063ed42857211001d4a08da7227f2933a87659",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-28T19:56:33+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text states 'approximately four million dollars' while the source (s4) specifies 'four and a half million dollars'.; The English text mentions 'near-total blindness around age sixty', whereas the source (s3) explicitly states he lost one eye at 60 and had issues with the second, risking total blindness but no"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-01T03:55:31+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 450"
     },
     "lilu-c4110941c11d3f": {
       "at": "2026-12-28T20:27:42+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-29T03:54:40+00:00"
+  "updatedAt": "2026-12-29T03:55:31+00:00"
 }
