@@ -4161,12 +4161,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in `content.paragraphs[0]` incorrectly translates 'vicious circle' as 'supply and demand to supplant fundamentals', whereas the source (s23) explicitly links this to 'mark-to-market accounting' causing understated values and overstated writeoffs.; The English translation omits the critical point t"
     },
     "marks-7344b034ec8674": {
-      "at": "2026-12-25T12:59:43+00:00",
+      "at": "2026-12-29T02:35:24+00:00",
       "status": "retry",
       "inputHash": "5c58de2b81d494135eda1d25841bb0d17387e197cab07f969356042c7b0f99f8",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-28T12:59:43+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that venture capital requires a 30% return; it says '30% to induce me to go for venture capital', which implies the required return *for VC* is 30%, but the phrasing could be interpreted as the hurdle rate needed *to invest in VC*. The paraphrase assumes this direction clearly.; "
+      "failures": 16,
+      "nextAttemptAt": "2027-01-01T02:35:24+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s10) states venture capital requires '30%' to induce investment, but the content section incorrectly claims this is to offset its 'low success ratio'. While s7 mentions 'low success ratio' in a similar context, s10 specifically links the 30% requirement to inducing investment in VC generally, not explici"
     },
     "marks-a7349c82108581": {
       "at": "2026-12-29T02:27:53+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-29T02:35:11+00:00"
+  "updatedAt": "2026-12-29T02:35:24+00:00"
 }
