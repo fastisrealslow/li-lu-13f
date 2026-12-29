@@ -848,12 +848,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that Buffett believes his returns 'consistently exceed market averages' or that this eliminates the need for dividends; it only claims he can create more than a dollar of present value per dollar invested/retained. The phrase 'consistently ensure fund returns exceeding market ave"
     },
     "buffett-56163a42ef5133": {
-      "at": "2026-12-26T01:21:16+00:00",
+      "at": "2026-12-29T03:25:32+00:00",
       "status": "retry",
       "inputHash": "cfdfbcac3146ce4b42fd2ff983d1240dc006565f7f699d3ef683ac1dec555290",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-29T01:21:16+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of 'once in three hundred sixty times' is factually incorrect based on the source text which states 'one chance in 36'. The correct phrasing should be 'once in every 36 years' or similar.; The Chinese translation incorrectly interprets Buffett's point about competitors. He argues that hedge funds "
+      "failures": 16,
+      "nextAttemptAt": "2027-01-01T03:25:32+00:00",
+      "reason": "ValueError: Unsupported scaled numerical claim: 150"
     },
     "buffett-822d3e9b019252": {
       "at": "2026-12-26T06:55:53+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-29T03:24:35+00:00"
+  "updatedAt": "2026-12-29T03:25:32+00:00"
 }
