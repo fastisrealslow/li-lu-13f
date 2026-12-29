@@ -1088,12 +1088,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: 'ninety-two' should be '92' to match source s3 exactly.; The English translation incorrectly states 'twenty-nine' instead of '29' for the number of individuals who went by the wayside (source s5)."
     },
     "pabrai-0c3b0137fc117b": {
-      "at": "2026-12-26T00:54:56+00:00",
+      "at": "2026-12-29T04:04:00+00:00",
       "status": "retry",
       "inputHash": "d920bdd63f02da0b3d18c94617678336364bf0951691b29fde9ce6a8048744ed",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-29T00:54:56+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s4) is truncated and does not contain the phrase 'identify improvement opportunities' or 'meticulously inspect'; this phrase in the English translation is an editorial addition not grounded in the provided evidence.; The Chinese translation of s4 ends abruptly ('who has visited more') without completing "
+      "failures": 17,
+      "nextAttemptAt": "2027-01-01T04:04:00+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s2) states 'two of the greatest cloners in human history were Bill Gates and Sam Walton', but the content section claims 'Pabrai considers Bill Gates and Sam Walton the greatest cloners'. The source does not explicitly state Pabrai's personal opinion or attribution of this specific superlative title ('gr"
     },
     "pabrai-656ae25b22f620": {
       "at": "2026-12-29T02:06:00+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-29T04:03:41+00:00"
+  "updatedAt": "2026-12-29T04:04:00+00:00"
 }
