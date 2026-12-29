@@ -1080,12 +1080,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "pabrai-a368a4ef14193f": {
-      "at": "2026-12-25T12:44:36+00:00",
+      "at": "2026-12-29T03:00:43+00:00",
       "status": "retry",
       "inputHash": "92dfe0c6e61567496dd2ce5c545da682075f0c7ff02b880bfac1a2cd16402306",
-      "failures": 15,
-      "nextAttemptAt": "2026-12-28T12:44:36+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'ninety-two indistinguishable ones' and 'twenty-nine mostly went by the wayside', whereas the source (s3/s5) specifies '92... I probably would not be able to form an opinion about' and '29 mostly went by the wayside'. The phrase 'indistinguishable' is an editorial interpretation not ex"
+      "failures": 16,
+      "nextAttemptAt": "2027-01-01T03:00:43+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: 'ninety-two' should be '92' to match source s3 exactly.; The English translation incorrectly states 'twenty-nine' instead of '29' for the number of individuals who went by the wayside (source s5)."
     },
     "pabrai-0c3b0137fc117b": {
       "at": "2026-12-26T00:54:56+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-29T03:00:41+00:00"
+  "updatedAt": "2026-12-29T03:00:43+00:00"
 }
