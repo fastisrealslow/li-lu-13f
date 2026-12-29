@@ -1176,12 +1176,12 @@
       "reason": "ValueError: Bilingual editorial review: The provided content incorrectly claims the section discusses 'Natural Disaster Risks and Underwriting Capacity' (evidenceIds: s150-s152). The transcript evidence (s150-s152) is about Warren Buffett discussing the shoe industry's profitability and management quality, not natural disasters or underwriting capacity. This i"
     },
     "pabrai-700b304a279285": {
-      "at": "2026-12-26T06:53:06+00:00",
+      "at": "2026-12-29T13:17:55+00:00",
       "status": "retry",
       "inputHash": "2d59b3cd06731bb13712a5036c180d95356edf0246b69733e358dee41b0f102f",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-29T06:53:06+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 1965"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-01T13:17:55+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett's management period is '58 years', but the content section incorrectly specifies the age range as '65 to 22'. This is a factual contradiction; one cannot manage for 58 years while aging from 65 down to 22. The source text implies a span of roughly 50-60 years, likely referring to Buffe"
     },
     "pabrai-89c54f52c79a5d": {
       "at": "2026-12-29T02:23:54+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-29T13:17:49+00:00"
+  "updatedAt": "2026-12-29T13:17:55+00:00"
 }
