@@ -1664,12 +1664,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding the unemployment rate prediction. The source text (s7) states Pabrai predicts unemployment will be between 7%, 8%, or 9% ('I think we will get back to maybe 7, 8, 9% unemployment people a year'), but the translation incorrectly phrases th"
     },
     "pabrai-2ce3d6b3b0941e": {
-      "at": "2026-12-26T00:56:43+00:00",
+      "at": "2026-12-29T02:42:51+00:00",
       "status": "retry",
       "inputHash": "635dd25b0773874f07342654bdc55ab8a714718d41f2e00375a30955ce88184e",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-29T00:56:43+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 650,000"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-01T02:42:51+00:00",
+      "reason": "ValueError: Incomplete AI Write at 3200 tokens"
     },
     "pabrai-a0c9e522d9ad82": {
       "at": "2026-12-29T02:07:32+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-29T02:42:44+00:00"
+  "updatedAt": "2026-12-29T02:42:51+00:00"
 }
