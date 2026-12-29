@@ -4041,12 +4041,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the source content contains a factual error regarding the author's name: it uses 'Marks' instead of the canonical 'Howard Marks'.; The English text incorrectly states that capital providers can 'depress the cost of their money' by accepting higher asset prices or P/E ratios. Higher prices incre"
     },
     "marks-9d7aef0141d4d1": {
-      "at": "2026-12-26T00:51:54+00:00",
+      "at": "2026-12-29T03:44:36+00:00",
       "status": "retry",
       "inputHash": "0cdf58c4bfadd7d347a8995a2791e4214bb164a4f7fe06044d7bf7eb7f681aa6",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-29T00:51:54+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-01T03:44:36+00:00",
+      "reason": "ValueError: Bilingual editorial review: s2 contains factual error: Amos Tversky was a psychologist at Stanford, but the text does not explicitly state he was 'late' (deceased) in the provided source snippet; however, this is generally known fact and acceptable per instructions. The primary issue is s0.; s0 misquotes John Kenneth Galbraith: The text says 'to pa"
     },
     "marks-d7340ccf6b811f": {
       "at": "2026-12-28T07:52:06+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-29T03:44:32+00:00"
+  "updatedAt": "2026-12-29T03:44:36+00:00"
 }
