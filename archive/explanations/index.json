@@ -2892,12 +2892,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section misrepresents the source text by adding specific details (e.g., 'high-quality assets', 'amateur investors') not present in the provided evidence.; The Chinese translation incorrectly attributes a specific dialogue example to Andrew Marks living with his father in 2020, whe"
     },
     "marks-f0ad7ce26c845b": {
-      "at": "2026-12-26T01:20:55+00:00",
+      "at": "2026-12-29T02:42:44+00:00",
       "status": "retry",
       "inputHash": "7e4c2725d4b84796395ee0aaae68e263ea43e3fab59f5ac691cf8bde91968c71",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-29T01:20:55+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the `content` section contains a significant factual error: it states 'While he does not deny that the Fed cuts rates in anticipation of economic weakness to ward it off,' which contradicts the source text (s8) where Marks explicitly asks 'Why is the Fed cutting rates?' and implies this linear "
+      "failures": 17,
+      "nextAttemptAt": "2027-01-01T02:42:44+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation in the `content.paragraphs` section incorrectly translates Howard Marks' phrase 'on-the-one-hand-but-on-the-other-hand' as 'contradiction'. The original text uses this idiom to describe complexity and ambiguity, not logical contradiction. A faithful translation would be 'complexity and uncertainty"
     },
     "marks-95f37ab6394745": {
       "at": "2026-12-29T02:16:25+00:00",
@@ -4774,5 +4774,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett wanted to live a long time 'because he liked hanging out with us' and 'wanted to live a long time to have a massive runway.' The content section incorrectly frames this as a contradiction or a choice between longevity for compounding vs. immediate achievement, implying the 'hanging out"
     }
   },
-  "updatedAt": "2026-12-29T02:41:55+00:00"
+  "updatedAt": "2026-12-29T02:42:44+00:00"
 }
