@@ -235,3 +235,88 @@ class VerifiedAppaloosa1999Q2Tests(unittest.TestCase):
         self.assertEqual(d['history']['coverage']['missingQuarters'], list(gaps))
         self.assertEqual(len(d['history']['coverage']['attempts']), 3)
         self.assertFalse(needs_verified_legacy_refresh(d['history']['filing_sources']['1999 Q2']))
+
+
+class VerifiedAppaloosa2003NTLTests(unittest.TestCase):
+    reports = (
+        ('q3', '0001006438-03-000005', '2003-09-30', '2003-11-17', 12, 683157000, 388000),
+        ('q4', '0001006438-04-000001', '2003-12-31', '2004-02-11', 27, 662331000, 2991000),
+    )
+
+    def test_pinned_original_rows_and_warrant_identity(self):
+        import re
+        for quarter, accession, _, _, count, total, warrant_value in self.reports:
+            with self.subTest(quarter=quarter):
+                raw = (FIXTURES / f'appaloosa-2003-{quarter}.txt').read_bytes()
+                rows = parse_legacy(raw)
+                # Nine-character CUSIP and subsequent value and quantity,
+                # independently extracted at the end of the raw table class.
+                expected = re.findall(
+                    rb'([A-Z0-9]{9})[ \t]+([\d,]+)[ \t]+([\d,]+)[ \t]+x\b',
+                    raw,
+                )
+                expected = [(c.decode(), int(v.replace(b',', b'')) * 1000,
+                             int(q.replace(b',', b''))) for c, v, q in expected]
+                self.assertEqual(len(expected), count)
+                self.assertEqual([(r['cusip'], r['value'], r['shares']) for r in rows], expected)
+                self.assertEqual(len(rows), count)
+                self.assertEqual(sum(r['value'] for r in rows), total)
+                warrant = [r for r in rows if r['cusip'] == '62940M138']
+                self.assertEqual([(r['value'], r['shares'], r['putCall']) for r in warrant],
+                                 [(warrant_value, 323322, '')])
+                self.assertEqual(warrant[0]['cls'], '*W EXP 01/13/201')
+                self.assertEqual(warrant[0]['name'],
+                                 'NTL Inc. Ser A Wts $309.88 01/14/08' if quarter == 'q3'
+                                 else 'NTL Inc. A Wts $262.93 1.1785sh/wt 1/14/08')
+                self.assertEqual(len([r for r in rows if r['cusip'] == '62940M104']), 1)
+                self.assertEqual(sum(r['putCall'] == 'Call' for r in rows), 1 if quarter == 'q3' else 4)
+                if quarter == 'q4':
+                    ispat = next(r for r in rows if r['cusip'] == '464899103')
+                    self.assertEqual((ispat['name'], ispat['cls']), ('Ispat Intl N V', 'NY REG SH CL A'))
+                rec = rows.reconciliation
+                self.assertEqual((rec['reportedValue'], rec['tableValue'], rec['difference'], rec['status']),
+                                 (total, total, 0, 'reconciled'))
+                self.assertEqual(rec['sourceCorrection']['accession'], accession)
+                self.assertEqual(rec['sourceCorrection']['rowNormalizations'][0]['rawClassAndCusip'],
+                                 '*W EXP 01/13/20162940M138')
+
+    def test_changed_original_never_receives_attested_repair(self):
+        for quarter, *_ in self.reports:
+            raw = (FIXTURES / f'appaloosa-2003-{quarter}.txt').read_bytes()
+            for old, new in [(b'62940M138', b'62940M139'),
+                             (b'323,322', b'323,323'),
+                             (b'028-05908', b'028-05909'),
+                             (b'NTL Inc.', b'NTL Incx')]:
+                with self.subTest(quarter=quarter, old=old):
+                    self.assertIn(old, raw)
+                    with self.assertRaises(ValueError):
+                        parse_legacy(raw.replace(old, new), retain_source_discrepancies=True)
+
+    def test_real_backfill_preserves_raw_reconciliation(self):
+        import fetch_13f_all as fetch
+        from unittest.mock import patch
+        filings = [
+            {'accession': accession.replace('-', ''), 'accessionDashed': accession,
+             'reportDate': day, 'filingDate': filed}
+            for _, accession, day, filed, *_ in self.reports
+        ]
+        originals = {f'/Archives/{a}.txt': (FIXTURES / f'appaloosa-2003-{q}.txt').read_bytes()
+                     for q, a, *_ in self.reports}
+        data = {'history': {'quarters': ['2003 Q2', '2004 Q1'], 'values': [100, 200],
+                            'holdings': {'2003 Q2': [], '2004 Q1': []}}}
+        with patch.object(fetch, 'find_info_table_xml',
+                          side_effect=lambda cik, acc, dashed: f'/Archives/{dashed}.txt'), \
+             patch.object(fetch, 'sec_fetch', side_effect=originals.__getitem__), \
+             patch('audit_13f_history.discover_restatements', return_value={}):
+            fetch.backfill_history_gaps('1006438', data, filings)
+        for quarter, accession, _, _, raw_count, total, warrant_value in self.reports:
+            key = f'2003 {quarter.upper()}'
+            holdings = data['history']['holdings'][key]
+            self.assertEqual(sum(r['value'] for r in holdings), total)
+            self.assertEqual([(r['shares'], r['value']) for r in holdings if r['cusip'] == '62940M138'],
+                             [(323322, warrant_value)])
+            self.assertIn('62940M104', [r['cusip'] for r in holdings])
+            rec = data['history']['filing_sources'][key]['sourceReconciliation']
+            self.assertEqual((rec['reportedEntries'], rec['parsedEntries'], rec['difference']),
+                             (raw_count, raw_count, 0))
+        self.assertEqual(data['history']['coverage']['missingQuarters'], [])
