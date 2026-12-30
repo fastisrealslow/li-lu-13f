@@ -2494,12 +2494,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1"
     },
     "buffett-578f40d06138b1": {
-      "at": "2026-12-27T20:05:44+00:00",
+      "at": "2026-12-30T21:05:17+00:00",
       "status": "retry",
       "inputHash": "f4bba760709a6dd4ee4e22fd766f5f59c0cb555d744a0907002d4e9dd42d2a95",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-30T20:05:44+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English paragraph incorrectly states 'book float' instead of 'float', which is the term used in the source text (s15).; The English paragraph claims the amount remains stable relative to premium volume as the business grows, whereas the source (s15) says the amount of float remains remarkably stable in relation to pr"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-02T21:05:17+00:00",
+      "reason": "JSONDecodeError: Expecting ',' delimiter: line 1 column 2670 (char 2669)"
     },
     "buffett-da6e8edb27e7bb": {
       "at": "2026-12-29T22:44:17+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett passed away at age 96, but does not explicitly state he 'lived to be' 96; this is a minor phrasing difference rather than a factual error.; The source text (s2) says Buffett 'did not want to live a long time because he liked hanging out with us,' implying he wanted more time for compou"
     }
   },
-  "updatedAt": "2026-12-30T21:05:15+00:00"
+  "updatedAt": "2026-12-30T21:05:17+00:00"
 }
