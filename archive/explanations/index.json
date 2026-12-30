@@ -1698,12 +1698,12 @@
       "reason": "ValueError: Unsupported numerical claim: 3"
     },
     "vinall-ac99a6ec8608a5": {
-      "at": "2026-12-27T15:52:36+00:00",
+      "at": "2026-12-30T16:41:44+00:00",
       "status": "retry",
       "inputHash": "cdff013dc10407a889c756ede9e92ffc1eae348de89054ae5ca4593410792268",
-      "failures": 17,
-      "nextAttemptAt": "2026-12-30T15:52:36+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the content section contains factual errors regarding the source text (s12-s14).; The phrase 'having relevant flags' is a mistranslation of 'the flag is a big plus'. The context indicates a literal or metaphorical flag (likely related to data protection standards like GDPR), not abstract 'relev"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-02T16:41:44+00:00",
+      "reason": "ValueError: Bilingual editorial review: Author name mismatch: Source uses 'Vinall', content uses 'Rob Vinall' (acceptable per canonical list), but Chinese translation uses 'ロブ·ウィナール' (incorrect character mapping for Vinall).; Factual error in evidence interpretation: The source text mentions 'regulation' as a difficulty, but the content incorrectly claims Euro"
     },
     "pabrai-00ca7a03f93774": {
       "at": "2026-12-29T02:51:55+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett passed away at age 96, but does not explicitly state he 'lived to be' 96; this is a minor phrasing difference rather than a factual error.; The source text (s2) says Buffett 'did not want to live a long time because he liked hanging out with us,' implying he wanted more time for compou"
     }
   },
-  "updatedAt": "2026-12-30T16:40:54+00:00"
+  "updatedAt": "2026-12-30T16:41:44+00:00"
 }
