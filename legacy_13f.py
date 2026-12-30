@@ -370,6 +370,55 @@ def verified_appaloosa_1999_q4(source, header):
     }
 
 
+# The two Appaloosa 2003 originals concatenate the NTL warrant class
+# with its full CUSIP. The original reports declare dollars on the cover.
+# NTL's January 2003 Form 8-K corroborates the distinct Series A security.
+_APPALOOSA_2003_NTL = {
+    "0001006438-03-000005": (
+        "20030930", "09/30/03", 12, 683157000, "388",
+        "31d2e3f203119db967b6042d39717ca00a73fcdff5783ef163e94246d3807c25",
+    ),
+    "0001006438-04-000001": (
+        "20031231", "12/31/03", 27, 662331000, "2,991",
+        "dd1e6fddc56ccfa27d5830a6ca63a6c960df9d5e5df3b4ea12c1f84f3e810f38",
+    ),
+}
+
+
+def verified_appaloosa_2003_ntl(source, header, accession):
+    period, cover_date, count, total, value, digest = _APPALOOSA_2003_NTL[accession]
+    if hashlib.sha256(source.encode("utf-8")).hexdigest() != digest:
+        raise ValueError("Verified Appaloosa 2003 source changed")
+    if not (
+        "</SEC-HEADER>" in source
+        and re.search(r"^[ \t]*CENTRAL INDEX KEY:[ \t]*0*1006438[ \t]*$", header, re.M)
+        and re.search(r"^CONFORMED PERIOD OF REPORT:[ \t]*" + period + r"[ \t]*$", header, re.M)
+        and re.search(r"^CONFORMED SUBMISSION TYPE:[ \t]*13F-HR[ \t]*$", header, re.M)
+        and re.search(r"^[ \t]*SEC FILE NUMBER:[ \t]*028-05908[ \t]*$", header, re.M)
+        and "Report for the Calendar Year or Quarter Ended: " + cover_date in source
+    ):
+        raise ValueError("Verified Appaloosa 2003 header identity changed")
+    raw_class = "*W EXP 01/13/201"
+    raw_join = raw_class + "62940M138"
+    row = (r"^NTL Inc\.[^\n]*" + re.escape(raw_join)
+           + r"[ \t]+" + re.escape(value) + r"[ \t]+323,322[ \t]+x\b")
+    if len(re.findall(row, source, re.M)) != 1 or source.count(raw_join) != 1:
+        raise ValueError("Verified Appaloosa 2003 NTL row changed or ambiguous")
+    return source.replace(raw_join, raw_class + "\t62940M138"), {
+        "accession": accession, "reportedEntries": count,
+        "reportedValue": total, "expectedTableValue": total,
+        "coverValueUnit": "USD", "tableValueUnit": "USD_thousands",
+        "sourceDigest": digest,
+        "rowNormalizations": [{
+            "rawClassAndCusip": raw_join, "class": raw_class,
+            "cusip": "62940M138",
+            "evidence": "https://www.sec.gov/Archives/edgar/data/906347/000095017203000150/s421573.txt",
+        }] + ([{"issuer": "Ispat Intl N V", "class": "NY REG SH CL A",
+                "cusip": "464899103"}] if count == 27 else []),
+        "optionSideEvidence": "CALL class explicitly stated in original table",
+    }
+
+
 def verified_legacy_source_fix(source, header):
     accession = re.search(r"^ACCESSION NUMBER:[ \t]*(\S+)[ \t]*\r?$", header, re.M)
     # The 1999 Q4 original also uses dollars on its cover, but the
@@ -379,6 +428,8 @@ def verified_legacy_source_fix(source, header):
         return verified_appaloosa_1999_q2(source, header)
     if accession and accession[1] == "0001006438-00-000005":
         return verified_appaloosa_1999_q4(source, header)
+    if accession and accession[1] in _APPALOOSA_2003_NTL:
+        return verified_appaloosa_2003_ntl(source, header, accession[1])
     record = _APPALOOSA_2010.get(accession[1]) if accession else None
     if not record:
         return source, None
@@ -494,6 +545,18 @@ def parse_legacy(raw, *, retain_source_discrepancies=False, _use_fixed=True):
                         following=next((x for x in body_lines[line_index+1:] if x.strip()),'')
                         if re.match(r'^\s*(?:Ltd\.?|Inc\.?|Corp\.?|Corporation|PLC|L\.?P\.?)\s{2,}',following,re.I): pending=line.strip()
                         else: previous['name'] += ' '+line.strip()
+    # These verified original tables explicitly mark CALL in the class
+    # column; the generic legacy path otherwise leaves its side empty.
+    # Normalize only the attested reports and preserve original issuer text.
+    if correction and correction["accession"] in _APPALOOSA_2003_NTL:
+        for row in rows:
+            if row["cusip"] == "62940M138":
+                row["name"] = row["name"].rstrip(" *\t")
+                row["cls"] = "*W EXP 01/13/201"
+            elif row["cusip"] == "464899103":
+                row["name"], row["cls"] = "Ispat Intl N V", "NY REG SH CL A"
+            elif row["cls"] == "CALL":
+                row["putCall"] = "Call"
     for row in rows:
         if not row.get('putCall') and re.search(r'\b(?:CLL|CALL|PUT)\s+OPT',row['name']+' '+row['cls'],re.I):
             row['putCall']='Put' if re.search(r'\bPUT\s+OPT',row['name']+' '+row['cls'],re.I) else 'Call'
