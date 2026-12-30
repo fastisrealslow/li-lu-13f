@@ -4701,12 +4701,12 @@
       "reason": "ValueError: Bilingual editorial review: The English title 'Rob's 2026 Postcard from China' does not match the ASR text which states the postcard is titled 'Rob's 2026 postcard from China' (missing 's').; The Chinese heading claims the shift occurred in 'Chinese Public Perception of AI', whereas the source (s0, s1) explicitly describes a shift in 'Western perce"
     },
     "marks-3582a029e7c200": {
-      "at": "2026-12-27T19:59:27+00:00",
+      "at": "2026-12-30T21:06:36+00:00",
       "status": "retry",
       "inputHash": "1a845dca9addfdfe29ca516f82344bce7c4af1ea6d6337266479e861b249ce23",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-30T19:59:27+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that Claude's analysis was commissioned by Howard Marks; it only says he asked Claude for help. The paraphrase implies a direct commission ('he asked Claude to rank...'), which is an editorial interpretation rather than a stated fact.; The source text mentions 'page 6' regarding "
+      "failures": 17,
+      "nextAttemptAt": "2027-01-02T21:06:36+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not state that Claude 'commissioned' Marks; rather, Marks asked Claude for help. The phrasing implies a formal commissioning relationship absent from the evidence.; The source describes the score range as '1 (unknowable) to 10 (fully predictable)', but the summary reverses this logic by stating '3 po"
     },
     "mclemore-f9530f786e15f6": {
       "at": "2026-12-29T13:53:33+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett passed away at age 96, but does not explicitly state he 'lived to be' 96; this is a minor phrasing difference rather than a factual error.; The source text (s2) says Buffett 'did not want to live a long time because he liked hanging out with us,' implying he wanted more time for compou"
     }
   },
-  "updatedAt": "2026-12-30T21:06:26+00:00"
+  "updatedAt": "2026-12-30T21:06:36+00:00"
 }
