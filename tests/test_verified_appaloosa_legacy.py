@@ -200,3 +200,38 @@ class VerifiedAppaloosa1999Q2Tests(unittest.TestCase):
         self.assertEqual(history['filing_sources']['1999 Q2']['sourceReconciliation']['difference'], -39)
         self.assertFalse(needs_verified_legacy_refresh(history['filing_sources']['1999 Q2']))
         self.assertEqual(history['coverage']['pendingRefreshQuarters'], [])
+
+    def test_attested_refresh_is_not_starved_by_four_restatement_gaps(self):
+        import fetch_13f_all as fetch
+        from legacy_13f import VERSION, needs_verified_legacy_refresh
+        from unittest.mock import patch
+        raw = (FIXTURES / 'appaloosa-1999-q2.txt').read_bytes()
+        src = {'cik': '1006438', 'accession': '000100643899000040',
+               'accessionDashed': '0001006438-99-000040', 'form': '13F-HR/A',
+               'filingDate': '1999-08-19', 'reportDate': '1999-06-30',
+               'amendmentType': 'RESTATEMENT', 'url': 'https://www.sec.gov/Archives/q2.txt',
+               'parserVersion': VERSION, 'sourceReconciliation': {'reportedValue': 369519039000}}
+        gaps = {}
+        for i, (quarter, day) in enumerate([
+            ('1999 Q3', '1999-09-30'), ('1999 Q4', '1999-12-31'),
+            ('2000 Q1', '2000-03-31'), ('2000 Q2', '2000-06-30')
+        ]):
+            gaps[quarter] = {'cik': '1006438', 'accession': f'gap{i}', 'accessionDashed': f'gap-{i}',
+                             'reportDate': day, 'filingDate': '2000-08-14', 'amendmentType': 'RESTATEMENT'}
+        d = {'history': {'quarters': ['1999 Q2'], 'values': [369.519],
+                         'holdings': {'1999 Q2': []}, 'filing_sources': {'1999 Q2': src}}}
+        def read(path):
+            if path == '/Archives/q2.txt':
+                return raw
+            raise ValueError('Unreconciled source')
+        with patch.object(fetch, 'find_info_table_xml',
+                          side_effect=lambda cik, acc, dashed: '/Archives/q2.txt' if dashed == src['accessionDashed'] else '/Archives/' + dashed), \
+             patch.object(fetch, 'sec_fetch', side_effect=read) as request, \
+             patch('audit_13f_history.discover_restatements', return_value=gaps):
+            fetch.backfill_history_gaps('1006438', d, [src, *gaps.values()], limit=4)
+        self.assertEqual(request.call_count, 4)
+        self.assertEqual(len(d['history']['holdings']['1999 Q2']), 28)
+        self.assertEqual(d['history']['coverage']['repairedThisRun'], ['1999 Q2'])
+        self.assertEqual(d['history']['coverage']['missingQuarters'], list(gaps))
+        self.assertEqual(len(d['history']['coverage']['attempts']), 3)
+        self.assertFalse(needs_verified_legacy_refresh(d['history']['filing_sources']['1999 Q2']))
