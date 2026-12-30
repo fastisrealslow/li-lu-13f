@@ -273,6 +273,60 @@ _APPALOOSA_2010 = {
 }
 
 
+_APPALOOSA_1999_Q2_ACCESSION = "0001006438-99-000040"
+_APPALOOSA_1999_Q2_DIGEST = "aa29c9a15d30bcf5c64f8e14ec2c6c532e9b64351b152a549cabf8189f03575e"
+
+
+def needs_verified_legacy_refresh(source):
+    """Revisit the exact already-stored restatement, not every old filing."""
+    return (
+        source.get("accessionDashed") == _APPALOOSA_1999_Q2_ACCESSION
+        and source.get("sourceReconciliation", {}).get("sourceCorrection", {}).get("sourceDigest")
+        != _APPALOOSA_1999_Q2_DIGEST
+    )
+
+
+def verified_appaloosa_1999_q2(source, header):
+    if hashlib.sha256(source.encode("utf-8")).hexdigest() != _APPALOOSA_1999_Q2_DIGEST:
+        raise ValueError("Verified Appaloosa 1999 Q2 source changed")
+    if not (
+        "</SEC-HEADER>" in source
+        and re.search(r"^[ \t]*CENTRAL INDEX KEY:[ \t]*0*1006438[ \t]*$", header, re.M)
+        and re.search(r"^CONFORMED PERIOD OF REPORT:[ \t]*19990630[ \t]*$", header, re.M)
+        and re.search(r"^CONFORMED SUBMISSION TYPE:[ \t]*13F-HR/A[ \t]*$", header, re.M)
+        and re.search(r"^[ \t]*SEC FILE NUMBER:[ \t]*028-05908[ \t]*$", header, re.M)
+        and "Report for the Calendar Year or Quarter Ended: 6/30/99" in source
+        and amendment_type(source.encode("utf-8")) == "RESTATEMENT"
+    ):
+        raise ValueError("Verified Appaloosa 1999 Q2 header identity changed")
+    raw_ocean = "Ocean Energy Inc.\t\tCOM NEW\t\t674812201\t 16,363 \t 1,700,000"
+    raw_sun = "Sun Healthcare Group Inc.\nConv 6% 3/1/04 144A\t\tSD CV 144A 6%04\t866933AA2"
+    if source.count(raw_ocean) != 1 or source.count(raw_sun) != 1:
+        raise ValueError("Verified Appaloosa 1999 Q2 rows changed or ambiguous")
+    # The filing retained the pre-merger Ocean CUSIP. The SEC's Q2 list
+    # explicitly deletes that CUSIP and adds the Texas successor's common.
+    # The Sun issuer wraps onto a second line; preserve the stated class.
+    updated = source.replace(raw_ocean, raw_ocean.replace("674812201", "67481E106"))
+    updated = updated.replace(raw_sun, raw_sun.replace("Inc.\nConv", "Inc. Conv"))
+    return updated, {
+        "accession": _APPALOOSA_1999_Q2_ACCESSION,
+        "reportedEntries": 28, "reportedValue": 369519039,
+        "expectedTableValue": 369519000,
+        "coverValueUnit": "USD", "tableValueUnit": "USD_thousands",
+        "sourceDigest": _APPALOOSA_1999_Q2_DIGEST,
+        "identifierCorrections": [{
+            "issuer": "Ocean Energy Inc.", "class": "COM NEW",
+            "rawCusip": "674812201", "cusip": "67481E106",
+            "evidence": "https://www.sec.gov/divisions/investment/13f/13flist1999q2.pdf#page=216",
+        }],
+        "rowNormalizations": [{
+            "rawIssuer": "Sun Healthcare Group Inc.\nConv 6% 3/1/04 144A",
+            "issuer": "Sun Healthcare Group Inc. Conv 6% 3/1/04 144A",
+            "class": "SD CV 144A 6%04", "cusip": "866933AA2",
+        }],
+    }
+
+
 def verified_appaloosa_1999_q4(source, header):
     if hashlib.sha256(source.encode("utf-8")).hexdigest() != (
         "cf6955a6b1e72649c31fc4ba88b25a70b43b4303d3f494b921229a36fafeb754"
@@ -321,6 +375,8 @@ def verified_legacy_source_fix(source, header):
     # The 1999 Q4 original also uses dollars on its cover, but the
     # HDDG tracking stock was printed with the DSSG tracking stock's CUSIP.
     # Bind this correction to the independently checked, exact SEC original.
+    if accession and accession[1] == _APPALOOSA_1999_Q2_ACCESSION:
+        return verified_appaloosa_1999_q2(source, header)
     if accession and accession[1] == "0001006438-00-000005":
         return verified_appaloosa_1999_q4(source, header)
     record = _APPALOOSA_2010.get(accession[1]) if accession else None

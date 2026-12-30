@@ -144,3 +144,59 @@ class VerifiedAppaloosa1999Q4Tests(unittest.TestCase):
         rec = d['history']['filing_sources']['1999 Q4']['sourceReconciliation']
         self.assertEqual(rec['difference'], -2788)
         self.assertEqual(rec['reportedValue'], 525725788)
+
+
+class VerifiedAppaloosa1999Q2Tests(unittest.TestCase):
+    def test_cover_unit_and_exact_source_rows(self):
+        raw = (FIXTURES / 'appaloosa-1999-q2.txt').read_bytes()
+        rows = parse_legacy(raw)
+        self.assertEqual(len(rows), 28)
+        self.assertEqual(sum(row['value'] for row in rows), 369519000)
+        self.assertEqual(rows.reconciliation['reportedValue'], 369519039)
+        self.assertEqual(rows.reconciliation['difference'], -39)
+        self.assertEqual(rows.reconciliation['status'], 'reconciled')
+        self.assertEqual(rows.reconciliation['sourceCorrection']['identifierCorrections'][0]['rawCusip'], '674812201')
+        ocean = [x for x in rows if x['cusip'] == '67481E106']
+        self.assertEqual([(x['shares'], x['value']) for x in ocean], [(1700000, 16363000)])
+        self.assertNotIn('674812201', [x['cusip'] for x in rows])
+        sun = next(x for x in rows if x['cusip'] == '866933AA2')
+        self.assertEqual(sun['name'], 'Sun Healthcare Group Inc. Conv 6% 3/1/04 144A')
+        self.assertEqual((sun['shares'], sun['value']), (6277000, 314000))
+        prior = next(x for x in rows if x['cusip'] == '790289102')
+        self.assertEqual(prior['name'], "St. John's Knits Inc")
+
+    def test_changed_source_rejected(self):
+        raw = (FIXTURES / 'appaloosa-1999-q2.txt').read_bytes()
+        for old, new in [
+            (b'369,519,039', b'369,519,040'),
+            (b'674812201', b'674812202'),
+            (b'6/30/99', b'3/31/99'),
+        ]:
+            self.assertIn(old, raw)
+            with self.assertRaises(ValueError):
+                parse_legacy(raw.replace(old, new), retain_source_discrepancies=True)
+
+    def test_refresh_existing_restatement_without_global_version_bump(self):
+        import fetch_13f_all as fetch
+        from legacy_13f import VERSION, needs_verified_legacy_refresh
+        from unittest.mock import patch
+        raw = (FIXTURES / 'appaloosa-1999-q2.txt').read_bytes()
+        src = {'cik': '1006438', 'accession': '000100643899000040',
+               'accessionDashed': '0001006438-99-000040', 'form': '13F-HR/A',
+               'filingDate': '1999-08-19', 'reportDate': '1999-06-30',
+               'amendmentType': 'RESTATEMENT', 'url': 'https://www.sec.gov/Archives/q2.txt',
+               'parserVersion': VERSION, 'sourceReconciliation': {'reportedValue': 369519039000}}
+        self.assertTrue(needs_verified_legacy_refresh(src))
+        self.assertFalse(needs_verified_legacy_refresh({**src, 'accessionDashed': '0001006438-99-000039'}))
+        data = {'history': {'quarters': ['1999 Q2'], 'values': [369.519],
+                            'holdings': {'1999 Q2': []}, 'filing_sources': {'1999 Q2': src}}}
+        with patch.object(fetch, 'find_info_table_xml', return_value='/Archives/q2.txt'), \
+             patch.object(fetch, 'sec_fetch', return_value=raw), \
+             patch('audit_13f_history.discover_restatements', return_value={}):
+            fetch.backfill_history_gaps('1006438', data, [src])
+        history = data['history']
+        self.assertEqual(len(history['holdings']['1999 Q2']), 28)
+        self.assertEqual(history['values'], [369.519])
+        self.assertEqual(history['filing_sources']['1999 Q2']['sourceReconciliation']['difference'], -39)
+        self.assertFalse(needs_verified_legacy_refresh(history['filing_sources']['1999 Q2']))
+        self.assertEqual(history['coverage']['pendingRefreshQuarters'], [])
