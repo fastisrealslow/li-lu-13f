@@ -35593,7 +35593,7 @@
         {
           "name": "Ocean Energy Inc.",
           "cls": "COM NEW",
-          "cusip": "674812201",
+          "cusip": "67481E106",
           "value": 16363000,
           "shares": 1700000,
           "shareType": "SH",
@@ -35605,10 +35605,10 @@
               "value": 16363000
             }
           ],
-          "ticker": "?Ocean Energy Inc.",
+          "ticker": "OEI",
           "sector": "其他",
-          "prevShares": 2311500,
-          "prevValue": 15747000
+          "prevShares": 0,
+          "prevValue": 0
         },
         {
           "name": "Abitibi-Consolidated",
@@ -35831,7 +35831,7 @@
           "prevValue": 7719000
         },
         {
-          "name": "St. John's Knits Inc Sun Healthcare Group Inc.",
+          "name": "St. John's Knits Inc",
           "cls": "COM",
           "cusip": "790289102",
           "value": 2048000,
@@ -35991,7 +35991,7 @@
           "prevValue": 0
         },
         {
-          "name": "Conv 6% 3/1/04 144A",
+          "name": "Sun Healthcare Group Inc. Conv 6% 3/1/04 144A",
           "cls": "SD CV 144A 6%04",
           "cusip": "866933AA2",
           "value": 314000,
@@ -36005,7 +36005,7 @@
               "value": 314000
             }
           ],
-          "ticker": "?Conv 6% 3/1/04 144A",
+          "ticker": "?Sun Healthcare Group Inc. Conv 6% 3/1/04 144A",
           "sector": "其他",
           "prevShares": 0,
           "prevValue": 0
@@ -72330,12 +72330,38 @@
         "format": "legacy_13f",
         "parserVersion": 6,
         "sourceReconciliation": {
-          "status": "cover_total_mismatch",
+          "status": "reconciled",
           "reportedEntries": 28,
           "parsedEntries": 28,
-          "reportedValue": 369519039000,
+          "reportedValue": 369519039,
           "tableValue": 369519000,
-          "difference": -369149520000
+          "difference": -39,
+          "sourceCorrection": {
+            "accession": "0001006438-99-000040",
+            "reportedEntries": 28,
+            "reportedValue": 369519039,
+            "expectedTableValue": 369519000,
+            "coverValueUnit": "USD",
+            "tableValueUnit": "USD_thousands",
+            "sourceDigest": "aa29c9a15d30bcf5c64f8e14ec2c6c532e9b64351b152a549cabf8189f03575e",
+            "identifierCorrections": [
+              {
+                "issuer": "Ocean Energy Inc.",
+                "class": "COM NEW",
+                "rawCusip": "674812201",
+                "cusip": "67481E106",
+                "evidence": "https://www.sec.gov/divisions/investment/13f/13flist1999q2.pdf#page=216"
+              }
+            ],
+            "rowNormalizations": [
+              {
+                "rawIssuer": "Sun Healthcare Group Inc.\nConv 6% 3/1/04 144A",
+                "issuer": "Sun Healthcare Group Inc. Conv 6% 3/1/04 144A",
+                "class": "SD CV 144A 6%04",
+                "cusip": "866933AA2"
+              }
+            ]
+          }
         }
       },
       "2000 Q2": {
@@ -77018,58 +77044,6 @@
         "outlierTickers": [],
         "normalizedHash": "ef4e06cd66c65f3e38f70013324cda4e26159b486decf997f6c153d3b3a4f91f"
       },
-      "1999 Q2": {
-        "version": 1,
-        "checkedAt": "2026-11-16",
-        "source": "https://www.sec.gov/Archives/edgar/data/1006438/0001006438-99-000040.txt",
-        "filingDate": "1999-08-19",
-        "sourceDigest": "aa29c9a15d30bcf5c64f8e14ec2c6c532e9b64351b152a549cabf8189f03575e",
-        "sourceHash": "68c6cff5a1b7b1ee947de4a94f59690a64ac7e6bd3343b72028c6f9303bfcf4b",
-        "status": "verified",
-        "factor": 1,
-        "anchors": [
-          {
-            "ticker": "VTR",
-            "cusip": "92276F100",
-            "filedPrice": 5.375090383224873,
-            "price": 5.375000260162354,
-            "date": "1999-06-30",
-            "currency": "USD",
-            "url": "https://query1.finance.yahoo.com/v8/finance/chart/VTR?period1=0&period2=1794919597&interval=1d&events=splits",
-            "candidates": [
-              1
-            ]
-          },
-          {
-            "ticker": "MSB",
-            "cusip": "590672101",
-            "filedPrice": 3.125354509359047,
-            "price": 3.125,
-            "date": "1999-06-30",
-            "currency": "USD",
-            "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSB?period1=0&period2=1794919597&interval=1d&events=splits",
-            "candidates": [
-              1
-            ]
-          },
-          {
-            "ticker": "PEP",
-            "cusip": "713448108",
-            "filedPrice": 38.687128712871285,
-            "price": 38.6875,
-            "date": "1999-06-30",
-            "currency": "USD",
-            "url": "https://query1.finance.yahoo.com/v8/finance/chart/PEP?period1=0&period2=1794919598&interval=1d&events=splits",
-            "candidates": [
-              1
-            ]
-          }
-        ],
-        "agreementCount": 3,
-        "anchorCount": 3,
-        "outlierTickers": [],
-        "normalizedHash": "68c6cff5a1b7b1ee947de4a94f59690a64ac7e6bd3343b72028c6f9303bfcf4b"
-      },
       "2007 Q4": {
         "version": 1,
         "checkedAt": "2026-10-30",
@@ -80532,6 +80506,50 @@
         "anchorCount": 4,
         "outlierTickers": [],
         "normalizedHash": "d3e99b306ea329d11d946d029f711f6e1ded366901830397a9b67bf0887efc15"
+      },
+      "1999 Q2": {
+        "version": 1,
+        "checkedAt": "2026-12-30",
+        "source": "https://www.sec.gov/Archives/edgar/data/1006438/0001006438-99-000040.txt",
+        "filingDate": "1999-08-19",
+        "sourceDigest": "aa29c9a15d30bcf5c64f8e14ec2c6c532e9b64351b152a549cabf8189f03575e",
+        "sourceHash": "0794bf6274fa3f8bf4372e17512999dee93430458ce2a830e777b821f59c1558",
+        "status": "pending",
+        "anchors": [
+          {
+            "ticker": "VTR",
+            "cusip": "92276F100",
+            "filedPrice": 5.375090383224873,
+            "price": 5.375000260162354,
+            "date": "1999-06-30",
+            "currency": "USD",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/VTR?period1=0&period2=1798689126&interval=1d&events=splits",
+            "candidates": [
+              1
+            ]
+          },
+          {
+            "ticker": "MSB",
+            "cusip": "590672101",
+            "filedPrice": 3.125354509359047,
+            "price": 3.125,
+            "date": "1999-06-30",
+            "currency": "USD",
+            "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSB?period1=0&period2=1798689127&interval=1d&events=splits",
+            "candidates": [
+              1
+            ]
+          }
+        ],
+        "errors": [
+          "GUCO: ValueError",
+          "OEI: ValueError",
+          "VITRY: ValueError",
+          "PBG: ValueError",
+          "OFISQ: ValueError",
+          "PGNFQ: ValueError"
+        ],
+        "normalizedHash": "0794bf6274fa3f8bf4372e17512999dee93430458ce2a830e777b821f59c1558"
       }
     },
     "values": [
@@ -80640,11 +80658,11 @@
     "instrumentVerification": {
       "pendingQuarters": [],
       "errors": {},
-      "checkedAt": "2026-12-30T03:03:31.910168+00:00"
+      "checkedAt": "2026-12-30T03:52:04.889742+00:00"
     },
     "excludedValueQuarters": [],
     "coverage": {
-      "checkedAt": "2026-12-30T03:03:33Z",
+      "checkedAt": "2026-12-30T03:52:06Z",
       "missingQuarters": [
         "1999 Q3",
         "2000 Q1",
@@ -80657,7 +80675,9 @@
         "2004 Q1",
         "2004 Q2"
       ],
-      "repairedThisRun": [],
+      "repairedThisRun": [
+        "1999 Q2"
+      ],
       "errors": {
         "1999 Q3": "Legacy table reconciliation failed: 24/25 rows, $409215000/$409213153000",
         "2000 Q1": "Legacy table reconciliation failed: 22/23 rows, $542089000/$547055681000",
@@ -80672,19 +80692,18 @@
         "2004 Q1": "No matching complete 13F portfolio in submissions and checked quarterly indexes; not a zero position"
       },
       "attempts": {
-        "1999 Q3": 70,
-        "2001 Q4": 69,
-        "2002 Q1": 69,
         "2000 Q1": 70,
-        "2003 Q2": 69,
-        "2003 Q4": 69,
-        "1999 Q1": 240,
         "2003 Q1": 69,
-        "2003 Q3": 69
+        "2003 Q3": 69,
+        "2003 Q2": 69,
+        "1999 Q3": 70,
+        "2003 Q4": 69,
+        "1999 Q1": 241,
+        "2002 Q1": 70,
+        "2001 Q4": 70
       },
       "pendingRefreshQuarters": [
         "1999 Q1",
-        "1999 Q2",
         "2000 Q2",
         "2000 Q3",
         "2000 Q4",
@@ -80741,7 +80760,7 @@
         "schemaVersion": 1,
         "cik": "1656456",
         "checkedAt": "2026-12-29T12:30:13Z",
-        "attemptedAt": "2026-12-30T03:03:32Z",
+        "attemptedAt": "2026-12-30T03:52:05Z",
         "status": "checked",
         "indexes": {
           "2004/QTR2": {
@@ -81117,7 +81136,7 @@
     ],
     "manager": "Appaloosa LP",
     "costHistoryFrom": "2016 Q1",
-    "lastUpdated": "2026-12-30T03:03:31Z",
+    "lastUpdated": "2026-12-30T03:52:04Z",
     "notablePeople": [
       "David Tepper"
     ],
