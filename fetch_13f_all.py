@@ -799,8 +799,8 @@ def backfill_history_gaps(cik, data, filings, consolidate=False, limit=4, review
     backfill_filing_provenance(data,filings)
     stored=set(data.get('history',{}).get('holdings',{}))
     available={quarter_label(f['reportDate']) for f in filings}
-    from legacy_13f import VERSION as legacy_version
-    refresh_legacy={q for q,source in data.get('history',{}).get('filing_sources',{}).items() if source.get('url','').endswith('.txt') and source.get('parserVersion')!=legacy_version}
+    from legacy_13f import VERSION as legacy_version, needs_verified_legacy_refresh
+    refresh_legacy={q for q,source in data.get('history',{}).get('filing_sources',{}).items() if source.get('url','').endswith('.txt') and (source.get('parserVersion')!=legacy_version or needs_verified_legacy_refresh(source))}
     actual_gaps=set(missing_history_quarters(data)) | (available-stored)
     prior_coverage = data.get("history", {}).get("coverage", {})
     # A newly seen filing always takes precedence over an earlier search miss.
