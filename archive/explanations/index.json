@@ -1858,12 +1858,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s18) states Pabrai put 'about 10%' of the fund's assets into Frontline, but s20 explicitly contradicts this by stating they have 'never invested more than 10%'. The summary implies a specific allocation that conflicts with the stated policy limit.; The source text (s18) mentions Pabrai put about 10% of t"
     },
     "vinall-733efaf9628935": {
-      "at": "2026-12-27T15:58:42+00:00",
+      "at": "2026-12-30T21:11:52+00:00",
       "status": "retry",
       "inputHash": "02b2b183ae00d71cc3eeca29893d297669f235e2eb84e6c981252b381f58f5d6",
-      "failures": 17,
-      "nextAttemptAt": "2026-12-30T15:58:42+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-02T21:11:52+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly translates 'open-ended' as 'open-ended（open-ended）', repeating the English term within parentheses without proper translation.; The Chinese text states 'if posted on a website... the depth and length of the answer may be affected', but the source (s4) only mentions that open-ended questions h"
     },
     "pabrai-ebc459cca804c1": {
       "at": "2026-12-28T19:43:36+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett passed away at age 96, but does not explicitly state he 'lived to be' 96; this is a minor phrasing difference rather than a factual error.; The source text (s2) says Buffett 'did not want to live a long time because he liked hanging out with us,' implying he wanted more time for compou"
     }
   },
-  "updatedAt": "2026-12-30T21:11:14+00:00"
+  "updatedAt": "2026-12-30T21:11:52+00:00"
 }
