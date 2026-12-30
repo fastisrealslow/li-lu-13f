@@ -430,11 +430,11 @@
       "inputHash": "cf449ddd33916dfcbe6fa4d2bbf3088a2c92a4b03bc93c5166d1813f9593be28"
     },
     "akre-2215a13c870884": {
-      "at": "2026-12-27T15:42:03+00:00",
+      "at": "2026-12-30T16:35:38+00:00",
       "status": "retry",
       "inputHash": "74bc55a285ce586e24ecf746784578f598618ef42506ec5d27fbbe41238fa949",
-      "failures": 17,
-      "nextAttemptAt": "2026-12-30T15:42:03+00:00",
+      "failures": 18,
+      "nextAttemptAt": "2027-01-02T16:35:38+00:00",
       "reason": "ValueError: No supported arguments in source"
     },
     "berkowitz-c60a89666ffbc0": {
@@ -462,12 +462,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 200"
     },
     "greenberg-6ffab78b7040e3": {
-      "at": "2026-12-27T16:01:15+00:00",
+      "at": "2026-12-30T16:43:15+00:00",
       "status": "retry",
       "inputHash": "b456036ff1b37cf34edfad5075c65e756686ff7a37ac1ebfd351701f188dfdc7",
-      "failures": 17,
-      "nextAttemptAt": "2026-12-30T16:01:15+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'revenge' (best revenge) in the context of share retirement; it states this is 'the best way for management to retire shares' or implies it as a mechanism. The phrase 'best revenge on the stock being neglected' appears to be an editorial interpretation or misquote, as the original quote s"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-02T16:43:15+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'blind optimism' regarding a merger boom; it only states that other people call themselves value investors due to the merger boom. The phrase 'blind optimism' is an editorial interpretation not found in the evidence.; The source text does not state that acquisitions are the 'sole path' to"
     },
     "hawkins-4bfffa4e8bf77c": {
       "at": "2026-12-29T03:33:21+00:00",
@@ -494,12 +494,12 @@
       "reason": "ValueError: Unsupported numerical claim: 1992"
     },
     "ackman-918af90dea38d8": {
-      "at": "2026-12-27T15:48:32+00:00",
+      "at": "2026-12-30T16:45:42+00:00",
       "status": "retry",
       "inputHash": "47fa63450520730afba6b4dad46abbf3dd4dbc7d689321f44bde935db2157aa5",
-      "failures": 17,
-      "nextAttemptAt": "2026-12-30T15:48:32+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s4) states that investors put up $500 for 500 shares at $1 each, but the Chinese summary incorrectly claims '500 shares are sold... raising $500' while implying the remaining 500 shares represent goodwill. The source explicitly says: 'We're going to start our business with 1,000 shares of stock... sell 5"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-02T16:45:42+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that goodwill is valued at $1,000; it only states the business is worth $1,500 total ($500 cash + $1,000 idea value implied by 'the other two-thirds'), but the phrasing 'we've said the business... only got a third' implies rather than explicitly defines the goodwill valuation as "
     },
     "buffett-7177025720de85": {
       "at": "2026-12-28T07:49:03+00:00",
@@ -1546,12 +1546,12 @@
       "reason": "ValueError: Unsupported numerical claim: 3"
     },
     "vinall-469b9af861796c": {
-      "at": "2026-12-27T15:49:44+00:00",
+      "at": "2026-12-30T16:42:18+00:00",
       "status": "retry",
       "inputHash": "04b912cfa579ed70f2a884ba3db6a3f8874717a2e60b6e0c23557713476f294b",
-      "failures": 17,
-      "nextAttemptAt": "2026-12-30T15:49:44+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese heading claims 'diversity' (Diversity) as a core element of American soft power, but the source text (s5, s8, s9) explicitly argues for 'homogeneity' and 'uniformity', not diversity. This is a factual contradiction.; The Chinese paragraph incorrectly states that shops and restaurants are 'indistinguishable' d"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-02T16:42:18+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English title 'My 2024 Postcard from the USA' does not match the canonical author name 'Rob Vinall'. The source text (s8) explicitly states 'Disclaimer, I'm a Brit', but the content claims he is analyzing American culture as a superpower. There is no evidence in the provided ASR data that Rob Vinall wrote this specif"
     },
     "pabrai-bde4422fef8ed1": {
       "at": "2026-12-27T20:13:56+00:00",
@@ -1698,12 +1698,12 @@
       "reason": "ValueError: Unsupported numerical claim: 3"
     },
     "vinall-ac99a6ec8608a5": {
-      "at": "2026-12-27T15:52:36+00:00",
+      "at": "2026-12-30T16:41:44+00:00",
       "status": "retry",
       "inputHash": "cdff013dc10407a889c756ede9e92ffc1eae348de89054ae5ca4593410792268",
-      "failures": 17,
-      "nextAttemptAt": "2026-12-30T15:52:36+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the content section contains factual errors regarding the source text (s12-s14).; The phrase 'having relevant flags' is a mistranslation of 'the flag is a big plus'. The context indicates a literal or metaphorical flag (likely related to data protection standards like GDPR), not abstract 'relev"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-02T16:41:44+00:00",
+      "reason": "ValueError: Bilingual editorial review: Author name mismatch: Source uses 'Vinall', content uses 'Rob Vinall' (acceptable per canonical list), but Chinese translation uses 'ロブ·ウィナール' (incorrect character mapping for Vinall).; Factual error in evidence interpretation: The source text mentions 'regulation' as a difficulty, but the content incorrectly claims Euro"
     },
     "pabrai-00ca7a03f93774": {
       "at": "2026-12-29T02:51:55+00:00",
@@ -1746,11 +1746,11 @@
       "reason": "ValueError: Unsupported numerical claim: 1938"
     },
     "pabrai-fc0a63fa428d8f": {
-      "at": "2026-12-27T15:46:40+00:00",
+      "at": "2026-12-30T16:41:48+00:00",
       "status": "retry",
       "inputHash": "c0fb986138033cce8fcb6cf8160b5edcc702590874f1151e70f85bb736b3e983",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-30T15:46:40+00:00",
+      "failures": 17,
+      "nextAttemptAt": "2027-01-02T16:41:48+00:00",
       "reason": "ValueError: Unsupported scaled numerical claim: 20"
     },
     "pabrai-d5fc50447fd953": {
@@ -2034,20 +2034,20 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 100"
     },
     "vinall-0bc8d0cd361786": {
-      "at": "2026-12-27T15:46:35+00:00",
+      "at": "2026-12-30T16:45:24+00:00",
       "status": "retry",
       "inputHash": "f47d4ecc7b84b21ccf7510947a41b282d3eed02c47d46d4ec4c2f457ef0e4bb4",
-      "failures": 17,
-      "nextAttemptAt": "2026-12-30T15:46:35+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 4"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-02T16:45:24+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 90%"
     },
     "vinall-fc32d3b55fba71": {
-      "at": "2026-12-27T15:46:49+00:00",
+      "at": "2026-12-30T16:42:16+00:00",
       "status": "retry",
       "inputHash": "c62b1b9f893412b8f807ebfbe1581d9fe03160f0fc9f7f75bfa887d13694d77d",
-      "failures": 17,
-      "nextAttemptAt": "2026-12-30T15:46:49+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-02T16:42:16+00:00",
+      "reason": "ValueError: Bilingual editorial review: Source s4 states Malcolm Clark was a 'journalist', but source s5 says he returned to make 'films' in 2014; the content conflates his journalist identity with his later filmmaking career without clarifying the transition.; Source s3 mentions researching the 'cultural revolution', yet source s5 explicitly states Clark retu"
     },
     "pabrai-d4447e08f97b61": {
       "at": "2026-12-29T02:35:10+00:00",
@@ -2066,27 +2066,27 @@
       "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'Mayors and Powers Fund' as being based in Minneapolis; the source text only specifies it is 'based in Minneapolis', but the fund's actual name is 'Munger & Munger' or similar? Wait, checking source: 'based in Minneapolis called the Mayors and Powers Fund'. The source explicitly"
     },
     "vinall-e7152280e09201": {
-      "at": "2026-12-27T15:49:45+00:00",
+      "at": "2026-12-30T16:44:11+00:00",
       "status": "retry",
       "inputHash": "2ad49bd1e1000da0b4d3a205753de4ee39f193efb4f7e77769f26756a16b547e",
-      "failures": 17,
-      "nextAttemptAt": "2026-12-30T15:49:45+00:00",
+      "failures": 18,
+      "nextAttemptAt": "2027-01-02T16:44:11+00:00",
       "reason": "ValueError: Unsupported numerical claim: 6"
     },
     "vinall-1a696674979425": {
-      "at": "2026-12-27T15:51:16+00:00",
+      "at": "2026-12-30T16:47:30+00:00",
       "status": "retry",
       "inputHash": "e3360c561be849039ee2d06823adbfd7fbd3f47c0f6c4abdb1883ed42bababe6",
-      "failures": 17,
-      "nextAttemptAt": "2026-12-30T15:51:16+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-02T16:47:30+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Warren Buffett' explicitly in the provided ASR segments (s8-s10); this is an inference based on general knowledge but absent from the evidence.; The source text states 'I would not accept the bet' and clarifies this includes betting on oneself, but it does not explicitly state that he ex"
     },
     "vinall-2fe1a33a372fd2": {
-      "at": "2026-12-27T15:51:22+00:00",
+      "at": "2026-12-30T16:47:23+00:00",
       "status": "retry",
       "inputHash": "f1c6691050b1d5dd3491c119e6d0765fc03ad80d6e65a8963b415fd8d108f81a",
-      "failures": 17,
-      "nextAttemptAt": "2026-12-30T15:51:22+00:00",
+      "failures": 18,
+      "nextAttemptAt": "2027-01-02T16:47:23+00:00",
       "reason": "ValueError: Copied source passage"
     },
     "vinall-e6b74c1e685c92": {
@@ -2114,12 +2114,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text claims Graham 'immediately noted two catches' based on evidence s16, but the transcript shows a rhetorical question followed by 'Consider his response,' implying the catch explanation follows later or is implied; the phrasing 'immediately noted' may be slightly interpretive.; The English text states Vina"
     },
     "vinall-0316198ffd7198": {
-      "at": "2026-12-27T15:53:43+00:00",
+      "at": "2026-12-30T16:39:01+00:00",
       "status": "retry",
       "inputHash": "b79ed1640cbbc9c0f7dc5a1684a0c5c1e42081f7db0bc64378b2dc60f74efda3",
-      "failures": 17,
-      "nextAttemptAt": "2026-12-30T15:53:43+00:00",
-      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-02T16:39:01+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese translation of 'as good as dead' is accurate ('as good as dead'), but the phrase 'market consensus' in the source text refers to observers' perception rather than a formal market consensus; however, this is a minor nuance and does not constitute a concrete material error requiring correction.; The English tra"
     },
     "vinall-794ed52da6ee85": {
       "at": "2026-12-27T19:54:10+00:00",
@@ -2130,11 +2130,11 @@
       "reason": "ValueError: Unsupported numerical claim: 9"
     },
     "vinall-df59d376d9122d": {
-      "at": "2026-12-27T15:46:37+00:00",
+      "at": "2026-12-30T16:39:25+00:00",
       "status": "retry",
       "inputHash": "221e8fa138aadd9cd0023125183457ae5b1b1d861654c64861d43e501d7ef38c",
-      "failures": 17,
-      "nextAttemptAt": "2026-12-30T15:46:37+00:00",
+      "failures": 18,
+      "nextAttemptAt": "2027-01-02T16:39:25+00:00",
       "reason": "ValueError: Unsupported numerical claim: 12"
     },
     "vinall-53f42cca11bfa3": {
@@ -2162,11 +2162,11 @@
       "reason": "ValueError: Unsupported numerical claim: 1990"
     },
     "webb-d8610db2454149": {
-      "at": "2026-12-27T15:47:11+00:00",
+      "at": "2026-12-30T16:40:54+00:00",
       "status": "retry",
       "inputHash": "a384ea2797a33d7ae3d5ca0a3005389257e06b5769de13274f8d2a3857ab543f",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-30T15:47:11+00:00",
+      "failures": 17,
+      "nextAttemptAt": "2027-01-02T16:40:54+00:00",
       "reason": "ValueError: Copied source passage"
     },
     "webb-d31dfedd345c79": {
@@ -2422,11 +2422,11 @@
       "reason": "ValueError: Copied source passage"
     },
     "buffett-7b71380e8c8636": {
-      "at": "2026-12-27T15:47:33+00:00",
+      "at": "2026-12-30T16:43:48+00:00",
       "status": "retry",
       "inputHash": "5404e8a75438671c080f70ed839b841d11e90c8e2311043cbc02b0da1fcb79b4",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-30T15:47:33+00:00",
+      "failures": 17,
+      "nextAttemptAt": "2027-01-02T16:43:48+00:00",
       "reason": "ValueError: Unsupported numerical claim: 49.5%"
     },
     "buffett-5d9a7887401185": {
@@ -3683,12 +3683,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "mclemore-d125d606df3e41": {
-      "at": "2026-12-27T15:50:21+00:00",
+      "at": "2026-12-30T16:45:15+00:00",
       "status": "retry",
       "inputHash": "25b6ea58d57896faeba0529e6608706510e1398cb4c087ab50cfc79927b1d4b8",
-      "failures": 17,
-      "nextAttemptAt": "2026-12-30T15:50:21+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the claim that 'technology has been the market's primary driver for over a decade' to Samantha McLemore; the source (s1) states this as an objective fact ('We've managed to outperform despite being underweight technology... the market's main driver'), not her personal argument.; Th"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-02T16:45:15+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 30%"
     },
     "mclemore-d1590c8fd49264": {
       "at": "2026-12-27T19:45:34+00:00",
@@ -3731,12 +3731,12 @@
       "reason": "ValueError: Unsupported numerical claim: 2008"
     },
     "marks-c486459f5b341d": {
-      "at": "2026-12-27T15:47:15+00:00",
+      "at": "2026-12-30T16:40:06+00:00",
       "status": "retry",
       "inputHash": "f821b3d52d3309518175ca94ddd28f4a730c129889cfcb05d89768d2936fa37b",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-30T15:47:15+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s21) does not mention 'Byron Wien' or 'Blackstone'; it refers to a 'consensus of the participants' without naming specific individuals. The attribution of Byron Wien and Blackstone is an invention.; The source text (s21) does not state that the failure was due to a 'lack of imagination'. It only notes th"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-02T16:40:06+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 8"
     },
     "marks-01e90dde9f9adf": {
       "at": "2026-12-29T02:10:07+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett passed away at age 96, but does not explicitly state he 'lived to be' 96; this is a minor phrasing difference rather than a factual error.; The source text (s2) says Buffett 'did not want to live a long time because he liked hanging out with us,' implying he wanted more time for compou"
     }
   },
-  "updatedAt": "2026-12-29T22:44:19+00:00"
+  "updatedAt": "2026-12-30T16:47:30+00:00"
 }
