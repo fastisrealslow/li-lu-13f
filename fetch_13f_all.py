@@ -800,7 +800,11 @@ def backfill_history_gaps(cik, data, filings, consolidate=False, limit=4, review
     stored=set(data.get('history',{}).get('holdings',{}))
     available={quarter_label(f['reportDate']) for f in filings}
     from legacy_13f import VERSION as legacy_version, needs_verified_legacy_refresh
-    refresh_legacy={q for q,source in data.get('history',{}).get('filing_sources',{}).items() if source.get('url','').endswith('.txt') and (source.get('parserVersion')!=legacy_version or needs_verified_legacy_refresh(source))}
+    sources = data.get('history', {}).get('filing_sources', {})
+    verified_refresh = {q for q, source in sources.items()
+                        if source.get('url', '').endswith('.txt') and needs_verified_legacy_refresh(source)}
+    refresh_legacy = {q for q, source in sources.items()
+                      if source.get('url', '').endswith('.txt') and (source.get('parserVersion') != legacy_version or q in verified_refresh)}
     actual_gaps=set(missing_history_quarters(data)) | (available-stored)
     prior_coverage = data.get("history", {}).get("coverage", {})
     # A newly seen filing always takes precedence over an earlier search miss.
@@ -855,6 +859,15 @@ def backfill_history_gaps(cik, data, filings, consolidate=False, limit=4, review
         refresh_only=[q for q in candidates if q not in actual_gaps]
         if limit>1 and refresh_only and len(selected)==limit and all(q in actual_gaps for q in selected) and not all(q in replacements for q in selected):
             selected=selected[:-1]+refresh_only[:1]
+        # Reserve at most one slot for an explicitly attested correction of a
+        # stored source. A backlog of unparseable restatements otherwise starves
+        # it indefinitely. Never prioritize an old accession over a newer filing.
+        attested = sorted((q for q in candidates if q in verified_refresh and
+                           by_quarter[q].get('accessionDashed') == sources[q].get('accessionDashed')),
+                          key=lambda q: (attempts.get(q, 0), q))
+        if limit > 0 and attested and not any(q in selected for q in attested):
+            selected = [*selected[:limit - 1], attested[0]]
+        print(f"  Historical backfill selected: {selected}")
         for quarter in selected:
             filing = by_quarter[quarter]
             attempts[quarter] = attempts.get(quarter, 0) + 1
