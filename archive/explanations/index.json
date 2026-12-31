@@ -797,12 +797,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Greg Abel became vice chairman in 2018; the content correctly identifies this date.; The source text (s2) mentions 'Mormon Group' as having hundreds of businesses inside it. This is a factual error because there is no such entity as the 'Mormon Group' within Berkshire Hathaway. The intended re"
     },
     "pabrai-802921b1b7af6e": {
-      "at": "2026-12-28T07:58:40+00:00",
+      "at": "2026-12-31T17:19:42+00:00",
       "status": "retry",
       "inputHash": "294647c39d11b15aa1d910b98938ba2ac8de2180e55c5c55932e26f63a4a9b17",
-      "failures": 17,
-      "nextAttemptAt": "2026-12-31T07:58:40+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 20"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-03T17:19:42+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly translates 'net worth excluding residents' as 'excluding your residents'. The source (s21) states 'Most of your net worth excluding your residents is in Microsoft stock', which refers to assets held outside one's home country or primary residence, not literal 'residents'. This is a mistransla"
     },
     "pabrai-bc7ec8286850d8": {
       "at": "2026-12-29T02:48:11+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2026-12-31T17:07:29+00:00"
+  "updatedAt": "2026-12-31T17:19:42+00:00"
 }
