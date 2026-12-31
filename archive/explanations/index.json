@@ -4059,12 +4059,12 @@
       "reason": "ValueError: Bilingual editorial review: s2 contains factual error: Amos Tversky was a psychologist at Stanford, but the text does not explicitly state he was 'late' (deceased) in the provided source snippet; however, this is generally known fact and acceptable per instructions. The primary issue is s0.; s0 misquotes John Kenneth Galbraith: The text says 'to pa"
     },
     "marks-d7340ccf6b811f": {
-      "at": "2026-12-28T07:52:06+00:00",
+      "at": "2026-12-31T17:32:36+00:00",
       "status": "retry",
       "inputHash": "403e9b13a7471af39baea1bff1b04a29ec17255dbb84f76903847134fb71de84",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-31T07:52:06+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation contains factual errors regarding the source text: it incorrectly states Tom Kite 'never lost a match' (source says he won $7.2M but never won a major), and misrepresents the Babe Ruth quote context.; The English translation adds interpretive content not present in the source, such as 'without eve"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-03T17:32:36+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it states Tom Kite won '$7.2 million' but omits the critical detail that this was 'over the past 20 seasons', whereas the source text explicitly links the amount to the 20-year span.; The English translation incorrectly paraphrases the specific majors listed in the source"
     },
     "marks-b86a61b70ef225": {
       "at": "2026-12-29T02:38:55+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2026-12-31T17:27:49+00:00"
+  "updatedAt": "2026-12-31T17:32:36+00:00"
 }
