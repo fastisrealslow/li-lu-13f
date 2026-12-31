@@ -42,6 +42,21 @@ def instrument(holding):
     return (str(holding.get('putCall') or '').upper(), str(holding.get('shareType') or 'SH').upper())
 
 
+def option_grouped(row):
+    """Multiple filing rows are not evidence of one option series."""
+    return bool(row.get('putCall') and (
+        row.get('optionGrouped') or len(row.get('managerAllocations') or []) > 1))
+
+
+def option_source_rows(row):
+    """Return labels only where the input still has each original row."""
+    if row.get('optionSourceRows'):
+        return [dict(item) for item in row['optionSourceRows']]
+    if option_grouped(row):
+        return None  # Old aggregate: never fabricate its missing labels.
+    return [{key: row[key] for key in ('name', 'cls', 'shares', 'value') if key in row}]
+
+
 def consolidate_holdings(holdings):
     """Sum manager/discretion rows, keeping options and principal distinct."""
     merged = {}
@@ -51,8 +66,19 @@ def consolidate_holdings(holdings):
         if key not in merged:
             merged[key] = dict(holding)
             if 'managerAllocations' in holding:merged[key]['managerAllocations']=list(holding['managerAllocations'])
+            if option_grouped(holding):
+                merged[key]['optionGrouped'] = True
+            if holding.get('optionSourceRows'):
+                merged[key]['optionSourceRows'] = option_source_rows(holding)
         else:
             row = merged[key]
+            if row.get('putCall'):
+                left, right = option_source_rows(row), option_source_rows(holding)
+                row['optionGrouped'] = True
+                if left is not None and right is not None:
+                    row['optionSourceRows'] = left + right
+                else:
+                    row.pop('optionSourceRows', None)
             for field in ('shares', 'value', 'prevShares', 'prevValue'):
                 if field in row or field in holding:
                     row[field] = None if field.startswith('prev') and (row.get(field) is None or holding.get(field) is None) else (row.get(field) or 0) + (holding.get(field) or 0)

@@ -393,3 +393,26 @@ test('summary rendering trims only label edges and preserves financial facts',()
   a.context.snapshot.current.holdings[0].shares=9;
   assert.match(a.run("investorSummary(snapshot,null,'Test',false)"),/减持10.0%/);
 });
+
+test('option histories use CUSIP group labels, retain original labels without pretending to know series',()=>{
+  const a=app();
+  const old={ticker:'?MEE Apr 20.00 Call Exp. 4/17/04',name:'MEE Apr 20.00 Call Exp. 4/17/04',
+    cusip:'576206906',cls:'CALL',shareType:'SH',putCall:'Call',shares:920,value:148000,optionGrouped:true};
+  a.run('let old='+JSON.stringify(old));
+  assert.match(a.run('cn(old.name,old)'),/期权汇总/);
+  assert.doesNotMatch(a.run('cn(old.name,old)'),/Apr/);
+  assert.equal(a.run('optionSourceRows(old)'),null);
+  const label=a.run('timelineModel({meta:{},current:{},history:{holdings:{"2003 Q4":[old]}}}).entries[0]');
+  assert.equal(label.curShares,920);
+  assert.equal(label.optionHistoryLabels[0],old.name);
+  assert.match(a.run('cn(old.name,old)'),/576206906/);
+  a.run('let raw1={...old,optionGrouped:false,shares:420,value:88000};let raw2={...raw1,name:"MEE Jan 20.00 Call Exp. 1/17/04",shares:500,value:60000};let grouped=consolidateHoldings([raw1,raw2])[0]');
+  assert.equal(a.run('grouped.shares'),920);
+  assert.equal(a.run('grouped.value'),148000);
+  assert.equal(a.run('grouped.optionSourceRows.length'),2);
+  assert.equal(a.run('consolidateHoldings([grouped])[0].optionSourceRows.length'),2);
+  assert.match(a.run('optionPositionHTML(grouped,{totalValue:662331000})'),/MEE Jan 20/);
+  assert.match(a.run('optionPositionHTML(grouped,{totalValue:662331000})'),/不代表同一行权价或到期日/);
+  assert.doesNotMatch(a.run('optionPositionHTML(old,{totalValue:662331000})'),/MEE Apr/);
+  assert.equal(a.run('cn("Massey Energy", {...old,putCall:"",optionGrouped:false})'),'Massey Energy');
+});

@@ -14,13 +14,14 @@ from pathlib import Path
 
 import ai_supplement as ai
 from portfolio_review import category, review
+from holdings_diff import option_grouped
 from reporting_scope import notice_covers
 from security_identity import project as project_identities, project_prices
 from trade_price_history import equity, key as trade_key
 
 ROOT = Path(__file__).resolve().parent
 ROW_FIELDS = ('ticker', 'cusip', 'name', 'cnName', 'cls', 'shares', 'value',
-              'shareType', 'putCall', 'sector', 'shareAdjustment', 'reportedIdentity', 'identityEvidence', 'priceIdentityEvidence', 'displayName', 'sectorEn')
+              'shareType', 'putCall', 'sector', 'shareAdjustment', 'reportedIdentity', 'identityEvidence', 'priceIdentityEvidence', 'displayName', 'sectorEn', 'optionGrouped', 'optionSourceRows')
 
 
 def encoded(value):
@@ -40,7 +41,10 @@ def browser_entry(entry):
 def compact_row(row, managers=False):
     fields = (*ROW_FIELDS, 'prevShares', 'prevValue',
               *(('managerAllocations',) if managers else ()))
-    return {key: value for key, value in row.items() if key in fields}
+    result = {key: value for key, value in row.items() if key in fields}
+    if option_grouped(row):
+        result['optionGrouped'] = True
+    return result
 
 
 def display_data(data, limit=None):
@@ -81,6 +85,8 @@ def current_data(data, prices):
             current[key] = [dict(row) for row in current[key]]
             if not managers:
                 for row in current[key]:
+                    if option_grouped(row):
+                        row['optionGrouped'] = True
                     row.pop('managerAllocations', None)
     bridge = transition.get('fromQuarter')
     if bridge and bridge != current.get('quarter') and bridge in all_rows:
