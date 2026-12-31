@@ -13,7 +13,7 @@ from urllib.parse import urlencode, urljoin
 from pathlib import Path
 
 from spinoff_events import (filing_text,target_key,iso_date,parse_evidence,merge_evidence,normalize,validate_events,RULE_VERSION,listed_target_code)
-VERSION=2
+VERSION=3
 
 
 def listing_proof(text, ann, target, ticker):
@@ -28,6 +28,7 @@ def listing_proof(text, ann, target, ticker):
     subjects=r'(?:The (?:H )?[Ss]hares of the Company|The Company[’\']s (?:H )?[Ss]hares|本公司(?:的)?(?:H股|股份))'
     patterns=[subjects+r'[^。;]{0,160}?(?:have been|were|was|已)[^。;]{0,30}?(?:listed|上市)[^。;]{0,130}?(?:since|on|於|于)\s*('+token+')',
               subjects+r'[^。;]{0,25}?(?:已)?(?:於|于)('+token+r')[^。;]{0,70}?(?:聯交所|联交所)[^。;]{0,35}?上市',
+              r'(?:有限公司[（(][「“]本公司[」”][）)]股份)(?:已)?(?:於|于)('+token+r')(?:成功)?(?:於|于|在)香港聯合交易所有限公司[^。;]{0,35}?主板上市',
               r'(?:During the period from|自)\s*('+token+r')\s*[（(][^()（）]{0,20}(?:Listing Date|上市日期)[^()（）]{0,5}[）)][^。;]{0,200}?(?:Company[’\']s listed securities|本公司.{0,10}上市證券|本公司.{0,10}上市证券)']
     matches=[m for pattern in patterns for m in re.finditer(pattern,text,re.I)]
     matches=[m for m in matches if not re.search(r'\b(?:expect\w*|will|would|subject to|not|proposed)\b|預期|預計|预计|將|将|擬|拟|尚未',m[0][:m.start(1)-m.start()],re.I)]
@@ -220,9 +221,10 @@ def main():
         kind=company.get('spinType') or company.get('type','')
         kind=kind.get('code','') if isinstance(kind,dict) else kind
         if kind=='distribution':done,errors=follow_distributions(company,build_opener(),cache,a.limit)
-        elif re.search(r'intro',kind):done,errors=follow_company(company,build_opener(),cache,a.limit)
+        elif kind in ('intro_hk','ipo_hk','ipo_hk_dist'):done,errors=follow_company(company,build_opener(),cache,a.limit)
         else:continue
         print(f"{company['ticker']}: {done} listing sources; {len(errors)} retryable failures",flush=True)
     normalize(data,'hk',previous=previous);validate_events(data);path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 
 if __name__=='__main__':main()
+

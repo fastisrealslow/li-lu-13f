@@ -291,6 +291,10 @@ def parse_evidence(text, ann, cik=''):
     if urlparse(url).hostname == 'www.sec.gov':
         from us_spinoff_reconcile import merger_only
         if merger_only(text): type_fields['usTransactionType']='merger'
+    if target_name and urlparse(url).hostname in {'www1.hkexnews.hk','www.hkexnews.hk'}:
+        from hk_spinoff_evidence import extract_hk_ratio
+        ratio=extract_hk_ratio(text,target_name,target_aliases)
+        if ratio:type_fields['distributionRatio']=ratio
     if type_quote and identity.get('reason') != 'conflicting_names':
         type_fields.update(listingType=classify_hk_type([ann.get('title', ''), type_quote]), typeQuote=type_quote)
     return {**match, **type_fields, 'url': url, 'date': iso_date(ann.get('date')), 'title': ann.get('title', ''), 'targetName': target_name,
@@ -311,7 +315,7 @@ def listed_target_code(text, target):
     return codes.pop() if len(codes)==1 else ''
 
 
-def link_child_filings(companies, old_events):
+def link_child_filings(companies, old_events, as_of=""):
     """Project self-listing filings into a unique, source-verified parent dossier.
 
     Raw issuer records stay intact for future retrieval. Ambiguous parents or
@@ -323,6 +327,8 @@ def link_child_filings(companies, old_events):
         if company.get('filingEvidence'):
             company['filingEvidence'] = link_references(company['filingEvidence'])
     projected = copy.deepcopy(companies)
+    from hk_spinoff_evidence import apply_hk_evidence
+    projected = apply_hk_evidence(projected, old_events, as_of)
     for child in list(projected):
         for proof in list(child.get('filingEvidence', [])):
             ticker, name = proof.get('targetTicker'), target_key(proof.get('targetName'))
@@ -366,7 +372,7 @@ def normalize(data, market, previous=None, now=None):
     if market == 'us':
         from us_spinoff_reconcile import project_us_companies
         companies = project_us_companies(companies, old_events)
-    for c in link_child_filings(companies, old_events) if market == 'hk' else companies:
+    for c in link_child_filings(companies, old_events, data.get('updatedAt','')) if market == 'hk' else companies:
         parent = str(c.get('stockCode') if market == 'hk' else c.get('ticker'))
         announcements = []
         for ann in c.get('announcements', []):
@@ -440,6 +446,22 @@ def normalize(data, market, previous=None, now=None):
         for proof in proofs:
             name = clean_name(proof.get('targetName'))
             groups.setdefault(group_key(name), []).append(proof)
+        if market == 'hk' and '' in groups and len(groups)>1:
+            # Archive documents that explicitly name a unique verified project
+            # in the headline belong to that project, even if body OCR failed.
+            # Do not infer an unrelated generic notice just from issuer identity.
+            pending=[]
+            for proof in groups['']:
+                title=target_key(proof.get('title'))
+                fits=[]
+                for key, candidates in groups.items():
+                    if not key:continue
+                    named={target_key(n) for q in candidates if q.get('identityQuote') and direct_source(q.get('url','')) for n in [q.get('targetName'),*(q.get('targetAliases') or [])] if n}
+                    if any(len(n)>=5 and n in title for n in named):fits.append(key)
+                if len(fits)==1:groups[fits[0]].append(proof)
+                else:pending.append(proof)
+            if pending:groups['']=pending
+            else:del groups['']
         if not groups:
             groups[''] = []
         for key, group in groups.items():
@@ -536,7 +558,7 @@ def normalize(data, market, previous=None, now=None):
                 if typed:
                     proof = max(typed, key=lambda p: p.get('date', ''))
                     event_type = proof['listingType']
-                    type_evidence = {'url': proof['url'], 'date': proof.get('date', ''), 'quote': proof['typeQuote']}
+                    type_evidence = {'url': proof.get('typeSourceUrl') or proof['url'], 'date': proof.get('date', ''), 'quote': proof['typeQuote']}
             if market == 'us':
                 typed = [p for p in group if p.get('usTransactionType') and p.get('quote') and direct_source(p.get('url', ''))]
                 if typed:
@@ -555,6 +577,10 @@ def normalize(data, market, previous=None, now=None):
                      'latestDate': max(relevant_dates, default=''), 'sourceUpdatedAt': data.get('updatedAt', ''),
                      'parentMarketCap': c.get('parentMarketCap'), 'pricePairs': c.get('spinoffPricePerf', []) if same_target else [],
                      'parentPrice': c.get('parentPricePerf') or c.get('pricePerf') or {}}
+            ratios=[p for p in group if market=='hk' and p.get('distributionRatio',{}).get('quote') and direct_source(p.get('url',''))]
+            if ratios:
+                rp=max(ratios,key=lambda p:p.get('date',''))
+                event['distributionRatio']={**rp['distributionRatio'],'url':rp['url'],'sourceDate':rp.get('date','')}
             if type_evidence:
                 event['typeEvidence'] = type_evidence
             if market == 'us':
@@ -646,3 +672,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+

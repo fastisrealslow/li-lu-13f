@@ -2883,7 +2883,16 @@ function statusStepMessage(stepKey, step, run) {
   }
   // Never replace a mixed or unknown message with a shorter gap summary.
   const missing=legacyHistoryGap(stepKey,step);
-  if (!missing || !['warn','info'].includes(step?.status)) return msg;
+  if (!['warn','info'].includes(step?.status)) return msg;
+  // Wording only: historical gap messages from legacy snapshots omitted
+  // period names. Explaining that scope must not change the light itself.
+  if (!missing && stepKey.endsWith('_13f')) {
+    const plain=msg.match(/^(?:([a-z_]+) )?历史缺 ([1-9]\d*) 季(?::|：)?(已补查SEC历史索引，仍无可用原始持仓报告；不作零持仓)?$/u);
+    if (plain && (!plain[1] || stepKey===plain[1]+'_13f')) {
+      return lang==='en' ? plain[2]+' early historical quarters lack verified holdings; this alone is not a failure to load current holdings.' : '历史持仓缺 '+plain[2]+' 个季度；该历史缺档本身不表示最新持仓加载失败。'+(plain[3]?'补查 SEC 历史索引后仍未找到可核实原始报告，不作零持仓。':'');
+    }
+  }
+  if (!missing) return msg;
   const quarters=' ('+missing[3]+')';
   if (/已补查SEC历史索引，仍无可用原始持仓报告/.test(msg)) return lang==='en'
     ? missing[2]+' early historical quarters'+quarters+' lack verifiable SEC holdings reports after historical-index checks; gaps remain in the history chart.'

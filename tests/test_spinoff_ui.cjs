@@ -232,3 +232,12 @@ test('publication dates outrank corrections and a genuinely newer filing can ove
  a.context.e={latestDate:'2099-01-01',announcements:[{date:'2026-10-26',direct:true,url:'https://www1.hkexnews.hk/a.pdf',relevance:'candidate'},{date:'2099-01-01',direct:true,url:'https://www1.hkexnews.hk/b.pdf',relevance:'unverified'}]};
  assert.equal(a.run('spinAnnouncementDate(e)'),'2026-10-26');
 });
+
+test('verified distribution ratio displayed with original source',()=>{
+ const a=app();
+ a.context.e={...event,distributionRatio:{parentShares:1000,targetShares:122,quote:'每1000股获122单位',url:'https://www1.hkexnews.hk/listedco/source.pdf'}};
+ assert.match(a.run('spinCard(e)'),/分派比例/);
+ assert.match(a.run('spinCard(e)'),/122/);
+ a.context.e.distributionRatio.targetShares=-1;
+ assert.doesNotMatch(a.run('spinCard(e)'),/分派比例/);
+});
