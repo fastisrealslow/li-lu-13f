@@ -1,7 +1,7 @@
 """Deterministic, source-bound target identity extraction (no paid AI dependency)."""
 import re
 
-IDENTITY_VERSION = 5
+IDENTITY_VERSION = 6
 # Capitalization bounds prevent consuming prose before an English legal name.
 LEGAL = r"[A-Z][A-Za-z0-9&’'\-]*(?: [A-Z][A-Za-z0-9&’'\-]*){0,7},? (?:Inc\.?|Corporation|Corp\.?|Limited|LIMITED|Ltd\.?|LTD\.?|PLC|LLC|Group)"
 ZHLEGAL = r'[\u4e00-\u9fffA-Za-z（）()]{2,45}?(?:股份有限公司|有限公司)'
@@ -61,6 +61,14 @@ def resolve_identity(text, title=''):
                           'kind': 'instrument'})
     if len({target_key(f['name']) for f in funds}) == 1:
         return funds[0]
+    # In-specie fund distributions often name the listed trust directly in
+    # the headline, rather than calling it SpinCo. Do not confuse the fund
+    # manager, unit holder or the parent security with the distributed units.
+    if re.search('實物分派|实物分派',title):
+        fund=re.search(r'以([\u4e00-\u9fff]{3,40}?(?:投資信託基金|投资信托基金))(?:的|之)?(?:基金單位|基金单位)',title)
+        if fund:
+            add(fund[1],fund.group(),'instrument')
+            if candidates:return candidates[0]
     # First consider explicit headline subjects, including names before 分拆.
     headline = title_target(title)
     if headline: add(headline, title, 'business' if re.search(r'業務|业务|物業|物业|REIT|項目|项目', headline, re.I) else 'entity')
@@ -156,3 +164,4 @@ def resolve_identity(text, title=''):
     unique={target_key(c['name']):c for c in candidates}
     if len(unique)==1:return next(iter(unique.values()))
     return {'name':'','reason':'not_identified','quote':'','kind':''}
+

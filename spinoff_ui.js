@@ -258,6 +258,7 @@ function spinCard(e, pref={}, joint=[], update={at:e.recordUpdatedAt || e.change
       ${related.length || unverified.length ? `<section class="sd-section sd-announcements"><h4>${spinLabel('公告与历史材料','Filings & source archive')} <small>${related.length + unverified.length}</small></h4>${related.length ? `<ul class="sd-sources">${announcementHTML(related)}</ul>` : ''}${unverified.length ? `<div class="sd-legacy"><p>${spinLabel('关联待确认','Relevance unconfirmed')} (${unverified.length})</p><ul class="sd-sources">${announcementHTML(unverified)}</ul></div>` : ''}</section>` : ''}
       ${typeof e.parentMarketCap === 'number' ? `<p class="sd-muted">${spinLabel('关联公司市值（快照）','Issuer market cap (snapshot)')} · ${lang==='en'?`$${(e.parentMarketCap/10).toFixed(2)}B`:`${e.parentMarketCap.toFixed(1)} 亿美元`}</p>` : ''}
       ${dates.length ? `<section class="sd-section"><h4>${spinLabel('关键日期','Key dates')}</h4>${dates.map(([k,v])=>`<p><b>${spinDateLabel(k)} · ${spinEscape(v.date)}</b> <span class="sd-muted">${v.kind==='actual'?spinLabel('公告确认已发生','Confirmed in filing'):spinLabel('计划日期，可能调整','Scheduled; subject to change')}</span> ${spinLink(v.url,spinLabel('公告','Filing'))}</p>`).join('')}</section>` : ''}
+      ${e.distributionRatio && Number.isFinite(e.distributionRatio.parentShares) && Number.isFinite(e.distributionRatio.targetShares) && e.distributionRatio.parentShares>0 && e.distributionRatio.targetShares>0 ? `<section class="sd-section"><h4>${spinLabel('分派比例','Distribution ratio')}</h4><p><b>${spinLabel('每持有母公司','For each parent holding of ')} ${spinEscape(e.distributionRatio.parentShares)} ${spinLabel('股，获标的',' shares, receive ')} ${spinEscape(e.distributionRatio.targetShares)} ${spinLabel('股 / 单位',' shares / units')}</b> · ${spinLink(e.distributionRatio.url,spinLabel('原公告','Filing'))} ${spinEscape(e.distributionRatio.sourceDate || '')}</p><p class="sd-muted">${spinEscape(e.distributionRatio.quote || '')}</p></section>` : ''}
       ${spinPrices(e)}
       ${e.market === 'hk' ? `<section class="sd-section"><h4>${spinLabel('历史股东披露','Historical ownership disclosures')}</h4><button data-action="ownership">${spinLabel('加载历史记录','Load historical records')}</button><div class="sd-ownership"></div></section>` : ''}
 
@@ -375,3 +376,4 @@ async function spinLoadOwnership(button) {
   } catch { result.textContent=spinLabel('加载失败，请重试。','Could not load records. Please retry.'); }
   finally { clearTimeout(timer); button.disabled=false; }
 }
+
