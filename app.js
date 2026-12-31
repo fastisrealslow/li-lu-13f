@@ -2583,14 +2583,14 @@ async function initStatusDot(signal) {
 
 function runHealth(run, now = Date.now()) {
   if (!run) return {state: 'warn', label: lang === 'en' ? 'Update status unavailable' : '更新状态暂不可用'};
-  const steps = Object.entries(run.steps || {}).map(([key,s])=>({...s,status:effectiveStepStatus(key,s),historicalOnly:historicalCoverageOnly(key,s)}));
+  const steps = Object.entries(run.steps || {}).map(([key,s])=>({...s,status:effectiveStepStatus(key,s,run),historicalOnly:historicalCoverageOnly(key,s,run)}));
   if (steps.some(s => s.status === 'fail')) return {state: 'fail', label: lang === 'en' ? 'Some updates failed' : '部分更新失败'};
   const ts = Date.parse(run.completedAt || run.run_id);
   if (!Number.isFinite(ts) || now - ts > 36 * 3600000) return {state: 'warn', label: lang === 'en' ? 'Update record is stale' : '更新记录已过期，请检查自动更新'};
-  if (steps.some(s => s.status === 'warn' && !s.historicalOnly)) return {state: 'warn', label: lang === 'en' ? 'Update notices; see details' : '有更新提示，请查看详情'};
+  if (steps.some(s => s.status === 'warn' && !s.historicalOnly || s.status === 'skip' || !['ok','info','warn','fail'].includes(s.status))) return {state: 'warn', label: lang === 'en' ? 'Update notices; see details' : '有更新提示，请查看详情'};
   if (run.schemaVersion !== 2) return {state: 'warn', label: lang === 'en' ? 'Older record; AI status unknown' : '旧版记录，未包含 AI 可用状态'};
-  if (!run.completedAt || !steps.length) return {state: 'warn', label: lang === 'en' ? 'Update not completed' : '更新尚未完成'};
-  if (steps.some(s => s.historicalOnly)) return {state: 'ok', label: lang === 'en' ? 'Latest update completed; historical gaps listed separately' : '最新更新完成；历史缺档见详情'};
+  if (!run.completedAt || !steps.length || (run.steps?.publication && run.steps.publication.status !== 'ok') || (run.steps?.validation && run.steps.validation.status !== 'ok')) return {state: 'warn', label: lang === 'en' ? 'Update not completed' : '更新尚未完成'};
+  if (steps.some(s => s.historicalOnly)) return {state: 'ok', label: lang === 'en' ? 'Latest update completed; historical research notices listed separately' : '最新更新完成；历史研究提示见详情'};
   return {state: 'ok', label: lang === 'en' ? 'Update completed' : '更新完成'};
 }
 
@@ -2762,10 +2762,10 @@ async function renderStatusDrawer() {
   }
 
   // 统计 ok/fail/skip 数量
-  function runSummary(steps) {
+  function runSummary(steps,run) {
     let ok=0, fail=0, skip=0, warn=0, info=0, total=0;
     Object.entries(steps).forEach(([key, raw]) => {
-      const s = {...raw,status:effectiveStepStatus(key,raw)};
+      const s = {...raw,status:effectiveStepStatus(key,raw,run)};
       total++;
       if (s.status === 'ok') ok++;
       else if (s.status === 'skip') skip++;
@@ -2778,12 +2778,12 @@ async function renderStatusDrawer() {
 
   let html = `
     <div style="margin-bottom:20px;">
-      <p style="font-size:.8rem;color:var(--text-lighter);">最近 ${runs.length} 次更新记录。状态灯只反映本轮更新。历史缺档仍列在详情，不影响已成功更新的状态；报价缺失、过期和失败仍标明。</p>
+      <p style="font-size:.8rem;color:var(--text-lighter);">最近 ${runs.length} 次更新记录。状态灯只反映本轮更新。历史缺档及旧申报核验仍列在详情，不影响已成功更新的状态；报价缺失、过期和失败仍标明。</p>
     </div>`;
 
   runs.forEach((run, idx) => {
     const steps = run.steps || {};
-    const { ok, fail, skip, warn, info, total } = runSummary(steps);
+    const { ok, fail, skip, warn, info, total } = runSummary(steps,run);
     // Freshness applies to the latest run; older cards describe their state at completion.
     const health = runHealth(run, idx === 0 ? Date.now() : Date.parse(run.completedAt || run.run_id));
     const borderColor = health.state === 'ok' ? '#15803d' : health.state === 'fail' ? '#b91c1c' : '#b45309';
@@ -2803,11 +2803,11 @@ async function renderStatusDrawer() {
       const s = steps[stepKey];
       if (!s) return;
       const label = STEP_LABELS[stepKey] || s?.label || stepKey;
-      const icon = statusIcon(effectiveStepStatus(stepKey,s));
-      const visibleMessage=statusStepMessage(stepKey,s);
+      const icon = statusIcon(effectiveStepStatus(stepKey,s,run));
+      const visibleMessage=statusStepMessage(stepKey,s,run);
       const msg = visibleMessage ? `<div class="status-step-message">${hkEscape(visibleMessage)}</div>` : '';
       const ts = s.ts ? `<span class="status-step-time">${hkEscape(fmtTime(s.ts).slice(-5))}</span>` : '';
-      const status = effectiveStepStatus(stepKey,s);
+      const status = effectiveStepStatus(stepKey,s,run);
       const state = ['ok','info','warn','skip','fail'].includes(status) ? status : 'unknown';
 
       html += `<div class="status-step ${state}" data-step="${hkEscape(stepKey)}">
@@ -2825,37 +2825,70 @@ async function renderStatusDrawer() {
 
 // Match the complete producer message. An appended live error, ambiguous
 // record or different step must not be mistaken for an archive-only warning.
-function historicalCoverageOnly(key, step) {
+
+function legacyHistoryGap(key, step) {
   const m = String(step?.msg || '').match(/^([a-z_]+) 历史缺 ([1-9]\d*) 季（(\d{4} Q[1-4](?:, \d{4} Q[1-4])*)）：(?:已补查SEC历史索引，仍无可用原始持仓报告|补查未完成或原表未核实，后续重试)；不作零持仓$/u);
-  if (step?.status !== 'warn' || !m || new Set(m[3].split(', ')).size !== Number(m[2])) return false;
-  return key === `${m[1]}_13f` || (key === 'akre_greenberg_13f' && ['akre','greenberg'].includes(m[1]));
+  if (!m || new Set(m[3].split(', ')).size !== Number(m[2])) return null;
+  return key === m[1]+'_13f' || (key === 'akre_greenberg_13f' && ['akre','greenberg'].includes(m[1])) ? m : null;
 }
-function effectiveStepStatus(key, step) {
+function historicalCoverageOnly(key, step, run) {
+  if (step?.status !== 'warn') return false;
+  if (!Object.prototype.hasOwnProperty.call(step,'historicalNotices')) {
+    // Older records had no explicit current-quarter evidence; honor only the old
+    // exact gap format when its dates are well before the run, never mixed warnings.
+    const m=legacyHistoryGap(key,step), t=new Date(run?.completedAt || run?.run_id || NaN);
+    if (!m || !Number.isFinite(t.getTime())) return false;
+    const year=t.getUTCFullYear(), cutoff=year+' Q'+Math.floor(t.getUTCMonth()/3+1);
+    return m[3].split(', ').every(p=>p<cutoff && Number(p.slice(0,4))<year-1);
+  }
+  const notices=step.historicalNotices, steps=run?.steps || {}, q=s=>typeof s==='string' && /^\d{4} Q[1-4]$/.test(s);
+  if (!Array.isArray(notices) || !notices.length || !run?.completedAt || steps.validation?.status!=='ok' || steps.publication?.status!=='ok') return false;
+  if ([...new Set(notices.map(n=>n?.message))].join('；')!==step.msg) return false;
+  return notices.every(n=>{
+    const owner=n?.investor;
+    if (typeof owner!=='string' || !(key===owner+'_13f' || (key==='akre_greenberg_13f' && ['akre','greenberg'].includes(owner)))) return false;
+    if (key==='akre_greenberg_13f' && steps[owner+'_13f']?.status!=='ok') return false;
+    if (steps[owner+'_audit']?.status!=='ok' || steps[owner+'_identities']?.status!=='ok') return false;
+    if (!q(n.latestQuarter) || !q(n.previousQuarter) || !(n.previousQuarter<n.latestQuarter) || !Array.isArray(n.periods) || !n.periods.length || new Set(n.periods).size!==n.periods.length || !n.periods.every(p=>q(p)&&p<n.previousQuarter)) return false;
+    const periods=[...n.periods].sort().join(', ');
+    if (n.kind==='amendment') return n.message==='SEC 增补申报未通过核验，保留已验证数据：'+periods;
+    if (n.kind==='gap') {
+      const m=legacyHistoryGap(key,{msg:n.message});
+      return !!m && m[1]===owner && m[3].split(', ').sort().join(', ')===periods;
+    }
+    return false;
+  });
+}
+function effectiveStepStatus(key, step, run) {
   if (mutedHistoryNotice(key,step)) return 'ok';
-  // Reclassify only an explicitly completed search, never an interrupted fetch.
-  return key === 'lilu_13f' && step?.status === 'warn' && /^lilu 历史缺 \d+ 季：已补查SEC历史索引，仍无可用原始持仓报告；不作零持仓$/.test(step.msg || '') ? 'info' : step?.status;
+  if (historicalCoverageOnly(key,step,run)) return 'info';
+  // Legacy completed search, matched in full; structured warnings must pass current audits.
+  return !Object.prototype.hasOwnProperty.call(step || {},'historicalNotices') && key === 'lilu_13f' && step?.status === 'warn' && /^lilu 历史缺 \d+ 季：已补查SEC历史索引，仍无可用原始持仓报告；不作零持仓$/.test(step.msg || '') ? 'info' : step?.status;
 }
 function mutedHistoryNotice(key,step) {
-  if (!key.endsWith('_13f') || !['info','warn'].includes(step?.status)) return false;
-  const msg=String(step.msg || ''),match=msg.match(/历史缺\s*(\d+)\s*季/);
-  if (!match || !/已补查SEC历史索引，仍无可用原始持仓报告/.test(msg)) return false;
-  const cfg=INVESTOR_CFG_BY_ID[key.slice(0,-4)];
-  const quiet=cfg?.historyGapNotices?.mutedQuarters || [];
-  const scope=msg.match(/季（([^）]+)）/);
-  const quarters=scope?scope[1].split(',').map(q=>q.trim()):[];
-  return quiet.length>0 && (quarters.length?quarters.length===Number(match[1]) && quarters.every(q=>quiet.includes(q)):Number(match[1])===quiet.length);
+  if (!key.endsWith('_13f') || !['info','warn'].includes(step?.status) || Object.prototype.hasOwnProperty.call(step || {},'historicalNotices')) return false;
+  const msg=String(step.msg || ''), match=msg.match(/^([a-z_]+) 历史缺 (\d+) 季(?:（([^）]+)）)?：已补查SEC历史索引，仍无可用原始持仓报告；不作零持仓$/u);
+  if (!match || key!==match[1]+'_13f') return false;
+  const quiet=INVESTOR_CFG_BY_ID[key.slice(0,-4)]?.historyGapNotices?.mutedQuarters || [];
+  const quarters=match[3]?match[3].split(',').map(q=>q.trim()):[];
+  return quiet.length>0 && (quarters.length?quarters.length===Number(match[2]) && quarters.every(q=>quiet.includes(q)):Number(match[2])===quiet.length);
 }
-function statusStepMessage(stepKey, step) {
+function statusStepMessage(stepKey, step, run) {
   if (mutedHistoryNotice(stepKey,step)) return '';
-  const msg = String(step?.msg || '');
-  const missing = stepKey.endsWith('_13f') && ['warn','info'].includes(step.status) && msg.match(/历史缺\s*(\d+)\s*季/);
-  const scope = msg.match(/季（([^）]+)）/);
-  const quarters = scope ? ` (${scope[1]})` : '';
-  if (missing && /已补查SEC历史索引，仍无可用原始持仓报告/.test(msg)) return lang === 'en'
-    ? `${missing[1]} early historical quarters${quarters} lack verifiable SEC holdings reports, even after checking historical indexes. This notice concerns historical coverage, not a failure to load the latest holdings; gaps remain in the history chart.`
-    : `早期历史资料缺 ${missing[1]} 个季度${quarters}：补查 SEC 历史索引后，仍未找到可核实的原始持仓报告。这项提示针对历史覆盖，不表示最新持仓加载失败；历史图保留断点。`;
-  if (missing) return lang === 'en' ? `${missing[1]} historical quarters${quarters} have no verified holdings report. See historical coverage; this is separate from the latest holdings update.` : `历史持仓缺 ${missing[1]} 个季度${quarters}，请查看历史覆盖说明；此提示不表示最新持仓加载失败。`;
-  return msg;
+  const msg=String(step?.msg || '');
+  if (historicalCoverageOnly(stepKey,step,run) && step?.historicalNotices) {
+    return step.historicalNotices.map(n=>lang==='en'
+      ? (n.kind==='amendment'?'Historical SEC amendment not yet verified; last verified data retained: ':'Historical filings missing; retry or source verification pending: ')+n.periods.join(', ')+'. Latest independently fetched filing: '+n.latestQuarter+'.'
+      : (n.kind==='amendment'?'历史增补申报未通过核验，保留已验证数据：':'历史持仓缺档，保留断点待核：')+n.periods.join(', ')+'。本次独立持仓最新季度：'+n.latestQuarter+'。').join(' ');
+  }
+  // Never replace a mixed or unknown message with a shorter gap summary.
+  const missing=legacyHistoryGap(stepKey,step);
+  if (!missing || !['warn','info'].includes(step?.status)) return msg;
+  const quarters=' ('+missing[3]+')';
+  if (/已补查SEC历史索引，仍无可用原始持仓报告/.test(msg)) return lang==='en'
+    ? missing[2]+' early historical quarters'+quarters+' lack verifiable SEC holdings reports after historical-index checks; gaps remain in the history chart.'
+    : '早期历史资料缺 '+missing[2]+' 个季度'+quarters+'：补查 SEC 历史索引后，仍未找到可核实的原始持仓报告；历史图保留断点。';
+  return lang==='en' ? missing[2]+' historical quarters'+quarters+' have no verified holdings report; retry or source verification pending.' : '历史持仓缺 '+missing[2]+' 个季度'+quarters+'；补查未完成或原表未核实，后续重试。';
 }
 
 

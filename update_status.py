@@ -26,7 +26,7 @@ workflow 的每个步骤在完成后调用:
 最多保留 30 条历史记录。
 """
 
-import json, os, sys
+import json, os, sys, re
 from datetime import datetime, timezone
 
 STATUS_FILE = "run_status.json"
@@ -94,7 +94,7 @@ def init_run(trigger):
     save(data)
     print(f"✅ Initialized run: {run_id}")
 
-def update_step(step, status, msg=""):
+def update_step(step, status, msg="", historical_notice=None, history_scope_checked=False):
     data = load()
     if not data["runs"]:
         # 防御性：如果没有初始化过，自动创建
@@ -102,9 +102,19 @@ def update_step(step, status, msg=""):
         data = load()
     current_run = data["runs"][0]
     previous = current_run["steps"].get(step, {})
-    if status == "warn" and previous.get("status") == "warn" and previous.get("msg"):
+    notices = list(previous.get("historicalNotices", []))
+    if historical_notice and historical_notice not in notices:
+        notices.append(historical_notice)
+    if previous.get("status") == "fail" and history_scope_checked:
+        status, msg = "fail", previous.get("msg", "") + ("；" + msg if msg else "")
+    elif status == "warn" and (previous.get("status") == "warn" or (previous.get("status") == "info" and notices)) and previous.get("msg"):
         msg = previous["msg"] if msg in previous["msg"] else previous["msg"] + "；" + msg
-    if status == "info" and previous.get("status") in ("warn", "fail"):
+    elif historical_notice and previous.get("status") in ("warn", "info") and previous.get("msg"):
+        # Preserve mixed historical warnings and informational research notices.
+        msg = previous["msg"] if msg in previous["msg"] else previous["msg"] + "；" + msg
+        if previous["status"] == "warn":
+            status = "warn"
+    elif status == "info" and previous.get("status") in ("warn", "fail"):
         status, msg = previous["status"], previous.get("msg", "")
     # A successful process can still have unavailable optional AI features.
     if status == "ok" and previous.get("status") in ("warn", "info"):
@@ -115,6 +125,8 @@ def update_step(step, status, msg=""):
         "msg":    msg,
         "label":  STEP_LABELS.get(step, step),
     }
+    if notices or history_scope_checked or "historicalNotices" in previous:
+        current_run["steps"][step]["historicalNotices"] = notices
     save(data)
     icon = "ℹ️" if status == "info" else "✅" if status == "ok" else ("⚠️" if status in ("skip", "warn") else "❌")
     print(f"{icon} Step [{step}] → {status}" + (f": {msg}" if msg else ""))
@@ -139,6 +151,22 @@ def record_source_warning(step, message):
     """Expose incomplete source reads without discarding the last good evidence."""
     if os.environ.get("TRACK_RUN_STATUS") == "1" and load().get("runs"):
         update_step(step, "warn", message)
+
+
+def record_historical_source_notice(step, investor, latest, previous, periods, kind, message, status="warn"):
+    """Attach historical scope only when independently fetched latest and comparator are newer."""
+    if os.environ.get("TRACK_RUN_STATUS") != "1" or not load().get("runs"):
+        return
+    def quarter(q):
+        return isinstance(q, str) and re.fullmatch(r"\d{4} Q[1-4]", q) is not None
+    valid_owner = step == investor + "_13f" or (step == "akre_greenberg_13f" and investor in ("akre", "greenberg"))
+    periods = list(periods)
+    historical = (valid_owner and kind in ("amendment", "gap") and quarter(latest) and quarter(previous)
+                  and previous < latest and bool(periods) and len(set(periods)) == len(periods)
+                  and all(quarter(p) and p < previous for p in periods))
+    notice = ({"investor": investor, "latestQuarter": latest, "previousQuarter": previous,
+               "periods": sorted(periods), "kind": kind, "message": message} if historical else None)
+    update_step(step, status if historical else "warn", message, historical_notice=notice, history_scope_checked=True)
 
 
 def finish_run():
