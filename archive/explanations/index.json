@@ -4685,12 +4685,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s4) states Nvidia and Apple's combined value is over $10 trillion, not that each individually surpassed $10 trillion.; The source text does not explicitly state the year 2026 for the current market cap comparison; it only mentions 'Today' relative to the interview date of October 22, 2026. While the cont"
     },
     "mclemore-63c13891e48d9e": {
-      "at": "2026-12-28T08:10:44+00:00",
+      "at": "2026-12-31T17:33:00+00:00",
       "status": "retry",
       "inputHash": "d121fa272ec8613c54fcfa64ae7ce184e0f1f50f3f8cd4dc78b112aee6d7590e",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-31T08:10:44+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the $215 million estimate to 'Samantha McLemore' as if it were her personal forecast; however, the source states this was 'Our initial full-year estimate,' implying a team or firm-level projection rather than an individual one. While not a factual error in identity (she is still th"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-03T17:33:00+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text in 'content.paragraphs[1]' contains a factual error regarding revenue growth: it states revenue grew from $21.6 million to $72.9 million, whereas the source evidence (s2) explicitly lists the progression as $21.6 million -> $53.1 million -> $72.9 million. The English text omits the intermediate $53.1 mil"
     },
     "vinall-9841a594da96d9": {
       "at": "2026-12-28T19:48:31+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2026-12-31T17:32:36+00:00"
+  "updatedAt": "2026-12-31T17:33:00+00:00"
 }
