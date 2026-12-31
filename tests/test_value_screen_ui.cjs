@@ -11,7 +11,7 @@ test('public value-screen render refuses stale rules and excludes reductions eve
   const rows=[base,{...base,ticker:'TINY',investors:[{...holder('a','hold',100),weight:1,weightGatePass:false}]},{...base,ticker:'PRIO',priority:true,investors:[{...holder('a','hold',100),weight:2,weightPriorityPass:true}]},{...base,ticker:'CUT',otherHolders:[holder('b','trimmed',75)]},{...base,ticker:'SOLD',investors:[holder('b','exited',110)]}];
   a.context.rows=rows;
   assert.equal(a.run('rows.filter(valueScreenEligible).map(x=>x.ticker).join(",")'),'KEEP,PRIO');
-  a.context.fetch=async()=>({ok:true,json:async()=>({rule:'exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct',excludedReductionCount:2,candidates:rows})});
+  a.context.fetch=async()=>({ok:true,json:async()=>({rule:'exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct_signal_v1',excludedReductionCount:2,candidates:rows})});
   a.nodes.set('hwFilter',{value:'all'});a.nodes.set('hwSort',{value:'holders'});a.nodes.set('hwSearch',{value:''});
   await a.run('renderHomework()');
   assert.match(a.nodes.get('homeworkContent').innerHTML,/任一追踪投资人最新可比季度确认减持或清仓即排除整只股票/);
@@ -19,4 +19,18 @@ test('public value-screen render refuses stale rules and excludes reductions eve
   assert.match(a.nodes.get('hwResults').innerHTML,/KEEP/);assert.match(a.nodes.get('hwResults').innerHTML,/PRIO/);assert.match(a.nodes.get('hwResults').innerHTML,/重点 · ≥2%/);a.nodes.get('hwFilter').value='priority';a.run('updateHomeworkView()');assert.match(a.nodes.get('hwResults').innerHTML,/PRIO/);assert.doesNotMatch(a.nodes.get('hwResults').innerHTML,/KEEP/);assert.doesNotMatch(a.nodes.get('hwResults').innerHTML,/CUT|SOLD|TINY/);
   a.run('_homeworkCache=null');a.context.fetch=async()=>({ok:true,json:async()=>({candidates:rows})});
   await a.run('renderHomework()');assert.match(a.nodes.get('homeworkContent').innerHTML,/暂时无法载入/);
+});
+
+test('first screen shows current weight, estimated addition and report age; signal filters do not hide holds by default',async()=>{
+  const a=app();const row=(ticker,chg,v,older,strong)=>({ticker,name:ticker,price:80,buy:100,mos:20,investors:[{...holder(ticker.toLowerCase(),chg,100),weight:2.5,reportQuarter:older?'2026 Q2':'2026 Q3',estimatedIncreaseWeightPct:v,olderDisclosure:older,significantIncrease:strong}],otherHolders:[],strongSignal:strong,maxEstimatedIncreaseWeightPct:v});
+  const rows=[row('HOLD','hold',0,false,false),row('LATE','added',.508,true,true),row('FRESH','new',1.52,false,true),row('UNKNOWN','unknown',null,false,false)];
+  a.context.fetch=async()=>({ok:true,json:async()=>({rule:'exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct_signal_v1',latestDisclosureQuarter:'2026 Q3',candidates:rows})});
+  a.nodes.set('hwFilter',{value:'all'});a.nodes.set('hwSort',{value:'holders'});a.nodes.set('hwSearch',{value:''});
+  await a.run('renderHomework()');
+  const html=()=>a.nodes.get('hwResults').innerHTML;
+  assert.match(html(),/持仓 2.5%/);assert.match(html(),/估增 \+1.52%/);assert.match(html(),/估增 \+0.51%/);assert.match(html(),/2026 Q2 · 较旧披露/);assert.match(html(),/估增 0%/);assert.match(html(),/估增 —/);
+  assert.ok(html().indexOf('HOLD')<html().indexOf('FRESH'));
+  a.nodes.get('hwSort').value='signal';a.run('updateHomeworkView()');assert.ok(html().indexOf('FRESH')<html().indexOf('LATE'));assert.ok(html().indexOf('LATE')<html().indexOf('HOLD'));assert.ok(html().indexOf('HOLD')<html().indexOf('UNKNOWN'));
+  a.nodes.get('hwFilter').value='strong';a.run('updateHomeworkView()');assert.match(html(),/FRESH/);assert.match(html(),/LATE/);assert.doesNotMatch(html(),/HOLD|UNKNOWN/);
+  assert.match(a.nodes.get('homeworkContent').innerHTML,/估增＝本期申报持仓占比/);assert.match(a.nodes.get('homeworkContent').innerHTML,/最新报告期 2026 Q3/);
 });

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T10:41:19.950681+00:00",
+  "generatedAt": "2026-12-31T10:52:27.227262+00:00",
   "schemaVersion": 2,
   "ranking": "qualifying_holders_then_cost_gap",
-  "rule": "exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct",
+  "rule": "exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct_signal_v1",
   "excludedReductionCount": 30,
   "excludedWeightCount": 18,
   "priorityCount": 9,
@@ -48,12 +48,17 @@
           "buyQuarters": 3,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
           "mos": 59.2,
-          "qualifies": true
+          "qualifies": true,
+          "estimatedIncreaseWeightPct": 0,
+          "significantIncrease": false,
+          "olderDisclosure": false
         }
       ],
       "otherHolders": [],
       "totalHolders": 1,
-      "priority": true
+      "priority": true,
+      "maxEstimatedIncreaseWeightPct": 0,
+      "strongSignal": false
     },
     {
       "ticker": "AMAT",
@@ -96,7 +101,10 @@
           "buyQuarters": 1,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
           "mos": 33.9,
-          "qualifies": true
+          "qualifies": true,
+          "estimatedIncreaseWeightPct": 1.5220390603123377,
+          "significantIncrease": true,
+          "olderDisclosure": false
         }
       ],
       "otherHolders": [
@@ -122,11 +130,16 @@
           "buyQuarters": 1,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
           "mos": -35.9,
-          "qualifies": false
+          "qualifies": false,
+          "estimatedIncreaseWeightPct": 0,
+          "significantIncrease": false,
+          "olderDisclosure": false
         }
       ],
       "totalHolders": 2,
-      "priority": false
+      "priority": false,
+      "maxEstimatedIncreaseWeightPct": 1.5220390603123377,
+      "strongSignal": true
     },
     {
       "ticker": "TRIP",
@@ -169,12 +182,17 @@
           "buyQuarters": 4,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
           "mos": 27.1,
-          "qualifies": true
+          "qualifies": true,
+          "estimatedIncreaseWeightPct": 0,
+          "significantIncrease": false,
+          "olderDisclosure": false
         }
       ],
       "otherHolders": [],
       "totalHolders": 1,
-      "priority": false
+      "priority": false,
+      "maxEstimatedIncreaseWeightPct": 0,
+      "strongSignal": false
     },
     {
       "ticker": "BLDR",
@@ -217,12 +235,17 @@
           "buyQuarters": 4,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
           "mos": 24.1,
-          "qualifies": true
+          "qualifies": true,
+          "estimatedIncreaseWeightPct": 0.9109221799153927,
+          "significantIncrease": true,
+          "olderDisclosure": false
         }
       ],
       "otherHolders": [],
       "totalHolders": 1,
-      "priority": true
+      "priority": true,
+      "maxEstimatedIncreaseWeightPct": 0.9109221799153927,
+      "strongSignal": true
     },
     {
       "ticker": "FBTC",
@@ -265,12 +288,17 @@
           "buyQuarters": 6,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
           "mos": 22.6,
-          "qualifies": true
+          "qualifies": true,
+          "estimatedIncreaseWeightPct": 0.012307827316044573,
+          "significantIncrease": false,
+          "olderDisclosure": false
         }
       ],
       "otherHolders": [],
       "totalHolders": 1,
-      "priority": true
+      "priority": true,
+      "maxEstimatedIncreaseWeightPct": 0.012307827316044573,
+      "strongSignal": false
     },
     {
       "ticker": "CRWV",
@@ -313,12 +341,17 @@
           "buyQuarters": 2,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
           "mos": 20.9,
-          "qualifies": true
+          "qualifies": true,
+          "estimatedIncreaseWeightPct": 0.15759814246736767,
+          "significantIncrease": false,
+          "olderDisclosure": false
         }
       ],
       "otherHolders": [],
       "totalHolders": 1,
-      "priority": false
+      "priority": false,
+      "maxEstimatedIncreaseWeightPct": 0.15759814246736767,
+      "strongSignal": false
     },
     {
       "ticker": "CACC",
@@ -361,12 +394,17 @@
           "buyQuarters": 12,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1766596/000176659626000014/0001766596-26-000014-index.html",
           "mos": 18.4,
-          "qualifies": true
+          "qualifies": true,
+          "estimatedIncreaseWeightPct": 0.3634767570599353,
+          "significantIncrease": false,
+          "olderDisclosure": false
         }
       ],
       "otherHolders": [],
       "totalHolders": 1,
-      "priority": true
+      "priority": true,
+      "maxEstimatedIncreaseWeightPct": 0.3634767570599353,
+      "strongSignal": false
     },
     {
       "ticker": "FICO",
@@ -409,12 +447,17 @@
           "buyQuarters": 5,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
           "mos": 18.1,
-          "qualifies": true
+          "qualifies": true,
+          "estimatedIncreaseWeightPct": 0.19074722076495773,
+          "significantIncrease": false,
+          "olderDisclosure": false
         }
       ],
       "otherHolders": [],
       "totalHolders": 1,
-      "priority": true
+      "priority": true,
+      "maxEstimatedIncreaseWeightPct": 0.19074722076495773,
+      "strongSignal": false
     },
     {
       "ticker": "EDU",
@@ -457,12 +500,17 @@
           "buyQuarters": 2,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
           "mos": 14.9,
-          "qualifies": true
+          "qualifies": true,
+          "estimatedIncreaseWeightPct": 0,
+          "significantIncrease": false,
+          "olderDisclosure": false
         }
       ],
       "otherHolders": [],
       "totalHolders": 1,
-      "priority": false
+      "priority": false,
+      "maxEstimatedIncreaseWeightPct": 0,
+      "strongSignal": false
     },
     {
       "ticker": "QXO",
@@ -505,12 +553,17 @@
           "buyQuarters": 4,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
           "mos": 14.3,
-          "qualifies": true
+          "qualifies": true,
+          "estimatedIncreaseWeightPct": 1.4105739337946077,
+          "significantIncrease": true,
+          "olderDisclosure": false
         }
       ],
       "otherHolders": [],
       "totalHolders": 1,
-      "priority": true
+      "priority": true,
+      "maxEstimatedIncreaseWeightPct": 1.4105739337946077,
+      "strongSignal": true
     },
     {
       "ticker": "ASML",
@@ -553,12 +606,17 @@
           "buyQuarters": 5,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
           "mos": 14.1,
-          "qualifies": true
+          "qualifies": true,
+          "estimatedIncreaseWeightPct": 0.359475993637615,
+          "significantIncrease": false,
+          "olderDisclosure": false
         }
       ],
       "otherHolders": [],
       "totalHolders": 1,
-      "priority": false
+      "priority": false,
+      "maxEstimatedIncreaseWeightPct": 0.359475993637615,
+      "strongSignal": false
     },
     {
       "ticker": "MU",
@@ -601,12 +659,17 @@
           "buyQuarters": 6,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
           "mos": 12.9,
-          "qualifies": true
+          "qualifies": true,
+          "estimatedIncreaseWeightPct": 3.8745984197057233,
+          "significantIncrease": true,
+          "olderDisclosure": false
         }
       ],
       "otherHolders": [],
       "totalHolders": 1,
-      "priority": true
+      "priority": true,
+      "maxEstimatedIncreaseWeightPct": 3.8745984197057233,
+      "strongSignal": true
     },
     {
       "ticker": "TDS",
@@ -649,12 +712,17 @@
           "buyQuarters": 3,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
           "mos": 12.8,
-          "qualifies": true
+          "qualifies": true,
+          "estimatedIncreaseWeightPct": 0.5087988038538359,
+          "significantIncrease": true,
+          "olderDisclosure": true
         }
       ],
       "otherHolders": [],
       "totalHolders": 1,
-      "priority": true
+      "priority": true,
+      "maxEstimatedIncreaseWeightPct": 0.5087988038538359,
+      "strongSignal": true
     },
     {
       "ticker": "UHAL.B",
@@ -697,12 +765,17 @@
           "buyQuarters": 1,
           "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1358706/000117266126005028/0001172661-26-005028-index.html",
           "mos": 12.1,
-          "qualifies": true
+          "qualifies": true,
+          "estimatedIncreaseWeightPct": 0,
+          "significantIncrease": false,
+          "olderDisclosure": false
         }
       ],
       "otherHolders": [],
       "totalHolders": 1,
-      "priority": true
+      "priority": true,
+      "maxEstimatedIncreaseWeightPct": 0,
+      "strongSignal": false
     }
   ],
   "nearMissMap": {
@@ -731,7 +804,10 @@
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000030/0002043585-26-000030-index.html",
         "mos": -9.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 2.0611243376642427,
+        "significantIncrease": true,
+        "olderDisclosure": false
       },
       {
         "investor": "段永平",
@@ -757,7 +833,10 @@
         "buyQuarters": 9,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/0001759760-26-000008-index.html",
         "mos": -9.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 1.3459892115449261,
+        "significantIncrease": true,
+        "olderDisclosure": false
       },
       {
         "investor": "格伦·格林伯格",
@@ -783,7 +862,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -9.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.009920215196879138,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "GOOGL": [
@@ -811,7 +893,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000030/0002043585-26-000030-index.html",
         "mos": -224.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "巴菲特",
@@ -837,7 +922,10 @@
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": 9.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "格伦·格林伯格",
@@ -863,7 +951,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -126.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "大卫·艾布拉姆斯",
@@ -889,7 +980,10 @@
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1358706/000117266126005028/0001172661-26-005028-index.html",
         "mos": -71.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "罗布·维纳尔",
@@ -915,7 +1009,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1766596/000176659626000014/0001766596-26-000014-index.html",
         "mos": -91.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "萨曼莎·麦克勒莫尔",
@@ -941,7 +1038,10 @@
         "buyQuarters": 8,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -53.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "GOOG": [
@@ -969,7 +1069,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000030/0002043585-26-000030-index.html",
         "mos": -160.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "段永平",
@@ -995,7 +1098,10 @@
         "buyQuarters": 18,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/0001759760-26-000008-index.html",
         "mos": 2.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "大卫·泰珀",
@@ -1021,7 +1127,10 @@
         "buyQuarters": 14,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
         "mos": 9.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "巴菲特",
@@ -1047,7 +1156,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": 9.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "格伦·格林伯格",
@@ -1073,7 +1185,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -219.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "塞斯·克拉曼",
@@ -1099,7 +1214,10 @@
         "buyQuarters": 11,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
         "mos": 9.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "BRK/B": [
@@ -1127,7 +1245,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000030/0002043585-26-000030-index.html",
         "mos": -26.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "段永平",
@@ -1153,7 +1274,10 @@
         "buyQuarters": 11,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/0001759760-26-000008-index.html",
         "mos": -26.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "查克·阿克瑞",
@@ -1179,7 +1303,10 @@
         "buyQuarters": 20,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
         "mos": -112.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "布鲁斯·伯科威茨",
@@ -1205,7 +1332,10 @@
         "buyQuarters": 12,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1056831/000091957426008096/0000919574-26-008096-index.html",
         "mos": -20.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.4022496242200388,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "EWBC": [
@@ -1233,7 +1363,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000030/0002043585-26-000030-index.html",
         "mos": -157.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "TME": [
@@ -1261,7 +1394,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000030/0002043585-26-000030-index.html",
         "mos": -27.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 1.726665535276606,
+        "significantIncrease": true,
+        "olderDisclosure": false
       },
       {
         "investor": "梅森·霍金斯",
@@ -1287,7 +1423,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -23.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "CROX": [
@@ -1315,7 +1454,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000030/0002043585-26-000030-index.html",
         "mos": -74.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "萨曼莎·麦克勒莫尔",
@@ -1341,7 +1483,10 @@
         "buyQuarters": 7,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -74.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "AAPL": [
@@ -1369,7 +1514,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000030/0002043585-26-000030-index.html",
         "mos": -205.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "段永平",
@@ -1395,7 +1543,10 @@
         "buyQuarters": 16,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/0001759760-26-000008-index.html",
         "mos": -89.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "巴菲特",
@@ -1421,7 +1572,10 @@
         "buyQuarters": 14,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": -159.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "布鲁斯·伯科威茨",
@@ -1447,7 +1601,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1056831/000091957426008096/0000919574-26-008096-index.html",
         "mos": -173.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "HCC": [
@@ -1475,7 +1632,10 @@
         "buyQuarters": 9,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1549575/000154957526000023/0001549575-26-000023-index.html",
         "mos": -6.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 2.997862482221983,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "RIG": [
@@ -1503,7 +1663,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1549575/000154957526000023/0001549575-26-000023-index.html",
         "mos": 7.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 11.688983219162415,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "KSPI": [
@@ -1531,7 +1694,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1549575/000154957526000023/0001549575-26-000023-index.html",
         "mos": -0.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 5.390838483985263,
+        "significantIncrease": true,
+        "olderDisclosure": false
       },
       {
         "investor": "梅森·霍金斯",
@@ -1557,7 +1723,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -21.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "TSLA": [
@@ -1585,7 +1754,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/0001759760-26-000008-index.html",
         "mos": -22.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 1.4439461881722941,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "OXY": [
@@ -1613,7 +1785,10 @@
         "buyQuarters": 6,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/0001759760-26-000008-index.html",
         "mos": -15.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "巴菲特",
@@ -1639,7 +1814,10 @@
         "buyQuarters": 10,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": -15.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "MSFT": [
@@ -1667,7 +1845,10 @@
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/0001759760-26-000008-index.html",
         "mos": -23.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "格伦·格林伯格",
@@ -1693,7 +1874,10 @@
         "buyQuarters": 5,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -15.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.006053419745540725,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "比尔·阿克曼",
@@ -1719,7 +1903,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/0001172661-26-005427-index.html",
         "mos": -26.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "罗布·维纳尔",
@@ -1745,7 +1932,10 @@
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1766596/000176659626000014/0001766596-26-000014-index.html",
         "mos": -26.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "DIS": [
@@ -1773,7 +1963,10 @@
         "buyQuarters": 5,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/0001759760-26-000008-index.html",
         "mos": -38.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "UNH": [
@@ -1801,7 +1994,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/0001759760-26-000008-index.html",
         "mos": -30.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "萨曼莎·麦克勒莫尔",
@@ -1827,7 +2023,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -16.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "CRDO": [
@@ -1855,7 +2054,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/0001759760-26-000008-index.html",
         "mos": 9.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "SPCX": [
@@ -1883,7 +2085,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/0001759760-26-000008-index.html",
         "mos": -31.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.17542531044421839,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "大卫·泰珀",
@@ -1909,7 +2114,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
         "mos": -31.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 6.935535662459183,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "PLTR": [
@@ -1937,7 +2145,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/0001759760-26-000008-index.html",
         "mos": -58.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "SNPS": [
@@ -1965,7 +2176,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/0001759760-26-000008-index.html",
         "mos": -2.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "SNOW": [
@@ -1993,7 +2207,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/0001759760-26-000008-index.html",
         "mos": -95.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "TEM": [
@@ -2021,7 +2238,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/0001759760-26-000008-index.html",
         "mos": -0.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "萨曼莎·麦克勒莫尔",
@@ -2047,7 +2267,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -40.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "AMZN": [
@@ -2075,7 +2298,10 @@
         "buyQuarters": 14,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
         "mos": -24.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "格伦·格林伯格",
@@ -2101,7 +2327,10 @@
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -15.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.02075684083716331,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "塞斯·克拉曼",
@@ -2127,7 +2356,10 @@
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
         "mos": -24.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "比尔·阿克曼",
@@ -2153,7 +2385,10 @@
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/0001172661-26-005427-index.html",
         "mos": -33.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "萨曼莎·麦克勒莫尔",
@@ -2179,7 +2414,10 @@
         "buyQuarters": 9,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -24.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "TSM": [
@@ -2207,7 +2445,10 @@
         "buyQuarters": 7,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
         "mos": 2.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "EWY": [
@@ -2235,7 +2476,10 @@
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
         "mos": 7.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "META": [
@@ -2263,7 +2507,10 @@
         "buyQuarters": 16,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
         "mos": -25.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "格伦·格林伯格",
@@ -2289,7 +2536,10 @@
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -27.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.035829569880886765,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "比尔·阿克曼",
@@ -2315,7 +2565,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/0001172661-26-005427-index.html",
         "mos": -25.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "大卫·艾布拉姆斯",
@@ -2341,7 +2594,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1358706/000117266126005028/0001172661-26-005028-index.html",
         "mos": -627.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "罗布·维纳尔",
@@ -2367,7 +2623,10 @@
         "buyQuarters": 11,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1766596/000176659626000014/0001766596-26-000014-index.html",
         "mos": -26.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "萨曼莎·麦克勒莫尔",
@@ -2393,7 +2652,10 @@
         "buyQuarters": 8,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -27.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.23495545935132794,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "VST": [
@@ -2421,7 +2683,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
         "mos": -2.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "BABA": [
@@ -2449,7 +2714,10 @@
         "buyQuarters": 6,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
         "mos": 4.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "ORCL": [
@@ -2477,7 +2745,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
         "mos": 7.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 2.2774249009987044,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "MOD": [
@@ -2505,7 +2776,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
         "mos": -47.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.7006948072693497,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "AAL": [
@@ -2533,7 +2807,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
         "mos": -9.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "PCG": [
@@ -2561,7 +2838,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
         "mos": -12.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.4091636198720325,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "ET": [
@@ -2589,7 +2869,10 @@
         "buyQuarters": 13,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
         "mos": -10.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "萨曼莎·麦克勒莫尔",
@@ -2615,7 +2898,10 @@
         "buyQuarters": 7,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -15.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "MPLX": [
@@ -2643,7 +2929,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
         "mos": -20.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "格伦·格林伯格",
@@ -2669,7 +2958,10 @@
         "buyQuarters": 7,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -20.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "AXP": [
@@ -2697,7 +2989,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": 0.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "KO": [
@@ -2725,7 +3020,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": -218.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "BAC": [
@@ -2753,7 +3051,10 @@
         "buyQuarters": 6,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": -64.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "格伦·格林伯格",
@@ -2779,7 +3080,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -30.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "CVX": [
@@ -2807,7 +3111,10 @@
         "buyQuarters": 10,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": -43.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "MCO": [
@@ -2835,7 +3142,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": -3983.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "查克·阿克瑞",
@@ -2861,7 +3171,10 @@
         "buyQuarters": 25,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
         "mos": -87.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "格伦·格林伯格",
@@ -2887,7 +3200,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -11.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "CB": [
@@ -2915,7 +3231,10 @@
         "buyQuarters": 6,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": -33.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "DAL": [
@@ -2943,7 +3262,10 @@
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": -7.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.19562014714564938,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "萨曼莎·麦克勒莫尔",
@@ -2969,7 +3291,10 @@
         "buyQuarters": 7,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -121.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "DVA": [
@@ -2997,7 +3322,10 @@
         "buyQuarters": 10,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": -123.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "SIRI": [
@@ -3025,7 +3353,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": -56.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "KR": [
@@ -3053,7 +3384,10 @@
         "buyQuarters": 6,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": -88.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "VRSN": [
@@ -3081,7 +3415,10 @@
         "buyQuarters": 8,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": -66.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "LLYVK": [
@@ -3109,7 +3446,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": -43.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "ALLY": [
@@ -3137,7 +3477,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": -8.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "NYT": [
@@ -3165,7 +3508,10 @@
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": -10.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "BSP": [
@@ -3193,7 +3539,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": -30.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.22662296268986512,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "LLYVA": [
@@ -3221,7 +3570,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": -44.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "NUE": [
@@ -3249,7 +3601,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": -169.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "LPX": [
@@ -3277,7 +3632,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": -26.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "COF": [
@@ -3305,7 +3663,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": -87.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "DHI": [
@@ -3333,7 +3694,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
         "mos": 8.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "格伦·格林伯格",
@@ -3359,7 +3723,10 @@
         "buyQuarters": 5,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": 7.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 1.5383296747626203,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "MA": [
@@ -3387,7 +3754,10 @@
         "buyQuarters": 31,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
         "mos": -94.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "格伦·格林伯格",
@@ -3413,7 +3783,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -42.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "比尔·阿克曼",
@@ -3439,7 +3812,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/0001172661-26-005427-index.html",
         "mos": -42.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "KKR": [
@@ -3467,7 +3843,10 @@
         "buyQuarters": 8,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
         "mos": -65.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "BN": [
@@ -3495,7 +3874,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
         "mos": -16.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "比尔·阿克曼",
@@ -3521,7 +3903,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/0001172661-26-005427-index.html",
         "mos": -16.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "ROP": [
@@ -3549,7 +3934,10 @@
         "buyQuarters": 22,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
         "mos": -38.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "V": [
@@ -3577,7 +3965,10 @@
         "buyQuarters": 11,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
         "mos": -123.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "格伦·格林伯格",
@@ -3603,7 +3994,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -46.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "塞斯·克拉曼",
@@ -3629,7 +4023,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
         "mos": -46.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "比尔·阿克曼",
@@ -3655,7 +4052,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/0001172661-26-005427-index.html",
         "mos": -46.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "CSGP": [
@@ -3683,7 +4083,10 @@
         "buyQuarters": 16,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
         "mos": -3.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "CPRT": [
@@ -3711,7 +4114,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
         "mos": 0.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "CCC": [
@@ -3739,7 +4145,10 @@
         "buyQuarters": 8,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
         "mos": -45.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "ORLY": [
@@ -3767,7 +4176,10 @@
         "buyQuarters": 16,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
         "mos": -120.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "NOW": [
@@ -3795,7 +4207,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
         "mos": 6.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "SOPH": [
@@ -3823,7 +4238,10 @@
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
         "mos": -130.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "TDG": [
@@ -3851,7 +4269,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
         "mos": -16.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.2813615690070007,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "ROL": [
@@ -3879,7 +4300,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
         "mos": -20.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.21782306257215525,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "PRM": [
@@ -3907,7 +4331,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
         "mos": -31.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "AMT": [
@@ -3935,7 +4362,10 @@
         "buyQuarters": 23,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
         "mos": -19.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "ICLR": [
@@ -3963,7 +4393,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -96.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "SNX": [
@@ -3991,7 +4424,10 @@
         "buyQuarters": 5,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -2.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 1.516292279553687,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "OMF": [
@@ -4019,7 +4455,10 @@
         "buyQuarters": 9,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -28.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "萨曼莎·麦克勒莫尔",
@@ -4045,7 +4484,10 @@
         "buyQuarters": 6,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -51.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "AN": [
@@ -4073,7 +4515,10 @@
         "buyQuarters": 9,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -4.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 1.4657717754185637,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "AJG": [
@@ -4101,7 +4546,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -44.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "INTU": [
@@ -4129,7 +4577,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": 0.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 6.494724830861054,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "PRI": [
@@ -4157,7 +4608,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -8.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "ELV": [
@@ -4185,7 +4639,10 @@
         "buyQuarters": 11,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -37.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "塞斯·克拉曼",
@@ -4211,7 +4668,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
         "mos": -34.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "RYAAY": [
@@ -4239,7 +4699,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -6.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "COO": [
@@ -4267,7 +4730,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -3.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 4.940395998703428,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "FNF": [
@@ -4295,7 +4761,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -3.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.369824524045566,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "AM": [
@@ -4323,7 +4792,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -46.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "HCA": [
@@ -4351,7 +4823,10 @@
         "buyQuarters": 5,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -36.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "JPM": [
@@ -4379,7 +4854,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -168.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "萨曼莎·麦克勒莫尔",
@@ -4405,7 +4883,10 @@
         "buyQuarters": 5,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -137.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "R": [
@@ -4433,7 +4914,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -44.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "SGI": [
@@ -4461,7 +4945,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": 9.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.0323401514737646,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "大卫·艾布拉姆斯",
@@ -4487,7 +4974,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1358706/000117266126005028/0001172661-26-005028-index.html",
         "mos": -3.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "CMCSA": [
@@ -4515,7 +5005,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -25.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "SPGI": [
@@ -4543,7 +5036,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -19.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "比尔·阿克曼",
@@ -4569,7 +5065,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/0001172661-26-005427-index.html",
         "mos": -19.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "AMAT": [
@@ -4597,7 +5096,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -35.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "SHW": [
@@ -4625,7 +5127,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -8.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.010099425653604898,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "MAR": [
@@ -4653,7 +5158,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -147.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "HD": [
@@ -4681,7 +5189,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -9.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.008887880581166395,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "PGR": [
@@ -4709,7 +5220,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -16.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "布鲁斯·伯科威茨",
@@ -4735,7 +5249,10 @@
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1056831/000091957426008096/0000919574-26-008096-index.html",
         "mos": -20.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "TXN": [
@@ -4763,7 +5280,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -32.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "ADI": [
@@ -4791,7 +5311,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1553733/000117266126005273/0001172661-26-005273-index.html",
         "mos": -5.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "QSR": [
@@ -4819,7 +5342,10 @@
         "buyQuarters": 5,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
         "mos": -28.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "比尔·阿克曼",
@@ -4845,7 +5371,10 @@
         "buyQuarters": 6,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/0001172661-26-005427-index.html",
         "mos": -10.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "GPC": [
@@ -4873,7 +5402,10 @@
         "buyQuarters": 5,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
         "mos": -2.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.702231206542452,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "FERG": [
@@ -4901,7 +5433,10 @@
         "buyQuarters": 5,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
         "mos": -9.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.5338443325344037,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "WCC": [
@@ -4929,7 +5464,10 @@
         "buyQuarters": 8,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
         "mos": -1.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.39653020270853934,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "UNP": [
@@ -4957,7 +5495,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
         "mos": -32.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "AON": [
@@ -4985,7 +5526,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
         "mos": -4.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "CME": [
@@ -5013,7 +5557,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
         "mos": -38.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.34492911255634406,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "HONA": [
@@ -5041,7 +5588,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
         "mos": -7.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 3.476637151339922,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "HLF": [
@@ -5069,7 +5619,10 @@
         "buyQuarters": 7,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
         "mos": -63.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.2403956079237505,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "SITE": [
@@ -5097,7 +5650,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
         "mos": -22.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 2.228285286947519,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "COLD": [
@@ -5125,7 +5681,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
         "mos": -38.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "MOH": [
@@ -5153,7 +5712,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
         "mos": -75.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "AXTA": [
@@ -5181,7 +5743,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
         "mos": -14.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.7850147270141664,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "AERO": [
@@ -5209,7 +5774,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
         "mos": -27.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "霍华德·马克思",
@@ -5235,7 +5803,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -27.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "PS": [
@@ -5263,7 +5834,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
         "mos": -45.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       },
       {
         "investor": "比尔·阿克曼",
@@ -5289,7 +5863,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/0001172661-26-005427-index.html",
         "mos": -45.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "HHH": [
@@ -5317,7 +5894,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/0001172661-26-005427-index.html",
         "mos": -16.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "NFLX": [
@@ -5345,7 +5925,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/0001172661-26-005427-index.html",
         "mos": 8.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.5267161166719677,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "ICE": [
@@ -5373,7 +5956,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/0001172661-26-005427-index.html",
         "mos": -37.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 3.275872527514935,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "ALC": [
@@ -5401,7 +5987,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/0001172661-26-005427-index.html",
         "mos": -17.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 3.0983208804106814,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "PSUS": [
@@ -5429,7 +6018,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/0001172661-26-005427-index.html",
         "mos": 2.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "LOAR": [
@@ -5457,7 +6049,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1358706/000117266126005028/0001172661-26-005028-index.html",
         "mos": -68.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "LAD": [
@@ -5485,7 +6080,10 @@
         "buyQuarters": 7,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1358706/000117266126005028/0001172661-26-005028-index.html",
         "mos": 5.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "ABG": [
@@ -5513,7 +6111,10 @@
         "buyQuarters": 6,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1358706/000117266126005028/0001172661-26-005028-index.html",
         "mos": 8.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "WTW": [
@@ -5541,7 +6142,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1358706/000117266126005028/0001172661-26-005028-index.html",
         "mos": -204.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "CPNG": [
@@ -5569,7 +6173,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1358706/000117266126005028/0001172661-26-005028-index.html",
         "mos": -19.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "GFL": [
@@ -5597,7 +6204,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1358706/000117266126005028/0001172661-26-005028-index.html",
         "mos": -3.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 2.0670207635254423,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "UHAL": [
@@ -5625,7 +6235,10 @@
         "buyQuarters": 5,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1358706/000117266126005028/0001172661-26-005028-index.html",
         "mos": -60.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "JOE": [
@@ -5653,7 +6266,10 @@
         "buyQuarters": 15,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1056831/000091957426008096/0000919574-26-008096-index.html",
         "mos": -274.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "EPD": [
@@ -5681,7 +6297,10 @@
         "buyQuarters": 18,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1056831/000091957426008096/0000919574-26-008096-index.html",
         "mos": -5.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.006433326455194499,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "OZK": [
@@ -5709,7 +6328,10 @@
         "buyQuarters": 7,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1056831/000091957426008096/0000919574-26-008096-index.html",
         "mos": 7.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.0005930832977791589,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "WRB": [
@@ -5737,7 +6359,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1056831/000091957426008096/0000919574-26-008096-index.html",
         "mos": -10.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "BRK/A": [
@@ -5765,7 +6390,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1056831/000091957426008096/0000919574-26-008096-index.html",
         "mos": -20.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.48198008471362047,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "PFE": [
@@ -5793,7 +6421,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1056831/000091957426008096/0000919574-26-008096-index.html",
         "mos": -8.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "CPB": [
@@ -5821,7 +6452,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1056831/000091957426008096/0000919574-26-008096-index.html",
         "mos": -3.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "CF": [
@@ -5849,7 +6483,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1056831/000091957426008096/0000919574-26-008096-index.html",
         "mos": 1.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.14791463304854463,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "UPS": [
@@ -5877,7 +6514,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1056831/000091957426008096/0000919574-26-008096-index.html",
         "mos": -18.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "HOMB": [
@@ -5905,7 +6545,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1056831/000091957426008096/0000919574-26-008096-index.html",
         "mos": 4.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "RYN": [
@@ -5933,7 +6576,10 @@
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": 7.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "CNX": [
@@ -5961,7 +6607,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -5.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.7612785500968466,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "PPLI": [
@@ -5989,7 +6638,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -5.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 1.2400938829800163,
+        "significantIncrease": true,
+        "olderDisclosure": false
       },
       {
         "investor": "萨曼莎·麦克勒莫尔",
@@ -6015,7 +6667,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -13.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "ACI": [
@@ -6043,7 +6698,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": 6.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 1.9160499974906817,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "REGN": [
@@ -6071,7 +6729,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -67.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "FBIN": [
@@ -6099,7 +6760,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -12.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 1.0493910702519251,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "ABT": [
@@ -6127,7 +6791,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -31.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "FDX": [
@@ -6155,7 +6822,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -9.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "PVH": [
@@ -6183,7 +6853,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -38.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "GLIBK": [
@@ -6211,7 +6884,10 @@
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -3.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "ESRT": [
@@ -6239,7 +6915,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -22.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.35172776149751966,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "SHEN": [
@@ -6267,7 +6946,10 @@
         "buyQuarters": 5,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": 9.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.5585866661381377,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "MGM": [
@@ -6295,7 +6977,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": 6.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.011074628960133613,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "CNH": [
@@ -6323,7 +7008,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -1.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "AVTR": [
@@ -6351,7 +7039,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -79.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "WTM": [
@@ -6379,7 +7070,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -18.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "GHC": [
@@ -6407,7 +7101,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -8.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "CLW": [
@@ -6435,7 +7132,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -36.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "BATRK": [
@@ -6463,7 +7163,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -64.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "ALX": [
@@ -6491,7 +7194,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -13.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "SAM": [
@@ -6519,7 +7225,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -20.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "POST": [
@@ -6547,7 +7256,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": 4.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 1.1035572375210354,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "DOLE": [
@@ -6575,7 +7287,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -7.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "HTHT": [
@@ -6603,7 +7318,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -55.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "MICC": [
@@ -6631,7 +7349,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -31.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "SN": [
@@ -6659,7 +7380,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -181.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "TCOM": [
@@ -6687,7 +7411,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -4.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.23421645228171212,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "CAH": [
@@ -6715,7 +7442,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -193.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "AMG": [
@@ -6743,7 +7473,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -190.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "HSIC": [
@@ -6771,7 +7504,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -34.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "LYV": [
@@ -6799,7 +7535,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -180.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "MSGK": [
@@ -6827,7 +7566,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": null,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "H": [
@@ -6855,7 +7597,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -139.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "PYPL": [
@@ -6883,7 +7628,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": 6.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "XPO": [
@@ -6911,7 +7659,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -87.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "RXO": [
@@ -6939,7 +7690,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -53.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "ENOV": [
@@ -6967,7 +7721,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -3.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "LAZ": [
@@ -6995,7 +7752,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": 8.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "HDB": [
@@ -7023,7 +7783,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/807985/000139834426020203/0001398344-26-020203-index.html",
         "mos": -1.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "CVNA": [
@@ -7051,7 +7814,10 @@
         "buyQuarters": 8,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1766596/000176659626000014/0001766596-26-000014-index.html",
         "mos": -30.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 4.087601320605625,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "IBKR": [
@@ -7079,7 +7845,10 @@
         "buyQuarters": 5,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1766596/000176659626000014/0001766596-26-000014-index.html",
         "mos": -22.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "ATAT": [
@@ -7107,7 +7876,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1766596/000176659626000014/0001766596-26-000014-index.html",
         "mos": -17.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 5.162564197603177,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "YUMC": [
@@ -7135,7 +7907,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1766596/000176659626000014/0001766596-26-000014-index.html",
         "mos": -28.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.3376428494559164,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "PAYC": [
@@ -7163,7 +7938,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1766596/000176659626000014/0001766596-26-000014-index.html",
         "mos": -123.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "MORN": [
@@ -7191,7 +7969,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1766596/000176659626000014/0001766596-26-000014-index.html",
         "mos": -40.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "SPOT": [
@@ -7219,7 +8000,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1766596/000176659626000014/0001766596-26-000014-index.html",
         "mos": -43.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "TRMD": [
@@ -7247,7 +8031,10 @@
         "buyQuarters": 6,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -512.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "GTX": [
@@ -7275,7 +8062,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -190.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "AU": [
@@ -7303,7 +8093,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -227.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "INDV": [
@@ -7331,7 +8124,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": null,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "VNOM": [
@@ -7359,7 +8155,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -9.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "TLN": [
@@ -7387,7 +8186,10 @@
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -22.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "B": [
@@ -7415,7 +8217,10 @@
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": 7.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.2962572221336332,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "LBTYA": [
@@ -7443,7 +8248,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -20.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "OCSL": [
@@ -7471,7 +8279,10 @@
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": 3.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.9974330833237387,
+        "significantIncrease": true,
+        "olderDisclosure": true
       }
     ],
     "FCX": [
@@ -7499,7 +8310,10 @@
         "buyQuarters": 12,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -41.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "LILAK": [
@@ -7527,7 +8341,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -31.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.19569972559042267,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "BLCO": [
@@ -7555,7 +8372,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -28.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.013398393320045176,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "VSAT": [
@@ -7583,7 +8403,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -19.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.7855244525139619,
+        "significantIncrease": true,
+        "olderDisclosure": true
       }
     ],
     "MMYT": [
@@ -7611,7 +8434,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -41.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.7269938984721454,
+        "significantIncrease": true,
+        "olderDisclosure": true
       }
     ],
     "XP": [
@@ -7639,7 +8465,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -0.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "YPF": [
@@ -7667,7 +8496,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": 8.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.06617946620381021,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "TAC": [
@@ -7695,7 +8527,10 @@
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -41.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "KRSP": [
@@ -7723,7 +8558,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -1.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "SHAZ": [
@@ -7751,7 +8589,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -51.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "TX": [
@@ -7779,7 +8620,10 @@
         "buyQuarters": 7,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -108.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "QMCO": [
@@ -7807,7 +8651,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -267.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.30708078610365863,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "SMPL": [
@@ -7835,7 +8682,10 @@
         "buyQuarters": 2,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -21.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.013821679095720896,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "SGRY": [
@@ -7863,7 +8713,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -120.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.20110097396049353,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "LILA": [
@@ -7891,7 +8744,10 @@
         "buyQuarters": null,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -31.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "NNBR": [
@@ -7919,7 +8775,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -126.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.02545471897491228,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "TEO": [
@@ -7947,7 +8806,10 @@
         "buyQuarters": 14,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -85.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "CX": [
@@ -7975,7 +8837,10 @@
         "buyQuarters": 14,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/949509/000094950926000005/0000949509-26-000005-index.html",
         "mos": -59.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": true
       }
     ],
     "RPRX": [
@@ -8003,7 +8868,10 @@
         "buyQuarters": 10,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -68.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "C": [
@@ -8031,7 +8899,10 @@
         "buyQuarters": 7,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -4.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "PGEN": [
@@ -8059,7 +8930,10 @@
         "buyQuarters": 10,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -18.9,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "CHYM": [
@@ -8087,7 +8961,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -46.7,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.5491142741878206,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "ADBE": [
@@ -8115,7 +8992,10 @@
         "buyQuarters": 3,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": 8.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.2996536351598728,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "NCLH": [
@@ -8143,7 +9023,10 @@
         "buyQuarters": 10,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -14.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "SDRL": [
@@ -8171,7 +9054,10 @@
         "buyQuarters": 9,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -28.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "AVGO": [
@@ -8199,7 +9085,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -13.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 2.662108400940564,
+        "significantIncrease": true,
+        "olderDisclosure": false
       }
     ],
     "CVS": [
@@ -8227,7 +9116,10 @@
         "buyQuarters": 6,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -11.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "UAL": [
@@ -8255,7 +9147,10 @@
         "buyQuarters": 6,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -21.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "GPN": [
@@ -8283,7 +9178,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -37.4,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "BIIB": [
@@ -8311,7 +9209,10 @@
         "buyQuarters": 6,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -109.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "GM": [
@@ -8339,7 +9240,10 @@
         "buyQuarters": 5,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -227.3,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "EXPE": [
@@ -8367,7 +9271,10 @@
         "buyQuarters": 6,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -6.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "UBS": [
@@ -8395,7 +9302,10 @@
         "buyQuarters": 5,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -14.8,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "NE": [
@@ -8423,7 +9333,10 @@
         "buyQuarters": 4,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -30.1,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "JD": [
@@ -8451,7 +9364,10 @@
         "buyQuarters": 5,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -3.5,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "APA": [
@@ -8479,7 +9395,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -102.2,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "GENI": [
@@ -8507,7 +9426,10 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": -55.6,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": null,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ],
     "XHB": [
@@ -8535,8 +9457,13 @@
         "buyQuarters": 1,
         "sourceFiling": "https://www.sec.gov/Archives/edgar/data/1854794/000185479426000007/0001854794-26-000007-index.html",
         "mos": 5.0,
-        "qualifies": false
+        "qualifies": false,
+        "estimatedIncreaseWeightPct": 0.008269106263882168,
+        "significantIncrease": false,
+        "olderDisclosure": false
       }
     ]
-  }
+  },
+  "strongSignalCount": 5,
+  "latestDisclosureQuarter": "2026 Q3"
 }
