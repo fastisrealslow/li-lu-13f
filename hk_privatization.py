@@ -11,7 +11,7 @@ SFC='https://www.sfc.hk/en/Regulatory-functions/Corporates/Takeovers-and-mergers
 CURRENT=SFC+'offer-periods'; PAST=SFC+'past-offer-periods'; HKEX='https://www1.hkexnews.hk'
 OUT=Path('hk_privatization.json'); TERMINAL={'completed','failed','withdrawn'}
 RANK={'announced':0,'preconditions_met':1,'scheme_document':2,'vote_passed':3,'court_sanctioned':4,'closed_unverified':5}
-KEYWORDS=('privatisation','privatization','delisting','withdrawal of listing')
+KEYWORDS=('privatisation','privatization','privatise','privatize','delisting','withdrawal of listing','withdrawal of the listing')
 
 def official(url):
     u=urlsplit(url);return u.scheme=='https' and u.netloc in ('www1.hkexnews.hk','www.hkexnews.hk') and bool(re.fullmatch(r'/listedco/listconews/sehk/\d{4}/\d{4}/[\w.-]+\.pdf',u.path,re.I)) and not u.query and not u.fragment
@@ -64,7 +64,7 @@ def parse_search(html):
 def query(op,kw,start,end):
     fields={'lang':'EN','category':'0','market':'SEHK','searchType':'1','documentType':'-1','t1code':'10000','t2Gcode':'-2','t2code':'-2','stockId':'-1','from':start.strftime('%Y%m%d'),'to':end.strftime('%Y%m%d'),'MB-Daterange':'0','title':kw}
     n,r=parse_search(get(HKEX+'/search/titlesearch.xhtml?lang=EN',op,urlencode(fields).encode()))
-    if n>=100 and len(r)<n:
+    if n>len(r) and n>=100:
         if start>=end:raise ValueError('HKEX result cap')
         mid=start+(end-start)//2;return query(op,kw,start,mid)+query(op,kw,mid+timedelta(days=1),end)
     if n and not r:raise ValueError('HKEX count without parseable PDF rows')
@@ -72,7 +72,7 @@ def query(op,kw,start,end):
 
 def relevant(title):
     t=title.casefold()
-    return not re.search(r'investor presentation|investment presentation|form of proxy|partial (?:cash )?offer|share buy.back|share repurchase',t) and bool(re.search(r'privati[sz]ation|de-?listing|withdrawal of (?:the )?listing',t) and re.search(r'scheme of arrangement|scheme document|scheme |privati[sz]ation',t))
+    return not re.search(r'investor presentation|investment presentation|form of proxy|partial (?:cash )?offer|share buy.back|share repurchase',t) and bool(re.search(r'privati[sz](?:ation|e)|de-?listing|withdrawal of (?:the )?listing',t) and re.search(r'scheme of arrangement|scheme document|scheme |privati[sz](?:ation|e)',t))
 
 def stage(title,text):
     t=title.casefold();b=norm(text)
@@ -147,9 +147,32 @@ def validate_dataset(p):
             if q and (q['currency']!='HKD' or not positive(q['price']) or type(q['time']) is not int or not q.get('source')):raise ValueError('Invalid quote')
     return p
 
+def bind_offeree_rows(offers,rows):
+    """A joint filing can be returned under the offeror code only (e.g. HSBC).
+    Match explicit privatisation target by SFC legal issuer name, then require
+    the target stock code in the PDF in verify(). Never equate a bidder with target.
+    """
+    def canonical(v):
+        v=re.sub(r'[^a-z0-9]+',' ',v.casefold()).strip()
+        return re.sub(r'\s+(?:limited|ltd|inc|plc|corp|corporation)$','',v).strip()
+    out=[]
+    for r in rows:
+        title=canonical(r['title'])
+        targets=[]
+        for o in offers:
+            if not (o['start']<=r['date'] and (not o.get('closed') or r['date']<=(date.fromisoformat(o['closed'])+timedelta(days=7)).isoformat())): continue
+            target=canonical(o['name'])
+            if len(target)>5 and re.search(r'(?:privati[sz]ation of|privati[sz]e|delisting of|withdrawal of listing of) (?:the )?'+re.escape(target)+r'\b',title):
+                targets.append(o['code'])
+        targets=sorted(set(targets))
+        if len(targets)==1:
+            out.append({**r,'code':targets[0],'sourceIssuerCode':r['code']})
+        elif not targets:out.append(r)
+    return list({(r['code'],r['url']):r for r in out}.values())
+
 def merge(offers,rows,prior,reader=read_pdf):
     by={key(o):o for o in offers};es={e['id']:copy.deepcopy(e) for e in prior.get('events',[])};errors=[]
-    for row in sorted(rows,key=lambda r:(r['date'],r['url'])):
+    for row in sorted(bind_offeree_rows(offers,rows),key=lambda r:(r['date'],r['url'])):
         c=[o for o in offers if o['code']==row['code'] and o['start']<=row['date'] and (not o['closed'] or row['date']<=(date.fromisoformat(o['closed'])+timedelta(days=7)).isoformat())]
         if not c or not relevant(row['title']):continue
         o=max(c,key=lambda x:x['start']);k=key(o);e=es.get(k)
@@ -191,9 +214,9 @@ BOOTSTRAP=[('00626','2026-09-08','Proposed privatisation of Public Financial Hol
 
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--days',type=int);a=ap.parse_args();prior=json.loads(OUT.read_text()) if OUT.exists() else {'events':[]}
-    now=datetime.now(ZoneInfo('Asia/Hong_Kong'));day=now.date();full=not prior.get('lastFullAttempt') or (day-date.fromisoformat(prior['lastFullAttempt'])).days>=7;start=day-timedelta(days=a.days if a.days is not None else 365 if full else 30)
+    now=datetime.now(ZoneInfo('Asia/Hong_Kong'));day=now.date();full=not prior.get('lastFullAttempt') or (day-date.fromisoformat(prior['lastFullAttempt'])).days>=7;history_start=day-timedelta(days=365);start=day-timedelta(days=a.days if a.days is not None else 730 if full else 30)
     current=parse_sfc(get(CURRENT));past=parse_sfc(get(PAST),True)
-    by={key(o):o for o in past if o['closed'] and o['closed']>=start.isoformat()};by.update({key(o):o for o in current})
+    by={key(o):o for o in past if o['closed'] and o['closed']>=min(start,history_start).isoformat()};by.update({key(o):o for o in current})
     for e in prior['events']:
         by.setdefault(e['id'],{f:e.get(f) for f in ('code','name','offeror','start','closed')})
     from fetch_spinoff import get_opener
@@ -208,7 +231,7 @@ def main():
     for e in es:e['listedCurrent']=e['id'] in live and e['status'] not in TERMINAL|{'closed_unverified'}
     try:quotes(es)
     except Exception as ex:errs.append('quotes: '+type(ex).__name__)
-    result=dict(version=1,updatedAt=now.isoformat(),sourceStatus=dict(sfc='ok',hkex='partial' if errs else 'ok',warnings=errs,lookbackStart=start.isoformat(),offersChecked=len(by),documentsFound=len(rows)),events=es)
+    result=dict(version=1,updatedAt=now.isoformat(),sourceStatus=dict(sfc='ok',hkex='partial' if errs else 'ok',warnings=errs,lookbackStart=start.isoformat(),historyLookbackStart=history_start.isoformat() if (day-start).days>=365 else prior.get('sourceStatus',{}).get('historyLookbackStart',history_start.isoformat()),offersChecked=len(by),documentsFound=len(rows)),events=es)
     result['lastFullAttempt']=day.isoformat() if (day-start).days>=365 else prior.get('lastFullAttempt')
     validate_dataset(result);atomic(OUT,(json.dumps(result,ensure_ascii=False,indent=2,allow_nan=False)+'\n').encode());print(f'HK privatisation: {len(es)} verified priced events, {len(rows)} search documents, {len(errs)} warnings');return 1 if errs else 0
 

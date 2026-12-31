@@ -26,3 +26,11 @@ class TestHKPrivatisation(unittest.TestCase):
  def test_search_fail_closed(self):
   with self.assertRaises(ValueError):parse_search('<html>blocked</html>')
   self.assertEqual(parse_search('<div class="total-records">Total records found: 0</div>'),(0,[]))
+ def test_joint_filing_rebinds_offeree_not_bidder(self):
+  bank={**O,'code':'00011','name':'Hang Seng Bank Limited'}
+  r={**R,'code':'00005','title':'Proposal for the Privatisation of Hang Seng Bank Limited by HSBC by way of a Scheme of Arrangement'}
+  from hk_privatization import bind_offeree_rows
+  self.assertEqual(bind_offeree_rows([bank],[r])[0]['code'],'00011')
+  good=TEXT.replace('1521','11')
+  es,_=merge([bank],[r],{},READ(good));self.assertEqual(es[0]['code'],'00011')
+  self.assertEqual(merge([bank],[r],{},READ(TEXT.replace('1521','5')))[0],[])
