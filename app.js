@@ -2400,36 +2400,27 @@ let _homeworkCache = null;
 let _homeworkCachedAt = 0;
 let _homeworkRequestId=0;
 let _homeworkCachedLanguage=null;
+function valueScreenEligible(c) {
+  return ![...(c.investors||[]),...(c.otherHolders||[])].some(h=>['trimmed','exited'].includes(h.chg));
+}
 function valueScreenOverview(candidates,en=lang==='en') {
-  const deep=candidates.filter(c=>Number.isFinite(c.mos) && c.mos>=20).length;
-  const shared=candidates.filter(c=>(c.investors || []).length>=2).length;
-  const buying=candidates.filter(c=>(c.investors || []).some(h=>['new','added'].includes(h.chg))).length;
-  const reducing=candidates.filter(c=>(c.investors || []).some(h=>h.chg==='trimmed')).length;
-  const mixed=candidates.filter(c=>(c.investors || []).some(h=>['new','added'].includes(h.chg)) && (c.investors || []).some(h=>h.chg==='trimmed'));
-  const unchanged=candidates.filter(c=>(c.investors || []).length && c.investors.every(h=>h.chg==='hold')).length;
+  candidates=candidates.filter(valueScreenEligible);
+  const deep=candidates.filter(c=>Number.isFinite(c.mos)&&c.mos>=20).length;
+  const shared=candidates.filter(c=>(c.investors||[]).length>=2).length;
+  const buying=candidates.filter(c=>(c.investors||[]).some(h=>['new','added'].includes(h.chg))).length;
+  const unchanged=candidates.filter(c=>(c.investors||[]).length&&c.investors.every(h=>h.chg==='hold')).length;
+  const unknown=candidates.filter(c=>[...(c.investors||[]),...(c.otherHolders||[])].some(h=>h.chg==='unknown')).length;
   const top=[...candidates].filter(c=>Number.isFinite(c.mos)).sort((a,b)=>b.mos-a.mos).slice(0,3);
-  const label=c=>((en?c.name:c.cnName || c.name) || c.ticker)+' ('+c.ticker+')';
-  const active=candidates.filter(c=>(c.investors || []).some(h=>['new','added'].includes(h.chg))).slice(0,2);
-  const trimmed=candidates.filter(c=>(c.investors || []).some(h=>h.chg==='trimmed')).slice(0,2);
-  const headline=en
-    ? (reducing>buying?`More screened names show reductions (${reducing}) than entries/additions (${buying})`:`${candidates.length} screened names; ${buying} show entries or additions`)
-    : (reducing>buying?`本轮候选中，减持 ${reducing} 只，多于新建仓或增持的 ${buying} 只`:`本轮 ${candidates.length} 只候选，其中 ${buying} 只出现新建仓或增持`);
-  const lead=en
-    ? `${candidates.length} candidates pass this screen; ${deep} are at least 20% below estimated cost. ${buying} show a new or increased holding, ${reducing} a reduction, and ${unchanged} have unchanged shares across all qualifying holders. A large estimated-cost gap and increasing share counts are separate observations. These groups can overlap.`
-    : `本轮 ${candidates.length} 只进入候选，其中 ${deep} 只价格低于估算成本至少 20%。但看各位达标持有者的最新披露，${buying} 只出现新建仓或增持，${reducing} 只出现减持，另有 ${unchanged} 只的达标持有者股数均未变。成本差较大与正在增持是两件事，两组可以重叠。`;
-  const price=en?top.map(c=>`${label(c)}: price $${c.price ?? '—'}, estimated cost $${c.buy ?? '—'}, gap ${c.mos}%`).join('; '):top.map(c=>`${label(c)}：现价 $${c.price ?? '—'}、估算成本 $${c.buy ?? '—'}，差 ${c.mos}%`).join('；');
-  const directions=en
-    ? (active.length?`Entries/additions appear in ${active.map(label).join('; ')}. `:'No qualifying holder reported an entry or addition. ')+(trimmed.length?`Reductions appear in ${trimmed.map(label).join('; ')}. `:'')+(mixed.length?`${mixed.length} names have opposing holder directions (${mixed.slice(0,3).map(c=>c.ticker).join(', ')}).`:'No candidate has both an increase and a reduction among its qualifying holders.')
-    : (active.length?`新增或增持的例子有 ${active.map(label).join('、')}。`:'本轮达标持有者没有记录新建仓或增持。')+(trimmed.length?`减持的例子有 ${trimmed.map(label).join('、')}。`:'')+(mixed.length?`其中 ${mixed.length} 只存在方向分歧（${mixed.slice(0,3).map(c=>c.ticker).join('、')}），要分别看持有者。`:'本轮候选中，没有出现达标持有者一边增持、一边减持的情况。');
-  const consensus=en
-    ? `${shared} candidates have at least two holders meeting the screen. `+(shared?`They include ${candidates.filter(c=>c.investors.length>=2).slice(0,3).map(label).join('; ')}.`:'Each candidate currently qualifies through just one investor’s cost estimate; other holders may exist but do not meet the same threshold.')
-    : `${shared} 只同时有至少两位投资人的持仓满足筛选条件。`+(shared?`例如 ${candidates.filter(c=>c.investors.length>=2).slice(0,3).map(label).join('、')}。`:'本轮每只候选都只通过一位投资人的成本估算达标；表中“其他持有者”不能算作同样达标。');
-  const b={version:1,headline:[headline,headline],lead:[lead,lead],details:[
-    {label:[en?'Where the largest cost gaps are':'最大的成本差在哪里',en?'Where the largest cost gaps are':'最大的成本差在哪里'],text:[price+'。',price+'.']},
-    {label:[en?'How share counts changed':'这些候选的股数怎样变',en?'How share counts changed':'这些候选的股数怎样变'],text:[directions,directions]},
-    {label:[en?'How many qualifying holders agree':'有多少达标持有者重合',en?'How many qualifying holders agree':'有多少达标持有者重合'],text:[consensus,consensus]}
-  ],readerGuide:[en?'Use the cost gap to identify research candidates, then check each holder’s share-count direction, report date and current business valuation. A reduction deserves attention even when the cost gap is large.':'先用成本差找到研究候选，再看各持有者的增减方向、报告日期与企业当前估值。即使成本差较大，出现减持也值得单独研究；这张表不是买入清单。',en?'Use the cost gap to identify research candidates, then check each holder’s share-count direction, report date and current business valuation. A reduction deserves attention even when the cost gap is large.':'先用成本差找到研究候选，再看各持有者的增减方向、报告日期与企业当前估值。即使成本差较大，出现减持也值得单独研究；这张表不是买入清单。'],notes:[[en?'The gap is price versus estimated historical cost, not business fair value. Holders may report different quarters; their portfolio weights cannot be added.':'差值是现价相对历史成本估算，不是企业价值折价。各持有者报告季度可能不同；组合权重不能相加。',en?'The gap is price versus estimated historical cost, not business fair value. Holders may report different quarters; their portfolio weights cannot be added.':'差值是现价相对历史成本估算，不是企业价值折价。各持有者报告季度可能不同；组合权重不能相加。']]};
-  return briefingHTML(b);
+  const label=c=>((en?c.name:c.cnName||c.name)||c.ticker)+' ('+c.ticker+')';
+  const headline=en?`${candidates.length} screened names; ${buying} show entries or additions`:`本轮 ${candidates.length} 只候选，其中 ${buying} 只出现新建仓或增持`;
+  const lead=en?`${deep} candidates are at least 20% below estimated cost. ${unchanged} have unchanged shares across qualifying holders; ${unknown} include a non-comparable disclosure. A known reduction or exit by any tracked reporting investor excludes the entire security.`:`其中 ${deep} 只价格低于估算成本至少 20%，${unchanged} 只的达标持有人股数均未变，${unknown} 只仍有不可比披露。任一追踪投资人确认减持或清仓，整只股票排除。`;
+  const price=top.map(c=>en?`${label(c)}: price $${c.price??'—'}, estimated cost $${c.buy??'—'}, gap ${c.mos}%`:`${label(c)}：现价 $${c.price??'—'}、估算成本 $${c.buy??'—'}，差 ${c.mos}%`).join(en?'; ':'；');
+  const consensus=en?`${shared} candidates have at least two qualifying holders.`:`${shared} 只同时有至少两位投资人的持仓满足筛选条件。`;
+  const line=v=>[v,v];
+  return briefingHTML({version:1,headline:line(headline),lead:line(lead),details:[
+    {label:line(en?'Where the largest cost gaps are':'最大的成本差在哪里'),text:line(price)},
+    {label:line(en?'How many qualifying holders agree':'有多少达标持有者重合'),text:line(consensus)}
+  ],readerGuide:line(en?'A missing comparison is not proof of unchanged shares. Check report dates and business value; this is a research screen, not a recommendation.':'不可比或缺失的披露不等于确认持平。请核对报告日期及企业估值；这张表不是买入清单。'),notes:[line(en?'The gap compares price with estimated historical cost, not business fair value.':'差值是现价相对历史成本估算，不是企业价值折价。')]});
 }
 let _homeworkData=null;
 let _homeworkFilter='all',_homeworkSearch='',_homeworkSort='holders',_homeworkPage=0;
@@ -2469,7 +2460,7 @@ function updateHomeworkView(resetPage=true) {
   const filter=document.getElementById('hwFilter'),query=document.getElementById('hwSearch'),sort=document.getElementById('hwSort');
   if(filter)_homeworkFilter=filter.value;if(query)_homeworkSearch=query.value;if(sort)_homeworkSort=sort.value;
   const term=_homeworkSearch.trim().toLowerCase();
-  let rows=_homeworkData.candidates.filter(c=>(!term||[c.ticker,c.name,c.cnName,...c.investors.flatMap(h=>[h.name,h.nameEn])].join(' ').toLowerCase().includes(term))&&(_homeworkFilter==='all'||_homeworkFilter==='adding'&&c.investors.some(h=>['new','added'].includes(h.chg))||_homeworkFilter==='shared'&&c.investors.length>=2||_homeworkFilter==='reducing'&&c.investors.every(h=>h.chg==='trimmed')||_homeworkFilter==='mixed'&&c.investors.some(h=>['new','added'].includes(h.chg))&&c.investors.some(h=>h.chg==='trimmed')));
+  let rows=_homeworkData.candidates.filter(c=>valueScreenEligible(c)&&(!term||[c.ticker,c.name,c.cnName,...c.investors.flatMap(h=>[h.name,h.nameEn])].join(' ').toLowerCase().includes(term))&&(_homeworkFilter==='all'||_homeworkFilter==='adding'&&c.investors.some(h=>['new','added'].includes(h.chg))||_homeworkFilter==='shared'&&c.investors.length>=2));
   if(_homeworkSort==='gap')rows.sort((a,b)=>b.mos-a.mos||a.ticker.localeCompare(b.ticker));
   const pages=Math.max(1,Math.ceil(rows.length/60));_homeworkPage=Math.max(0,Math.min(pages-1,_homeworkPage));
   const pager=pages>1?`<div class="portfolio-controls hw-pager"><button type="button" onclick="pageHomework(-1)"${_homeworkPage===0?' disabled':''}>${lang==='en'?'Previous':'上一页'}</button><span>${_homeworkPage+1} / ${pages}</span><button type="button" onclick="pageHomework(1)"${_homeworkPage===pages-1?' disabled':''}>${lang==='en'?'Next':'下一页'}</button></div>`:'';
@@ -2483,13 +2474,16 @@ async function renderHomework() {
   if(_homeworkCache&&_homeworkCachedLanguage===lang&&Date.now()-_homeworkCachedAt<300000){el.innerHTML=_homeworkCache;return;}
   el.innerHTML=`<p class="hw-empty">${text('加载中…','Loading…')}</p>`;
   try {
-    const response=await fetch('value_screen.json?v=95&t='+Math.floor(Date.now()/300000));if(!response.ok)throw Error('screen unavailable');
+    const response=await fetch('value_screen.json?v=96&t='+Math.floor(Date.now()/300000));if(!response.ok)throw Error('screen unavailable');
     const screen=await response.json();if(requestId!==_homeworkRequestId||lang!==requestedLanguage)return;
-    _homeworkData=screen;const candidates=screen.candidates||[];
-    if(!candidates.length){el.innerHTML=`<p class="hw-empty">${text('暂无低于历史参考价至少 10% 的股票','No stocks at least 10% below their historical reference')}</p>`;return;}
-    const adding=candidates.filter(c=>c.investors.some(h=>['new','added'].includes(h.chg))).length,shared=candidates.filter(c=>c.investors.length>=2).length,mixed=candidates.filter(c=>c.investors.some(h=>['new','added'].includes(h.chg))&&c.investors.some(h=>h.chg==='trimmed')).length;
+    if(screen.rule!=='exclude_any_confirmed_reduction_or_exit')throw Error('screen rule not updated');
+    const candidates=(screen.candidates||[]).filter(valueScreenEligible);
+    _homeworkData={...screen,candidates};
+    if(!['all','adding','shared'].includes(_homeworkFilter))_homeworkFilter='all';
+    if(!candidates.length){el.innerHTML=`<p class="hw-empty">${text('暂无同时满足价差至少 10% 且无已确认减持/清仓的候选股票','No candidates meet both the 10% gap and no-confirmed-reduction rules')}</p>`;return;}
+    const adding=candidates.filter(c=>c.investors.some(h=>['new','added'].includes(h.chg))).length,shared=candidates.filter(c=>c.investors.length>=2).length;
     const selected=(v,state)=>v===state?' selected':'';
-    el.innerHTML=`<div class="hw-intro"><div><h3>${text('抄作业 · 先看价格，再看变化','Value screen · prices and changes')}</h3><p>${text('现价低于历史参考价至少 10%；价差是历史价格比较，不是企业估值折价。','Prices at least 10% below a historical reference; this compares prices, not intrinsic value.')}</p></div><small>${text('更新','Updated')} ${hkEscape((screen.generatedAt||'').slice(0,16).replace('T',' '))} UTC</small></div><div class="hw-facts"><span><strong>${candidates.length}</strong>${text('只候选',' candidates')}</span><span><strong>${adding}</strong>${text('只有人增持或新进',' with entries/additions')}</span><span><strong>${shared}</strong>${text('只多人价差达标',' with multiple qualifying holders')}</span><span><strong>${mixed}</strong>${text('只增减分歧',' with opposing directions')}</span></div><div class="hw-controls"><label>${text('搜索','Search')}<input id="hwSearch" type="search" value="${hkEscape(_homeworkSearch)}" placeholder="${text('股票、代码或投资人','Company, ticker or investor')}" oninput="updateHomeworkView()"></label><label>${text('披露方向','Disclosures')}<select id="hwFilter" onchange="updateHomeworkView()">${[['all','全部','All'],['adding','有人新进或增持','Entries or additions'],['shared','多人价差达标','Multiple qualifying holders'],['reducing','达标者全部减持','All qualifying holders reducing'],['mixed','增减有分歧','Opposing directions']].map(([v,zh,en])=>`<option value="${v}"${selected(v,_homeworkFilter)}>${text(zh,en)}</option>`).join('')}</select></label><label>${text('排序','Sort')}<select id="hwSort" onchange="updateHomeworkView()"><option value="holders"${selected('holders',_homeworkSort)}>${text('达标人数，再按价差','Qualifying holders, then gap')}</option><option value="gap"${selected('gap',_homeworkSort)}>${text('价差从大到小','Largest gap first')}</option></select></label><span id="hwResultCount" aria-live="polite"></span></div><div id="hwResults"></div><p class="hw-method">${text('参考价取价差达标者中的最低值。展开每只股票，可查看各人的参考季度、估算依据和增减幅度。','The reference is the lowest among qualifying holders. Expand a security for each holder’s dates, calculation basis and share changes.')}</p><div id="valueInsight" class="insights-box"><div class="scope-heading"><h3>${text('本轮筛选的重点','What this screen shows')}</h3></div>${valueScreenOverview(candidates,en)}</div>`;
+    el.innerHTML=`<div class="hw-intro"><div><h3>${text('抄作业 · 先看价格，再看变化','Value screen · prices and changes')}</h3><p>${text('现价低于历史参考价至少 10%，且任一追踪投资人最新可比季度确认减持或清仓即排除整只股票。不可比不算减持；价差不是企业估值折价。','Price at least 10% below historical reference, and no confirmed reduction or exit by any tracked investor in their latest comparable quarter. Unknown comparisons are not reductions; the gap is not intrinsic value.')}</p></div><small>${text('更新','Updated')} ${hkEscape((screen.generatedAt||'').slice(0,16).replace('T',' '))} UTC</small></div><div class="hw-facts"><span><strong>${candidates.length}</strong>${text('只候选',' candidates')}</span><span><strong>${adding}</strong>${text('只有人增持或新进',' with entries/additions')}</span><span><strong>${shared}</strong>${text('只多人价差达标',' with multiple qualifying holders')}</span><span><strong>${Number.isInteger(screen.excludedReductionCount)?screen.excludedReductionCount:'—'}</strong>${text('只因减持/清仓排除',' excluded for reduction/exit')}</span></div><div class="hw-controls"><label>${text('搜索','Search')}<input id="hwSearch" type="search" value="${hkEscape(_homeworkSearch)}" placeholder="${text('股票、代码或投资人','Company, ticker or investor')}" oninput="updateHomeworkView()"></label><label>${text('披露方向','Disclosures')}<select id="hwFilter" onchange="updateHomeworkView()">${[['all','全部','All'],['adding','有人新进或增持','Entries or additions'],['shared','多人价差达标','Multiple qualifying holders']].map(([v,zh,en])=>`<option value="${v}"${selected(v,_homeworkFilter)}>${text(zh,en)}</option>`).join('')}</select></label><label>${text('排序','Sort')}<select id="hwSort" onchange="updateHomeworkView()"><option value="holders"${selected('holders',_homeworkSort)}>${text('达标人数，再按价差','Qualifying holders, then gap')}</option><option value="gap"${selected('gap',_homeworkSort)}>${text('价差从大到小','Largest gap first')}</option></select></label><span id="hwResultCount" aria-live="polite"></span></div><div id="hwResults"></div><p class="hw-method">${text('参考价取价差达标者中的最低值。展开每只股票，可查看各人的参考季度、估算依据和增减幅度。','The reference is the lowest among qualifying holders. Expand a security for each holder’s dates, calculation basis and share changes.')}</p><div id="valueInsight" class="insights-box"><div class="scope-heading"><h3>${text('本轮筛选的重点','What this screen shows')}</h3></div>${valueScreenOverview(candidates,en)}</div>`;
     updateHomeworkView(false);_homeworkCache=el.innerHTML;_homeworkCachedAt=Date.now();_homeworkCachedLanguage=lang;
   } catch(e) {
     if(requestId!==_homeworkRequestId||lang!==requestedLanguage)return;

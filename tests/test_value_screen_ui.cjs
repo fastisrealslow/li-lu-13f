@@ -5,3 +5,18 @@ test('the table binds each reference to a named holder and shows opposing direct
 test('paging a large portfolio retains every security exactly once',()=>{const a=app();a.context.rows=Array.from({length:1791},(_,i)=>({ticker:'T'+i,name:'Company '+i,cusip:String(i)}));a.run("investor='greenblatt'");const seen=[];for(let page=0;page<9;page++){a.context.page=page;a.run("_portfolioViews.current={investor:'greenblatt',query:'',page}");const indices=Array.from(a.run("portfolioVisibleIndexes('current',rows)"));assert.ok(indices.length<=200);seen.push(...indices);}assert.equal(new Set(seen).size,1791);a.run("_portfolioViews.current.query='T1790';_portfolioViews.current.page=0");assert.deepEqual(Array.from(a.run("portfolioVisibleIndexes('current',rows)")),[1790]);});
 test('an exchange split preserves a disclosed reduction rather than fabricating an addition',()=>{const a=app();a.context.snapshot={current:{quarter:'2026 Q2',prevQuarter:'2026 Q1',holdings:[{ticker:'TEST',cusip:'1',shares:90,value:900,shareAdjustment:{factor:10,reportedShares:10,date:'2026-06-12',source:'https://finance.yahoo.com/quote/TEST/',sourceKind:'market_share_split',fromQuarter:'2026 Q1',toQuarter:'2026 Q2'}}],previousHoldings:[{ticker:'TEST',cusip:'1',shares:10,value:100}]}};const rows=JSON.parse(a.run('JSON.stringify(quarterlyHoldings(snapshot))'));assert.equal(rows.length,1);assert.equal(rows[0].prevShares,100);assert.equal(rows[0].shares,90);a.context.h=rows[0];assert.equal(a.run('changeCategory(h)'),'trimmed');});
 test('portfolio search preserves the caret and selected text across a render',()=>{const a=app();a.nodes.set('portfolio-search-current',{selectionStart:2,selectionEnd:3,selectionDirection:'backward'});let focused=false,selection;const replacement={focus(){focused=true},setSelectionRange(...args){selection=args}};a.context.rerender=()=>a.nodes.set('portfolio-search-current',replacement);a.run('renderHoldings=rerender');a.run("setPortfolioView('current','query','EMXC')");assert.equal(focused,true);assert.deepEqual(selection,[2,3,'backward']);});
+
+test('public value-screen render refuses stale rules and excludes reductions even in other holders', async()=>{
+  const a=app();const base={ticker:'KEEP',name:'Keep',cnName:'保留',mos:20,price:80,buy:100,investors:[holder('a','added',100)],otherHolders:[]};
+  const rows=[base,{...base,ticker:'CUT',otherHolders:[holder('b','trimmed',75)]},{...base,ticker:'SOLD',investors:[holder('b','exited',110)]}];
+  a.context.rows=rows;
+  assert.equal(a.run('rows.filter(valueScreenEligible).map(x=>x.ticker).join(",")'),'KEEP');
+  a.context.fetch=async()=>({ok:true,json:async()=>({rule:'exclude_any_confirmed_reduction_or_exit',excludedReductionCount:2,candidates:rows})});
+  a.nodes.set('hwFilter',{value:'all'});a.nodes.set('hwSort',{value:'holders'});a.nodes.set('hwSearch',{value:''});
+  await a.run('renderHomework()');
+  assert.match(a.nodes.get('homeworkContent').innerHTML,/任一追踪投资人最新可比季度确认减持或清仓即排除整只股票/);
+  assert.doesNotMatch(a.nodes.get('homeworkContent').innerHTML,/value="reducing"|value="mixed"/);
+  assert.match(a.nodes.get('hwResults').innerHTML,/KEEP/);assert.doesNotMatch(a.nodes.get('hwResults').innerHTML,/CUT|SOLD/);
+  a.run('_homeworkCache=null');a.context.fetch=async()=>({ok:true,json:async()=>({candidates:rows})});
+  await a.run('renderHomework()');assert.match(a.nodes.get('homeworkContent').innerHTML,/暂时无法载入/);
+});
