@@ -14,8 +14,8 @@ from holdings_diff import compare_holdings
 
 from update_status import record_ai_warning
 
-import json, os, re, sys, time, glob, hashlib
-from datetime import datetime, timezone
+import json, os, re, sys, time, glob, hashlib, math
+from datetime import datetime, timezone, date
 
 try:
     import yfinance as yf
@@ -607,70 +607,143 @@ def _gen_verdict(v, mos_tier):
     return zh,en
 
 
+def _screen_cash_security(h,retired):
+    tk=h.get('ticker','') or ''
+    return bool((tk or h.get('cusip')) and not tk.endswith('.HK') and
+                not h.get('putCall') and h.get('shareType','SH')=='SH' and
+                not re.search(r'\bWARRANT\b',h.get('cls',''),re.I) and (h.get('cusip'),tk) not in retired)
+
+
+def _screen_stock(h,retired):
+    """Candidate needs a known ticker; a veto need only have its verified CUSIP."""
+    tk=h.get('ticker','') or ''
+    return bool(tk and not tk.startswith('?') and _screen_cash_security(h,retired))
+
+
+def _screen_comparable(dr,h):
+    from reporting_scope import same_manager_history
+    cur=dr.get('current',{});transition=dr.get('meta',{}).get('reportingTransition',{})
+    scope=transition.get('fromQuarter')==cur.get('quarter') and transition.get('comparisonScopeChanged') and not same_manager_history(dr,h)
+    prev=h.get('prevShares')
+    # Do not turn absent/non-numeric comparisons into new entries or sales.
+    if not isinstance(prev,(int,float)) or isinstance(prev,bool) or not math.isfinite(prev) or prev<0 or scope:return False
+    if cur.get('prevQuarter'):
+        try:
+            if _q2n(cur['quarter'])-_q2n(cur['prevQuarter'])!=1:return False
+        except (TypeError,ValueError,KeyError):return False
+    return True
+
+
+def _confirmed_screen_exits(dr,retired):
+    """Infer a complete disposition only from two consecutive sourced holdings tables."""
+    from holdings_diff import compare_holdings
+    cur=dr.get('current',{});history=dr.get('history',{});q=cur.get('quarter');p=cur.get('prevQuarter')
+    transition=dr.get('meta',{}).get('reportingTransition',{})
+    if transition.get('fromQuarter')==q and transition.get('comparisonScopeChanged'):return []
+    try:
+        if _q2n(q)-_q2n(p)!=1:return []
+    except (AttributeError,TypeError,ValueError):return []
+    source=history.get('filing_sources',{})
+    if not cur.get('sourceFiling') or any(source.get(k,{}).get('form') not in ('13F-HR','13F-HR/A') or not source[k].get('accession') for k in (q,p)):return []
+    if q in history.get('coverage',{}).get('missingQuarters',[]) or p in history.get('coverage',{}).get('missingQuarters',[]):return []
+    if cur.get('valueQuality') or not isinstance(cur.get('holdings'),list) or not isinstance(history.get('holdings',{}).get(p),list):return []
+    previous=history['holdings'][p];current=cur['holdings']
+    # Any unidentified share row makes absence of a prior CUSIP ambiguous.
+    if any(not h.get('cusip') for h in current):return []
+    current_tickers={h.get('ticker') for h in current if _screen_stock(h,retired)}
+    previous=[h for h in previous if h.get('cusip')]
+    return [h for h in compare_holdings(current,previous,previous_quarter=p,current_quarter=q)
+            if h.get('exited') and h.get('cusip') and h.get('ticker') not in current_tickers and _screen_cash_security(h,retired)]
+
+
 def _build_value_screen():
     """One price per security, source-bound references, and transparent ranking."""
     from quote_coverage import valid_quote
-    from reporting_scope import same_manager_history
-    people=[i for i in load_investors() if i.get('inValueScreen')]
-    sources=[];best_quotes={};all_holders={};nearby={}
+    from security_lifecycle import events
+    from holdings_diff import consolidate_holdings
+    retired={(cusip,ev['ticker']) for cusip,ev in events().items() if date.fromisoformat(ev['effectiveDate'])<=date.today()}
+    people=[i for i in load_investors() if i.get('inValueScreen') or i.get('source13F')]
+    sources=[];best_quotes={};all_holders={};nearby={};reduced_tickers=set();reduced_cusips=set()
+    def veto(h):
+        tk=h.get('ticker','') or ''
+        if tk and not tk.startswith('?'):reduced_tickers.add(tk)
+        if h.get('cusip'):reduced_cusips.add(h['cusip'])
     for inv in people:
         try:
             with open(inv['dataFile'],encoding='utf-8') as source:
                 dr=json.load(source)
-            pr=load_prices(inv['pricesFile'])
         except (OSError,ValueError):continue
+        # A tracked manager can veto a stock even if not eligible to nominate it,
+        # or if that manager's price file is missing.
+        pr={}
+        if inv.get('inValueScreen'):
+            try:pr=load_prices(inv['pricesFile'])
+            except (OSError,ValueError):pr={}
         sources.append((inv,dr,pr))
         for tk,q in pr.get('quotes',{}).items():
             if valid_quote(q) and not q.get('stale') and time.time()-q['t']<=7*86400 and q.get('currency','USD')=='USD':
                 if q['t']>best_quotes.get(tk,{}).get('t',0):best_quotes[tk]=q
     for inv,dr,pr in sources:
         cur=dr.get('current',{});total=cur.get('totalValue',0);merged={}
+        for old in _confirmed_screen_exits(dr,retired):veto(old)
+        # Also use a resolved CUSIP if another manager's ticker has not been
+        # mapped. Compare per security first, rather than netting different classes.
+        for h in consolidate_holdings(cur.get('holdings',[])):
+            if _screen_cash_security(h,retired) and _screen_comparable(dr,h) and h.get('shares',0)<h['prevShares']:veto(h)
         for h in cur.get('holdings',[]):
             tk=h.get('ticker','')
-            from security_lifecycle import event_for
-            if event_for(h):continue  # ticker reuse must not revive a retired class
-            if h.get('putCall') or h.get('shareType','SH')!='SH' or re.search(r'\bWARRANT\b',h.get('cls',''),re.I) or not tk or tk.startswith('?') or tk.endswith('.HK'):continue
+            if not _screen_stock(h,retired):continue
             if tk not in merged:merged[tk]={**h}
             else:
                 row=merged[tk];row['shares']+=h.get('shares',0);row['value']+=h.get('value',0)
                 row['prevShares']=row['prevShares']+h['prevShares'] if row.get('prevShares') is not None and h.get('prevShares') is not None else None
         for tk,h in merged.items():
-            prev=h.get('prevShares');shares=h['shares'];transition=dr.get('meta',{}).get('reportingTransition',{})
-            scope=transition.get('fromQuarter')==cur.get('quarter') and transition.get('comparisonScopeChanged') and not same_manager_history(dr,h)
-            comparable=prev is not None and not scope
+            prev=h.get('prevShares');shares=h['shares'];comparable=_screen_comparable(dr,h)
             chg=('new' if prev==0 else 'added' if shares>prev else 'trimmed' if shares<prev else 'hold') if comparable else 'unknown'
+            if chg=='trimmed':veto(h)
+            if not inv.get('inValueScreen'):continue
             from quote_transitions import transition_for
             cost=pr.get('costBasis',{}).get(tk,{}) if not cur.get('valueQuality') and not transition_for(h) else {};rc=cost.get('recent') or {};buy=rc.get('buy');q=best_quotes.get(tk,{})
             buy=buy if isinstance(buy,(int,float)) and buy>0 else None
             mos=(buy-q['c'])/buy*100 if buy and q else None
-            entry={'id':inv['id'],'name':inv['name'],'nameEn':inv['nameEn'],'weight':round(h['value']/total*100,2) if total and not cur.get('valueQuality') else None,'chg':chg,'reportQuarter':cur.get('quarter'),'shares':shares,'previousShares':prev if comparable else None,'shareChangePct':round((shares-prev)/prev*100,3) if comparable and prev else None,'buy':round(buy,2) if buy else None,'buyQuarter':rc.get('quarter'),'referenceKind':rc.get('kind','buying_reference'),'referenceSource':rc.get('source'),'atAvg':(cost.get('allTime') or {}).get('avg'),'costFirst':(cost.get('allTime') or {}).get('first'),'costLast':(cost.get('allTime') or {}).get('last'),'buyQuarters':(cost.get('allTime') or {}).get('buy_quarters'),'sourceFiling':cur.get('sourceFiling'),'mos':round(mos,1) if mos is not None else None,'qualifies':mos is not None and mos>=10}
+            # Gate on unrounded filed weight; a displayed 1.00% might be 0.995%.
+            value=h['value']
+            weight_known=(not cur.get('valueQuality') and all(type(x) in (int,float) and math.isfinite(x) for x in (value,total)) and total>0 and 0<=value<=total)
+            weight_gate=bool(weight_known and value*100>=total)
+            weight_priority=bool(weight_known and value*100>=2*total)
+            entry={'id':inv['id'],'name':inv['name'],'nameEn':inv['nameEn'],'weight':round(value/total*100,2) if weight_known else None,'weightGatePass':weight_gate,'weightPriorityPass':weight_priority,'chg':chg,'reportQuarter':cur.get('quarter'),'shares':shares,'previousShares':prev if comparable else None,'shareChangePct':round((shares-prev)/prev*100,3) if comparable and prev else None,'buy':round(buy,2) if buy else None,'buyQuarter':rc.get('quarter'),'referenceKind':rc.get('kind','buying_reference'),'referenceSource':rc.get('source'),'atAvg':(cost.get('allTime') or {}).get('avg'),'costFirst':(cost.get('allTime') or {}).get('first'),'costLast':(cost.get('allTime') or {}).get('last'),'buyQuarters':(cost.get('allTime') or {}).get('buy_quarters'),'sourceFiling':cur.get('sourceFiling'),'mos':round(mos,1) if mos is not None else None,'qualifies':mos is not None and mos>=10}
             all_holders.setdefault(tk,[]).append((entry,h))
             if not entry['qualifies']:
                 nearby.setdefault(tk,[]).append({'investor':inv['name'],'investorEn':inv['nameEn'],**entry})
-    candidates=[]
+    candidates=[];excluded=0;excluded_weight=0
     for tk,holders in all_holders.items():
         qualified=[e for e,h in holders if e['qualifies']]
         if not qualified:continue
+        if tk in reduced_tickers or any(h.get('cusip') in reduced_cusips for e,h in holders):
+            excluded+=1;nearby.pop(tk,None);continue
+        if not any(e['weightGatePass'] for e in qualified):
+            excluded_weight+=1;nearby.pop(tk,None);continue
+        priority=any(e['weightPriorityPass'] for e in qualified)
         reference=min(qualified,key=lambda e:e['buy']);h=next(h for e,h in holders if e['id']==reference['id']);q=best_quotes[tk]
-        candidates.append({'ticker':tk,'name':h['name'],'cnName':h.get('cnName') or h['name'],'sector':h.get('sector',''),'currency':'USD','mos':round((reference['buy']-q['c'])/reference['buy']*100,1),'price':round(q['c'],2),'priceAsOf':datetime.fromtimestamp(q['t'],timezone.utc).isoformat(),'priceSource':q.get('sourceURL'),'buy':reference['buy'],'atAvg':reference['atAvg'],'referenceInvestorId':reference['id'],'referenceInvestor':reference['name'],'referenceInvestorEn':reference['nameEn'],'referenceQuarter':reference['buyQuarter'],'referenceSource':reference['referenceSource'],'referenceKind':reference['referenceKind'],'investors':qualified,'otherHolders':[e for e,h in holders if not e['qualifies']],'totalHolders':len(holders)})
+        candidates.append({'ticker':tk,'name':h['name'],'cnName':h.get('cnName') or h['name'],'sector':h.get('sector',''),'currency':'USD','mos':round((reference['buy']-q['c'])/reference['buy']*100,1),'price':round(q['c'],2),'priceAsOf':datetime.fromtimestamp(q['t'],timezone.utc).isoformat(),'priceSource':q.get('sourceURL'),'buy':reference['buy'],'atAvg':reference['atAvg'],'referenceInvestorId':reference['id'],'referenceInvestor':reference['name'],'referenceInvestorEn':reference['nameEn'],'referenceQuarter':reference['buyQuarter'],'referenceSource':reference['referenceSource'],'referenceKind':reference['referenceKind'],'investors':qualified,'otherHolders':[e for e,h in holders if not e['qualifies']],'totalHolders':len(holders),'priority':priority})
     # Qualifying holders first, then the gap to their lowest reference.
     candidates.sort(key=lambda c:(-len(c['investors']),-c['mos'],c['ticker']))
-    return {'generatedAt':datetime.now(timezone.utc).isoformat(),'schemaVersion':2,'ranking':'qualifying_holders_then_cost_gap','candidates':candidates,'nearMissMap':nearby}
+    return {'generatedAt':datetime.now(timezone.utc).isoformat(),'schemaVersion':2,'ranking':'qualifying_holders_then_cost_gap','rule':'exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct','excludedReductionCount':excluded,'excludedWeightCount':excluded_weight,'priorityCount':sum(c['priority'] for c in candidates),'candidates':candidates,'nearMissMap':nearby}
 
 
 def _build_homework_prompt():
     """Generate notes from exactly the candidates and source prices on screen."""
     screen=_build_value_screen();candidates={};notes=[]
     for c in screen['candidates']:
-        holders=[{'investor':h['name'],'investorEn':h['nameEn'],'chg':h['chg'],'weight':h['weight'] or 0,'reportQuarter':h['reportQuarter'],'buy':h['buy'],'buyQuarter':h['buyQuarter'],'shareChangePct':h['shareChangePct'],'hold_quarters':0,'hold_years':0} for h in c['investors']]
+        holders=[{'investor':h['name'],'investorEn':h['nameEn'],'chg':h['chg'],'weight':h['weight'] or 0,'weightGatePass':h['weightGatePass'],'weightPriorityPass':h['weightPriorityPass'],'reportQuarter':h['reportQuarter'],'buy':h['buy'],'buyQuarter':h['buyQuarter'],'shareChangePct':h['shareChangePct'],'hold_quarters':0,'hold_years':0} for h in c['investors']]
         v={**c,'holders':holders};candidates[c['ticker']]=v
         adding=sum(h['chg'] in ('new','added') for h in holders);reducing=sum(h['chg']=='trimmed' for h in holders)
         verdict=f"达标持有人中，{adding} 位新增或增持，{reducing} 位减持。最低参考来自{c['referenceInvestor']}，对应 {c.get('referenceQuarter') or '未注明季度'}。"
         verdict_en=f"Among qualifying holders, {adding} show entries or additions and {reducing} reductions. The lowest reference is from {c['referenceInvestorEn']}, for {c.get('referenceQuarter') or 'an undated quarter'}."
-        notes.append({'ticker':c['ticker'],'name':c['cnName'],'sector':c['sector'],'mos':c['mos'],'mosTier':_mos_tier(c['mos']),'buy':c['buy'],'price':c['price'],'holders':holders,'holderCount':len(holders),'holderText':'；'.join(h['investor']+' '+h['reportQuarter'] for h in holders),'nearMiss':screen['nearMissMap'].get(c['ticker'],[]),'verdict':verdict,'verdictEn':verdict_en})
+        notes.append({'ticker':c['ticker'],'name':c['cnName'],'sector':c['sector'],'mos':c['mos'],'mosTier':_mos_tier(c['mos']),'buy':c['buy'],'price':c['price'],'holders':holders,'holderCount':len(holders),'priority':c['priority'],'holderText':'；'.join(h['investor']+' '+h['reportQuarter'] for h in holders),'nearMiss':screen['nearMissMap'].get(c['ticker'],[]),'verdict':verdict,'verdictEn':verdict_en})
     material=[{'ticker':c['ticker'],'gap':c['mos'],'referenceInvestor':c['referenceInvestor'],'referenceQuarter':c['referenceQuarter'],'holders':c['investors']} for c in screen['candidates']]
     signal_hash=hashlib.sha256(json.dumps(material,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
-    prompt='概括下面候选的实际数字和增减方向，指出分歧，不推断交易动机或未来收益。参考价是历史价格估算，不是企业估值。只使用提供的事实。\n'+json.dumps(material,ensure_ascii=False)
+    prompt='概括下面候选的实际数字和披露方向。候选已排除任何追踪投资人可比季度确认减持或清仓的股票，且至少一位价差达标者的原始申报持仓占比达到1%；其中至少一位达到2%标为重点。未知不可比不等于确认持平。不推断交易动机或未来收益。参考价是历史价格估算，不是企业估值。只使用提供的事实。\n'+json.dumps(material,ensure_ascii=False)
     return prompt,notes,candidates,signal_hash
 
 
@@ -715,7 +788,7 @@ def _gen_homework_summary(api_key):
     dropped_desc = '; '.join(f"{d['name']}({d['ticker']}) 上一轮安全边际{d.get('mos','?')}%" for d in dropped_out[:5])
 
     if dropped_out:
-        prompt += f"\n本轮跌出候选清单的股票（安全边际不再≥10%或无持有人）: {dropped_desc if dropped_desc else '无'}\n"
+        prompt += f"\n本轮跌出候选清单的股票（价差不再≥10%、没有达标且申报占比≥1%的持有人、无持有人或至少一个追踪投资人确认减持/清仓）: {dropped_desc if dropped_desc else '无'}\n"
 
     if signal_hash is not None and signal_hash == prev_hash and prev_overall and not dropped_out:
         overall = prev_overall

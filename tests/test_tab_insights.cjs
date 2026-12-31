@@ -67,16 +67,16 @@ test('invalid selected text and omission of a mandatory option limitation cannot
   a.run("_aiSupplement.entries['holdings:'+id].selection.factIds=['f0']");
   assert.equal(a.run("scopedSummaryEntry('holdings',data)"),null);
 });
-test('value overview counts qualifying holders and preserves opposite share directions', () => {
+test('value overview excludes opposing directions and explains stock-level veto', () => {
   const a=app();a.context.rows=[
-    {ticker:'MIX',mos:25,totalHolders:3,investors:[{chg:'added'},{chg:'trimmed'}]},
-    {ticker:'SOLO',mos:10,totalHolders:4,investors:[{chg:'new'}]},
-    {ticker:'HOLD',mos:30,investors:[{chg:'hold'}]}
+    {ticker:'MIX',mos:25,totalHolders:3,investors:[{chg:'added',weightGatePass:true},{chg:'trimmed',weightGatePass:true}]},
+    {ticker:'SOLO',mos:10,totalHolders:4,investors:[{chg:'new',weightGatePass:true}]},
+    {ticker:'HOLD',mos:30,investors:[{chg:'hold',weightGatePass:true}]}
   ];
   const zh=a.run('valueScreenOverview(rows,false)');
-  assert.match(zh,/本轮 3 只/);assert.match(zh,/其中 2 只价格/);assert.match(zh,/1 只同时有至少两位/);
-  assert.match(zh,/2 只出现新建仓或增持，1 只出现减持/);assert.match(zh,/1 只存在方向分歧（MIX）/);
-  assert.match(a.run('valueScreenOverview(rows,true)'),/These groups can overlap/);
+  assert.match(zh,/本轮 2 只/);assert.match(zh,/其中 1 只价格/);assert.match(zh,/0 只同时有至少两位/);
+  assert.match(zh,/任一追踪投资人确认减持或清仓，整只股票排除/);assert.doesNotMatch(zh,/MIX/);
+  assert.match(a.run('valueScreenOverview(rows,true)'),/excludes the entire security/);
 });
 test('narrative headings and evidence are escaped and generic advice does not replace the figures',()=>{
   const a=app();a.context.b={version:1,headline:['<img src=x>','<img src=x>'],lead:['90% 与 10%','90% and 10%'],details:[{label:['重点','Evidence'],text:['<script>bad</script>','<script>bad</script>']}],notes:[]};
@@ -148,11 +148,11 @@ test('reporting scope changes break chart lines and never produce a cross-scope 
 });
 test('an older empty value response cannot replace a newer language result', async () => {
   const a=app();let release;let requests=0;
-  a.context.fetch=()=>++requests===1?new Promise(resolve=>release=resolve):Promise.resolve({ok:true,json:async()=>({candidates:[]})});
+  a.context.fetch=()=>++requests===1?new Promise(resolve=>release=resolve):Promise.resolve({ok:true,json:async()=>({rule:"exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct",candidates:[]})});
   const older=a.run("lang='zh';renderHomework()");
   await a.run("lang='en';renderHomework()");
-  release({ok:true,json:async()=>({candidates:[]})});await older;
-  assert.match(a.el('homeworkContent').innerHTML,/No stocks/);
+  release({ok:true,json:async()=>({rule:"exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct",candidates:[]})});await older;
+  assert.match(a.el('homeworkContent').innerHTML,/No candidates/);
   assert.ok(!a.el('homeworkContent').innerHTML.includes('暂无'));
 });
 test('a value cache hit cancels older requests and caches never cross languages', async () => {
@@ -161,11 +161,11 @@ test('a value cache hit cancels older requests and caches never cross languages'
   const older=a.run("lang='zh';renderHomework()");
   a.run("_homeworkCache='newer cached result';_homeworkCachedAt=Date.now();_homeworkCachedLanguage='zh'");
   await a.run('renderHomework()');
-  release({ok:true,json:async()=>({candidates:[]})});await older;
+  release({ok:true,json:async()=>({rule:"exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct",candidates:[]})});await older;
   assert.equal(a.el('homeworkContent').innerHTML,'newer cached result');
-  a.context.fetch=async()=>({ok:true,json:async()=>({candidates:[]})});
+  a.context.fetch=async()=>({ok:true,json:async()=>({rule:"exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct",candidates:[]})});
   await a.run("lang='en';renderHomework()");
-  assert.match(a.el('homeworkContent').innerHTML,/No stocks/);
+  assert.match(a.el('homeworkContent').innerHTML,/No candidates/);
 });
 
 test('spin-off parent price cannot be compared with the old combined company cost',()=>{
