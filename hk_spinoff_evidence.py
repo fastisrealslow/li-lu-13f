@@ -109,7 +109,12 @@ def audited_documents():
     jx=proof('2026/0430/2026043004591_c','2026-04-30','關於擬籌劃控股子公司分拆上市的提示性公告','江西省江銅銅箔科技股份有限公司',
              '本公司擬籌劃分拆江銅銅箔至聯交所上市',identity_quote='控股子公司江西省江銅銅箔科技股份有限公司（「江銅銅箔」）',listing='分拆江銅銅箔至聯交所上市')
     jx['targetAliases']=['江銅銅箔']
-    return dict(jx=jx,ct=ct,ctc=ctc,tiger=tiger,y1=y1,y2=y2,y3=y3,sh=sh,dairy=dairy,fz=fz,zj=zj,d=d,dr=dr)
+    leo=proof('2026/0401/2026040104407_c','2026-04-01','有關建議分拆及建議分派之最新消息','Leoch Energy Inc',
+              '經諮詢其建議分拆的顧問，分拆公司於考慮現時市場及監管狀況等多項因素後，決定於現階段不進行建議分拆及建議於美國證券交易所上市',
+              status='paused',identity_quote='‘‘SpinCo’’ Leoch Energy Inc, an exempted limited liability company',listing='建議分拆及建議於美國證券交易所上市')
+    leo.update(identitySourceUrl=source('2025/1212/2025121200388'),identitySourceDate='2025-12-15',
+               identityReferences=['2025-02-12','2025-12-15','2025-12-31','2026-01-13','2026-02-02','2026-02-27','2026-03-10'])
+    return dict(leo=leo,jx=jx,ct=ct,ctc=ctc,tiger=tiger,y1=y1,y2=y2,y3=y3,sh=sh,dairy=dairy,fz=fz,zj=zj,d=d,dr=dr)
 
 def apply_hk_evidence(projected, old_events, as_of):
     from spinoff_events import merge_evidence, source_url, target_key
@@ -152,7 +157,7 @@ def apply_hk_evidence(projected, old_events, as_of):
                     if p.get('url')==source('2026/1123/2026112301696_c'):
                         attach(c,{**p,**{k:docs['y1'][k] for k in ('targetName','targetTicker','targetAliases','identityKind','identityQuote')},
                                   'identitySourceUrl':docs['y1']['url'],'identitySourceDate':docs['y1']['date']})
-    for ticker,key in [('00363.HK','sh'),('09858.HK','dairy'),('02196.HK','fz'),('02899.HK','zj'),('00308.HK','ct'),('00308.HK','ctc'),('03347.HK','tiger'),('00358.HK','jx')]:
+    for ticker,key in [('00363.HK','sh'),('09858.HK','dairy'),('02196.HK','fz'),('02899.HK','zj'),('00308.HK','ct'),('00308.HK','ctc'),('03347.HK','tiger'),('00358.HK','jx'),('00842.HK','leo')]:
         if ticker in by and (has_source(by[ticker],docs[key]) or key=='ctc' and has_source(by[ticker],docs['ct']) or key=='zj' and any(q.get('url')==source('2025/1008/2025100802075_c') for q in by[ticker].get('filingEvidence',[]))):attach(by[ticker],docs[key])
     # Former name is explicitly linked in the same company's prior resolution
     # and new HKEX filing. Carry only source-backed variants into one group.
@@ -178,3 +183,4 @@ def apply_hk_evidence(projected, old_events, as_of):
         if completion and all(source_url(a)==docs['dr']['url'] for a in child.get('announcements',[])):
             attach(c,docs['d']); move(child,c,[docs['dr'],*completion])
     return projected
+
