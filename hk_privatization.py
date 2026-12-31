@@ -9,12 +9,13 @@ from price_storage import atomic
 
 SFC='https://www.sfc.hk/en/Regulatory-functions/Corporates/Takeovers-and-mergers/'
 CURRENT=SFC+'offer-periods'; PAST=SFC+'past-offer-periods'; HKEX='https://www1.hkexnews.hk'
+RULE_VERSION=2
 OUT=Path('hk_privatization.json'); TERMINAL={'completed','failed','withdrawn'}
 RANK={'announced':0,'preconditions_met':1,'scheme_document':2,'vote_passed':3,'court_sanctioned':4,'closed_unverified':5}
-KEYWORDS=('privatisation','privatization','privatise','privatize','delisting','withdrawal of listing','withdrawal of the listing')
+KEYWORDS=('privatisation','privatization','privatise','privatize','delisting','withdrawal of listing','withdrawal of the listing','lapse of the proposal','effective date of the scheme')
 
 def official(url):
-    u=urlsplit(url);return u.scheme=='https' and u.netloc in ('www1.hkexnews.hk','www.hkexnews.hk') and bool(re.fullmatch(r'/listedco/listconews/sehk/\d{4}/\d{4}/[\w.-]+\.pdf',u.path,re.I)) and not u.query and not u.fragment
+    u=urlsplit(url);return u.scheme=='https' and u.netloc in ('www1.hkexnews.hk','www.hkexnews.hk') and bool(re.fullmatch(r'/listedco/listconews/(?:sehk|gem)/\d{4}/\d{4}/[\w.-]+\.pdf',u.path,re.I)) and not u.query and not u.fragment
 
 def get(url,opener=None,data=None):
     req=Request(url,data=data,headers={'User-Agent':'Mozilla/5.0','Accept':'text/html,application/pdf,*/*','Referer':HKEX+'/search/titlesearch.xhtml?lang=EN','Content-Type':'application/x-www-form-urlencoded'})
@@ -61,24 +62,24 @@ def parse_search(html):
                 rows.append(dict(code=cm[0],date=datetime.strptime(tm[0],'%d/%m/%Y %H:%M').date().isoformat(),title=title,url=u));break
     n=int(m[1]);return n,rows
 
-def query(op,kw,start,end):
-    fields={'lang':'EN','category':'0','market':'SEHK','searchType':'1','documentType':'-1','t1code':'10000','t2Gcode':'-2','t2code':'-2','stockId':'-1','from':start.strftime('%Y%m%d'),'to':end.strftime('%Y%m%d'),'MB-Daterange':'0','title':kw}
+def query(op,kw,start,end,category=0):
+    fields={'lang':'EN','category':str(category),'market':'SEHK','searchType':'1','documentType':'-1','t1code':'10000','t2Gcode':'-2','t2code':'-2','stockId':'-1','from':start.strftime('%Y%m%d'),'to':end.strftime('%Y%m%d'),'MB-Daterange':'0','title':kw}
     n,r=parse_search(get(HKEX+'/search/titlesearch.xhtml?lang=EN',op,urlencode(fields).encode()))
     if n>len(r) and n>=100:
         if start>=end:raise ValueError('HKEX result cap')
-        mid=start+(end-start)//2;return query(op,kw,start,mid)+query(op,kw,mid+timedelta(days=1),end)
+        mid=start+(end-start)//2;return query(op,kw,start,mid,category)+query(op,kw,mid+timedelta(days=1),end,category)
     if n and not r:raise ValueError('HKEX count without parseable PDF rows')
     return r
 
 def relevant(title):
     t=title.casefold()
-    return not re.search(r'investor presentation|investment presentation|form of proxy|partial (?:cash )?offer|share buy.back|share repurchase',t) and bool(re.search(r'privati[sz](?:ation|e)|de-?listing|withdrawal of (?:the )?listing',t) and re.search(r'scheme of arrangement|scheme document|scheme |privati[sz](?:ation|e)',t))
+    return not re.search(r'investor presentation|investment presentation|form of proxy|partial (?:cash )?offer',t) and (bool(re.search(r'lapse of (?:the )?(?:proposal|scheme)|effective date of (?:the )?scheme|termination of (?:the )?(?:proposal|scheme)',t)) or bool(re.search(r'privati[sz](?:ation|e)|de-?listing|withdrawal of (?:the )?listing',t) and re.search(r'scheme of arrangement|scheme document|scheme\b|privati[sz](?:ation|e)|take .{1,120} private',t)))
 
 def stage(title,text):
     t=title.casefold();b=norm(text)
     if re.search(r'lapse of (?:the )?(?:proposal|scheme)|(?:proposal|scheme) (?:has )?lapsed',t):return 'failed'
     if re.search(r'termination of (?:the )?(?:scheme|proposal)|(?:scheme|proposal) (?:has been|is) (?:withdrawn|terminated)',t):return 'withdrawn'
-    if re.search(r'(?:effective date of (?:the )?scheme|scheme (?:has become|became) effective)',t) and not re.search(r'expected|proposed effective|indicative',t) and re.search(r'scheme\s+(?:has become|became|is now)\s+effective',b,re.I):return 'completed'
+    if re.search(r'(?:effective date of (?:the )?scheme|scheme (?:has become|became) effective)',t) and not re.search(r'(?:expected|proposed|indicative)\s+effective date of (?:the )?scheme',t) and re.search(r'scheme\s+(?:has become|became|is now)\s+(?:binding and )?effective',b,re.I):return 'completed'
     if 'sanction of the scheme by the court' in t or 'court sanction' in t:return 'court_sanctioned'
     if re.search(r'fulfil[l]?ment of all (?:of )?the pre-conditions',t):return 'preconditions_met'
     if re.search(r'results? of (?:the )?court meeting',t):
@@ -89,7 +90,15 @@ def stage(title,text):
 
 def terms(text):
     t=norm(text);hits=[]
-    patterns=[r'cancellation price\s+(?:of\s+)?HK\$\s*([\d,.]+)\s+(?:in cash\s+)?per\s+(?:scheme\s+)?share\b',r'for each\s+(?:scheme\s+)?share\s+(?:cancelled\s*)?[:：.]?\s*HK\$\s*([\d,.]+)\s+in cash',r'HK\$\s*([\d,.]+)\s+in cash\s+(?:for every|for each|per)\s+(?:scheme\s+)?share\b',r'cancellation price(?:\s+of)?\s*[:：]?\s*HK\$\s*([\d,.]+)\s+in cash',r'cash alternative\s*[:：]?\s*cash of HK\$\s*([\d,.]+)\s+for every scheme share',r'cash consideration of HK\$\s*([\d,.]+)\s*(?:\([^)]{0,100}\))?\s*,?\s*as consideration for the transfer of each scheme share',r'scheme consideration of HK\$\s*([\d,.]+)\s*(?:\([^)]{0,100}\))?\s+in cash per scheme share']
+    split=list(re.finditer(r'cancellation price of HK\$\s*([\d,.]+) in cash for each scheme share.{0,80}?special dividend of HK\$\s*([\d,.]+) in cash for each share',t,re.I))
+    if split:
+        values={(float(m[1].replace(',','').rstrip('.')),float(m[2].replace(',','').rstrip('.'))) for m in split}
+        if len(values)==1:
+            v,div=next(iter(values))
+            if positive(v) and positive(div):
+                return dict(value=v,currency='HKD',excerpt=split[0][0],cashAlternative=False,specialDividend=div)
+
+    patterns=[r'for (?:each|every)\s+(?:scheme\s+)?share\s+(?:cancelled\s*)?(?:\.\s*){2,}HK\$\s*([\d,.]+)\s+in cash',r'scheme consideration(?: price)?\s+of\s+HK\$\s*([\d,.]+)\s+(?:in cash\s*)?(?:\([^)]{0,100}\)\s*)?(?:for every|for each|per)\s+scheme share',r'cancellation price\s+(?:of\s+)?HK\$\s*([\d,.]+)\s+(?:in cash\s+)?per\s+(?:scheme\s+)?share\b',r'for each\s+(?:scheme\s+)?share\s+(?:cancelled\s*)?[:：.]?\s*HK\$\s*([\d,.]+)\s+in cash',r'HK\$\s*([\d,.]+)\s+in cash\s+(?:for every|for each|per)\s+(?:scheme\s+)?share\b',r'cancellation price(?:\s+of)?\s*[:：]?\s*HK\$\s*([\d,.]+)\s+in cash',r'cash alternative\s*[:：]?\s*cash of HK\$\s*([\d,.]+)\s+for every scheme share',r'cash consideration of HK\$\s*([\d,.]+)\s*(?:\([^)]{0,100}\))?\s*,?\s*as consideration for the transfer of each scheme share',r'scheme consideration of HK\$\s*([\d,.]+)\s*(?:\([^)]{0,100}\))?\s+in cash per scheme share']
     for pat in patterns:
         for m in re.finditer(pat,t,re.I):
             if not re.search(r'\bcash\b',t[max(0,m.start()-100):m.end()+180],re.I):continue
@@ -97,7 +106,7 @@ def terms(text):
             except ValueError:continue
             if positive(v):hits.append((v,m[0]))
     if len({v for v,_ in hits})!=1:return None
-    return dict(value=hits[0][0],currency='HKD',excerpt=hits[0][1],cashAlternative='cash alternative' in hits[0][1].casefold())
+    return dict(value=hits[0][0],currency='HKD',excerpt=hits[0][1],cashAlternative='cash alternative' in hits[0][1].casefold(),adjustment='dividend adjustment' in hits[0][1].casefold())
 
 def payment(text):
     m=re.search(r'(?:latest date for.{0,50}(?:despatch|dispatch|payment)|last date for payment).{0,180}?(?:cancellation price|scheme consideration|cash consideration).{0,300}?(?:on or before|no later than)\s+(?:[A-Za-z]+,\s*)?((?:\d{1,2}\s+[A-Za-z]+\s+20\d{2})|(?:[A-Za-z]+\s+\d{1,2},\s+20\d{2}))',norm(text),re.I)
@@ -125,9 +134,13 @@ def read_pdf(url):
 def verify(row,reader=read_pdf):
     if not relevant(row['title']):return None
     text,digest=reader(row['url'])
-    if not re.search(r'(?:stock|share)\s+code\s*[:：]?\s*0*'+str(int(row['code']))+r'\b',text,re.I):return None
+    if not re.search(r'(?:stock|share)\s*codes?\s*[:：]?\s*0*'+str(int(row['code']))+r'\b',text,re.I):
+        # A logo may contain the code rather than text. Require exact issuer
+        # from HKEX's direct code plus explicit target in both title and PDF.
+        target=row.get('offereeName')
+        if not target or row.get('sourceIssuerCode')!=row['code'] or not target_named(row['title'],target) or not target_named(norm(text)[:2500],target):return None
     if not re.search(r'privati[sz](?:ation|e)|de-?listing|withdrawal of (?:the )?listing',text,re.I):return None
-    return {**row,'sha256':digest,'status':stage(row['title'],text),'terms':terms(text),'payment':payment(text),'vote':voting(text),'ownerStake':stake(text)}
+    return {**row,'sha256':digest,'ruleVersion':RULE_VERSION,'status':stage(row['title'],text),'terms':terms(text),'payment':payment(text),'vote':voting(text),'ownerStake':stake(text)}
 
 def validate_dataset(p):
     if p.get('version')!=1 or not isinstance(p.get('events'),list) or not isinstance(p.get('sourceStatus'),dict):raise ValueError('Invalid dataset')
@@ -147,26 +160,30 @@ def validate_dataset(p):
             if q and (q['currency']!='HKD' or not positive(q['price']) or type(q['time']) is not int or not q.get('source')):raise ValueError('Invalid quote')
     return p
 
+def canonical(v):
+    v=re.sub(r'[^a-z0-9]+',' ',v.casefold()).strip()
+    return re.sub(r'\s+(?:limited|ltd|inc|plc|corp|corporation)$','',v).strip()
+
+def target_named(text,name):
+    target=canonical(name);title=canonical(text)
+    return len(target)>=5 and bool(re.search(r'(?:privati[sz]ation of|privati[sz]e|delisting of|withdrawal of listing of) (?:the )?'+re.escape(target)+r'\b',title))
+
 def bind_offeree_rows(offers,rows):
     """A joint filing can be returned under the offeror code only (e.g. HSBC).
     Match explicit privatisation target by SFC legal issuer name, then require
     the target stock code in the PDF in verify(). Never equate a bidder with target.
     """
-    def canonical(v):
-        v=re.sub(r'[^a-z0-9]+',' ',v.casefold()).strip()
-        return re.sub(r'\s+(?:limited|ltd|inc|plc|corp|corporation)$','',v).strip()
     out=[]
     for r in rows:
         title=canonical(r['title'])
         targets=[]
         for o in offers:
             if not (o['start']<=r['date'] and (not o.get('closed') or r['date']<=(date.fromisoformat(o['closed'])+timedelta(days=7)).isoformat())): continue
-            target=canonical(o['name'])
-            if len(target)>5 and re.search(r'(?:privati[sz]ation of|privati[sz]e|delisting of|withdrawal of listing of) (?:the )?'+re.escape(target)+r'\b',title):
-                targets.append(o['code'])
+            if target_named(r['title'],o['name']):
+                targets.append((o['code'],o['name']))
         targets=sorted(set(targets))
         if len(targets)==1:
-            out.append({**r,'code':targets[0],'sourceIssuerCode':r['code']})
+            out.append({**r,'code':targets[0][0],'offereeName':targets[0][1],'sourceIssuerCode':r.get('sourceIssuerCode',r['code'])})
         elif not targets:out.append(r)
     return list({(r['code'],r['url']):r for r in out}.values())
 
@@ -176,17 +193,19 @@ def merge(offers,rows,prior,reader=read_pdf):
         c=[o for o in offers if o['code']==row['code'] and o['start']<=row['date'] and (not o['closed'] or row['date']<=(date.fromisoformat(o['closed'])+timedelta(days=7)).isoformat())]
         if not c or not relevant(row['title']):continue
         o=max(c,key=lambda x:x['start']);k=key(o);e=es.get(k)
-        if e and any(d['url']==row['url'] and d.get('sha256') for d in e['documents']):continue
+        if e and any(d['url']==row['url'] and d.get('sha256') and d.get('ruleVersion')==RULE_VERSION for d in e['documents']):continue
         try:d=verify(row,reader)
         except Exception as ex:errors.append(f"{row['code']} {row['date']}: {type(ex).__name__}");continue
         if not d or o.get('closed') and row['date']>o['closed'] and d['status'] not in TERMINAL:continue
         if not e:
             if not d['terms']:continue
-            e=es[k]={**o,'id':k,'status':'announced','documents':[],'quote':None,'quoteHistory':[]}
+            e=es[k]={**o,'id':k,'status':'announced','statusDate':d['date'],'statusUrl':d['url'],'documents':[],'quote':None,'quoteHistory':[]}
         e['documents']=[x for x in e['documents'] if x['url']!=d['url']]+[d]
         if d['terms'] and (not e.get('terms') or d['date']>=e['terms']['date']):
             if e.get('terms') and d['date']==e['terms']['date'] and d['terms']['value']!=e['terms']['value']:e['termsConflict']=True
-            else:e['terms']={**d['terms'],'url':d['url'],'date':d['date']};e.pop('termsConflict',None)
+            else:
+                first=(e.get('terms') or {}).get('firstAnnouncedDate') or (e.get('terms') or {}).get('date') or d['date']
+                e['terms']={**d['terms'],'url':d['url'],'date':d['date'],'firstAnnouncedDate':min(first,d['date'])};e.pop('termsConflict',None)
         for f in ('payment','vote','ownerStake'):
             if d.get(f) and (not e.get(f) or d['date']>=e[f]['sourceDate']):e[f]={**d[f],'url':d['url'],'sourceDate':d['date']}
         if e['status'] not in TERMINAL and (d['status'] in TERMINAL or RANK.get(d['status'],0)>RANK.get(e['status'],0)):
@@ -216,14 +235,15 @@ def main():
     ap=argparse.ArgumentParser();ap.add_argument('--days',type=int);a=ap.parse_args();prior=json.loads(OUT.read_text()) if OUT.exists() else {'events':[]}
     now=datetime.now(ZoneInfo('Asia/Hong_Kong'));day=now.date();full=not prior.get('lastFullAttempt') or (day-date.fromisoformat(prior['lastFullAttempt'])).days>=7;history_start=day-timedelta(days=365);start=day-timedelta(days=a.days if a.days is not None else 730 if full else 30)
     current=parse_sfc(get(CURRENT));past=parse_sfc(get(PAST),True)
-    by={key(o):o for o in past if o['closed'] and o['closed']>=min(start,history_start).isoformat()};by.update({key(o):o for o in current})
+    by={key(o):o for o in past if o['closed'] and o['closed']>=history_start.isoformat()};by.update({key(o):o for o in current})
     for e in prior['events']:
         by.setdefault(e['id'],{f:e.get(f) for f in ('code','name','offeror','start','closed')})
     from fetch_spinoff import get_opener
     opener=get_opener();rows=[];errs=[]
-    for kw in KEYWORDS:
-        try:rows+=query(opener,kw,start,day)
-        except Exception as ex:errs.append(f'{kw}: {type(ex).__name__}')
+    for category in (0,1):
+        for kw in KEYWORDS:
+            try:rows+=query(opener,kw,start,day,category)
+            except Exception as ex:errs.append(f'{category} {kw}: {type(ex).__name__}')
     if errs and not rows:raise RuntimeError('HKEX search unavailable; keep prior snapshot')
     rows+=[dict(code=c,date=d,title=t,url=HKEX+'/listedco/listconews/sehk/'+u) for c,d,t,u in BOOTSTRAP]
     es,errors=merge(list(by.values()),list({(r['code'],r['url']):r for r in rows}.values()),prior);errs+=errors

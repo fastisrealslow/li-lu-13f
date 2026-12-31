@@ -34,3 +34,27 @@ class TestHKPrivatisation(unittest.TestCase):
   good=TEXT.replace('1521','11')
   es,_=merge([bank],[r],{},READ(good));self.assertEqual(es[0]['code'],'00011')
   self.assertEqual(merge([bank],[r],{},READ(TEXT.replace('1521','5')))[0],[])
+ def test_legacy_distinct_formats_and_gem(self):
+  from hk_privatization import official,target_named
+  self.assertTrue(official('https://www1.hkexnews.hk/listedco/listconews/gem/2026/1215/2026121501299.pdf'))
+  self.assertEqual(terms('For every Scheme Share cancelled . . . . HK$0.280 in cash')['value'],.28)
+  self.assertEqual(terms('Scheme Consideration of HK$155.00 in cash (less the Dividend Adjustment Amount, if any) for every Scheme Share')['value'],155)
+  self.assertTrue(terms('Scheme Consideration of HK$155.00 in cash (less the Dividend Adjustment Amount, if any) for every Scheme Share')['adjustment'])
+  self.assertEqual(stage('Privatisation: effective date of the scheme','The Scheme became binding and effective on Monday.'),'completed')
+  self.assertTrue(target_named('Proposal for privatisation of Z Fin Limited by the offeror','Z Fin Limited'))
+  bank={**O,'code':'00011','name':'Hang Seng Bank Limited'}
+  r={**R,'code':'00005','title':'Proposal for the Privatisation of Hang Seng Bank Limited by HSBC by way of a Scheme of Arrangement'}
+  self.assertEqual(merge([bank],[r],{},READ(TEXT.replace('Stock Code: 1521','Stock Codes: 11 (HKD Counter)')))[0][0]['code'],'00011')
+ def test_logo_fallback_requires_direct_target_code_and_names(self):
+  o={**O,'code':'01168','name':'Z Fin Limited'}
+  r={**R,'code':'01168','title':'Proposal for the Privatisation of Z Fin Limited by way of a Scheme of Arrangement'}
+  t='Proposed privatisation of Z Fin Limited by scheme of arrangement. Cancellation Price of HK$6.60 per Scheme Share in cash.'
+  self.assertEqual(merge([o],[r],{},READ(t))[0][0]['code'],'01168')
+  self.assertEqual(merge([o],[{**r,'code':'00005'}],{},READ(t))[0],[])
+ def test_split_special_dividend_is_not_added_to_cash_consideration(self):
+  t='Cancellation Price of HK$2.00 in cash for each Scheme Share to be paid by the Offeror; and (ii) the Special Dividend of HK$2.00 in cash for each Share'
+  self.assertEqual(terms(t)['value'],2);self.assertEqual(terms(t)['specialDividend'],2)
+ def test_scheme_buyback_with_withdrawal_can_be_private(self):
+  from hk_privatization import relevant
+  self.assertTrue(relevant('Proposed share buy-back by way of a scheme of arrangement and proposed withdrawal of listing'))
+  self.assertFalse(relevant('Ordinary share buy-back'))
