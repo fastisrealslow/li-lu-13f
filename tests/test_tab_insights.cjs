@@ -69,9 +69,9 @@ test('invalid selected text and omission of a mandatory option limitation cannot
 });
 test('value overview excludes opposing directions and explains stock-level veto', () => {
   const a=app();a.context.rows=[
-    {ticker:'MIX',mos:25,totalHolders:3,investors:[{chg:'added'},{chg:'trimmed'}]},
-    {ticker:'SOLO',mos:10,totalHolders:4,investors:[{chg:'new'}]},
-    {ticker:'HOLD',mos:30,investors:[{chg:'hold'}]}
+    {ticker:'MIX',mos:25,totalHolders:3,investors:[{chg:'added',weightGatePass:true},{chg:'trimmed',weightGatePass:true}]},
+    {ticker:'SOLO',mos:10,totalHolders:4,investors:[{chg:'new',weightGatePass:true}]},
+    {ticker:'HOLD',mos:30,investors:[{chg:'hold',weightGatePass:true}]}
   ];
   const zh=a.run('valueScreenOverview(rows,false)');
   assert.match(zh,/本轮 2 只/);assert.match(zh,/其中 1 只价格/);assert.match(zh,/0 只同时有至少两位/);
@@ -148,10 +148,10 @@ test('reporting scope changes break chart lines and never produce a cross-scope 
 });
 test('an older empty value response cannot replace a newer language result', async () => {
   const a=app();let release;let requests=0;
-  a.context.fetch=()=>++requests===1?new Promise(resolve=>release=resolve):Promise.resolve({ok:true,json:async()=>({rule:"exclude_any_confirmed_reduction_or_exit",candidates:[]})});
+  a.context.fetch=()=>++requests===1?new Promise(resolve=>release=resolve):Promise.resolve({ok:true,json:async()=>({rule:"exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct",candidates:[]})});
   const older=a.run("lang='zh';renderHomework()");
   await a.run("lang='en';renderHomework()");
-  release({ok:true,json:async()=>({rule:"exclude_any_confirmed_reduction_or_exit",candidates:[]})});await older;
+  release({ok:true,json:async()=>({rule:"exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct",candidates:[]})});await older;
   assert.match(a.el('homeworkContent').innerHTML,/No candidates/);
   assert.ok(!a.el('homeworkContent').innerHTML.includes('暂无'));
 });
@@ -161,9 +161,9 @@ test('a value cache hit cancels older requests and caches never cross languages'
   const older=a.run("lang='zh';renderHomework()");
   a.run("_homeworkCache='newer cached result';_homeworkCachedAt=Date.now();_homeworkCachedLanguage='zh'");
   await a.run('renderHomework()');
-  release({ok:true,json:async()=>({rule:"exclude_any_confirmed_reduction_or_exit",candidates:[]})});await older;
+  release({ok:true,json:async()=>({rule:"exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct",candidates:[]})});await older;
   assert.equal(a.el('homeworkContent').innerHTML,'newer cached result');
-  a.context.fetch=async()=>({ok:true,json:async()=>({rule:"exclude_any_confirmed_reduction_or_exit",candidates:[]})});
+  a.context.fetch=async()=>({ok:true,json:async()=>({rule:"exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct",candidates:[]})});
   await a.run("lang='en';renderHomework()");
   assert.match(a.el('homeworkContent').innerHTML,/No candidates/);
 });
