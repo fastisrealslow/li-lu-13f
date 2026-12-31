@@ -4765,12 +4765,12 @@
       "reason": "ValueError: No audio obtained"
     },
     "pabrai-87c073c62ab312": {
-      "at": "2026-12-28T08:36:39+00:00",
+      "at": "2026-12-31T17:49:30+00:00",
       "status": "retry",
       "inputHash": "ffa46771b91390ea37e8cd7175e13ad83dcb62b054acc004086ed9901bcd1eaa",
-      "failures": 8,
-      "nextAttemptAt": "2026-12-31T08:36:39+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s4) is truncated and ends abruptly ('Neither Warren nor Astrid'), making the claim about 'Astrid moving into the home while Warren was absent' unsupported by the provided evidence.; The content section incorrectly states that Danley told Pabrai the story 'before his death', whereas s3 only says he passed"
+      "failures": 9,
+      "nextAttemptAt": "2027-01-03T17:49:30+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s4) cuts off mid-sentence ('Neither Warren nor Astrid') and does not confirm the presence of 'Astrid' as a new woman in the home; it only states she was present. The Chinese summary explicitly claims 'a new woman named Astrid had moved into the home,' which is an inference not fully supported by the trun"
     },
     "pabrai-c143108b00e10a": {
       "at": "2026-12-30T22:38:53+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2026-12-31T17:48:43+00:00"
+  "updatedAt": "2026-12-31T17:49:30+00:00"
 }
