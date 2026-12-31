@@ -28,8 +28,17 @@ def lifecycle_name(name):
     from quote_coverage import issuer_key
     words={'CMNTYS':'COMMUNITIES','MNG':'MINING','MED':'MEDICAL','INDL':'INDUSTRIAL'}
     value=' '.join(words.get(w,w) for w in issuer_key(name).split())
-    return re.sub(r' (?:TRUST|NEW)$','',value)
+    return re.sub(r' (?:TRUST|NEW)$','',re.sub(r'\bL P$', 'LP',value))
 
+
+def lifecycle_security_kind(value):
+    """Recognize explicit equity classes; never infer a common share from a unit."""
+    text=re.sub(r'[^A-Z0-9]+',' ',str(value).upper()).strip()
+    if re.search(r'\b(?:PREF(?:ERRED)?|WARRANTS?|NOTES?|BONDS?|PFD|RIGHTS?)\b',text):return None
+    if re.search(r'\bEX(?:CH|CHANGEABLE)?\s+SUB(?:ORDINATE)?\s+(?:VTG|VOTING)\b',text):return 'exchangeable_subordinate_voting'
+    if re.search(r'\b(?:LIMITED PARTNERSHIP|LP) UNITS?\b|\bUNITS? (?:LTD|LIMITED) PARTN(?:ER|ERSHIP)?\b',text):return 'limited_partnership_units'
+    if re.search(r'\b(?:COM(?:MON)?|ORD(?:INARY)?)\b',text):return 'common'
+    return None
 
 def retirement_from_form25(raw,holding,candidate):
     """Accept only an extinguished/replaced class, never a listing transfer."""
@@ -42,7 +51,9 @@ def retirement_from_form25(raw,holding,candidate):
     name=issuer.findtext('entityName','')
     if lifecycle_name(name)!=lifecycle_name(holding['name']):raise ValueError('Issuer differs from the filed holding')
     title=node.findtext('descriptionClassSecurity','')
-    if not re.search(r'common|ordinary',title,re.I) or re.search(r'preferred|warrant|note|bond',title,re.I):raise ValueError('Removal concerns another security type')
+    kind=lifecycle_security_kind(title);filed_kind=lifecycle_security_kind(holding.get('cls',''))
+    if re.search(r'\b(?:PREF(?:ERRED)?|PFD|WARRANTS?|NOTES?|BONDS?|RIGHTS?)\b',holding.get('cls',''),re.I) or not kind or (kind!='common' and filed_kind!=kind) or (kind=='common' and filed_kind not in ('common',None)):
+        raise ValueError('Removal concerns another security type')
     expected=re.search(r'CL(?:ASS)?\s+([A-Z])\b',holding.get('cls',''),re.I)
     actual=re.search(r'CL(?:ASS)?\s+([A-Z])\b',title,re.I)
     if actual and not expected:raise ValueError('Filed share class is unspecified')
@@ -60,7 +71,7 @@ def discover_retirements(holdings,since,fetch,limit=8,until=None):
     from quote_coverage import issuer_key
     grouped={}
     for h in holdings:
-        if h.get('cusip') and not h.get('putCall') and h.get('shareType','SH')=='SH' and re.search(r'COM|ORD|CL ',h.get('cls',''),re.I):
+        if h.get('cusip') and not h.get('putCall') and h.get('shareType','SH')=='SH' and (lifecycle_security_kind(h.get('cls','')) or re.search(r'COM|ORD|CL ',h.get('cls',''),re.I)):
             grouped.setdefault(lifecycle_name(h['name']),{})[h['cusip']]=h
     # Form 25 omits CUSIP. An issuer with several candidate classes cannot be
     # assigned to an arbitrary historical identifier by name alone.
