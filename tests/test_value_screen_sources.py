@@ -44,11 +44,36 @@ class ValueScreenSources(unittest.TestCase):
             add('f',[{**rows[6],'shares':4,'prevShares':10}],False,False,meta={'reportingTransition':{'fromQuarter':'2026 Q3','comparisonScopeChanged':True}})
             with patch.object(e,'load_investors',return_value=people): 
                 screen=e._build_value_screen();_,notes,_,_=e._build_homework_prompt()
-            self.assertEqual(screen['rule'],'exclude_any_confirmed_reduction_or_exit')
+            self.assertEqual(screen['rule'],'exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct')
             self.assertEqual(screen['excludedReductionCount'],4)
             self.assertEqual({c['ticker'] for c in screen['candidates']},{'UNKNOWN','OPTS','GAP','SCOPE','KEEP'})
             self.assertEqual({n['ticker'] for n in notes},{'UNKNOWN','OPTS','GAP','SCOPE','KEEP'})
             self.assertTrue(all(c['referenceInvestorId']=='a' for c in screen['candidates']))
             self.assertNotIn('LOW',screen['nearMissMap'])
 
+    def test_exact_weight_gate_and_priority_same_price_gap_qualified_holder(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);people=[]
+            def add(ident,values,buys):
+                rows=[{'ticker':t,'name':t,'cusip':str(i).zfill(9),'shares':10,'prevShares':10,'value':v,'shareType':'SH'} for i,(t,v) in enumerate(values.items(),1)]
+                path=root/(ident+'.json');quotes=root/(ident+'-prices.json')
+                path.write_text(json.dumps({'meta':{},'current':{'quarter':'2026 Q3','prevQuarter':'2026 Q2','totalValue':100000,'holdings':rows}}))
+                quotes.write_text(json.dumps({'quotes':{t:{'c':80,'t':time.time()-30,'currency':'USD'} for t in values},'costBasis':{t:{'recent':{'buy':b,'quarter':'2025 Q4'}} for t,b in buys.items()}}))
+                people.append({'id':ident,'name':ident,'nameEn':ident,'dataFile':str(path),'pricesFile':str(quotes),'inValueScreen':True,'source13F':True})
+            add('a',{'ROUND1':996,'AT1':1000,'ROUND2':1996,'AT2':2000,'SPLIT':500,'OTHERBIG':1000},dict.fromkeys(['ROUND1','AT1','ROUND2','AT2','SPLIT','OTHERBIG'],120))
+            add('b',{'ROUND1':1000,'AT1':500,'ROUND2':0,'AT2':500,'SPLIT':2000,'OTHERBIG':9000},{'ROUND1':70,'AT1':120,'ROUND2':120,'AT2':120,'SPLIT':70,'OTHERBIG':70})
+            with patch.object(e,'load_investors',return_value=people):
+                screen=e._build_value_screen();_,notes,_,_=e._build_homework_prompt()
+            c={row['ticker']:row for row in screen['candidates']}
+            self.assertEqual(set(c),{'AT1','ROUND2','AT2','OTHERBIG'})
+            self.assertEqual(screen['excludedWeightCount'],2)
+            self.assertEqual(screen['priorityCount'],1)
+            self.assertEqual(c['ROUND2']['investors'][0]['weight'],2.0) # displayed 2.00%, true 1.996%
+            self.assertFalse(c['ROUND2']['priority'])
+            self.assertFalse(c['OTHERBIG']['priority']) # large non-price-qualified holder doesn't mark priority
+            self.assertTrue(c['AT2']['priority'])
+            self.assertFalse(c['AT1']['priority'])
+            self.assertEqual(next(n for n in notes if n['ticker']=='AT2')['priority'],True)
+            self.assertEqual(c['AT1']['investors'][0]['chg'],'hold') # no new add required
+            self.assertEqual(c['AT1']['referenceInvestorId'],'a') # prior reference unchanged
 if __name__=='__main__':unittest.main()
