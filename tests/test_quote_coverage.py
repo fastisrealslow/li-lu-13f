@@ -144,4 +144,17 @@ class QuoteCoverageTests(unittest.TestCase):
             for q in json.loads((root/'prices.json').read_text())['quotes'].values():
                 self.assertEqual(q['status'],'ceased_trading');self.assertNotIn('c',q)
 
+    def test_retirement_discovery_matches_exchangeable_and_lp_classes(self):
+        from security_lifecycle import retirement_from_form25, lifecycle_security_kind
+        cases=[('Brookfield Renewable Corp','BROOKFIELD RENEWABLE CORP','Class A Exchangeable Subordinate Voting Shares','CL A EX SUB VTG','11285B108','BEPC','1791863'),('Brookfield Renewable Partners L.P.','BROOKFIELD RENEWABLE PARTNERS LP','Limited Partnership Units','LP UNIT','G16258108','BEP','1533232')]
+        for legal,issuer,title,share_class,cusip,ticker,cik in cases:
+            candidate={'cik':cik,'filingDate':'2026-12-28','url':'https://www.sec.gov/Archives/edgar/data/'+cik+'/1/primary_doc.xml'}
+            filing=f'<notificationOfRemoval><issuer><entityName>{legal}</entityName><cik>{cik}</cik></issuer><descriptionClassSecurity>{title}</descriptionClassSecurity><ruleProvision>17 CFR 240.12d2-2(a)(3)</ruleProvision><signatureData><signatureDate>2026-12-28</signatureDate></signatureData></notificationOfRemoval>'.encode()
+            h={'name':issuer,'cls':share_class,'ticker':ticker,'cusip':cusip}
+            self.assertEqual(retirement_from_form25(filing,h,candidate)['status'],'ceased_trading')
+            for wrong in ('COM','CL B EX SUB VTG','PREFERRED','WARRANT','UNIT'):
+                with self.subTest(share_class=share_class,wrong=wrong),self.assertRaises(ValueError):
+                    retirement_from_form25(filing,{**h,'cls':wrong},candidate)
+        self.assertIsNone(lifecycle_security_kind('PREFERRED LIMITED PARTNERSHIP UNITS'))
+
 if __name__=='__main__':unittest.main()
