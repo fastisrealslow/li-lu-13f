@@ -781,12 +781,12 @@
       "inputHash": "32e1c8c582b1d7379125f9c4d157618c8e07cf4ca27cbc1000d6fe9a6056c4a8"
     },
     "buffett-078954b485cb29": {
-      "at": "2026-12-28T08:17:58+00:00",
+      "at": "2026-12-31T17:57:25+00:00",
       "status": "retry",
       "inputHash": "67e3975e46bdd5d109251f5ef9d7013d152425184bafb6e76cef6ec353759c96",
-      "failures": 17,
-      "nextAttemptAt": "2026-12-31T08:17:58+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 10"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-03T17:57:25+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 1960"
     },
     "pabrai-697fac33d177ff": {
       "at": "2026-12-29T22:33:11+00:00",
@@ -2934,12 +2934,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "marks-61dd43b500f7b0": {
-      "at": "2026-12-28T08:39:00+00:00",
+      "at": "2026-12-31T17:54:49+00:00",
       "status": "retry",
       "inputHash": "8a86e3aa4ff9e9df7d79377be959428118a05a17e694d89f290231b354a5eabb",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-31T08:39:00+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the phrase 'trip to the shrink' as a direct quote from Marks in this context; while referenced in evidence s12 ('On the Couch'), the phrasing here is editorial interpretation rather than a faithful reproduction of the source's specific wording.; The Chinese text claims Marks 'reint"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-03T17:54:49+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not specify the publication date for 'On the Couch', yet the content claims it was written in January 2016 (s12) while also citing it without a specific date. The paraphrase should reflect this discrepancy or omit the specific year if not explicitly stated as such in the source.; The phrase 'day to d"
     },
     "marks-f21264667ec473": {
       "at": "2026-12-29T02:47:57+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2026-12-31T17:53:15+00:00"
+  "updatedAt": "2026-12-31T17:57:25+00:00"
 }
