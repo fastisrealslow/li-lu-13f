@@ -1,16 +1,14 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T18:19:01.344541+08:00",
+  "updatedAt": "2026-12-31T18:31:29.208063+08:00",
   "sourceStatus": {
     "sfc": "ok",
-    "hkex": "partial",
-    "warnings": [
-      "Monthly keyword and targeted issuer searches; not exhaustive. One delisting title search returned an inconsistent result count."
-    ],
-    "lookbackStart": "2025-01-01",
+    "hkex": "ok",
+    "warnings": [],
+    "lookbackStart": "2024-12-31",
     "historyLookbackStart": "2025-12-31",
     "offersChecked": 127,
-    "documentsFound": 565
+    "documentsFound": 4
   },
   "events": [
     {
@@ -438,10 +436,12 @@
         {
           "code": "01086",
           "date": "2026-12-22",
-          "title": "JOINT ANNOUNCEMENT PROPOSAL FOR THE PRIVATISATION OF GOODBABY INTERNATIONAL HOLDINGS LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT OF THE CAYMAN ISLANDS PROPOSED WITHDRAWAL OF LISTING SPECIAL DEAL IN RELATION TO THE ROLLOVER ARRANGEMENT RESULTS OF THE COURT MEETING AND THE EGM AND LAPSE OF THE PROPOSAL, THE SCHEME AND THE SHARE OPTION OFFER",
+          "title": "Privatisation of Goodbaby International Holdings: lapse of the proposal, the scheme and share option offer",
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1222/2026122200848.pdf",
+          "offereeName": "Goodbaby International Holdings Limited",
           "sourceIssuerCode": "01086",
           "sha256": "6e6dc0baa37f8a43fc4b75c44c256a583310e311a00f219bdd87c0ec4d5d5556",
+          "ruleVersion": 2,
           "status": "failed",
           "terms": null,
           "payment": null,
@@ -473,16 +473,19 @@
         {
           "code": "01086",
           "date": "2026-09-27",
-          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL FOR THE PRIVATISATION OF GOODBABY INTERNATIONAL HOLDINGS LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT OF THE CAYMAN ISLANDS (2) PROPOSED WITHDRAWAL OF LISTING (3) SPECIAL DEAL IN RELATION TO THE ROLLOVER ARRANGEMENT AND (4) ESTABLISHMENT OF INDEPENDENT BOARD COMMITTEE AND APPOINTMENT OF INDEPENDENT FINANCIAL ADVISER",
+          "title": "Proposed privatisation of Goodbaby International Holdings by scheme of arrangement",
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0927/2026092700021.pdf",
+          "offereeName": "Goodbaby International Holdings Limited",
           "sourceIssuerCode": "01086",
           "sha256": "8e0a0c78016b146bbb60f46d0cf49feff8c6c1e786c4548b80e5e70709c70583",
+          "ruleVersion": 2,
           "status": "announced",
           "terms": {
             "value": 1.5,
             "currency": "HKD",
             "excerpt": "HK$1.50 in cash for each Scheme Share",
-            "cashAlternative": false
+            "cashAlternative": false,
+            "adjustment": false
           },
           "payment": null,
           "vote": null,
@@ -523,11 +526,12 @@
         {
           "code": "00626",
           "date": "2026-12-08",
-          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL FOR THE PRIVATISATION OF PUBLIC FINANCIAL HOLDINGS LIMITED BY PUBLIC BANK BERHAD BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT 1981 OF BERMUDA (AS AMENDED FROM TIME TO TIME); (2) EFFECTIVE DATE OF THE SCHEME; (3) WITHDRAWAL OF LISTING OF SHARES OF PUBLIC FINANCIAL HOLDINGS LIMITED; AND (4) PAYMENT OF THE CANCELLATION PRICE",
+          "title": "Privatisation of Public Financial Holdings: effective date of the scheme and payment of cancellation price",
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1208/2026120800117.pdf",
           "offereeName": "Public Financial Holdings Limited",
           "sourceIssuerCode": "00626",
           "sha256": "e1e935554bd990bfb389f70f1a913ae73649143346153c20d63a1f2a76bd38bc",
+          "ruleVersion": 2,
           "status": "completed",
           "terms": null,
           "payment": null,
@@ -615,11 +619,12 @@
         {
           "code": "00626",
           "date": "2026-09-08",
-          "title": "JOINT ANNOUNCEMENT (1) PROPOSED PRIVATISATION OF PUBLIC FINANCIAL HOLDINGS LIMITED BY PUBLIC BANK BERHAD BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT 1981 OF BERMUDA (AS AMENDED FROM TIME TO TIME); (2) PROPOSED WITHDRAWAL OF LISTING OF SHARES OF PUBLIC FINANCIAL HOLDINGS LIMITED; AND (3) RESUMPTION OF TRADING IN THE SHARES",
+          "title": "Proposed privatisation of Public Financial Holdings by scheme of arrangement",
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0908/2026090800612.pdf",
           "offereeName": "Public Financial Holdings Limited",
           "sourceIssuerCode": "00626",
           "sha256": "0ed6ce0d34f24b9d260bb62dcb7875b550e4b3bcfd7b3e735bf113a2e808e7bf",
+          "ruleVersion": 2,
           "status": "announced",
           "terms": {
             "value": 2.5,
@@ -2324,5 +2329,6 @@
       "listedCurrent": false,
       "zhName": "长虹佳华"
     }
-  ]
+  ],
+  "lastFullAttempt": "2026-12-31"
 }
