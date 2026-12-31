@@ -1428,18 +1428,20 @@ def process_investor(key: str, config: dict, full_mode: bool):
                           reviewed_quarters=config.get("historyGapNotices", {}).get("mutedQuarters", []))
     amendment_errors = data['history'].get('amendmentRefreshErrors') or {}
     if amendment_errors:
-        from update_status import record_source_warning
+        from update_status import record_historical_source_notice
         step = "akre_greenberg_13f" if key in ("akre", "greenberg") else f"{key}_13f"
-        record_source_warning(step, f"SEC 增补申报未通过核验，保留已验证数据：{', '.join(sorted(amendment_errors))}")
+        record_historical_source_notice(step, key, data["current"]["quarter"], data["current"]["prevQuarter"], sorted(amendment_errors), "amendment",
+                                        f"SEC 增补申报未通过核验，保留已验证数据：{', '.join(sorted(amendment_errors))}")
     remaining = history_notice_quarters(data["history"]["coverage"],config)
     if remaining:
-        from update_status import record_source_warning, record_source_notice
+        from update_status import record_historical_source_notice
         step = "akre_greenberg_13f" if key in ("akre", "greenberg") else f"{key}_13f"
         audit = data["history"]["coverage"].get("expandedLookup") or {}
         source_gap = audit.get("status") == "checked" and all(str(data["history"]["coverage"]["errors"].get(q, "")).startswith(("No matching complete 13F portfolio", "Related notice/additive amendment found")) for q in remaining)
         reason = "已补查SEC历史索引，仍无可用原始持仓报告" if source_gap else "补查未完成或原表未核实，后续重试"
-        record = record_source_notice if source_gap else record_source_warning
-        record(step, f"{key} 历史缺 {len(remaining)} 季（{', '.join(remaining)}）：{reason}；不作零持仓")
+        record_historical_source_notice(step, key, data["current"]["quarter"], data["current"]["prevQuarter"], remaining, "gap",
+                                        f"{key} 历史缺 {len(remaining)} 季（{', '.join(remaining)}）：{reason}；不作零持仓",
+                                        status="info" if source_gap else "warn")
 
     update_reporting_notice(key,config,data,filings)
     save_data(config["path"], data)
