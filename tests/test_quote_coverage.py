@@ -115,4 +115,33 @@ class QuoteCoverageTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,'Malformed price'):
                 quotes.prepare_publication(root)
 
+
+    def test_brookfield_replaced_classes_do_not_require_a_phantom_quote(self):
+        from security_lifecycle import event_for
+        # The successor reuses BEP, but it has a new security id.
+        old_corp={'ticker':'BEPC','cusip':'11285B108','name':'BROOKFIELD RENEWABLE CORP','cls':'CL A EX SUB VTG','shares':727504,'value':20530163}
+        old_lp={'ticker':'BEP','cusip':'G16258108','name':'BROOKFIELD RENEWABLE PARTNERS LP','cls':'LP UNIT','shares':20,'value':600}
+        new={'ticker':'BEP','cusip':'11284G108','name':'BROOKFIELD RENEWABLE PARTNERS INC','cls':'CL A','shares':20,'value':600}
+        source=Path(__file__).resolve().parents[1]
+        for h in (old_corp,old_lp):
+            event=event_for(h,source)
+            self.assertEqual(event['status'],'ceased_trading')
+            self.assertEqual(event['effectiveDate'],'2026-12-22')
+            self.assertEqual(event['successorCUSIP'],'11284G108')
+        self.assertIsNone(event_for(new,source))
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            (root/'investors.json').write_text(json.dumps({'investors':[{'id':'test','pricesFile':'prices.json','dataFile':'fund.json'}]}))
+            (root/'security_lifecycle.json').write_bytes((source/'security_lifecycle.json').read_bytes())
+            fund={'current':{'holdings':[old_corp,old_lp]}}
+            (root/'fund.json').write_text(json.dumps(fund))
+            (root/'prices.json').write_text(json.dumps({'quotes':{'BEPC':{'c':35.88,'t':time.time()},'BEP':{'c':36,'t':time.time()}}}))
+            self.assertEqual({i['reason'] for i in quotes.coverage(root)['missing']},{'lifecycle_state_not_applied'})
+            with patch.object(quotes,'save',side_effect=lambda p,v:p.write_text(json.dumps(v))):
+                quotes.prepare_publication(root)
+            self.assertEqual(quotes.coverage(root)['missing'],[])
+            self.assertEqual(json.loads((root/'fund.json').read_text()),fund)
+            for q in json.loads((root/'prices.json').read_text())['quotes'].values():
+                self.assertEqual(q['status'],'ceased_trading');self.assertNotIn('c',q)
+
 if __name__=='__main__':unittest.main()

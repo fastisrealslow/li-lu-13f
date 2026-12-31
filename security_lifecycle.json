@@ -1,6 +1,38 @@
 {
   "version": 1,
   "events": {
+    "11285B108": {
+      "ticker": "BEPC",
+      "issuer": "Brookfield Renewable Corporation",
+      "status": "ceased_trading",
+      "effectiveDate": "2026-12-22",
+      "reason": "2026-12-22公司架构简化已生效，旧BEPC A类可交换从属投票股按1:1换为Brookfield Renewable Partners Inc.的新BEP A类从属投票股；保留原申报，不将后继证券报价冒充BEPC现价。",
+      "reasonEn": "The December 22, 2026 simplification replaced the former BEPC class A exchangeable subordinate voting shares one-for-one with new Brookfield Renewable Partners Inc. (BEP) class A shares. Preserve the original filing without treating the successor quote as a live BEPC quote.",
+      "sourceURL": "https://www.sec.gov/Archives/edgar/data/2154631/000110465926140625/tm2632037d1_ex99-4.htm",
+      "checkedAt": "2026-12-31",
+      "issuerCIK": "1791863",
+      "evidenceType": "SEC issuer completion release and OCC memo 60643",
+      "successorTicker": "BEP",
+      "successorCUSIP": "11284G108",
+      "conversionRatio": 1,
+      "successorSourceURL": "https://infomemo.theocc.com/infomemos?number=60643"
+    },
+    "G16258108": {
+      "ticker": "BEP",
+      "issuer": "Brookfield Renewable Partners L.P.",
+      "status": "ceased_trading",
+      "effectiveDate": "2026-12-22",
+      "reason": "2026-12-22公司架构简化已生效，旧BEP有限合伙单位按1:1换为Brookfield Renewable Partners Inc.的新A类股；后继证券仍用BEP代码，但CUSIP不同，保留原申报且不混用报价。",
+      "reasonEn": "The December 22, 2026 simplification exchanged old BEP limited partnership units for Brookfield Renewable Partners Inc. class A shares one-for-one. The successor reuses BEP with a different CUSIP; do not mix historical filing data or quotes.",
+      "sourceURL": "https://www.sec.gov/Archives/edgar/data/2154631/000110465926140625/tm2632037d1_ex99-4.htm",
+      "checkedAt": "2026-12-31",
+      "issuerCIK": "1533232",
+      "evidenceType": "SEC issuer completion release and OCC successor CUSIP",
+      "successorTicker": "BEP",
+      "successorCUSIP": "11284G108",
+      "conversionRatio": 1,
+      "successorSourceURL": "https://infomemo.theocc.com/infomemos?number=60643"
+    },
     "09075P204": {
       "ticker": "BTAIQ",
       "issuer": "BX Liquidation, Inc. (formerly BioXcel Therapeutics, Inc.)",
