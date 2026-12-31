@@ -7,7 +7,7 @@ class ValueScreenSources(unittest.TestCase):
     def test_shared_quote_references_and_directions_stay_bound_to_their_holder(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp);people=[]
-            for ident,buy,price,stamp,prev,shares in [('a',120,85,20,10,12),('b',100,80,10,20,10),('c',85,90,30,None,10)]:
+            for ident,buy,price,stamp,prev,shares in [('a',120,85,20,10,12),('b',100,80,10,10,10),('c',85,90,30,None,10)]:
                 data=root/(ident+'.json');quotes=root/(ident+'-prices.json')
                 data.write_text(json.dumps({'meta':{},'current':{'quarter':'2026 Q2','totalValue':1000,'holdings':[{'ticker':'TEST','name':'Test','cusip':'123456789','shares':shares,'prevShares':prev,'value':500,'shareType':'SH'}]}}))
                 quotes.write_text(json.dumps({'quotes':{'TEST':{'c':price,'t':time.time()-100+stamp,'currency':'USD'}},'costBasis':{'TEST':{'recent':{'buy':buy,'quarter':'2025 Q4','source':'yahoo'},'allTime':{'avg':buy,'buy_quarters':2}}}}))
@@ -17,9 +17,38 @@ class ValueScreenSources(unittest.TestCase):
             c=screen['candidates'][0]
             self.assertEqual(c['price'],90);self.assertEqual(c['buy'],100);self.assertEqual(c['mos'],10)
             self.assertEqual(c['referenceInvestorId'],'b');self.assertEqual(c['referenceQuarter'],'2025 Q4')
-            self.assertEqual([(h['id'],h['chg']) for h in c['investors']],[('a','added'),('b','trimmed')])
+            self.assertEqual([(h['id'],h['chg']) for h in c['investors']],[('a','added'),('b','hold')])
             self.assertEqual(c['otherHolders'][0]['chg'],'unknown');self.assertIsNone(c['otherHolders'][0]['previousShares'])
             self.assertEqual([n['ticker'] for n in notes],[x['ticker'] for x in screen['candidates']])
             self.assertEqual(candidates['TEST']['price'],90);self.assertEqual(notes[0]['buy'],100)
+
+    def test_veto_covers_other_holders_and_tracked_non_nominating_manager(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);people=[]
+            def add(ident,rows,eligible=True,price_data=True,history=None,meta=None):
+                data=root/(ident+'.json');quotes=root/(ident+'-prices.json')
+                current={'quarter':'2026 Q3','prevQuarter':'2026 Q2','totalValue':10000,'holdings':rows,'sourceFiling':'https://www.sec.gov/filing'}
+                data.write_text(json.dumps({'meta':meta or {},'current':current,'history':history or {}}))
+                if price_data:quotes.write_text(json.dumps({'quotes':{x['ticker']:{'c':80,'t':time.time()-30,'currency':'USD'} for x in rows},'costBasis':{x['ticker']:{'recent':{'buy':120 if ident=='a' else 70,'quarter':'2025 Q4'}} for x in rows}}))
+                people.append({'id':ident,'name':ident,'nameEn':ident,'dataFile':str(data),'pricesFile':str(quotes),'inValueScreen':eligible,'source13F':True})
+            def h(t,c,n,p,**kw):return {'ticker':t,'cusip':c,'name':t,'shares':n,'prevShares':p,'value':800,'shareType':'SH',**kw}
+            rows=[h(t,str(i).zfill(9),12,10) for i,t in enumerate(['LOW','OUT','UNKNOWN','SOLD','OPTS','GAP','SCOPE','KEEP','CUSIP'],1)]
+            add('a',rows)
+            add('b',[{**rows[0],'shares':4,'prevShares':10}]) # price gap below threshold, still veto
+            add('c',[{**rows[1],'shares':4,'prevShares':10},{**rows[2],'prevShares':None},{**rows[4],'putCall':'PUT','shares':4,'prevShares':10}],False,False)
+            history={'filing_sources':{q:{'form':'13F-HR','accession':q} for q in ['2026 Q2','2026 Q3']},'holdings':{'2026 Q2':[rows[3]]}}
+            add('d',[],False,False,history)
+            bad_history={'filing_sources':{'2026 Q3':{'form':'13F-HR','accession':'current'}},'holdings':{'2026 Q2':[rows[5]]}}
+            add('e',[],False,False,bad_history) # no sourced prior table: cannot infer exit
+            add('g',[{**rows[8],'ticker':'?123456789','shares':4,'prevShares':10}],False,False) # unmapped ticker, identical CUSIP
+            add('f',[{**rows[6],'shares':4,'prevShares':10}],False,False,meta={'reportingTransition':{'fromQuarter':'2026 Q3','comparisonScopeChanged':True}})
+            with patch.object(e,'load_investors',return_value=people): 
+                screen=e._build_value_screen();_,notes,_,_=e._build_homework_prompt()
+            self.assertEqual(screen['rule'],'exclude_any_confirmed_reduction_or_exit')
+            self.assertEqual(screen['excludedReductionCount'],4)
+            self.assertEqual({c['ticker'] for c in screen['candidates']},{'UNKNOWN','OPTS','GAP','SCOPE','KEEP'})
+            self.assertEqual({n['ticker'] for n in notes},{'UNKNOWN','OPTS','GAP','SCOPE','KEEP'})
+            self.assertTrue(all(c['referenceInvestorId']=='a' for c in screen['candidates']))
+            self.assertNotIn('LOW',screen['nearMissMap'])
 
 if __name__=='__main__':unittest.main()
