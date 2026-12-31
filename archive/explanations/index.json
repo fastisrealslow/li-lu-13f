@@ -1122,12 +1122,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: it states Buffett had a '3% hit rate', whereas the source (s10) explicitly calculates this as 'approximately one great idea every five years' out of 58 years (which is ~21.7%), and notes that even if total bets were 400, the hit rate would be 3%. The translation incorrect"
     },
     "pabrai-c601c5640111d6": {
-      "at": "2026-12-28T07:59:12+00:00",
+      "at": "2026-12-31T17:20:26+00:00",
       "status": "retry",
       "inputHash": "e32bcdfbc843caa48fc9a723c3c99199d434cc9ba64e75c22a923297ef257ea6",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-31T07:59:12+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s25) states the father gave money to 'us' (plural), but s27 only mentions Pabrai's daughters aged 12 and 13. The summary incorrectly implies the father replicated the exact same method ('did the same thing') with credit cards, whereas the source says he 'decided to try it a little earlier' by giving them"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-03T17:20:26+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text in the 'content' section contains a factual error: it states Pabrai provided American Express cards to his daughters at ages 12 and 13. The source evidence (s27) explicitly states he gave them credit cards but does not specify the brand as American Express, whereas the Chinese translation omits this spec"
     },
     "lilu-f9c5b8c9904f52": {
       "at": "2026-12-29T03:24:35+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2026-12-31T17:19:42+00:00"
+  "updatedAt": "2026-12-31T17:20:26+00:00"
 }
