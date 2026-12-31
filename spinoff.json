@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:30:06Z",
+  "updatedAt": "2026-12-31T12:03:40Z",
   "dateFrom": "20251231",
   "dateTo": "20261231",
   "count": 48,
@@ -94,6 +94,9 @@
           "status": "needs_review",
           "quote": "",
           "typeVersion": 2,
+          "identityReferences": [
+            "2026-11-09"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122801150_c.pdf",
           "date": "2026-12-28",
           "title": "進展公告 有關方達控股公司私有化及分拆交易之須予披露及關連交易",
@@ -110,11 +113,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2026-12-28",
-          "identityReferences": [
-            "2026-11-09"
-          ]
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -152,7 +151,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 42.5 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $4.25B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -203,9 +202,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2026-12-22",
-          "identityReferences": []
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -229,7 +226,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 18.2 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $1.82B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -310,8 +307,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "identityReferences": []
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -335,6 +331,21 @@
           "version": 2,
           "checkedAt": "2026-12-31",
           "result": "read"
+        },
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082800455.pdf|distribution|越秀房地產投資信託基金": {
+          "version": 2,
+          "checkedAt": "2026-12-31",
+          "result": "no_actual_distribution"
+        },
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0615/2026061501249.pdf|distribution|越秀房地產投資信託基金": {
+          "version": 2,
+          "checkedAt": "2026-12-31",
+          "result": "no_actual_distribution"
+        },
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0615/2026061501052.pdf|distribution|越秀房地產投資信託基金": {
+          "version": 2,
+          "checkedAt": "2026-12-31",
+          "result": "no_actual_distribution"
         }
       },
       "_status": "needs_review",
@@ -348,7 +359,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 13.2 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $1.32B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -427,8 +438,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "identityReferences": []
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -459,7 +469,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 4.3 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $0.43B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -601,13 +611,18 @@
           "status": "announced",
           "quote": "(健倍苗苗保健有限公司（於開曼群島註冊成立的有限公司）（股份代號：2161）)建議分拆保濟元和(TCM)有限公司於聯交所主板獨立上市的最新資料合資格股東於優先發售中的保證配額基準",
           "typeVersion": 2,
+          "identityReferences": [
+            "2026-07-17",
+            "2026-11-23",
+            "2026-12-07"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1207/2026120701432_c.pdf",
           "date": "2026-12-07",
           "title": "建議分拆保濟元和(TCM)有限公司於聯交所主板獨立上市的最新資料 合資格股東於優先發售中的保證配額基準",
           "targetName": "保濟元和(TCM)有限公司",
           "targetTicker": "",
           "targetAliases": [],
-          "identityVersion": 5,
+          "identityVersion": 6,
           "identityQuote": "建議分拆保濟元和(TCM)有限公司於聯交所主板獨立上市的最新資料合資格股東於優先發售中的保證配額基準",
           "issuerIsTarget": false,
           "identityKind": "entity",
@@ -618,24 +633,24 @@
           "method": "rule",
           "ruleVersion": 4,
           "accession": "",
-          "documentDate": "2026-12-07",
-          "identityReferences": [
-            "2026-07-17",
-            "2026-11-23",
-            "2026-12-07"
-          ]
+          "documentDate": "2026-12-07"
         },
         {
           "status": "prospectus",
           "quote": "(健倍苗苗保健有限公司（於開曼群島註冊成立的有限公司）（股份代號：2161）)建議分拆保濟元和(TCM)有限公司於聯交所主板獨立上市的最新資料保濟元和刊發招股章程及全球發售的預期規模及發售價保濟元和已就建議分拆及全球發售於二零二六年十二月八日刊發招股章程",
           "typeVersion": 2,
+          "identityReferences": [
+            "2026-07-17",
+            "2026-11-23",
+            "2026-12-07"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1208/2026120800092_c.pdf",
           "date": "2026-12-08",
           "title": "建議分拆保濟元和(TCM)有限公司於聯交所主板獨立上市的最新資料 保濟元和刊發招股章程及全球發售的預期規模及發售價",
           "targetName": "保濟元和(TCM)有限公司",
           "targetTicker": "",
           "targetAliases": [],
-          "identityVersion": 5,
+          "identityVersion": 6,
           "identityQuote": "建議分拆保濟元和(TCM)有限公司於聯交所主板獨立上市的最新資料保濟元和刊發招股章程及全球發售的預期規模及發售價",
           "issuerIsTarget": false,
           "identityKind": "entity",
@@ -652,23 +667,25 @@
           "method": "rule",
           "ruleVersion": 4,
           "accession": "",
-          "identityReferences": [
-            "2026-07-17",
-            "2026-11-23",
-            "2026-12-07"
-          ]
+          "documentDate": "2026-12-08"
         },
         {
           "status": "announced",
           "quote": "(健倍苗苗保健有限公司（於開曼群島註冊成立的有限公司）（股份代號：2161）)建議分拆保濟元和(TCM)有限公司於聯交所主板獨立上市的最新資料全球發售及最終發售價",
           "typeVersion": 2,
+          "identityReferences": [
+            "2026-07-17",
+            "2026-11-23",
+            "2026-12-07",
+            "2026-12-08"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1215/2026121501508_c.pdf",
           "date": "2026-12-15",
           "title": "建議分拆保濟元和(TCM)有限公司於聯交所主板獨立上市的最新資料 全球發售及最終發售價",
           "targetName": "保濟元和(TCM)有限公司",
           "targetTicker": "",
           "targetAliases": [],
-          "identityVersion": 5,
+          "identityVersion": 6,
           "identityQuote": "建議分拆保濟元和(TCM)有限公司於聯交所主板獨立上市的最新資料全球發售及最終發售價",
           "issuerIsTarget": false,
           "identityKind": "entity",
@@ -679,17 +696,19 @@
           "method": "rule",
           "ruleVersion": 4,
           "accession": "",
-          "identityReferences": [
-            "2026-07-17",
-            "2026-11-23",
-            "2026-12-07",
-            "2026-12-08"
-          ]
+          "documentDate": "2026-12-15"
         },
         {
           "status": "completed",
           "quote": "(健倍苗苗保健有限公司（於開曼群島註冊成立的有限公司）（股份代號：2161）)建議分拆保濟元和(TCM)有限公司於聯交所主板獨立上市的最新資料保濟元和股份上市及開始買賣董事會欣然宣佈，於全球發售完成後，保濟元和於二零二六年十二月十六日在聯交所主板上市，保濟元和股份則於二零二六年十二月十六日上午九時正開始在聯交所主板買賣",
           "typeVersion": 2,
+          "identityReferences": [
+            "2026-07-17",
+            "2026-11-23",
+            "2026-12-07",
+            "2026-12-08",
+            "2026-12-15"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1216/2026121600168_c.pdf",
           "date": "2026-12-16",
           "title": "建議分拆保濟元和(TCM)有限公司於聯交所主板獨立上市的最新資料 保濟元和股份上市及開始買賣",
@@ -732,24 +751,24 @@
           "result": "named"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1207/2026120701432_c.pdf": {
-          "version": 5,
+          "version": 6,
           "typeVersion": 2,
           "ruleVersion": 4,
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-31",
           "result": "named"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1208/2026120800092_c.pdf": {
-          "version": 5,
+          "version": 6,
           "typeVersion": 2,
           "ruleVersion": 4,
-          "checkedAt": "2026-12-08",
+          "checkedAt": "2026-12-31",
           "result": "named"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1215/2026121501508_c.pdf": {
-          "version": 5,
+          "version": 6,
           "typeVersion": 2,
           "ruleVersion": 4,
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-31",
           "result": "named"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1216/2026121600168_c.pdf": {
@@ -771,7 +790,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 2.1 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $0.21B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -826,9 +845,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2026-11-27",
-          "identityReferences": []
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -852,7 +869,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 2.3 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $0.23B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -892,6 +909,9 @@
           "status": "announced",
           "quote": "建議分拆金融服務業務",
           "typeVersion": 2,
+          "identityReferences": [
+            "2026-11-13"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1119/2026111900806_c.pdf",
           "date": "2026-11-19",
           "title": "有關內部重組；建議分拆金融服務業務；及有關涉及收購及視作出售附屬公司少數股東權益的內部重組的關連交易的補充公告",
@@ -908,11 +928,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2026-11-19",
-          "identityReferences": [
-            "2026-11-13"
-          ]
+          "accession": ""
         },
         {
           "status": "announced",
@@ -967,7 +983,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 3.0 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $0.30B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -1008,10 +1024,7 @@
           "targetName": "房地產投資信託基金",
           "targetTicker": "",
           "targetAliases": [
-            "申請材料",
-            "建議分拆",
-            "房地產投資信託基金",
-            "基金單位"
+            "申請材料"
           ],
           "identityVersion": 6,
           "identityQuote": "聯合公佈：可能分拆房地產投資信託基金並於上海證券交易所獨立上市",
@@ -1023,9 +1036,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2026-11-17",
-          "identityReferences": []
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -1049,7 +1060,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-30"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 0.3 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $0.03B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -1136,9 +1147,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2026-11-10",
-          "identityReferences": []
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -1168,7 +1177,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 2341.7 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $234.17B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -1204,6 +1213,9 @@
           "status": "announced",
           "quote": "中國優然牧業集團有限公司（於開曼群島註冊成立的有限公司）（股份代號：9858）有關資產置換交易及建議分拆的須予披露交易資產置換安排茲提述本公司日期為2026年8月5日有關意向書之公告",
           "typeVersion": 2,
+          "identityReferences": [
+            "2026-08-05"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1109/2026110901104_c.pdf",
           "date": "2026-11-09",
           "title": "有關資產置換交易及建議分拆的須予披露交易",
@@ -1220,10 +1232,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "identityReferences": [
-            "2026-08-05"
-          ]
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -1342,6 +1351,9 @@
           "status": "announced",
           "quote": "新城發展控股有限公司（於開曼群島註冊成立的有限責任公司）（股份代號：1030）須予披露交易有關分拆若干商業物業權益並於上海證券交易所獨立上市的視作出售事項之工作進展茲提述本公司日期為2026年9月4日有關建議分拆兩座零售商場的公告（「商業不動產 REITs 公告」）",
           "typeVersion": 2,
+          "identityReferences": [
+            "2026-09-04"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1103/2026110301605_c.pdf",
           "date": "2026-11-03",
           "title": "須予披露交易 有關分拆若干商業物業權益並於上海證券交易所獨立上市 的視作出售事項之工作進展",
@@ -1359,9 +1371,6 @@
           "method": "rule",
           "ruleVersion": 4,
           "accession": "",
-          "identityReferences": [
-            "2026-09-04"
-          ],
           "identitySourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0309/2026030900004_c.pdf",
           "identitySourceDate": "2026-03-09"
         }
@@ -1464,7 +1473,6 @@
           "method": "rule",
           "ruleVersion": 4,
           "accession": "",
-          "documentDate": "2026-10-30",
           "identityReferences": [
             "2026-10-30"
           ]
@@ -1491,13 +1499,13 @@
           "result": "no_actual_listing"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500067.pdf|中旅港澳文旅控股有限公司": {
-          "version": 2,
-          "checkedAt": "2026-11-25",
+          "version": 3,
+          "checkedAt": "2026-12-31",
           "result": "no_actual_listing"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500063.pdf|中旅港澳文旅控股有限公司": {
-          "version": 2,
-          "checkedAt": "2026-11-25",
+          "version": 3,
+          "checkedAt": "2026-12-31",
           "result": "no_actual_listing"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500061.pdf|中旅港澳文旅控股有限公司": {
@@ -1521,8 +1529,8 @@
           "result": "no_actual_listing"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1126/sehk26102601358.pdf|中旅港澳文旅控股有限公司": {
-          "version": 2,
-          "checkedAt": "2026-11-25",
+          "version": 3,
+          "checkedAt": "2026-12-31",
           "result": "no_actual_listing"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120200507.pdf|中旅港澳文旅控股有限公司": {
@@ -1538,7 +1546,7 @@
       },
       "_status": "needs_review",
       "marketCap": null,
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -1613,6 +1621,10 @@
           "status": "record_set",
           "quote": "確定享有分派權利的記錄日期將為二零二六年十一月二十日（星期五）",
           "typeVersion": 2,
+          "identityReferences": [
+            "2026-05-20",
+            "2026-10-13"
+          ],
           "listingType": {
             "code": "intro_hk",
             "exchange_zh": "港交所",
@@ -1646,13 +1658,7 @@
           },
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2026-10-26",
-          "identityReferences": [
-            "2026-03-31",
-            "2026-05-20",
-            "2026-10-13"
-          ]
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -1682,7 +1688,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 7.5 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $0.75B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -1699,13 +1705,13 @@
           "result": "no_actual_listing"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500067.pdf|中旅港澳文旅控股有限公司": {
-          "version": 2,
-          "checkedAt": "2026-11-25",
+          "version": 3,
+          "checkedAt": "2026-12-31",
           "result": "no_actual_listing"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500063.pdf|中旅港澳文旅控股有限公司": {
-          "version": 2,
-          "checkedAt": "2026-11-25",
+          "version": 3,
+          "checkedAt": "2026-12-31",
           "result": "no_actual_listing"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500061.pdf|中旅港澳文旅控股有限公司": {
@@ -1729,8 +1735,8 @@
           "result": "no_actual_listing"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1126/sehk26102601358.pdf|中旅港澳文旅控股有限公司": {
-          "version": 2,
-          "checkedAt": "2026-11-25",
+          "version": 3,
+          "checkedAt": "2026-12-31",
           "result": "no_actual_listing"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120200507.pdf|中旅港澳文旅控股有限公司": {
@@ -1775,26 +1781,14 @@
           "status": "announced",
           "quote": "可能分拆及中國上市信義能源新能源基金及基金於中國公開發售的建議架構可能分拆將涉及信義能源新能源基金於深交所的獨立上市",
           "typeVersion": 2,
-          "listingType": {
-            "code": "reit_sz",
-            "exchange_zh": "深交所",
-            "exchange_en": "SZSE",
-            "label_zh": "REIT·深交所",
-            "label_en": "REIT·SZSE",
-            "is_reit": true
-          },
-          "typeQuote": "進行信義能源新能源基金中國上市 … 「信義能源新能源基金」指國泰海通信義能源新能源封閉式基礎設施證券投資基金",
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0927/2026092700034_c.pdf",
           "date": "2026-09-27",
           "title": "聯合自願公告 - 可能分拆及於深圳證券交易所進行信義能源新能源基金中國上市",
-          "targetName": "國泰海通信義能源新能源封閉式基礎設施證券投資基金",
+          "targetName": "信義能源新能源基金",
           "targetTicker": "",
-          "targetAliases": [
-            "信義能源新能源基金",
-            "信義能源新能源基金"
-          ],
+          "targetAliases": [],
           "identityVersion": 6,
-          "identityQuote": "進行信義能源新能源基金中國上市 … 「信義能源新能源基金」指國泰海通信義能源新能源封閉式基礎設施證券投資基金",
+          "identityQuote": "進行信義能源新能源基金中國上市",
           "issuerIsTarget": false,
           "identityKind": "instrument",
           "distributedEntity": false,
@@ -1803,9 +1797,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2026-09-27",
-          "identityReferences": []
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -1828,7 +1820,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 22.4 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $2.24B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -1864,26 +1856,14 @@
           "status": "announced",
           "quote": "可能分拆及中國上市信義能源新能源基金及基金於中國公開發售的建議架構可能分拆將涉及信義能源新能源基金於深交所的獨立上市",
           "typeVersion": 2,
-          "listingType": {
-            "code": "reit_sz",
-            "exchange_zh": "深交所",
-            "exchange_en": "SZSE",
-            "label_zh": "REIT·深交所",
-            "label_en": "REIT·SZSE",
-            "is_reit": true
-          },
-          "typeQuote": "進行信義能源新能源基金中國上市 … 「信義能源新能源基金」指國泰海通信義能源新能源封閉式基礎設施證券投資基金",
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0927/2026092700032_c.pdf",
           "date": "2026-09-27",
           "title": "聯合自願公告 - 可能分拆及於深圳證券交易所進行信義能源新能源基金中國上市",
-          "targetName": "國泰海通信義能源新能源封閉式基礎設施證券投資基金",
+          "targetName": "信義能源新能源基金",
           "targetTicker": "",
-          "targetAliases": [
-            "信義能源新能源基金",
-            "信義能源新能源基金"
-          ],
+          "targetAliases": [],
           "identityVersion": 6,
-          "identityQuote": "進行信義能源新能源基金中國上市 … 「信義能源新能源基金」指國泰海通信義能源新能源封閉式基礎設施證券投資基金",
+          "identityQuote": "進行信義能源新能源基金中國上市",
           "issuerIsTarget": false,
           "identityKind": "instrument",
           "distributedEntity": false,
@@ -1892,9 +1872,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2026-09-27",
-          "identityReferences": []
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -1917,7 +1895,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 8.5 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $0.85B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -1984,6 +1962,11 @@
           "status": "approved",
           "quote": "中國證券監督管理委員會於二零二六年九月二十日向長城基金管理有限公司（「長城基金」）出具了《關於准予長城華能燃煤發電封閉式基礎設施證券投資基金註冊的批覆》（證監許可 [2026]2573號），據此，中國證券監督管理委員會准予本次基礎設施公募 REITs 項目的註冊申請",
           "typeVersion": 2,
+          "identityReferences": [
+            "2025-05-29",
+            "2026-04-29",
+            "2026-05-14"
+          ],
           "listingType": {
             "code": "reit_sh",
             "exchange_zh": "上交所",
@@ -2011,13 +1994,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2026-09-22",
-          "identityReferences": [
-            "2025-05-29",
-            "2026-04-29",
-            "2026-05-14"
-          ]
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -2047,7 +2024,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 110.1 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $11.01B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -2109,21 +2086,18 @@
           "identityReferences": []
         },
         {
-          "status": "completed",
-          "quote": "本集團進行建議分拆的主要商業目的為釋放資產價值及自資產出售收取所得款項總額，而證券投資基金的成功上市是完成建議分拆的先決條件",
+          "status": "announced",
+          "quote": "(於香港註冊成立之有限公司)(股份代號: 0017)有關建議分拆及證券投資基金於上交所獨立上市的可能主要交易及有關證券投資基金認購的可能須予披露交易建議分拆茲提述本公司日期為2026年9月17日之公告，內容有關建議分拆及證券投資基金於上交所獨立上市",
           "typeVersion": 2,
+          "identityReferences": [
+            "2026-09-17"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0921/2026092100138_c.pdf",
           "date": "2026-09-21",
           "title": "有關建議分拆及證券投資基金於上交所獨立上市的可能主要交易及有關證券投資基金認購的可能須予披露交易",
           "targetName": "證券投資基金",
-          "targetTicker": "01776.HK",
-          "targetAliases": [
-            "資產支持專項計劃",
-            "《基金指引》",
-            "證券投資基金",
-            "證券投資基金管理人",
-            "基金份額"
-          ],
+          "targetTicker": "",
+          "targetAliases": [],
           "identityVersion": 6,
           "identityQuote": "分拆將涉及證券投資基金於",
           "issuerIsTarget": false,
@@ -2134,11 +2108,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2026-09-20",
-          "identityReferences": [
-            "2026-09-17"
-          ]
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -2168,7 +2138,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 18.7 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $1.87B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -2209,6 +2179,9 @@
           "status": "approved",
           "quote": "（於香港註冊成立之有限公司）（股份代號：688）建議分拆獲聯交所批准兹提述中國海外發展有限公司（「本公司」）日期為二零二六年九月七日之公告，內容有關建議分拆（「該公告」）",
           "typeVersion": 2,
+          "identityReferences": [
+            "2026-09-07"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0911/2026091101166_c.pdf",
           "date": "2026-09-11",
           "title": "建議分拆獲聯交所批准",
@@ -2226,10 +2199,6 @@
           "method": "rule",
           "ruleVersion": 4,
           "accession": "",
-          "documentDate": "2026-09-11",
-          "identityReferences": [
-            "2026-09-07"
-          ],
           "identitySourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0907/2026090700914_c.pdf",
           "identitySourceDate": "2026-09-07"
         },
@@ -2285,7 +2254,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 169.5 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $16.95B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -2339,9 +2308,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2026-09-04",
-          "identityReferences": []
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -2364,7 +2331,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 92.6 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $9.26B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -2431,7 +2398,8 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": ""
+          "accession": "",
+          "identityReferences": []
         },
         {
           "status": "announced",
@@ -2530,10 +2498,10 @@
           "result": "named"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082804231_c.pdf": {
-          "version": 5,
+          "version": 6,
           "typeVersion": 2,
           "ruleVersion": 4,
-          "checkedAt": "2026-11-07",
+          "checkedAt": "2026-12-31",
           "result": "named"
         }
       },
@@ -2788,8 +2756,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "identityReferences": []
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -2812,7 +2779,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 51.9 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $5.19B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -2878,9 +2845,11 @@
           "title": "海外監管公告 - 關於分拆所屬子公司江西省江銅銅箔科技股份有限公司至香港聯合交易所有限公司主板上市相關內幕信息知情人買賣公司股票情況的自查報告、北京德恒律師事務所關於江西銅業股份有限公司分拆所屬子公司江西省江銅銅箔科技股份有限公司至香港聯合交易所有限公司主板上市之股票交易自查期間相關方買賣股票情況的專項核查意見及中國國際金融股份有限公司關於江西銅業股份有限公",
           "targetName": "江西省江铜铜箔科技股份有限公司",
           "targetTicker": "",
-          "targetAliases": [],
+          "targetAliases": [
+            "江铜铜箔"
+          ],
           "identityVersion": 6,
-          "identityQuote": "分拆所属子公司江西省江铜铜箔科技股份有限公司",
+          "identityQuote": "担任公司分拆所属子公司江西省江铜铜箔科技股份有限公司（以下简称“江铜铜箔”） … 分拆所属子公司江西省江铜铜箔科技股份有限公司",
           "issuerIsTarget": false,
           "identityKind": "entity",
           "distributedEntity": false,
@@ -2889,7 +2858,8 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": ""
+          "accession": "",
+          "identityReferences": []
         },
         {
           "status": "approved",
@@ -2972,7 +2942,7 @@
           "targetName": "江西省江銅銅箔科技股份有限公司",
           "targetTicker": "",
           "targetAliases": [],
-          "identityVersion": 5,
+          "identityVersion": 6,
           "identityQuote": "海外監管公告 - 關於分拆所屬子公司江西省江銅銅箔科技股份有限公司至香港聯合交易所有限公司主板上市的預案",
           "issuerIsTarget": false,
           "identityKind": "entity",
@@ -2989,6 +2959,9 @@
           "status": "announced",
           "quote": "內幕消息及海外監管公告有關控股子公司擬分拆上市本公司及董事會全體成員保證公告內容的真實、準確和完整，對本公告的虛假記載、誤導性陳述或者重大遺漏負連帶責任",
           "typeVersion": 2,
+          "identityReferences": [
+            "2026-04-30"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0716/2026071601326_c.pdf",
           "date": "2026-07-16",
           "title": "內幕消息及海外監管公告 - 有關控股子公司擬分拆上市",
@@ -2997,7 +2970,7 @@
           "targetAliases": [
             "江銅銅箔"
           ],
-          "identityVersion": 5,
+          "identityVersion": 6,
           "identityQuote": "分拆所屬子公司江西省江銅銅箔科技股份有限公司",
           "issuerIsTarget": false,
           "identityKind": "entity",
@@ -3007,10 +2980,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "identityReferences": [
-            "2026-04-30"
-          ]
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -3022,17 +2992,17 @@
           "result": "named"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0716/2026071601363_c.pdf": {
-          "version": 5,
+          "version": 6,
           "typeVersion": 2,
           "ruleVersion": 4,
-          "checkedAt": "2026-11-07",
+          "checkedAt": "2026-12-31",
           "result": "named"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0806/2026080601575_c.pdf": {
-          "version": 5,
+          "version": 6,
           "typeVersion": 2,
           "ruleVersion": 4,
-          "checkedAt": "2026-11-07",
+          "checkedAt": "2026-12-31",
           "result": "named"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0430/2026043004591_c.pdf": {
@@ -3050,10 +3020,10 @@
           "result": "named"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0716/2026071601326_c.pdf": {
-          "version": 5,
+          "version": 6,
           "typeVersion": 2,
           "ruleVersion": 4,
-          "checkedAt": "2026-11-07",
+          "checkedAt": "2026-12-31",
           "result": "named"
         }
       },
@@ -3114,6 +3084,11 @@
           "status": "announced",
           "quote": "（在中華人民共和國註冊成立的股份有限公司）（股份代碼：01171）建議分拆物泊科技於香港聯合交易所有限公司主板上市之進展公告茲提述兗礦能源集團股份有限公司（「本公司」，連同其附屬公司，統稱「本集團」）日期為2026年3月27日之內幕消息公告，內容有關建議分拆本公司非全資附屬公司物泊科技股份有限公司（「物泊科技」）的股份並於香港聯合交易所有限公司（「香港聯交所」）主板獨立上市（「建議分拆」）以及本公司日期為2026年6月10日之通函及本公司日期為2026年6月26日之投票結果公告",
           "typeVersion": 2,
+          "identityReferences": [
+            "2026-03-27",
+            "2026-06-10",
+            "2026-06-26"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0630/2026063003934_c.pdf",
           "date": "2026-06-30",
           "title": "建議分拆物泊科技於香港聯合交易所有限公司主板上市之進展公告",
@@ -3130,12 +3105,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "identityReferences": [
-            "2026-03-27",
-            "2026-06-10",
-            "2026-06-26"
-          ]
+          "accession": ""
         },
         {
           "status": "announced",
@@ -3256,7 +3226,7 @@
       "filingEvidence": [
         {
           "status": "announced",
-          "quote": "（於開曼群島註冊成立的有限公司）（股份代號：）3337潛在須予披露交易建議分拆通奧檢測集團股份有限公司並於香港聯合交易所有限公司主板獨立上市背景茲提述本公司日期為2022298月年日及202516月年建議分拆本集團透過通奧檢測集團股份有限公司（日的公告（「該等公告」），內容有關",
+          "quote": "（於開曼群島註冊成立的有限公司）（股份代號：）3337潛在須予披露交易建議分拆通奧檢測集團股份有限公司並於香港聯合交易所有限公司主板獨立上市背景茲提述本公司日期為2022298月年日及202561月年建議分拆本集團透過通奧檢測集團股份有限公司（日的公告（「該等公告」），內容有關",
           "typeVersion": 2,
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0630/2026063003740_c.pdf",
           "date": "2026-06-30",
@@ -3274,8 +3244,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "identityReferences": []
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -3298,7 +3267,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 2.9 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $0.29B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -3369,6 +3338,18 @@
           "status": "announced",
           "quote": "（根據公司條例在香港註冊成立之有限責任公司）（股份代號：836）華潤新能源控股有限公司建議分拆及A股上市之最新情況本公告乃由華潤電力控股有限公司（「本公司」）之董事會（「董事會」）根據香港聯合交易所有限公司證券上市規則（「上市規則」）第13.09(2)條及香港法例第571章證券及期貨條例第XIVA部之內幕消息條文（定義見上市規則）而作出",
           "typeVersion": 2,
+          "identityReferences": [
+            "2023-03-22",
+            "2023-06-18",
+            "2023-06-21",
+            "2025-03-14",
+            "2026-04-29",
+            "2026-05-06",
+            "2026-05-15",
+            "2026-06-10",
+            "2026-06-18",
+            "2026-06-25"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0630/2026063003120_c.pdf",
           "date": "2026-06-30",
           "title": "華潤新能源控股有限公司建議分拆及A股上市之最新情況",
@@ -3476,24 +3457,6 @@
           "status": "announced",
           "quote": "（根據公司條例在香港註冊成立之有限責任公司）（股份代號：836）華潤新能源控股有限公司建議分拆及A股上市之最新情況本公佈乃由華潤電力控股有限公司（「本公司」）之董事會（「董事會」）根據香港聯合交易所有限公司證券上市規則（「上市規則」）第13.09(2)(a)條及香港法例第571章證券及期貨條例第XIVA部之內幕消息條文（定義見上市規則）而作出",
           "typeVersion": 2,
-          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0515/2026051500913_c.pdf",
-          "date": "2026-05-15",
-          "title": "華潤新能源控股有限公司建議分拆及A股上市之最新情況",
-          "targetName": "華潤新能源控股有限公司",
-          "targetTicker": "",
-          "targetAliases": [],
-          "identityVersion": 5,
-          "identityQuote": "華潤新能源控股有限公司建議分拆及A股上市之最新情況",
-          "issuerIsTarget": false,
-          "identityKind": "entity",
-          "distributedEntity": false,
-          "separatedEntity": false,
-          "identityReason": "",
-          "dates": {},
-          "method": "rule",
-          "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2026-05-15",
           "identityReferences": [
             "2023-03-22",
             "2023-06-18",
@@ -3501,19 +3464,14 @@
             "2025-03-14",
             "2026-04-29",
             "2026-05-06"
-          ]
-        },
-        {
-          "status": "announced",
-          "quote": "（根據公司條例在香港註冊成立之有限責任公司）（股份代號：836）華潤新能源控股有限公司建議分拆及A股上市之最新情況本公告乃由華潤電力控股有限公司（「本公司」）之董事會（「董事會」）根據香港聯合交易所有限公司證券上市規則（「上市規則」）第13.09(2)條及香港法例第571章證券及期貨條例第XIVA部之內幕消息條文（定義見上市規則）而作出",
-          "typeVersion": 2,
-          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0610/2026061001663_c.pdf",
-          "date": "2026-06-10",
+          ],
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0515/2026051500913_c.pdf",
+          "date": "2026-05-15",
           "title": "華潤新能源控股有限公司建議分拆及A股上市之最新情況",
           "targetName": "華潤新能源控股有限公司",
           "targetTicker": "",
           "targetAliases": [],
-          "identityVersion": 5,
+          "identityVersion": 6,
           "identityQuote": "華潤新能源控股有限公司建議分拆及A股上市之最新情況",
           "issuerIsTarget": false,
           "identityKind": "entity",
@@ -3524,7 +3482,12 @@
           "method": "rule",
           "ruleVersion": 4,
           "accession": "",
-          "documentDate": "2026-06-10",
+          "documentDate": "2026-05-15"
+        },
+        {
+          "status": "announced",
+          "quote": "（根據公司條例在香港註冊成立之有限責任公司）（股份代號：836）華潤新能源控股有限公司建議分拆及A股上市之最新情況本公告乃由華潤電力控股有限公司（「本公司」）之董事會（「董事會」）根據香港聯合交易所有限公司證券上市規則（「上市規則」）第13.09(2)條及香港法例第571章證券及期貨條例第XIVA部之內幕消息條文（定義見上市規則）而作出",
+          "typeVersion": 2,
           "identityReferences": [
             "2023-03-22",
             "2023-06-18",
@@ -3533,19 +3496,14 @@
             "2026-04-29",
             "2026-05-06",
             "2026-05-15"
-          ]
-        },
-        {
-          "status": "announced",
-          "quote": "（根據公司條例在香港註冊成立之有限責任公司）（股份代號：836）華潤新能源控股有限公司建議分拆及A股上市之最新情況本公告乃由華潤電力控股有限公司（「本公司」）之董事會（「董事會」）根據香港聯合交易所有限公司證券上市規則（「上市規則」）第13.09(2)條及香港法例第571章證券及期貨條例第XIVA部之內幕消息條文（定義見上市規則）而作出",
-          "typeVersion": 2,
-          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0618/2026061801899_c.pdf",
-          "date": "2026-06-18",
+          ],
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0610/2026061001663_c.pdf",
+          "date": "2026-06-10",
           "title": "華潤新能源控股有限公司建議分拆及A股上市之最新情況",
           "targetName": "華潤新能源控股有限公司",
           "targetTicker": "",
           "targetAliases": [],
-          "identityVersion": 5,
+          "identityVersion": 6,
           "identityQuote": "華潤新能源控股有限公司建議分拆及A股上市之最新情況",
           "issuerIsTarget": false,
           "identityKind": "entity",
@@ -3556,7 +3514,12 @@
           "method": "rule",
           "ruleVersion": 4,
           "accession": "",
-          "documentDate": "2026-06-18",
+          "documentDate": "2026-06-10"
+        },
+        {
+          "status": "announced",
+          "quote": "（根據公司條例在香港註冊成立之有限責任公司）（股份代號：836）華潤新能源控股有限公司建議分拆及A股上市之最新情況本公告乃由華潤電力控股有限公司（「本公司」）之董事會（「董事會」）根據香港聯合交易所有限公司證券上市規則（「上市規則」）第13.09(2)條及香港法例第571章證券及期貨條例第XIVA部之內幕消息條文（定義見上市規則）而作出",
+          "typeVersion": 2,
           "identityReferences": [
             "2023-03-22",
             "2023-06-18",
@@ -3566,7 +3529,25 @@
             "2026-05-06",
             "2026-05-15",
             "2026-06-10"
-          ]
+          ],
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0618/2026061801899_c.pdf",
+          "date": "2026-06-18",
+          "title": "華潤新能源控股有限公司建議分拆及A股上市之最新情況",
+          "targetName": "華潤新能源控股有限公司",
+          "targetTicker": "",
+          "targetAliases": [],
+          "identityVersion": 6,
+          "identityQuote": "華潤新能源控股有限公司建議分拆及A股上市之最新情況",
+          "issuerIsTarget": false,
+          "identityKind": "entity",
+          "distributedEntity": false,
+          "separatedEntity": false,
+          "identityReason": "",
+          "dates": {},
+          "method": "rule",
+          "ruleVersion": 4,
+          "accession": "",
+          "documentDate": "2026-06-18"
         },
         {
           "status": "announced",
@@ -3619,24 +3600,24 @@
           "result": "named"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0515/2026051500913_c.pdf": {
-          "version": 5,
+          "version": 6,
           "typeVersion": 2,
           "ruleVersion": 4,
-          "checkedAt": "2026-11-07",
+          "checkedAt": "2026-12-31",
           "result": "named"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0610/2026061001663_c.pdf": {
-          "version": 5,
+          "version": 6,
           "typeVersion": 2,
           "ruleVersion": 4,
-          "checkedAt": "2026-11-07",
+          "checkedAt": "2026-12-31",
           "result": "named"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0618/2026061801899_c.pdf": {
-          "version": 5,
+          "version": 6,
           "typeVersion": 2,
           "ruleVersion": 4,
-          "checkedAt": "2026-11-07",
+          "checkedAt": "2026-12-31",
           "result": "named"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0625/2026062502021_c.pdf": {
@@ -3672,7 +3653,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 114.7 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $11.47B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -3875,7 +3856,7 @@
           "targetName": "复星安特金（成都）生物制药股份有限公司",
           "targetTicker": "",
           "targetAliases": [],
-          "identityVersion": 5,
+          "identityVersion": 6,
           "identityQuote": "分拆所属子公司复星安特金（成都）生物制药股份有限公司",
           "issuerIsTarget": false,
           "identityKind": "entity",
@@ -3898,7 +3879,7 @@
           "targetName": "复星安特金（成都）生物制药股份有限公司",
           "targetTicker": "",
           "targetAliases": [],
-          "identityVersion": 5,
+          "identityVersion": 6,
           "identityQuote": "分拆所属子公司复星安特金（成都）生物制药股份有限公司",
           "issuerIsTarget": false,
           "identityKind": "entity",
@@ -3921,7 +3902,7 @@
           "targetName": "復星安特金（成都）生物製藥股份有限公司",
           "targetTicker": "",
           "targetAliases": [],
-          "identityVersion": 5,
+          "identityVersion": 6,
           "identityQuote": "海外監管公告 - 董事會關於公司擬分拆所屬子公司復星安特金（成都）生物製藥股份有限公司至香港聯合交易所有限公司主板上市履行法定程序的完備性、合規性及提交的法律文件有效性的說明",
           "issuerIsTarget": false,
           "identityKind": "entity",
@@ -4106,24 +4087,24 @@
       ],
       "identityChecks": {
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0122/2026012201045_c.pdf": {
-          "version": 5,
+          "version": 6,
           "typeVersion": 2,
           "ruleVersion": 4,
-          "checkedAt": "2026-11-07",
+          "checkedAt": "2026-12-31",
           "result": "named"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0122/2026012201041_c.pdf": {
-          "version": 5,
+          "version": 6,
           "typeVersion": 2,
           "ruleVersion": 4,
-          "checkedAt": "2026-11-07",
+          "checkedAt": "2026-12-31",
           "result": "named"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0122/2026012201033_c.pdf": {
-          "version": 5,
+          "version": 6,
           "typeVersion": 2,
           "ruleVersion": 4,
-          "checkedAt": "2026-11-07",
+          "checkedAt": "2026-12-31",
           "result": "named"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0122/2026012201021_c.pdf": {
@@ -4256,6 +4237,9 @@
           "status": "approved",
           "quote": "（於開曼群島註冊成立的有限公司）（股份代號：01109.HK）建議分拆獲聯交所批准兹提述華潤置地有限公司（「 本公司 」）日期為二零二六年四月二十八日之公告，內容有關建議分拆（「 該公告 」）",
           "typeVersion": 2,
+          "identityReferences": [
+            "2026-04-28"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0518/2026051801187_c.pdf",
           "date": "2026-05-18",
           "title": "建議分拆獲聯交所批准",
@@ -4273,9 +4257,6 @@
           "method": "rule",
           "ruleVersion": 4,
           "accession": "",
-          "identityReferences": [
-            "2026-04-28"
-          ],
           "identitySourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042803126_c.pdf",
           "identitySourceDate": "2026-04-28"
         },
@@ -4384,9 +4365,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2026-05-14",
-          "identityReferences": []
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -4409,7 +4388,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 2.7 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $0.27B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -4461,8 +4440,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "identityReferences": []
+          "accession": ""
         },
         {
           "status": "announced",
@@ -4541,7 +4519,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 1048.3 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $104.83B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -4607,23 +4585,34 @@
           "status": "paused",
           "quote": "經諮詢其建議分拆的顧問，分拆公司於考慮現時市場及監管狀況等多項因素後，決定於現階段不進行建議分拆及建議於美國證券交易所上市",
           "typeVersion": 2,
+          "identityReferences": [
+            "2025-02-12",
+            "2025-12-15",
+            "2025-12-31",
+            "2026-01-13",
+            "2026-02-02",
+            "2026-02-27",
+            "2026-03-10"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0401/2026040104407_c.pdf",
           "date": "2026-04-01",
           "title": "有關建議分拆及建議分派之最新消息",
-          "targetName": "",
+          "targetName": "Leoch Energy Inc",
           "targetTicker": "",
           "targetAliases": [],
           "identityVersion": 6,
-          "identityQuote": "",
+          "identityQuote": "‘‘SpinCo’’ Leoch Energy Inc",
           "issuerIsTarget": false,
-          "identityKind": "",
+          "identityKind": "entity",
           "distributedEntity": false,
           "separatedEntity": false,
-          "identityReason": "not_identified",
+          "identityReason": "dated_reference",
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": ""
+          "accession": "",
+          "identitySourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1212/2025121200388.pdf",
+          "identitySourceDate": "2025-12-15"
         },
         {
           "status": "announced",
@@ -4730,13 +4719,20 @@
           "status": "announced",
           "quote": "理士國際技術有限公司（於開曼群島註冊成立的有限公司）（股份代號：）842有關建議分拆及建議分派之最新消息茲提述本公司日期為二零二五年二月十二日、二零二五年十二月三十一日、二零二六年一月十三日及二零二六年二月二日之公告（「分拆公告」），以及本公司日期為二零二五年十二月十五日之通函（「通函」），內容有關建議分拆及建議分派",
           "typeVersion": 2,
+          "identityReferences": [
+            "2025-02-12",
+            "2025-12-15",
+            "2025-12-31",
+            "2026-01-13",
+            "2026-02-02"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0227/2026022701176_c.pdf",
           "date": "2026-02-27",
           "title": "有關建議分拆及建議分派之最新消息",
           "targetName": "Leoch Energy Inc",
           "targetTicker": "",
           "targetAliases": [],
-          "identityVersion": 5,
+          "identityVersion": 6,
           "identityQuote": "‘‘SpinCo’’ Leoch Energy Inc",
           "issuerIsTarget": false,
           "identityKind": "entity",
@@ -4754,13 +4750,6 @@
           "ruleVersion": 4,
           "accession": "",
           "documentDate": "2026-02-27",
-          "identityReferences": [
-            "2025-02-12",
-            "2025-12-15",
-            "2025-12-31",
-            "2026-01-13",
-            "2026-02-02"
-          ],
           "identitySourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1212/2025121200388.pdf",
           "identitySourceDate": "2025-12-15"
         },
@@ -4768,13 +4757,21 @@
           "status": "announced",
           "quote": "理士國際技術有限公司（於開曼群島註冊成立的有限公司）（股份代號：）842有關建議分拆及建議分派之最新消息茲提述本公司日期為二零二五年二月十二日、二零二五年十二月三十一日、二零二六年一月十三日、二零二六年二月二日及二零二六年二月二十七日之公告（「分拆公告」），以及本公司日期為二零二五年十二月十五日之通函（「通函」），內容有關建議分拆及建議分派",
           "typeVersion": 2,
+          "identityReferences": [
+            "2025-02-12",
+            "2025-12-15",
+            "2025-12-31",
+            "2026-01-13",
+            "2026-02-02",
+            "2026-02-27"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0310/2026031000054_c.pdf",
           "date": "2026-03-10",
           "title": "有關建議分拆及建議分派之最新消息",
           "targetName": "Leoch Energy Inc",
           "targetTicker": "",
           "targetAliases": [],
-          "identityVersion": 5,
+          "identityVersion": 6,
           "identityQuote": "‘‘SpinCo’’ Leoch Energy Inc",
           "issuerIsTarget": false,
           "identityKind": "entity",
@@ -4786,14 +4783,6 @@
           "ruleVersion": 4,
           "accession": "",
           "documentDate": "2026-03-10",
-          "identityReferences": [
-            "2025-02-12",
-            "2025-12-15",
-            "2025-12-31",
-            "2026-01-13",
-            "2026-02-02",
-            "2026-02-27"
-          ],
           "identitySourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1212/2025121200388.pdf",
           "identitySourceDate": "2025-12-15"
         },
@@ -4801,13 +4790,22 @@
           "status": "announced",
           "quote": "理士國際技術有限公司（於開曼群島註冊成立的有限公司）（股份代號：）842有關建議分拆及建議分派之最新消息茲提述本公司日期為二零二五年二月十二日、二零二五年十二月三十一日、二零二六年一月十三日，二零二六年二月二日，二零二六年二月二十七日及二零二六年三月十日之公告（「分拆公告」），以及本公司日期為二零二五年十二月十五日之通函（「通函」），內容有關建議分拆及建議分派",
           "typeVersion": 2,
+          "identityReferences": [
+            "2025-02-12",
+            "2025-12-15",
+            "2025-12-31",
+            "2026-01-13",
+            "2026-02-02",
+            "2026-02-27",
+            "2026-03-10"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033004043_c.pdf",
           "date": "2026-03-30",
           "title": "有關建議分拆及建議分派之最新消息",
           "targetName": "Leoch Energy Inc",
           "targetTicker": "",
           "targetAliases": [],
-          "identityVersion": 5,
+          "identityVersion": 6,
           "identityQuote": "‘‘SpinCo’’ Leoch Energy Inc",
           "issuerIsTarget": false,
           "identityKind": "entity",
@@ -4825,15 +4823,6 @@
           "ruleVersion": 4,
           "accession": "",
           "documentDate": "2026-03-30",
-          "identityReferences": [
-            "2025-02-12",
-            "2025-12-15",
-            "2025-12-31",
-            "2026-01-13",
-            "2026-02-02",
-            "2026-02-27",
-            "2026-03-10"
-          ],
           "identitySourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1212/2025121200388.pdf",
           "identitySourceDate": "2025-12-15"
         },
@@ -4887,24 +4876,24 @@
           "result": "no_name"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0227/2026022701176_c.pdf": {
-          "version": 5,
+          "version": 6,
           "typeVersion": 2,
           "ruleVersion": 4,
-          "checkedAt": "2026-11-07",
+          "checkedAt": "2026-12-31",
           "result": "no_name"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0310/2026031000054_c.pdf": {
-          "version": 5,
+          "version": 6,
           "typeVersion": 2,
           "ruleVersion": 4,
-          "checkedAt": "2026-11-07",
+          "checkedAt": "2026-12-31",
           "result": "no_name"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033004043_c.pdf": {
-          "version": 5,
+          "version": 6,
           "typeVersion": 2,
           "ruleVersion": 4,
-          "checkedAt": "2026-11-07",
+          "checkedAt": "2026-12-31",
           "result": "no_name"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0401/2026040104407_c.pdf": {
@@ -4926,7 +4915,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 1.9 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $0.19B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -4967,6 +4956,10 @@
           "status": "announced",
           "quote": "（於開曼群島註冊成立的有限公司）（股份代號：01530）建議分拆蔓迪國際並於香港聯合交易所有限公司主板獨立上市及以實物分派方式宣派附條件特別股息茲提述本公司日期為二零二五年十一月二十日及二零二六年三月十七日的公告",
           "typeVersion": 2,
+          "identityReferences": [
+            "2025-11-20",
+            "2026-03-17"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033002423_c.pdf",
           "date": "2026-03-30",
           "title": "建議分拆蔓迪國際 並於香港聯合交易所有限公司主板獨立上市 及 以實物分派方式宣派附條件特別股息",
@@ -4989,12 +4982,7 @@
           },
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2026-03-30",
-          "identityReferences": [
-            "2025-11-20",
-            "2026-03-17"
-          ]
+          "accession": ""
         },
         {
           "status": "announced",
@@ -5051,7 +5039,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 62.0 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $6.20B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -5087,6 +5075,9 @@
           "status": "announced",
           "quote": "（於百慕達註冊成立的有限公司）（股份代號：384）自願性公告有關建議分拆上市之最新進展本公告乃本公司作出之自願性公告",
           "typeVersion": 2,
+          "identityReferences": [
+            "2024-02-08"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0320/2026032001769_c.pdf",
           "date": "2026-03-20",
           "title": "自願性公告 - 有關建議分拆上市之最新進展",
@@ -5111,11 +5102,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2026-03-20",
-          "identityReferences": [
-            "2024-02-08"
-          ]
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -5138,7 +5125,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 38.8 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $3.88B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -5190,9 +5177,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2026-02-25",
-          "identityReferences": []
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -5215,7 +5200,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 10.8 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $1.08B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -5279,7 +5264,6 @@
           "method": "rule",
           "ruleVersion": 4,
           "accession": "",
-          "documentDate": "2026-02-13",
           "identityReferences": [
             "2026-02-13"
           ]
@@ -5340,7 +5324,7 @@
           "note": "介紹上市，無發行價"
         }
       ],
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 13.0 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $1.30B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -5425,9 +5409,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2026-01-27",
-          "identityReferences": []
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -5450,7 +5432,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 29.0 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $2.90B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -5623,9 +5605,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2026-01-26",
-          "identityReferences": []
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -5648,7 +5628,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 26.0 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $2.60B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -5684,6 +5664,9 @@
           "status": "announced",
           "quote": "萬科企業股份有限公司（於中華人民共和國註冊成立的股份有限公司）（股份代號：2202）關於撤回建議分拆三個倉儲物流園項目並通過公開募集基礎設施證券投資基金於深圳證券交易所獨立上市的申請並獲准的公告兹提述萬科企業股份有限公司（「本公司」）日期為2024年3月1日的公告，內容有關（其中包括）本公司建議以萬緯物流擁有的部分高標準倉儲物流園開展不動產投資信託基金（「本項目」）申報發行工作，並於2024年3月1日收到中國證監會的申請受理通知書（「首次公告」）",
           "typeVersion": 2,
+          "identityReferences": [
+            "2024-03-01"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0123/2026012301109_c.pdf",
           "date": "2026-01-23",
           "title": "關於撤回建議分拆三個倉儲物流園項目並通過公開募集基礎設施證券投資基金於深圳證券交易所獨立上市的申請並獲准的公告",
@@ -5700,10 +5683,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "identityReferences": [
-            "2024-03-01"
-          ]
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -5767,9 +5747,7 @@
           "title": "建議分拆先聲再明醫藥股份有限公司及在香港聯合交易所有限公司主板獨立上市",
           "targetName": "先聲再明醫藥股份有限公司",
           "targetTicker": "",
-          "targetAliases": [
-            "先聲再明"
-          ],
+          "targetAliases": [],
           "identityVersion": 6,
           "identityQuote": "建議分拆先聲再明醫藥股份有限公司及在香港聯合交易所有限公司主板獨立上市",
           "issuerIsTarget": false,
@@ -5780,9 +5758,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2026-01-09",
-          "identityReferences": []
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -5805,7 +5781,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 39.3 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $3.93B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -5841,6 +5817,9 @@
           "status": "announced",
           "quote": "百度集團股份有限公司（於開曼群島註冊成立以不同投票權控制的有限責任公司）（股份代號：9888（港元櫃台）及89888（人民幣櫃台））建議分拆崑崙芯於香港聯合交易所有限公司主板獨立上市茲提述本公司日期為2025年12月7日的有關評估可能分拆崑崙芯獨立上市的自願性公告",
           "typeVersion": 2,
+          "identityReferences": [
+            "2025-12-07"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0102/2026010200014_c.pdf",
           "date": "2026-01-02",
           "title": "建議分拆崑崙芯於香港聯合交易所有限公司主板獨立上市",
@@ -5864,11 +5843,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2026-01-02",
-          "identityReferences": [
-            "2025-12-07"
-          ]
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -5891,7 +5866,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 382.6 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $38.26B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -6076,7 +6051,7 @@
           "targetName": "中車戚墅堰機車車輛工藝研究所股份有限公司",
           "targetTicker": "",
           "targetAliases": [],
-          "identityVersion": 5,
+          "identityVersion": 6,
           "identityQuote": "海外監管公告 - 中國中車股份有限公司關於分拆所屬子公司中車戚墅堰機車車輛工藝研究所股份有限公司至深圳證券交易所創業板上市的預案",
           "issuerIsTarget": false,
           "identityKind": "entity",
@@ -6099,7 +6074,7 @@
           "targetName": "中车戚墅堰机车车辆工艺研究所股份有限公司",
           "targetTicker": "",
           "targetAliases": [],
-          "identityVersion": 5,
+          "identityVersion": 6,
           "identityQuote": "分拆所属子公司中车戚墅堰机车车辆工艺研究所股份有限公司",
           "issuerIsTarget": false,
           "identityKind": "entity",
@@ -6122,7 +6097,7 @@
           "targetName": "",
           "targetTicker": "",
           "targetAliases": [],
-          "identityVersion": 5,
+          "identityVersion": 6,
           "identityQuote": "",
           "issuerIsTarget": false,
           "identityKind": "",
@@ -6250,17 +6225,17 @@
           "result": "named"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1127/2025112701474_c.pdf": {
-          "version": 5,
+          "version": 6,
           "typeVersion": 2,
           "ruleVersion": 4,
-          "checkedAt": "2026-11-07",
+          "checkedAt": "2026-12-31",
           "result": "named"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1127/2025112701462_c.pdf": {
-          "version": 5,
+          "version": 6,
           "typeVersion": 2,
           "ruleVersion": 4,
-          "checkedAt": "2026-11-07",
+          "checkedAt": "2026-12-31",
           "result": "named"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1228/2025122800065_c.pdf": {
@@ -6278,10 +6253,10 @@
           "result": "no_name"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1127/2025112701456_c.pdf": {
-          "version": 5,
+          "version": 6,
           "typeVersion": 2,
           "ruleVersion": 4,
-          "checkedAt": "2026-11-07",
+          "checkedAt": "2026-12-31",
           "result": "no_name"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1127/2025112701452_c.pdf": {
@@ -6360,6 +6335,9 @@
           "status": "completed",
           "quote": "京東集團股份有限公司（於開曼群島註冊成立以不同投票權控制的有限責任公司）（股份代號：9618（港幣櫃台）及89618（人民幣櫃台））分拆京東工業股份有限公司於香港聯合交易所有限公司主板獨立上市京東工業股份有限公司上市及京東工業股份有限公司股份開始買賣董事會欣然宣佈，於全球發售完成後，京東工業股份有限公司（「京東工業」）於2025年12月11日在香港聯交所主板上市，及京東工業股份於2025年12月11日上午九時正在香港聯交所主板開始買賣",
           "typeVersion": 2,
+          "identityReferences": [
+            "2023-03-30"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1211/2025121101039_c.pdf",
           "date": "2025-12-11",
           "title": "分拆京東工業股份有限公司於香港聯合交易所有限公司主板獨立上市 - 京東工業股份有限公司上市及京東工業股份有限公司股份開始買賣",
@@ -6384,11 +6362,7 @@
           },
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2025-12-11",
-          "identityReferences": [
-            "2023-03-30"
-          ]
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -6427,7 +6401,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 367.5 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $36.75B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -6483,6 +6457,16 @@
           "status": "announced",
           "quote": "海外股東及滬深港通投資者根據上市規則第13.36(2)條，倘上市發行人建議向其股東分派證券，如董事考慮到有關地區的法例或該地有關監管機構或證券交易所的規定後，認為因此有必要或適宜不將有關海外股東包括在內，則可不包括該等股東",
           "typeVersion": 2,
+          "identityReferences": [
+            "2024-12-03",
+            "2025-03-17",
+            "2025-05-23",
+            "2025-06-23",
+            "2025-10-21",
+            "2025-11-07",
+            "2025-11-28",
+            "2025-12-02"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1209/2025120901373_c.pdf",
           "date": "2025-12-09",
           "title": "分拆MAYNILAD WATER SERVICES, INC.及於菲律賓證券交易所獨立上市: 以實物分派方式提供保證的權利",
@@ -6499,7 +6483,8 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": ""
+          "accession": "",
+          "documentDate": "2025-12-09"
         },
         {
           "status": "completed",
@@ -6595,13 +6580,17 @@
           "status": "needs_review",
           "quote": "",
           "typeVersion": 2,
+          "identityReferences": [
+            "2025-05-23",
+            "2025-11-28"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1202/2025120201936_c.pdf",
           "date": "2025-12-02",
           "title": "分拆MAYNILAD WATER SERVICES, INC.及於菲律賓證券交易所獨立上市: 更改有關保證的權利之記錄日期及暫停辦理股份過戶登記手續",
           "targetName": "MAYNILAD WATER SERVICES, INC",
           "targetTicker": "",
           "targetAliases": [],
-          "identityVersion": 5,
+          "identityVersion": 6,
           "identityQuote": "分拆MAYNILAD WATER SERVICES, INC.及於菲律賓證券交易所獨立上市: 更改有關保證的權利之記錄日期及暫停辦理股份過戶登記手續",
           "issuerIsTarget": false,
           "identityKind": "entity",
@@ -6612,11 +6601,7 @@
           "method": "rule",
           "ruleVersion": 4,
           "accession": "",
-          "documentDate": "2025-12-02",
-          "identityReferences": [
-            "2025-05-23",
-            "2025-11-28"
-          ]
+          "documentDate": "2025-12-02"
         }
       ],
       "identityChecks": {
@@ -6642,17 +6627,17 @@
           "result": "named"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1202/2025120201936_c.pdf": {
-          "version": 5,
+          "version": 6,
           "typeVersion": 2,
           "ruleVersion": 4,
-          "checkedAt": "2026-11-07",
+          "checkedAt": "2026-12-31",
           "result": "named"
         },
         "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1209/2025120901373_c.pdf": {
-          "version": 5,
+          "version": 6,
           "typeVersion": 2,
           "ruleVersion": 4,
-          "checkedAt": "2026-11-07",
+          "checkedAt": "2026-12-31",
           "result": "named"
         }
       },
@@ -6667,7 +6652,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 27.7 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $2.77B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -6703,6 +6688,9 @@
           "status": "announced",
           "quote": "硬蛋創新（於開曼群島註冊成立的有限公司）（股份代號：400）建議分拆深圳市科通技術股份有限公司及建議 A 股上市的最新進展茲提述本公司日期為2025年3月27日的公告，內容有關科通技術於中國一間證券交易所進行建議分拆及建議 A 股上市",
           "typeVersion": 2,
+          "identityReferences": [
+            "2025-03-27"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1125/2025112500672_c.pdf",
           "date": "2025-11-25",
           "title": "建議分拆深圳市科通技術股份有限公司及建議A股上市的最新進展",
@@ -6721,11 +6709,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2025-11-25",
-          "identityReferences": [
-            "2025-03-27"
-          ]
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -6748,7 +6732,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 10.7 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $1.07B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -6784,6 +6768,10 @@
           "status": "announced",
           "quote": "中國聯合網絡通信(香港)股份有限公司(在香港註冊成立之有限公司)(股份代碼: 762)建議分拆智網科技獨立上市之進展茲提述中國聯合網絡通信(香港)股份有限公司（「本公司」）日期為2021年8月19日及2023年5月4日的公告（「該公告」），內容有關建議分拆聯通智網科技股份有限公司（「智網科技」）於中國境内證券交易所獨立上市（「建議分拆」）",
           "typeVersion": 2,
+          "identityReferences": [
+            "2021-08-19",
+            "2023-05-04"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1022/2025102200695_c.pdf",
           "date": "2025-10-22",
           "title": "建議分拆智網科技獨立上市之進展",
@@ -6800,12 +6788,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2025-10-22",
-          "identityReferences": [
-            "2021-08-19",
-            "2023-05-04"
-          ]
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -6828,7 +6811,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 244.4 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $24.44B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -6864,6 +6847,9 @@
           "status": "announced",
           "quote": "太古股份有限公司（於香港註冊成立的有限公司）（股份代號：00019及00087）有關建議分拆 THAINAMTHIP CORPORATION PUBLIC COMPANY LIMITED",
           "typeVersion": 2,
+          "identityReferences": [
+            "2025-05-06"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1015/2025101500316_c.pdf",
           "date": "2025-10-15",
           "title": "有關建議分拆THAINAMTHIP CORPORATION PUBLIC COMPANY LIMITED並於泰國證券交易所獨立上市的更新",
@@ -6880,11 +6866,7 @@
           "dates": {},
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2025-10-15",
-          "identityReferences": [
-            "2025-05-06"
-          ]
+          "accession": ""
         }
       ],
       "identityChecks": {
@@ -6907,7 +6889,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 386.4 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $38.64B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -6943,6 +6925,13 @@
           "status": "completed",
           "quote": "四環醫藥控股集團有限公司（於百慕達註冊成立的有限公司）（股份代號：0460）建議分拆及軒竹生物於香港聯合交易所有限公司主板獨立上市之更新資料軒竹生物上市及開始買賣",
           "typeVersion": 2,
+          "identityReferences": [
+            "2024-11-12",
+            "2024-11-25",
+            "2025-09-04",
+            "2025-09-17",
+            "2025-10-06"
+          ],
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1015/2025101500144_c.pdf",
           "date": "2025-10-15",
           "title": "建議分拆及軒竹生物於香港聯合交易所有限公司主板獨立上市之更新資料 - 軒竹生物上市及開始買賣",
@@ -6965,15 +6954,7 @@
           },
           "method": "rule",
           "ruleVersion": 4,
-          "accession": "",
-          "documentDate": "2025-10-15",
-          "identityReferences": [
-            "2024-11-12",
-            "2024-11-25",
-            "2025-09-04",
-            "2025-09-17",
-            "2025-10-06"
-          ]
+          "accession": ""
         },
         {
           "status": "announced",
@@ -7114,7 +7095,7 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "lastUpdated": "2026-12-31T11:34:53Z",
+      "lastUpdated": "2026-12-31T12:08:36Z",
       "greenblattNote": {
         "zh": "母公司参考市值约 10.5 亿美元（快照，非实时）。 待验证：分派比例、子公司债务与现金流、管理层持股及机构持仓变化。市值与股价变化不能单独证明强制卖压或低估。",
         "en": "Parent reference market cap: $1.05B (snapshot, not live). Research checklist: distribution ratio, child debt and cash flow, management ownership, and institutional holdings. Size and price changes alone do not establish forced selling or undervaluation."
@@ -7125,7 +7106,7 @@
   "sourceCollection": {
     "provider": "HKEXnews",
     "method": "keyword_search_and_issuer_filings",
-    "checkedAt": "2026-12-31T11:30:06Z",
+    "checkedAt": "2026-12-31T12:03:40Z",
     "keywords": [
       "分拆",
       "spin-off",
@@ -7237,7 +7218,7 @@
         }
       ],
       "latestDate": "2026-12-28",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 42.5,
       "pricePairs": [],
       "parentPrice": {
@@ -7326,7 +7307,7 @@
         }
       ],
       "latestDate": "2026-12-22",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 18.2,
       "pricePairs": [],
       "parentPrice": {
@@ -7461,7 +7442,7 @@
         }
       ],
       "latestDate": "2026-12-18",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 13.2,
       "pricePairs": [],
       "parentPrice": {
@@ -7511,6 +7492,13 @@
         "status": "completed",
         "quote": "(健倍苗苗保健有限公司（於開曼群島註冊成立的有限公司）（股份代號：2161）)建議分拆保濟元和(TCM)有限公司於聯交所主板獨立上市的最新資料保濟元和股份上市及開始買賣董事會欣然宣佈，於全球發售完成後，保濟元和於二零二六年十二月十六日在聯交所主板上市，保濟元和股份則於二零二六年十二月十六日上午九時正開始在聯交所主板買賣",
         "typeVersion": 2,
+        "identityReferences": [
+          "2026-07-17",
+          "2026-11-23",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-15"
+        ],
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1216/2026121600168_c.pdf",
         "date": "2026-12-16",
         "title": "建議分拆保濟元和(TCM)有限公司於聯交所主板獨立上市的最新資料 保濟元和股份上市及開始買賣",
@@ -7609,7 +7597,7 @@
         }
       ],
       "latestDate": "2026-12-16",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 2.1,
       "pricePairs": [],
       "parentPrice": {
@@ -7665,9 +7653,7 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "documentDate": "2026-11-27",
-        "identityReferences": []
+        "accession": ""
       },
       "dates": {},
       "missing": [
@@ -7694,7 +7680,7 @@
         }
       ],
       "latestDate": "2026-11-27",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 2.3,
       "pricePairs": [],
       "parentPrice": {
@@ -7732,6 +7718,9 @@
         "status": "announced",
         "quote": "建議分拆金融服務業務",
         "typeVersion": 2,
+        "identityReferences": [
+          "2026-11-13"
+        ],
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1119/2026111900806_c.pdf",
         "date": "2026-11-19",
         "title": "有關內部重組；建議分拆金融服務業務；及有關涉及收購及視作出售附屬公司少數股東權益的內部重組的關連交易的補充公告",
@@ -7748,11 +7737,7 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "documentDate": "2026-11-19",
-        "identityReferences": [
-          "2026-11-13"
-        ]
+        "accession": ""
       },
       "dates": {},
       "missing": [
@@ -7787,7 +7772,7 @@
         }
       ],
       "latestDate": "2026-11-19",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 3.0,
       "pricePairs": [],
       "parentPrice": {
@@ -7831,10 +7816,7 @@
         "targetName": "房地產投資信託基金",
         "targetTicker": "",
         "targetAliases": [
-          "申請材料",
-          "建議分拆",
-          "房地產投資信託基金",
-          "基金單位"
+          "申請材料"
         ],
         "identityVersion": 6,
         "identityQuote": "聯合公佈：可能分拆房地產投資信託基金並於上海證券交易所獨立上市",
@@ -7846,9 +7828,7 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "documentDate": "2026-11-17",
-        "identityReferences": []
+        "accession": ""
       },
       "dates": {},
       "missing": [
@@ -7875,7 +7855,7 @@
         }
       ],
       "latestDate": "2026-11-17",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 0.3,
       "pricePairs": [],
       "parentPrice": {
@@ -7966,7 +7946,7 @@
         }
       ],
       "latestDate": "2026-04-27",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 2341.7,
       "pricePairs": [],
       "parentPrice": {
@@ -8027,9 +8007,7 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "documentDate": "2026-11-10",
-        "identityReferences": []
+        "accession": ""
       },
       "dates": {},
       "missing": [
@@ -8064,7 +8042,7 @@
         }
       ],
       "latestDate": "2026-11-10",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 2341.7,
       "pricePairs": [],
       "parentPrice": {
@@ -8151,7 +8129,7 @@
         }
       ],
       "latestDate": "2026-11-09",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 22.9,
       "pricePairs": [],
       "parentPrice": {
@@ -8198,6 +8176,9 @@
         "status": "announced",
         "quote": "新城發展控股有限公司（於開曼群島註冊成立的有限責任公司）（股份代號：1030）須予披露交易有關分拆若干商業物業權益並於上海證券交易所獨立上市的視作出售事項之工作進展茲提述本公司日期為2026年9月4日有關建議分拆兩座零售商場的公告（「商業不動產 REITs 公告」）",
         "typeVersion": 2,
+        "identityReferences": [
+          "2026-09-04"
+        ],
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1103/2026110301605_c.pdf",
         "date": "2026-11-03",
         "title": "須予披露交易 有關分拆若干商業物業權益並於上海證券交易所獨立上市 的視作出售事項之工作進展",
@@ -8215,9 +8196,6 @@
         "method": "rule",
         "ruleVersion": 4,
         "accession": "",
-        "identityReferences": [
-          "2026-09-04"
-        ],
         "identitySourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0309/2026030900004_c.pdf",
         "identitySourceDate": "2026-03-09"
       },
@@ -8262,7 +8240,7 @@
         }
       ],
       "latestDate": "2026-11-03",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 13.0,
       "pricePairs": [],
       "parentPrice": {
@@ -8387,7 +8365,7 @@
         }
       ],
       "latestDate": "2026-12-02",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 7.5,
       "pricePairs": [],
       "parentPrice": {
@@ -8422,14 +8400,14 @@
       "market": "hk",
       "parentTicker": "00968.HK",
       "parentName": "信義光能",
-      "targetName": "國泰海通信義能源新能源封閉式基礎設施證券投資基金",
+      "targetName": "信義能源新能源基金",
       "targetTicker": "",
       "identityVerified": true,
       "identityKind": "instrument",
       "identityEvidence": {
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0927/2026092700034_c.pdf",
         "date": "2026-09-27",
-        "quote": "進行信義能源新能源基金中國上市 … 「信義能源新能源基金」指國泰海通信義能源新能源封閉式基礎設施證券投資基金"
+        "quote": "進行信義能源新能源基金中國上市"
       },
       "identityState": "resolved",
       "status": "announced",
@@ -8437,26 +8415,14 @@
         "status": "announced",
         "quote": "可能分拆及中國上市信義能源新能源基金及基金於中國公開發售的建議架構可能分拆將涉及信義能源新能源基金於深交所的獨立上市",
         "typeVersion": 2,
-        "listingType": {
-          "code": "reit_sz",
-          "exchange_zh": "深交所",
-          "exchange_en": "SZSE",
-          "label_zh": "REIT·深交所",
-          "label_en": "REIT·SZSE",
-          "is_reit": true
-        },
-        "typeQuote": "進行信義能源新能源基金中國上市 … 「信義能源新能源基金」指國泰海通信義能源新能源封閉式基礎設施證券投資基金",
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0927/2026092700034_c.pdf",
         "date": "2026-09-27",
         "title": "聯合自願公告 - 可能分拆及於深圳證券交易所進行信義能源新能源基金中國上市",
-        "targetName": "國泰海通信義能源新能源封閉式基礎設施證券投資基金",
+        "targetName": "信義能源新能源基金",
         "targetTicker": "",
-        "targetAliases": [
-          "信義能源新能源基金",
-          "信義能源新能源基金"
-        ],
+        "targetAliases": [],
         "identityVersion": 6,
-        "identityQuote": "進行信義能源新能源基金中國上市 … 「信義能源新能源基金」指國泰海通信義能源新能源封閉式基礎設施證券投資基金",
+        "identityQuote": "進行信義能源新能源基金中國上市",
         "issuerIsTarget": false,
         "identityKind": "instrument",
         "distributedEntity": false,
@@ -8465,9 +8431,7 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "documentDate": "2026-09-27",
-        "identityReferences": []
+        "accession": ""
       },
       "dates": {},
       "missing": [
@@ -8476,12 +8440,12 @@
         "distributionDate"
       ],
       "type": {
-        "code": "reit_sz",
+        "code": "ipo_a_sz",
         "exchange_zh": "深交所",
         "exchange_en": "SZSE",
-        "label_zh": "REIT·深交所",
-        "label_en": "REIT·SZSE",
-        "is_reit": true
+        "label_zh": "分拆上市·深交所",
+        "label_en": "Spin-off IPO·SZSE",
+        "is_reit": false
       },
       "announcements": [
         {
@@ -8494,7 +8458,7 @@
         }
       ],
       "latestDate": "2026-09-27",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 22.4,
       "pricePairs": [],
       "parentPrice": {
@@ -8505,15 +8469,10 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "typeEvidence": {
-        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0927/2026092700034_c.pdf",
-        "date": "2026-09-27",
-        "quote": "進行信義能源新能源基金中國上市 … 「信義能源新能源基金」指國泰海通信義能源新能源封閉式基礎設施證券投資基金"
-      },
-      "fingerprint": "8591f3aac462d7e87132d3400630928602f5b9ba31f3e2ed326fe6874850bec2",
+      "fingerprint": "8051cfaf2cb1e3af81a44f8ec0fa615582dc4b1bcaa3ebe69f51087a7296b7f4",
       "firstSeenAt": "2026-09-27T17:33:14Z",
-      "changedAt": "2026-12-31T11:35:44Z",
-      "recordUpdatedAt": "2026-12-31T11:35:44Z",
+      "changedAt": "2026-12-31T12:03:40Z",
+      "recordUpdatedAt": "2026-12-31T12:03:40Z",
       "updateKind": "correction"
     },
     {
@@ -8522,14 +8481,14 @@
       "market": "hk",
       "parentTicker": "03868.HK",
       "parentName": "信義能源",
-      "targetName": "國泰海通信義能源新能源封閉式基礎設施證券投資基金",
+      "targetName": "信義能源新能源基金",
       "targetTicker": "",
       "identityVerified": true,
       "identityKind": "instrument",
       "identityEvidence": {
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0927/2026092700032_c.pdf",
         "date": "2026-09-27",
-        "quote": "進行信義能源新能源基金中國上市 … 「信義能源新能源基金」指國泰海通信義能源新能源封閉式基礎設施證券投資基金"
+        "quote": "進行信義能源新能源基金中國上市"
       },
       "identityState": "resolved",
       "status": "announced",
@@ -8537,26 +8496,14 @@
         "status": "announced",
         "quote": "可能分拆及中國上市信義能源新能源基金及基金於中國公開發售的建議架構可能分拆將涉及信義能源新能源基金於深交所的獨立上市",
         "typeVersion": 2,
-        "listingType": {
-          "code": "reit_sz",
-          "exchange_zh": "深交所",
-          "exchange_en": "SZSE",
-          "label_zh": "REIT·深交所",
-          "label_en": "REIT·SZSE",
-          "is_reit": true
-        },
-        "typeQuote": "進行信義能源新能源基金中國上市 … 「信義能源新能源基金」指國泰海通信義能源新能源封閉式基礎設施證券投資基金",
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0927/2026092700032_c.pdf",
         "date": "2026-09-27",
         "title": "聯合自願公告 - 可能分拆及於深圳證券交易所進行信義能源新能源基金中國上市",
-        "targetName": "國泰海通信義能源新能源封閉式基礎設施證券投資基金",
+        "targetName": "信義能源新能源基金",
         "targetTicker": "",
-        "targetAliases": [
-          "信義能源新能源基金",
-          "信義能源新能源基金"
-        ],
+        "targetAliases": [],
         "identityVersion": 6,
-        "identityQuote": "進行信義能源新能源基金中國上市 … 「信義能源新能源基金」指國泰海通信義能源新能源封閉式基礎設施證券投資基金",
+        "identityQuote": "進行信義能源新能源基金中國上市",
         "issuerIsTarget": false,
         "identityKind": "instrument",
         "distributedEntity": false,
@@ -8565,9 +8512,7 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "documentDate": "2026-09-27",
-        "identityReferences": []
+        "accession": ""
       },
       "dates": {},
       "missing": [
@@ -8576,12 +8521,12 @@
         "distributionDate"
       ],
       "type": {
-        "code": "reit_sz",
+        "code": "ipo_a_sz",
         "exchange_zh": "深交所",
         "exchange_en": "SZSE",
-        "label_zh": "REIT·深交所",
-        "label_en": "REIT·SZSE",
-        "is_reit": true
+        "label_zh": "分拆上市·深交所",
+        "label_en": "Spin-off IPO·SZSE",
+        "is_reit": false
       },
       "announcements": [
         {
@@ -8594,7 +8539,7 @@
         }
       ],
       "latestDate": "2026-09-27",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 8.5,
       "pricePairs": [],
       "parentPrice": {
@@ -8605,15 +8550,10 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "typeEvidence": {
-        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0927/2026092700032_c.pdf",
-        "date": "2026-09-27",
-        "quote": "進行信義能源新能源基金中國上市 … 「信義能源新能源基金」指國泰海通信義能源新能源封閉式基礎設施證券投資基金"
-      },
-      "fingerprint": "0c33e2ada38294407b48790e8342cd435c6bb614309937bcf42debba65008baa",
+      "fingerprint": "6a54982f5b111dba39d8f3893b910562269a21a1f27f320f365b3319dfd8cc73",
       "firstSeenAt": "2026-09-27T17:33:14Z",
-      "changedAt": "2026-12-31T11:35:44Z",
-      "recordUpdatedAt": "2026-12-31T11:35:44Z",
+      "changedAt": "2026-12-31T12:03:40Z",
+      "recordUpdatedAt": "2026-12-31T12:03:40Z",
       "updateKind": "correction"
     },
     {
@@ -8641,6 +8581,11 @@
         "status": "approved",
         "quote": "中國證券監督管理委員會於二零二六年九月二十日向長城基金管理有限公司（「長城基金」）出具了《關於准予長城華能燃煤發電封閉式基礎設施證券投資基金註冊的批覆》（證監許可 [2026]2573號），據此，中國證券監督管理委員會准予本次基礎設施公募 REITs 項目的註冊申請",
         "typeVersion": 2,
+        "identityReferences": [
+          "2025-05-29",
+          "2026-04-29",
+          "2026-05-14"
+        ],
         "listingType": {
           "code": "reit_sh",
           "exchange_zh": "上交所",
@@ -8668,13 +8613,7 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "documentDate": "2026-09-22",
-        "identityReferences": [
-          "2025-05-29",
-          "2026-04-29",
-          "2026-05-14"
-        ]
+        "accession": ""
       },
       "dates": {},
       "missing": [
@@ -8709,7 +8648,7 @@
         }
       ],
       "latestDate": "2026-09-21",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 110.1,
       "pricePairs": [],
       "parentPrice": {
@@ -8740,7 +8679,7 @@
       "parentTicker": "00017.HK",
       "parentName": "新世界發展",
       "targetName": "證券投資基金",
-      "targetTicker": "01776.HK",
+      "targetTicker": "",
       "identityVerified": true,
       "identityKind": "instrument",
       "identityEvidence": {
@@ -8749,23 +8688,20 @@
         "quote": "分拆將涉及證券投資基金於"
       },
       "identityState": "resolved",
-      "status": "completed",
+      "status": "announced",
       "evidence": {
-        "status": "completed",
-        "quote": "本集團進行建議分拆的主要商業目的為釋放資產價值及自資產出售收取所得款項總額，而證券投資基金的成功上市是完成建議分拆的先決條件",
+        "status": "announced",
+        "quote": "(於香港註冊成立之有限公司)(股份代號: 0017)有關建議分拆及證券投資基金於上交所獨立上市的可能主要交易及有關證券投資基金認購的可能須予披露交易建議分拆茲提述本公司日期為2026年9月17日之公告，內容有關建議分拆及證券投資基金於上交所獨立上市",
         "typeVersion": 2,
+        "identityReferences": [
+          "2026-09-17"
+        ],
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0921/2026092100138_c.pdf",
         "date": "2026-09-21",
         "title": "有關建議分拆及證券投資基金於上交所獨立上市的可能主要交易及有關證券投資基金認購的可能須予披露交易",
         "targetName": "證券投資基金",
-        "targetTicker": "01776.HK",
-        "targetAliases": [
-          "資產支持專項計劃",
-          "《基金指引》",
-          "證券投資基金",
-          "證券投資基金管理人",
-          "基金份額"
-        ],
+        "targetTicker": "",
+        "targetAliases": [],
         "identityVersion": 6,
         "identityQuote": "分拆將涉及證券投資基金於",
         "issuerIsTarget": false,
@@ -8776,14 +8712,11 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "documentDate": "2026-09-20",
-        "identityReferences": [
-          "2026-09-17"
-        ]
+        "accession": ""
       },
       "dates": {},
       "missing": [
+        "ticker",
         "recordDate",
         "distributionDate"
       ],
@@ -8814,7 +8747,7 @@
         }
       ],
       "latestDate": "2026-09-21",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 18.7,
       "pricePairs": [],
       "parentPrice": {
@@ -8825,10 +8758,10 @@
         "currency": "HKD",
         "updatedAt": "2026-12-31"
       },
-      "fingerprint": "512e9e4f8de71e69a0e9fc97afb182828f2cd0c4538184065e4e97c3fa845e76",
+      "fingerprint": "d03fc6f2e34385b1be0216539c017ba897228d33aaee0c2bd4f16945d46ebb7c",
       "firstSeenAt": "2026-10-10T13:53:18Z",
-      "changedAt": "2026-12-31T11:35:44Z",
-      "recordUpdatedAt": "2026-12-31T11:35:44Z",
+      "changedAt": "2026-12-31T12:03:40Z",
+      "recordUpdatedAt": "2026-12-31T12:03:40Z",
       "updateKind": "correction"
     },
     {
@@ -8854,6 +8787,9 @@
         "status": "approved",
         "quote": "（於香港註冊成立之有限公司）（股份代號：688）建議分拆獲聯交所批准兹提述中國海外發展有限公司（「本公司」）日期為二零二六年九月七日之公告，內容有關建議分拆（「該公告」）",
         "typeVersion": 2,
+        "identityReferences": [
+          "2026-09-07"
+        ],
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0911/2026091101166_c.pdf",
         "date": "2026-09-11",
         "title": "建議分拆獲聯交所批准",
@@ -8871,10 +8807,6 @@
         "method": "rule",
         "ruleVersion": 4,
         "accession": "",
-        "documentDate": "2026-09-11",
-        "identityReferences": [
-          "2026-09-07"
-        ],
         "identitySourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0907/2026090700914_c.pdf",
         "identitySourceDate": "2026-09-07"
       },
@@ -8911,7 +8843,7 @@
         }
       ],
       "latestDate": "2026-09-11",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 169.5,
       "pricePairs": [],
       "parentPrice": {
@@ -8967,9 +8899,7 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "documentDate": "2026-09-04",
-        "identityReferences": []
+        "accession": ""
       },
       "dates": {},
       "missing": [
@@ -8996,7 +8926,7 @@
         }
       ],
       "latestDate": "2026-09-04",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 92.6,
       "pricePairs": [],
       "parentPrice": {
@@ -9050,7 +8980,8 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": ""
+        "accession": "",
+        "identityReferences": []
       },
       "dates": {},
       "missing": [
@@ -9101,7 +9032,7 @@
         }
       ],
       "latestDate": "2026-08-28",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 42.8,
       "pricePairs": [],
       "parentPrice": {
@@ -9209,7 +9140,7 @@
         }
       ],
       "latestDate": "2026-03-30",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 42.8,
       "pricePairs": [],
       "parentPrice": {
@@ -9315,7 +9246,7 @@
         }
       ],
       "latestDate": "2026-06-26",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 42.8,
       "pricePairs": [],
       "parentPrice": {
@@ -9434,7 +9365,7 @@
         }
       ],
       "latestDate": "2026-08-26",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 14.9,
       "pricePairs": [],
       "parentPrice": {
@@ -9488,8 +9419,7 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "identityReferences": []
+        "accession": ""
       },
       "dates": {},
       "missing": [
@@ -9516,7 +9446,7 @@
         }
       ],
       "latestDate": "2026-08-24",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 51.9,
       "pricePairs": [],
       "parentPrice": {
@@ -9549,7 +9479,7 @@
       "identityEvidence": {
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0806/2026080601575_c.pdf",
         "date": "2026-08-06",
-        "quote": "分拆所属子公司江西省江铜铜箔科技股份有限公司"
+        "quote": "担任公司分拆所属子公司江西省江铜铜箔科技股份有限公司（以下简称“江铜铜箔”） … 分拆所属子公司江西省江铜铜箔科技股份有限公司"
       },
       "identityState": "resolved",
       "status": "approved",
@@ -9641,7 +9571,7 @@
         }
       ],
       "latestDate": "2026-08-06",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 138.6,
       "pricePairs": [],
       "parentPrice": {
@@ -9684,6 +9614,11 @@
         "status": "announced",
         "quote": "（在中華人民共和國註冊成立的股份有限公司）（股份代碼：01171）建議分拆物泊科技於香港聯合交易所有限公司主板上市之進展公告茲提述兗礦能源集團股份有限公司（「本公司」，連同其附屬公司，統稱「本集團」）日期為2026年3月27日之內幕消息公告，內容有關建議分拆本公司非全資附屬公司物泊科技股份有限公司（「物泊科技」）的股份並於香港聯合交易所有限公司（「香港聯交所」）主板獨立上市（「建議分拆」）以及本公司日期為2026年6月10日之通函及本公司日期為2026年6月26日之投票結果公告",
         "typeVersion": 2,
+        "identityReferences": [
+          "2026-03-27",
+          "2026-06-10",
+          "2026-06-26"
+        ],
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0630/2026063003934_c.pdf",
         "date": "2026-06-30",
         "title": "建議分拆物泊科技於香港聯合交易所有限公司主板上市之進展公告",
@@ -9700,12 +9635,7 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "identityReferences": [
-          "2026-03-27",
-          "2026-06-10",
-          "2026-06-26"
-        ]
+        "accession": ""
       },
       "dates": {},
       "missing": [
@@ -9748,7 +9678,7 @@
         }
       ],
       "latestDate": "2026-06-30",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 147.1,
       "pricePairs": [],
       "parentPrice": {
@@ -9850,7 +9780,7 @@
         }
       ],
       "latestDate": "2026-02-13",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 147.1,
       "pricePairs": [],
       "parentPrice": {
@@ -9886,7 +9816,7 @@
       "status": "announced",
       "evidence": {
         "status": "announced",
-        "quote": "（於開曼群島註冊成立的有限公司）（股份代號：）3337潛在須予披露交易建議分拆通奧檢測集團股份有限公司並於香港聯合交易所有限公司主板獨立上市背景茲提述本公司日期為2022298月年日及202516月年建議分拆本集團透過通奧檢測集團股份有限公司（日的公告（「該等公告」），內容有關",
+        "quote": "（於開曼群島註冊成立的有限公司）（股份代號：）3337潛在須予披露交易建議分拆通奧檢測集團股份有限公司並於香港聯合交易所有限公司主板獨立上市背景茲提述本公司日期為2022298月年日及202561月年建議分拆本集團透過通奧檢測集團股份有限公司（日的公告（「該等公告」），內容有關",
         "typeVersion": 2,
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0630/2026063003740_c.pdf",
         "date": "2026-06-30",
@@ -9904,8 +9834,7 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "identityReferences": []
+        "accession": ""
       },
       "dates": {},
       "missing": [
@@ -9932,7 +9861,7 @@
         }
       ],
       "latestDate": "2026-06-30",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 2.9,
       "pricePairs": [],
       "parentPrice": {
@@ -9970,6 +9899,18 @@
         "status": "announced",
         "quote": "（根據公司條例在香港註冊成立之有限責任公司）（股份代號：836）華潤新能源控股有限公司建議分拆及A股上市之最新情況本公告乃由華潤電力控股有限公司（「本公司」）之董事會（「董事會」）根據香港聯合交易所有限公司證券上市規則（「上市規則」）第13.09(2)條及香港法例第571章證券及期貨條例第XIVA部之內幕消息條文（定義見上市規則）而作出",
         "typeVersion": 2,
+        "identityReferences": [
+          "2023-03-22",
+          "2023-06-18",
+          "2023-06-21",
+          "2025-03-14",
+          "2026-04-29",
+          "2026-05-06",
+          "2026-05-15",
+          "2026-06-10",
+          "2026-06-18",
+          "2026-06-25"
+        ],
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0630/2026063003120_c.pdf",
         "date": "2026-06-30",
         "title": "華潤新能源控股有限公司建議分拆及A股上市之最新情況",
@@ -10069,7 +10010,7 @@
         }
       ],
       "latestDate": "2026-06-30",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 114.7,
       "pricePairs": [],
       "parentPrice": {
@@ -10210,7 +10151,7 @@
         }
       ],
       "latestDate": "2026-04-30",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 114.7,
       "pricePairs": [],
       "parentPrice": {
@@ -10407,7 +10348,7 @@
         }
       ],
       "latestDate": "2026-06-26",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 57.2,
       "pricePairs": [],
       "parentPrice": {
@@ -10452,6 +10393,9 @@
         "status": "approved",
         "quote": "（於開曼群島註冊成立的有限公司）（股份代號：01109.HK）建議分拆獲聯交所批准兹提述華潤置地有限公司（「 本公司 」）日期為二零二六年四月二十八日之公告，內容有關建議分拆（「 該公告 」）",
         "typeVersion": 2,
+        "identityReferences": [
+          "2026-04-28"
+        ],
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0518/2026051801187_c.pdf",
         "date": "2026-05-18",
         "title": "建議分拆獲聯交所批准",
@@ -10469,9 +10413,6 @@
         "method": "rule",
         "ruleVersion": 4,
         "accession": "",
-        "identityReferences": [
-          "2026-04-28"
-        ],
         "identitySourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042803126_c.pdf",
         "identitySourceDate": "2026-04-28"
       },
@@ -10508,7 +10449,7 @@
         }
       ],
       "latestDate": "2026-05-18",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 293.0,
       "pricePairs": [],
       "parentPrice": {
@@ -10564,9 +10505,7 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "documentDate": "2026-05-14",
-        "identityReferences": []
+        "accession": ""
       },
       "dates": {},
       "missing": [
@@ -10593,7 +10532,7 @@
         }
       ],
       "latestDate": "2026-05-14",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 2.7,
       "pricePairs": [],
       "parentPrice": {
@@ -10704,7 +10643,7 @@
         }
       ],
       "latestDate": "2026-04-07",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 1048.3,
       "pricePairs": [],
       "parentPrice": {
@@ -10868,7 +10807,7 @@
         }
       ],
       "latestDate": "2026-04-01",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 1.9,
       "pricePairs": [],
       "parentPrice": {
@@ -10911,6 +10850,10 @@
         "status": "announced",
         "quote": "（於開曼群島註冊成立的有限公司）（股份代號：01530）建議分拆蔓迪國際並於香港聯合交易所有限公司主板獨立上市及以實物分派方式宣派附條件特別股息茲提述本公司日期為二零二五年十一月二十日及二零二六年三月十七日的公告",
         "typeVersion": 2,
+        "identityReferences": [
+          "2025-11-20",
+          "2026-03-17"
+        ],
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033002423_c.pdf",
         "date": "2026-03-30",
         "title": "建議分拆蔓迪國際 並於香港聯合交易所有限公司主板獨立上市 及 以實物分派方式宣派附條件特別股息",
@@ -10933,12 +10876,7 @@
         },
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "documentDate": "2026-03-30",
-        "identityReferences": [
-          "2025-11-20",
-          "2026-03-17"
-        ]
+        "accession": ""
       },
       "dates": {
         "recordDate": {
@@ -10980,7 +10918,7 @@
         }
       ],
       "latestDate": "2026-03-30",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 62.0,
       "pricePairs": [],
       "parentPrice": {
@@ -11018,6 +10956,9 @@
         "status": "announced",
         "quote": "（於百慕達註冊成立的有限公司）（股份代號：384）自願性公告有關建議分拆上市之最新進展本公告乃本公司作出之自願性公告",
         "typeVersion": 2,
+        "identityReferences": [
+          "2024-02-08"
+        ],
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0320/2026032001769_c.pdf",
         "date": "2026-03-20",
         "title": "自願性公告 - 有關建議分拆上市之最新進展",
@@ -11042,11 +10983,7 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "documentDate": "2026-03-20",
-        "identityReferences": [
-          "2024-02-08"
-        ]
+        "accession": ""
       },
       "dates": {},
       "missing": [
@@ -11073,7 +11010,7 @@
         }
       ],
       "latestDate": "2026-03-20",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 38.8,
       "pricePairs": [],
       "parentPrice": {
@@ -11127,9 +11064,7 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "documentDate": "2026-02-25",
-        "identityReferences": []
+        "accession": ""
       },
       "dates": {},
       "missing": [
@@ -11156,7 +11091,7 @@
         }
       ],
       "latestDate": "2026-02-25",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 10.8,
       "pricePairs": [],
       "parentPrice": {
@@ -11212,9 +11147,7 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "documentDate": "2026-01-27",
-        "identityReferences": []
+        "accession": ""
       },
       "dates": {},
       "missing": [
@@ -11241,7 +11174,7 @@
         }
       ],
       "latestDate": "2026-01-27",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 29.0,
       "pricePairs": [],
       "parentPrice": {
@@ -11340,7 +11273,7 @@
         }
       ],
       "latestDate": "2026-01-27",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 76.7,
       "pricePairs": [],
       "parentPrice": {
@@ -11401,7 +11334,7 @@
         }
       ],
       "latestDate": "2026-01-26",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 26.0,
       "pricePairs": [],
       "parentPrice": {
@@ -11439,6 +11372,9 @@
         "status": "announced",
         "quote": "萬科企業股份有限公司（於中華人民共和國註冊成立的股份有限公司）（股份代號：2202）關於撤回建議分拆三個倉儲物流園項目並通過公開募集基礎設施證券投資基金於深圳證券交易所獨立上市的申請並獲准的公告兹提述萬科企業股份有限公司（「本公司」）日期為2024年3月1日的公告，內容有關（其中包括）本公司建議以萬緯物流擁有的部分高標準倉儲物流園開展不動產投資信託基金（「本項目」）申報發行工作，並於2024年3月1日收到中國證監會的申請受理通知書（「首次公告」）",
         "typeVersion": 2,
+        "identityReferences": [
+          "2024-03-01"
+        ],
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0123/2026012301109_c.pdf",
         "date": "2026-01-23",
         "title": "關於撤回建議分拆三個倉儲物流園項目並通過公開募集基礎設施證券投資基金於深圳證券交易所獨立上市的申請並獲准的公告",
@@ -11455,10 +11391,7 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "identityReferences": [
-          "2024-03-01"
-        ]
+        "accession": ""
       },
       "dates": {},
       "missing": [
@@ -11485,7 +11418,7 @@
         }
       ],
       "latestDate": "2026-01-23",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 33.7,
       "pricePairs": [],
       "parentPrice": {
@@ -11528,9 +11461,7 @@
         "title": "建議分拆先聲再明醫藥股份有限公司及在香港聯合交易所有限公司主板獨立上市",
         "targetName": "先聲再明醫藥股份有限公司",
         "targetTicker": "",
-        "targetAliases": [
-          "先聲再明"
-        ],
+        "targetAliases": [],
         "identityVersion": 6,
         "identityQuote": "建議分拆先聲再明醫藥股份有限公司及在香港聯合交易所有限公司主板獨立上市",
         "issuerIsTarget": false,
@@ -11541,9 +11472,7 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "documentDate": "2026-01-09",
-        "identityReferences": []
+        "accession": ""
       },
       "dates": {},
       "missing": [
@@ -11570,7 +11499,7 @@
         }
       ],
       "latestDate": "2026-01-09",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 39.3,
       "pricePairs": [],
       "parentPrice": {
@@ -11608,6 +11537,9 @@
         "status": "announced",
         "quote": "百度集團股份有限公司（於開曼群島註冊成立以不同投票權控制的有限責任公司）（股份代號：9888（港元櫃台）及89888（人民幣櫃台））建議分拆崑崙芯於香港聯合交易所有限公司主板獨立上市茲提述本公司日期為2025年12月7日的有關評估可能分拆崑崙芯獨立上市的自願性公告",
         "typeVersion": 2,
+        "identityReferences": [
+          "2025-12-07"
+        ],
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0102/2026010200014_c.pdf",
         "date": "2026-01-02",
         "title": "建議分拆崑崙芯於香港聯合交易所有限公司主板獨立上市",
@@ -11631,11 +11563,7 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "documentDate": "2026-01-02",
-        "identityReferences": [
-          "2025-12-07"
-        ]
+        "accession": ""
       },
       "dates": {},
       "missing": [
@@ -11662,7 +11590,7 @@
         }
       ],
       "latestDate": "2026-01-02",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 382.6,
       "pricePairs": [],
       "parentPrice": {
@@ -11828,7 +11756,7 @@
         }
       ],
       "latestDate": "2025-12-28",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 168.6,
       "pricePairs": [],
       "parentPrice": {
@@ -11866,6 +11794,9 @@
         "status": "completed",
         "quote": "京東集團股份有限公司（於開曼群島註冊成立以不同投票權控制的有限責任公司）（股份代號：9618（港幣櫃台）及89618（人民幣櫃台））分拆京東工業股份有限公司於香港聯合交易所有限公司主板獨立上市京東工業股份有限公司上市及京東工業股份有限公司股份開始買賣董事會欣然宣佈，於全球發售完成後，京東工業股份有限公司（「京東工業」）於2025年12月11日在香港聯交所主板上市，及京東工業股份於2025年12月11日上午九時正在香港聯交所主板開始買賣",
         "typeVersion": 2,
+        "identityReferences": [
+          "2023-03-30"
+        ],
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1211/2025121101039_c.pdf",
         "date": "2025-12-11",
         "title": "分拆京東工業股份有限公司於香港聯合交易所有限公司主板獨立上市 - 京東工業股份有限公司上市及京東工業股份有限公司股份開始買賣",
@@ -11890,11 +11821,7 @@
         },
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "documentDate": "2025-12-11",
-        "identityReferences": [
-          "2023-03-30"
-        ]
+        "accession": ""
       },
       "dates": {
         "listingDate": {
@@ -11928,7 +11855,7 @@
         }
       ],
       "latestDate": "2025-12-11",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 367.5,
       "pricePairs": [],
       "parentPrice": {
@@ -12049,7 +11976,7 @@
         }
       ],
       "latestDate": "2025-12-09",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 27.7,
       "pricePairs": [],
       "parentPrice": {
@@ -12087,6 +12014,9 @@
         "status": "announced",
         "quote": "硬蛋創新（於開曼群島註冊成立的有限公司）（股份代號：400）建議分拆深圳市科通技術股份有限公司及建議 A 股上市的最新進展茲提述本公司日期為2025年3月27日的公告，內容有關科通技術於中國一間證券交易所進行建議分拆及建議 A 股上市",
         "typeVersion": 2,
+        "identityReferences": [
+          "2025-03-27"
+        ],
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1125/2025112500672_c.pdf",
         "date": "2025-11-25",
         "title": "建議分拆深圳市科通技術股份有限公司及建議A股上市的最新進展",
@@ -12105,11 +12035,7 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "documentDate": "2025-11-25",
-        "identityReferences": [
-          "2025-03-27"
-        ]
+        "accession": ""
       },
       "dates": {},
       "missing": [
@@ -12136,7 +12062,7 @@
         }
       ],
       "latestDate": "2025-11-25",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 10.7,
       "pricePairs": [],
       "parentPrice": {
@@ -12174,6 +12100,10 @@
         "status": "announced",
         "quote": "中國聯合網絡通信(香港)股份有限公司(在香港註冊成立之有限公司)(股份代碼: 762)建議分拆智網科技獨立上市之進展茲提述中國聯合網絡通信(香港)股份有限公司（「本公司」）日期為2021年8月19日及2023年5月4日的公告（「該公告」），內容有關建議分拆聯通智網科技股份有限公司（「智網科技」）於中國境内證券交易所獨立上市（「建議分拆」）",
         "typeVersion": 2,
+        "identityReferences": [
+          "2021-08-19",
+          "2023-05-04"
+        ],
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1022/2025102200695_c.pdf",
         "date": "2025-10-22",
         "title": "建議分拆智網科技獨立上市之進展",
@@ -12190,12 +12120,7 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "documentDate": "2025-10-22",
-        "identityReferences": [
-          "2021-08-19",
-          "2023-05-04"
-        ]
+        "accession": ""
       },
       "dates": {},
       "missing": [
@@ -12222,7 +12147,7 @@
         }
       ],
       "latestDate": "2025-10-22",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 244.4,
       "pricePairs": [],
       "parentPrice": {
@@ -12260,6 +12185,9 @@
         "status": "announced",
         "quote": "太古股份有限公司（於香港註冊成立的有限公司）（股份代號：00019及00087）有關建議分拆 THAINAMTHIP CORPORATION PUBLIC COMPANY LIMITED",
         "typeVersion": 2,
+        "identityReferences": [
+          "2025-05-06"
+        ],
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1015/2025101500316_c.pdf",
         "date": "2025-10-15",
         "title": "有關建議分拆THAINAMTHIP CORPORATION PUBLIC COMPANY LIMITED並於泰國證券交易所獨立上市的更新",
@@ -12276,11 +12204,7 @@
         "dates": {},
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "documentDate": "2025-10-15",
-        "identityReferences": [
-          "2025-05-06"
-        ]
+        "accession": ""
       },
       "dates": {},
       "missing": [
@@ -12307,7 +12231,7 @@
         }
       ],
       "latestDate": "2025-10-15",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 386.4,
       "pricePairs": [],
       "parentPrice": {
@@ -12345,6 +12269,13 @@
         "status": "completed",
         "quote": "四環醫藥控股集團有限公司（於百慕達註冊成立的有限公司）（股份代號：0460）建議分拆及軒竹生物於香港聯合交易所有限公司主板獨立上市之更新資料軒竹生物上市及開始買賣",
         "typeVersion": 2,
+        "identityReferences": [
+          "2024-11-12",
+          "2024-11-25",
+          "2025-09-04",
+          "2025-09-17",
+          "2025-10-06"
+        ],
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1015/2025101500144_c.pdf",
         "date": "2025-10-15",
         "title": "建議分拆及軒竹生物於香港聯合交易所有限公司主板獨立上市之更新資料 - 軒竹生物上市及開始買賣",
@@ -12367,15 +12298,7 @@
         },
         "method": "rule",
         "ruleVersion": 4,
-        "accession": "",
-        "documentDate": "2025-10-15",
-        "identityReferences": [
-          "2024-11-12",
-          "2024-11-25",
-          "2025-09-04",
-          "2025-09-17",
-          "2025-10-06"
-        ]
+        "accession": ""
       },
       "dates": {
         "recordDate": {
@@ -12436,7 +12359,7 @@
         }
       ],
       "latestDate": "2025-10-15",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": 10.5,
       "pricePairs": [],
       "parentPrice": {
@@ -12546,7 +12469,7 @@
         }
       ],
       "latestDate": "2026-08-27",
-      "sourceUpdatedAt": "2026-12-31T11:30:06Z",
+      "sourceUpdatedAt": "2026-12-31T12:03:40Z",
       "parentMarketCap": null,
       "pricePairs": [],
       "parentPrice": {},
@@ -12570,76 +12493,8 @@
     }
   ],
   "eventsSchemaVersion": 1,
-  "eventsNormalizedAt": "2026-12-31T11:53:06Z",
+  "eventsNormalizedAt": "2026-12-31T12:10:35Z",
   "changes": [
-    {
-      "eventId": "hk:01030:unresolved",
-      "at": "2026-10-04T03:13:37Z",
-      "kind": "new",
-      "parentTicker": "01030.HK",
-      "parentName": "新城發展",
-      "fields": [
-        "status",
-        "targetName",
-        "targetTicker",
-        "dates"
-      ],
-      "before": null,
-      "after": {
-        "status": "announced",
-        "targetName": "",
-        "targetTicker": "",
-        "dates": {}
-      },
-      "fromStatus": null,
-      "toStatus": "announced"
-    },
-    {
-      "eventId": "hk:01109:unattributed",
-      "at": "2026-10-04T03:13:37Z",
-      "kind": "new",
-      "parentTicker": "01109.HK",
-      "parentName": "華潤置地",
-      "fields": [
-        "status",
-        "targetName",
-        "targetTicker",
-        "dates"
-      ],
-      "before": null,
-      "after": {
-        "status": "approved",
-        "targetName": "",
-        "targetTicker": "",
-        "dates": {}
-      },
-      "fromStatus": null,
-      "toStatus": "approved"
-    },
-    {
-      "eventId": "hk:01109:unresolved",
-      "at": "2026-10-04T03:13:37Z",
-      "kind": "updated",
-      "parentTicker": "01109.HK",
-      "parentName": "華潤置地",
-      "fields": [
-        "status"
-      ],
-      "before": {
-        "status": "approved",
-        "targetName": "兩個購物商場，分別位於中國江蘇省南通市及山東省臨沂市",
-        "targetTicker": "",
-        "dates": {}
-      },
-      "after": {
-        "status": "announced",
-        "targetName": "兩個購物商場，分別位於中國江蘇省南通市及山東省臨沂市",
-        "targetTicker": "",
-        "dates": {}
-      },
-      "fromStatus": "approved",
-      "toStatus": "announced"
-    },
     {
       "eventId": "hk:01030:unresolved",
       "at": "2026-10-04T17:20:22Z",
@@ -26196,6 +26051,158 @@
       },
       "fromStatus": "announced",
       "toStatus": "paused"
+    },
+    {
+      "eventId": "hk:00968:unresolved",
+      "at": "2026-12-31T12:03:40Z",
+      "kind": "updated",
+      "updateKind": "correction",
+      "addedSources": [],
+      "sourceDates": [],
+      "parentTicker": "00968.HK",
+      "parentName": "信義光能",
+      "fields": [
+        "targetName",
+        "type"
+      ],
+      "before": {
+        "status": "announced",
+        "targetName": "國泰海通信義能源新能源封閉式基礎設施證券投資基金",
+        "targetTicker": "",
+        "type": {
+          "code": "reit_sz",
+          "exchange_zh": "深交所",
+          "exchange_en": "SZSE",
+          "label_zh": "REIT·深交所",
+          "label_en": "REIT·SZSE",
+          "is_reit": true
+        },
+        "dates": {},
+        "sources": [
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0927/2026092700034_c.pdf"
+        ]
+      },
+      "after": {
+        "status": "announced",
+        "targetName": "信義能源新能源基金",
+        "targetTicker": "",
+        "type": {
+          "code": "ipo_a_sz",
+          "exchange_zh": "深交所",
+          "exchange_en": "SZSE",
+          "label_zh": "分拆上市·深交所",
+          "label_en": "Spin-off IPO·SZSE",
+          "is_reit": false
+        },
+        "dates": {},
+        "sources": [
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0927/2026092700034_c.pdf"
+        ]
+      },
+      "fromStatus": "announced",
+      "toStatus": "announced"
+    },
+    {
+      "eventId": "hk:03868:unresolved",
+      "at": "2026-12-31T12:03:40Z",
+      "kind": "updated",
+      "updateKind": "correction",
+      "addedSources": [],
+      "sourceDates": [],
+      "parentTicker": "03868.HK",
+      "parentName": "信義能源",
+      "fields": [
+        "targetName",
+        "type"
+      ],
+      "before": {
+        "status": "announced",
+        "targetName": "國泰海通信義能源新能源封閉式基礎設施證券投資基金",
+        "targetTicker": "",
+        "type": {
+          "code": "reit_sz",
+          "exchange_zh": "深交所",
+          "exchange_en": "SZSE",
+          "label_zh": "REIT·深交所",
+          "label_en": "REIT·SZSE",
+          "is_reit": true
+        },
+        "dates": {},
+        "sources": [
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0927/2026092700032_c.pdf"
+        ]
+      },
+      "after": {
+        "status": "announced",
+        "targetName": "信義能源新能源基金",
+        "targetTicker": "",
+        "type": {
+          "code": "ipo_a_sz",
+          "exchange_zh": "深交所",
+          "exchange_en": "SZSE",
+          "label_zh": "分拆上市·深交所",
+          "label_en": "Spin-off IPO·SZSE",
+          "is_reit": false
+        },
+        "dates": {},
+        "sources": [
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0927/2026092700032_c.pdf"
+        ]
+      },
+      "fromStatus": "announced",
+      "toStatus": "announced"
+    },
+    {
+      "eventId": "hk:00017:fb0edb845715",
+      "at": "2026-12-31T12:03:40Z",
+      "kind": "updated",
+      "updateKind": "correction",
+      "addedSources": [],
+      "sourceDates": [],
+      "parentTicker": "00017.HK",
+      "parentName": "新世界發展",
+      "fields": [
+        "status",
+        "targetTicker"
+      ],
+      "before": {
+        "status": "completed",
+        "targetName": "證券投資基金",
+        "targetTicker": "01776.HK",
+        "type": {
+          "code": "ipo_a_sh",
+          "exchange_zh": "上交所",
+          "exchange_en": "SSE",
+          "label_zh": "分拆上市·上交所",
+          "label_en": "Spin-off IPO·SSE",
+          "is_reit": false
+        },
+        "dates": {},
+        "sources": [
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0917/2026091701554_c.pdf",
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0921/2026092100138_c.pdf"
+        ]
+      },
+      "after": {
+        "status": "announced",
+        "targetName": "證券投資基金",
+        "targetTicker": "",
+        "type": {
+          "code": "ipo_a_sh",
+          "exchange_zh": "上交所",
+          "exchange_en": "SSE",
+          "label_zh": "分拆上市·上交所",
+          "label_en": "Spin-off IPO·SSE",
+          "is_reit": false
+        },
+        "dates": {},
+        "sources": [
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0917/2026091701554_c.pdf",
+          "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0921/2026092100138_c.pdf"
+        ]
+      },
+      "fromStatus": "completed",
+      "toStatus": "announced"
     }
   ],
   "trackingStartedAt": "2026-09-16T02:58:58Z"
