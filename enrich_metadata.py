@@ -683,8 +683,13 @@ def _build_value_screen():
         for tk,q in pr.get('quotes',{}).items():
             if valid_quote(q) and not q.get('stale') and time.time()-q['t']<=7*86400 and q.get('currency','USD')=='USD':
                 if q['t']>best_quotes.get(tk,{}).get('t',0):best_quotes[tk]=q
+    report_quarters=[dr.get('current',{}).get('quarter','') for _,dr,_ in sources]
+    report_quarters=[q for q in report_quarters if isinstance(q,str) and re.fullmatch(r'\d{4} Q[1-4]',q)]
+    latest_quarter=max(report_quarters,key=_q2n,default=None)
     for inv,dr,pr in sources:
         cur=dr.get('current',{});total=cur.get('totalValue',0);merged={}
+        report_quarter=cur.get('quarter')
+        stale_disclosure=bool(latest_quarter and isinstance(report_quarter,str) and re.fullmatch(r'\d{4} Q[1-4]',report_quarter) and _q2n(report_quarter)<_q2n(latest_quarter))
         for old in _confirmed_screen_exits(dr,retired):veto(old)
         # Also use a resolved CUSIP if another manager's ticker has not been
         # mapped. Compare per security first, rather than netting different classes.
@@ -711,7 +716,15 @@ def _build_value_screen():
             weight_known=(not cur.get('valueQuality') and all(type(x) in (int,float) and math.isfinite(x) for x in (value,total)) and total>0 and 0<=value<=total)
             weight_gate=bool(weight_known and value*100>=total)
             weight_priority=bool(weight_known and value*100>=2*total)
-            entry={'id':inv['id'],'name':inv['name'],'nameEn':inv['nameEn'],'weight':round(value/total*100,2) if weight_known else None,'weightGatePass':weight_gate,'weightPriorityPass':weight_priority,'chg':chg,'reportQuarter':cur.get('quarter'),'shares':shares,'previousShares':prev if comparable else None,'shareChangePct':round((shares-prev)/prev*100,3) if comparable and prev else None,'buy':round(buy,2) if buy else None,'buyQuarter':rc.get('quarter'),'referenceKind':rc.get('kind','buying_reference'),'referenceSource':rc.get('source'),'atAvg':(cost.get('allTime') or {}).get('avg'),'costFirst':(cost.get('allTime') or {}).get('first'),'costLast':(cost.get('allTime') or {}).get('last'),'buyQuarters':(cost.get('allTime') or {}).get('buy_quarters'),'sourceFiling':cur.get('sourceFiling'),'mos':round(mos,1) if mos is not None else None,'qualifies':mos is not None and mos>=10}
+            # At current reported valuation, price the net newly disclosed shares;
+            # this is a weight estimate, not purchase cost or transaction cash flow.
+            estimated_increase=None;significant_increase=False
+            if comparable and type(shares) in (int,float) and math.isfinite(shares) and shares>0:
+                if shares==prev:estimated_increase=0
+                elif shares>prev and weight_known:
+                    estimated_increase=(value/total*100)*((shares-prev)/shares)
+                    significant_increase=bool(200*value*(shares-prev)>=total*shares)
+            entry={'id':inv['id'],'name':inv['name'],'nameEn':inv['nameEn'],'weight':round(value/total*100,2) if weight_known else None,'weightGatePass':weight_gate,'weightPriorityPass':weight_priority,'estimatedIncreaseWeightPct':estimated_increase,'significantIncrease':significant_increase,'olderDisclosure':stale_disclosure,'chg':chg,'reportQuarter':report_quarter,'shares':shares,'previousShares':prev if comparable else None,'shareChangePct':round((shares-prev)/prev*100,3) if comparable and prev else None,'buy':round(buy,2) if buy else None,'buyQuarter':rc.get('quarter'),'referenceKind':rc.get('kind','buying_reference'),'referenceSource':rc.get('source'),'atAvg':(cost.get('allTime') or {}).get('avg'),'costFirst':(cost.get('allTime') or {}).get('first'),'costLast':(cost.get('allTime') or {}).get('last'),'buyQuarters':(cost.get('allTime') or {}).get('buy_quarters'),'sourceFiling':cur.get('sourceFiling'),'mos':round(mos,1) if mos is not None else None,'qualifies':mos is not None and mos>=10}
             all_holders.setdefault(tk,[]).append((entry,h))
             if not entry['qualifies']:
                 nearby.setdefault(tk,[]).append({'investor':inv['name'],'investorEn':inv['nameEn'],**entry})
@@ -724,26 +737,29 @@ def _build_value_screen():
         if not any(e['weightGatePass'] for e in qualified):
             excluded_weight+=1;nearby.pop(tk,None);continue
         priority=any(e['weightPriorityPass'] for e in qualified)
+        strong_signal=any(e['significantIncrease'] for e in qualified)
+        estimates=[e['estimatedIncreaseWeightPct'] for e in qualified if e['estimatedIncreaseWeightPct'] is not None]
+        max_increase=max(estimates,default=None)
         reference=min(qualified,key=lambda e:e['buy']);h=next(h for e,h in holders if e['id']==reference['id']);q=best_quotes[tk]
-        candidates.append({'ticker':tk,'name':h['name'],'cnName':h.get('cnName') or h['name'],'sector':h.get('sector',''),'currency':'USD','mos':round((reference['buy']-q['c'])/reference['buy']*100,1),'price':round(q['c'],2),'priceAsOf':datetime.fromtimestamp(q['t'],timezone.utc).isoformat(),'priceSource':q.get('sourceURL'),'buy':reference['buy'],'atAvg':reference['atAvg'],'referenceInvestorId':reference['id'],'referenceInvestor':reference['name'],'referenceInvestorEn':reference['nameEn'],'referenceQuarter':reference['buyQuarter'],'referenceSource':reference['referenceSource'],'referenceKind':reference['referenceKind'],'investors':qualified,'otherHolders':[e for e,h in holders if not e['qualifies']],'totalHolders':len(holders),'priority':priority})
+        candidates.append({'ticker':tk,'name':h['name'],'cnName':h.get('cnName') or h['name'],'sector':h.get('sector',''),'currency':'USD','mos':round((reference['buy']-q['c'])/reference['buy']*100,1),'price':round(q['c'],2),'priceAsOf':datetime.fromtimestamp(q['t'],timezone.utc).isoformat(),'priceSource':q.get('sourceURL'),'buy':reference['buy'],'atAvg':reference['atAvg'],'referenceInvestorId':reference['id'],'referenceInvestor':reference['name'],'referenceInvestorEn':reference['nameEn'],'referenceQuarter':reference['buyQuarter'],'referenceSource':reference['referenceSource'],'referenceKind':reference['referenceKind'],'investors':qualified,'otherHolders':[e for e,h in holders if not e['qualifies']],'totalHolders':len(holders),'priority':priority,'strongSignal':strong_signal,'maxEstimatedIncreaseWeightPct':max_increase})
     # Qualifying holders first, then the gap to their lowest reference.
     candidates.sort(key=lambda c:(-len(c['investors']),-c['mos'],c['ticker']))
-    return {'generatedAt':datetime.now(timezone.utc).isoformat(),'schemaVersion':2,'ranking':'qualifying_holders_then_cost_gap','rule':'exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct','excludedReductionCount':excluded,'excludedWeightCount':excluded_weight,'priorityCount':sum(c['priority'] for c in candidates),'candidates':candidates,'nearMissMap':nearby}
+    return {'generatedAt':datetime.now(timezone.utc).isoformat(),'schemaVersion':2,'ranking':'qualifying_holders_then_cost_gap','rule':'exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct_signal_v1','excludedReductionCount':excluded,'excludedWeightCount':excluded_weight,'priorityCount':sum(c['priority'] for c in candidates),'strongSignalCount':sum(c['strongSignal'] for c in candidates),'latestDisclosureQuarter':latest_quarter,'candidates':candidates,'nearMissMap':nearby}
 
 
 def _build_homework_prompt():
     """Generate notes from exactly the candidates and source prices on screen."""
     screen=_build_value_screen();candidates={};notes=[]
     for c in screen['candidates']:
-        holders=[{'investor':h['name'],'investorEn':h['nameEn'],'chg':h['chg'],'weight':h['weight'] or 0,'weightGatePass':h['weightGatePass'],'weightPriorityPass':h['weightPriorityPass'],'reportQuarter':h['reportQuarter'],'buy':h['buy'],'buyQuarter':h['buyQuarter'],'shareChangePct':h['shareChangePct'],'hold_quarters':0,'hold_years':0} for h in c['investors']]
+        holders=[{'investor':h['name'],'investorEn':h['nameEn'],'chg':h['chg'],'weight':h['weight'] or 0,'weightGatePass':h['weightGatePass'],'weightPriorityPass':h['weightPriorityPass'],'estimatedIncreaseWeightPct':h['estimatedIncreaseWeightPct'],'significantIncrease':h['significantIncrease'],'olderDisclosure':h['olderDisclosure'],'reportQuarter':h['reportQuarter'],'buy':h['buy'],'buyQuarter':h['buyQuarter'],'shareChangePct':h['shareChangePct'],'hold_quarters':0,'hold_years':0} for h in c['investors']]
         v={**c,'holders':holders};candidates[c['ticker']]=v
         adding=sum(h['chg'] in ('new','added') for h in holders);reducing=sum(h['chg']=='trimmed' for h in holders)
         verdict=f"达标持有人中，{adding} 位新增或增持，{reducing} 位减持。最低参考来自{c['referenceInvestor']}，对应 {c.get('referenceQuarter') or '未注明季度'}。"
         verdict_en=f"Among qualifying holders, {adding} show entries or additions and {reducing} reductions. The lowest reference is from {c['referenceInvestorEn']}, for {c.get('referenceQuarter') or 'an undated quarter'}."
-        notes.append({'ticker':c['ticker'],'name':c['cnName'],'sector':c['sector'],'mos':c['mos'],'mosTier':_mos_tier(c['mos']),'buy':c['buy'],'price':c['price'],'holders':holders,'holderCount':len(holders),'priority':c['priority'],'holderText':'；'.join(h['investor']+' '+h['reportQuarter'] for h in holders),'nearMiss':screen['nearMissMap'].get(c['ticker'],[]),'verdict':verdict,'verdictEn':verdict_en})
+        notes.append({'ticker':c['ticker'],'name':c['cnName'],'sector':c['sector'],'mos':c['mos'],'mosTier':_mos_tier(c['mos']),'buy':c['buy'],'price':c['price'],'holders':holders,'holderCount':len(holders),'priority':c['priority'],'strongSignal':c['strongSignal'],'maxEstimatedIncreaseWeightPct':c['maxEstimatedIncreaseWeightPct'],'holderText':'；'.join(h['investor']+' '+h['reportQuarter'] for h in holders),'nearMiss':screen['nearMissMap'].get(c['ticker'],[]),'verdict':verdict,'verdictEn':verdict_en})
     material=[{'ticker':c['ticker'],'gap':c['mos'],'referenceInvestor':c['referenceInvestor'],'referenceQuarter':c['referenceQuarter'],'holders':c['investors']} for c in screen['candidates']]
     signal_hash=hashlib.sha256(json.dumps(material,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
-    prompt='概括下面候选的实际数字和披露方向。候选已排除任何追踪投资人可比季度确认减持或清仓的股票，且至少一位价差达标者的原始申报持仓占比达到1%；其中至少一位达到2%标为重点。未知不可比不等于确认持平。不推断交易动机或未来收益。参考价是历史价格估算，不是企业估值。只使用提供的事实。\n'+json.dumps(material,ensure_ascii=False)
+    prompt='概括下面候选的实际数字和披露方向。候选已排除任何追踪投资人可比季度确认减持或清仓的股票，且至少一位价差达标者的原始申报持仓占比达到1%；其中至少一位达到2%标为重点。新增仓位估算等于本期原始申报持仓占比×（本期股数−上期可比股数）÷本期股数，达到0.5%标为明显增持；新建仓等于本期持仓占比、持平为0、不可比为未知。该数并非实际成交金额或实际历史仓位变化。单独标明较旧报告期。未知不可比不等于确认持平。不推断交易动机或未来收益。参考价是历史价格估算，不是企业估值。只使用提供的事实。\n'+json.dumps(material,ensure_ascii=False)
     return prompt,notes,candidates,signal_hash
 
 

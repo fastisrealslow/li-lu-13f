@@ -148,10 +148,10 @@ test('reporting scope changes break chart lines and never produce a cross-scope 
 });
 test('an older empty value response cannot replace a newer language result', async () => {
   const a=app();let release;let requests=0;
-  a.context.fetch=()=>++requests===1?new Promise(resolve=>release=resolve):Promise.resolve({ok:true,json:async()=>({rule:"exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct",candidates:[]})});
+  a.context.fetch=()=>++requests===1?new Promise(resolve=>release=resolve):Promise.resolve({ok:true,json:async()=>({rule:"exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct_signal_v1",candidates:[]})});
   const older=a.run("lang='zh';renderHomework()");
   await a.run("lang='en';renderHomework()");
-  release({ok:true,json:async()=>({rule:"exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct",candidates:[]})});await older;
+  release({ok:true,json:async()=>({rule:"exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct_signal_v1",candidates:[]})});await older;
   assert.match(a.el('homeworkContent').innerHTML,/No candidates/);
   assert.ok(!a.el('homeworkContent').innerHTML.includes('暂无'));
 });
@@ -161,9 +161,9 @@ test('a value cache hit cancels older requests and caches never cross languages'
   const older=a.run("lang='zh';renderHomework()");
   a.run("_homeworkCache='newer cached result';_homeworkCachedAt=Date.now();_homeworkCachedLanguage='zh'");
   await a.run('renderHomework()');
-  release({ok:true,json:async()=>({rule:"exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct",candidates:[]})});await older;
+  release({ok:true,json:async()=>({rule:"exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct_signal_v1",candidates:[]})});await older;
   assert.equal(a.el('homeworkContent').innerHTML,'newer cached result');
-  a.context.fetch=async()=>({ok:true,json:async()=>({rule:"exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct",candidates:[]})});
+  a.context.fetch=async()=>({ok:true,json:async()=>({rule:"exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct_signal_v1",candidates:[]})});
   await a.run("lang='en';renderHomework()");
   assert.match(a.el('homeworkContent').innerHTML,/No candidates/);
 });

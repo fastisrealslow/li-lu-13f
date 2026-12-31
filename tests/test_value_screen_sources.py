@@ -44,7 +44,7 @@ class ValueScreenSources(unittest.TestCase):
             add('f',[{**rows[6],'shares':4,'prevShares':10}],False,False,meta={'reportingTransition':{'fromQuarter':'2026 Q3','comparisonScopeChanged':True}})
             with patch.object(e,'load_investors',return_value=people): 
                 screen=e._build_value_screen();_,notes,_,_=e._build_homework_prompt()
-            self.assertEqual(screen['rule'],'exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct')
+            self.assertEqual(screen['rule'],'exclude_any_confirmed_reduction_or_exit_min_qualified_weight_1pct_signal_v1')
             self.assertEqual(screen['excludedReductionCount'],4)
             self.assertEqual({c['ticker'] for c in screen['candidates']},{'UNKNOWN','OPTS','GAP','SCOPE','KEEP'})
             self.assertEqual({n['ticker'] for n in notes},{'UNKNOWN','OPTS','GAP','SCOPE','KEEP'})
@@ -76,4 +76,30 @@ class ValueScreenSources(unittest.TestCase):
             self.assertEqual(next(n for n in notes if n['ticker']=='AT2')['priority'],True)
             self.assertEqual(c['AT1']['investors'][0]['chg'],'hold') # no new add required
             self.assertEqual(c['AT1']['referenceInvestorId'],'a') # prior reference unchanged
+    def test_estimated_addition_uses_unrounded_filed_weight_and_dynamic_disclosure_quarter(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);people=[]
+            def add(manager,quarter,prior,items):
+                data=root/(manager+'.json');prices=root/(manager+'-prices.json')
+                rows=[{'ticker':t,'name':t,'cusip':str(i).zfill(9),'shares':n,'prevShares':p,'value':v,'shareType':'SH'} for i,(t,n,p,v) in enumerate(items,1)]
+                data.write_text(json.dumps({'meta':{},'current':{'quarter':quarter,'prevQuarter':prior,'totalValue':100000,'holdings':rows}}))
+                prices.write_text(json.dumps({'quotes':{t:{'c':80,'t':time.time()-30,'currency':'USD'} for t,*_ in items},'costBasis':{t:{'recent':{'buy':120,'quarter':'2026 Q1'}} for t,*_ in items}}))
+                people.append({'id':manager,'name':manager,'nameEn':manager,'dataFile':str(data),'pricesFile':str(prices),'inValueScreen':True,'source13F':True})
+            add('a','2026 Q4','2026 Q3',[('NEW',10,0,1500),('ADD',100,70,2000),('EDGE',1000,501,1000),('HOLD',10,10,2000),('UNKNOWN',10,None,1200)])
+            add('b','2026 Q3','2026 Q2',[('OLDER',10,5,1200)])
+            with patch.object(e,'load_investors',return_value=people):
+                screen=e._build_value_screen();_,notes,_,_=e._build_homework_prompt()
+            rows={c['ticker']:c for c in screen['candidates']}
+            self.assertEqual(set(rows),{'NEW','ADD','EDGE','HOLD','UNKNOWN','OLDER'})
+            self.assertEqual(screen['latestDisclosureQuarter'],'2026 Q4')
+            self.assertEqual(screen['strongSignalCount'],3)
+            for name,value in [('NEW',1.5),('ADD',.6),('EDGE',.499),('HOLD',0),('OLDER',.6)]:
+                self.assertAlmostEqual(rows[name]['investors'][0]['estimatedIncreaseWeightPct'],value)
+                self.assertAlmostEqual(rows[name]['maxEstimatedIncreaseWeightPct'],value)
+            self.assertIsNone(rows['UNKNOWN']['investors'][0]['estimatedIncreaseWeightPct'])
+            self.assertIsNone(rows['UNKNOWN']['maxEstimatedIncreaseWeightPct'])
+            self.assertFalse(rows['EDGE']['strongSignal']);self.assertFalse(rows['HOLD']['strongSignal'])
+            self.assertTrue(rows['NEW']['strongSignal']);self.assertTrue(rows['ADD']['strongSignal'])
+            self.assertTrue(rows['OLDER']['investors'][0]['olderDisclosure']);self.assertFalse(rows['ADD']['investors'][0]['olderDisclosure'])
+            self.assertEqual(next(n for n in notes if n['ticker']=='OLDER')['strongSignal'],True)
 if __name__=='__main__':unittest.main()
