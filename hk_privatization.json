@@ -1,15 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T17:38:00+08:00",
+  "updatedAt": "2026-12-31T18:19:01.344541+08:00",
   "sourceStatus": {
     "sfc": "ok",
     "hkex": "partial",
-    "offersChecked": 127,
-    "documentsFound": 96,
     "warnings": [
-      "Initial verified sample; full routine scan pending."
+      "Monthly keyword and targeted issuer searches; not exhaustive. One delisting title search returned an inconsistent result count."
     ],
-    "lookbackStart": "2025-12-31"
+    "lookbackStart": "2025-01-01",
+    "historyLookbackStart": "2025-12-31",
+    "offersChecked": 127,
+    "documentsFound": 565
   },
   "events": [
     {
@@ -25,17 +26,29 @@
         "value": 7.0,
         "currency": "HKD",
         "excerpt": "Cash Alternative: cash of HK$7.00 for every Scheme Share",
+        "cashAlternative": true,
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121700089.pdf",
         "date": "2026-12-17",
-        "cashAlternative": true
+        "firstAnnouncedDate": "2026-12-17"
       },
       "documents": [
         {
           "code": "06929",
           "date": "2026-12-17",
-          "title": "Official cash consideration / scheme filing",
+          "title": "JOINT ANNOUNCEMENT (1) PRE-CONDITIONAL PROPOSAL FOR THE DELISTING OF ORBUSNEICH MEDICAL GROUP HOLDINGS LIMITED BY HALO BIDCO LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT (2) OPTION OFFER AND AWARD PROPOSAL TO CANCEL ALL OUTSTANDING SHARE OPTIONS AND SHARE AWARDS (3) PROPOSED WITHDRAWAL OF LISTING (4) SPECIAL DEALS AND (5) RESUMPTION OF TRADING",
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121700089.pdf",
-          "verification": "official_document_review"
+          "sourceIssuerCode": "06929",
+          "sha256": "c7343df67009647a4ef2ce4ff37b932c7be483a108407ed31bca506b1ea05cf1",
+          "status": "announced",
+          "terms": {
+            "value": 7.0,
+            "currency": "HKD",
+            "excerpt": "Cash Alternative: cash of HK$7.00 for every Scheme Share",
+            "cashAlternative": true
+          },
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
         }
       ],
       "quote": {
@@ -59,6 +72,72 @@
       "statusUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121700089.pdf"
     },
     {
+      "code": "08481",
+      "name": "Shenglong Splendecor International Limited",
+      "offeror": "Shenglong Splendecor International Limited",
+      "start": "2026-12-15",
+      "closed": null,
+      "id": "HK:08481:2026-12-15",
+      "status": "announced",
+      "documents": [
+        {
+          "code": "08481",
+          "date": "2026-12-15",
+          "title": "Proposed share buy-back of Shenglong Splendecor International Limited by way of a scheme of arrangement and proposed withdrawal of listing",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1215/2026121501299.pdf",
+          "sha256": "ada73ad3bf82702463b2d6feddf5d8f0b3c29902b5234466333c834b233849af",
+          "status": "announced",
+          "terms": {
+            "value": 0.5,
+            "currency": "HKD",
+            "excerpt": "HK$0.50 in cash for each Scheme Share",
+            "cashAlternative": false,
+            "adjustment": false
+          },
+          "payment": null,
+          "vote": {
+            "excerpt": "not less than 75% of the votes attaching to the Disinterested Shares cast by the Disinterested / not more than 10% of the votes attaching to all of the Disinterested"
+          },
+          "ownerStake": null
+        }
+      ],
+      "quote": {
+        "price": 0.445,
+        "currency": "HKD",
+        "time": 1798690080,
+        "source": "sina_hk",
+        "url": "https://finance.sina.com.cn/stock/hkstock/quotes/08481.html"
+      },
+      "quoteHistory": [
+        {
+          "price": 0.445,
+          "currency": "HKD",
+          "time": 1798690080,
+          "source": "sina_hk",
+          "url": "https://finance.sina.com.cn/stock/hkstock/quotes/08481.html"
+        }
+      ],
+      "terms": {
+        "value": 0.5,
+        "currency": "HKD",
+        "excerpt": "HK$0.50 in cash for each Scheme Share",
+        "cashAlternative": false,
+        "adjustment": false,
+        "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1215/2026121501299.pdf",
+        "date": "2026-12-15",
+        "firstAnnouncedDate": "2026-12-15"
+      },
+      "vote": {
+        "excerpt": "not less than 75% of the votes attaching to the Disinterested Shares cast by the Disinterested / not more than 10% of the votes attaching to all of the Disinterested",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1215/2026121501299.pdf",
+        "sourceDate": "2026-12-15"
+      },
+      "listedCurrent": true,
+      "zhName": "盛龙锦秀国际",
+      "statusDate": "2026-12-15",
+      "statusUrl": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1215/2026121501299.pdf"
+    },
+    {
       "code": "00807",
       "zhName": "上实环境",
       "name": "SIIC Environment Holdings Ltd.",
@@ -70,18 +149,31 @@
       "terms": {
         "value": 2.0,
         "currency": "HKD",
-        "excerpt": "Cash Consideration of HK$2.000 for the transfer of each Scheme Share",
+        "excerpt": "Cash Consideration of HK$2.000 (equivalent to S$0.3318 based on the Exchange Rate), as consideration for the transfer of each Scheme Share",
+        "cashAlternative": false,
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123100015.pdf",
         "date": "2026-12-31",
-        "cashAlternative": false
+        "firstAnnouncedDate": "2026-12-31"
       },
       "documents": [
         {
           "code": "00807",
           "date": "2026-12-31",
-          "title": "Official cash consideration / scheme filing",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSED PRIVATISATION OF SIIC ENV BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 210 OF THE COMPANIES ACT 1967 OF SINGAPORE (2) IRREVOCABLE UNDERTAKINGS (3) PROPOSED WITHDRAWAL OF LISTING OF SHARES OF SIIC ENV FROM THE HK EXCHANGE AND PROPOSED DELISTING OF SIIC ENV FROM THE SG EXCHANGE (4) DISCLOSEABLE TRANSACTION FOR SIHL IN RELATION TO THE PROPOSED PRIVATISATION OF SIIC ENV",
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123100015.pdf",
-          "verification": "official_document_review"
+          "sha256": "2b988f045c63b3f26d1a26a92206e179216b985720d9f49feae6b1a8aba3da37",
+          "status": "announced",
+          "terms": {
+            "value": 2.0,
+            "currency": "HKD",
+            "excerpt": "Cash Consideration of HK$2.000 (equivalent to S$0.3318 based on the Exchange Rate), as consideration for the transfer of each Scheme Share",
+            "cashAlternative": false
+          },
+          "payment": null,
+          "vote": {
+            "excerpt": "at least 75% of the votes attaching to the HK Code Disinterested Scheme Shares held by the HK Code Disinterested / not more than 10% of the votes attaching to all the HK Code Disinterested Scheme Shares held by the HK Code Disinterested"
+          },
+          "ownerStake": null
         }
       ],
       "quote": {
@@ -102,7 +194,12 @@
       ],
       "id": "HK:00807:2026-11-30",
       "statusDate": "2026-12-31",
-      "statusUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123100015.pdf"
+      "statusUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123100015.pdf",
+      "vote": {
+        "excerpt": "at least 75% of the votes attaching to the HK Code Disinterested Scheme Shares held by the HK Code Disinterested / not more than 10% of the votes attaching to all the HK Code Disinterested Scheme Shares held by the HK Code Disinterested",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123100015.pdf",
+        "sourceDate": "2026-12-31"
+      }
     },
     {
       "code": "01521",
@@ -119,22 +216,74 @@
         "excerpt": "Cancellation Price of HK$2.370 per Scheme Share, paid in cash",
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1109/2026110900893.pdf",
         "date": "2026-11-09",
-        "cashAlternative": false
+        "cashAlternative": false,
+        "firstAnnouncedDate": "2026-11-09"
       },
       "documents": [
         {
           "code": "01521",
           "date": "2026-12-28",
-          "title": "Fulfilment of all pre-conditions",
+          "title": "JOINT ANNOUNCEMENT FULFILMENT OF ALL OF THE PRE-CONDITIONS OF THE PRE-CONDITIONAL PROPOSAL FOR THE PRIVATIZATION OF FRONTAGE HOLDINGS CORPORATION BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT",
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122800654.pdf",
-          "verification": "official_document_review"
+          "sourceIssuerCode": "01521",
+          "sha256": "a79159e6942330112033d8a9cd03f2aa5b51859ae65116de9c79363a99803145",
+          "status": "preconditions_met",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "01521",
+          "date": "2026-12-04",
+          "title": "JOINT ANNOUNCEMENT FULFILMENT OF A PRE-CONDITION OF THE PRE-CONDITIONAL PROPOSAL FOR THE PRIVATIZATION OF FRONTAGE HOLDINGS CORPORATION BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401858.pdf",
+          "sourceIssuerCode": "01521",
+          "sha256": "c409050170b8dd5ee910e167b5090daa73b1cb04d5d69ff3c6782e25f9efe923",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "01521",
+          "date": "2026-11-30",
+          "title": "JOINT ANNOUNCEMENT DELAY IN DESPATCH OF SCHEME DOCUMENT IN RELATION TO (1) PRE-CONDITIONAL PROPOSAL FOR THE PRIVATIZATION OF FRONTAGE HOLDINGS CORPORATION BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT; AND (2) PROPOSED WITHDRAWAL OF LISTING OF FRONTAGE HOLDINGS CORPORATION",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113002156.pdf",
+          "sourceIssuerCode": "01521",
+          "sha256": "660463210dedf9c0993a39ed6f4b4afc8dfdb8cd660b4362e970e548260b60e6",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "01521",
+          "date": "2026-11-25",
+          "title": "JOINT ANNOUNCEMENT CLARIFICATION ANNOUNCEMENT IN RELATION TO THE JOINT ANNOUNCEMENT DATED NOVEMBER 9, 2026 IN RESPECT OF, AMONG OTHER THINGS, THE PRE-CONDITIONAL PROPOSAL FOR THE PRIVATIZATION OF FRONTAGE HOLDINGS CORPORATION BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112501641.pdf",
+          "sourceIssuerCode": "01521",
+          "sha256": "58a3ed1419bbcbd4d4e6727146cb02914334f72142e9e9cb4fc24c1fe350a2a9",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
         },
         {
           "code": "01521",
           "date": "2026-11-09",
-          "title": "Official cash consideration / scheme filing",
+          "title": "JOINT ANNOUNCEMENT (1) PRE-CONDITIONAL PROPOSAL FOR THE PRIVATIZATION OF FRONTAGE HOLDINGS CORPORATION BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT (2) PROPOSED WITHDRAWAL OF LISTING OF FRONTAGE HOLDINGS CORPORATION (3) ESTABLISHMENT OF THE INDEPENDENT BOARD COMMITTEE AND APPOINTMENT OF THE INDEPENDENT FINANCIAL ADVISER (4) IRREVOCABLE UNDERTAKINGS (5) RESUMPTION OF TRADING IN THE SHARES",
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1109/2026110900893.pdf",
-          "verification": "official_document_review"
+          "sourceIssuerCode": "01521",
+          "sha256": "f8b69e417b6e5b3f6343a0f761d15e034dc37e110a4a8e3e6a20913c529ed6a1",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
         }
       ],
       "quote": {
@@ -169,25 +318,71 @@
       "terms": {
         "value": 0.208,
         "currency": "HKD",
-        "excerpt": "Cancellation Price of HK$0.208 in cash for each Scheme Share",
+        "excerpt": "HK$0.208 in cash for each Scheme Share",
+        "cashAlternative": false,
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0929/2026092902197.pdf",
         "date": "2026-09-29",
-        "cashAlternative": false
+        "firstAnnouncedDate": "2026-09-29"
       },
       "documents": [
         {
           "code": "00848",
           "date": "2026-12-21",
-          "title": "Monthly update on proposed privatisation",
+          "title": "JOINT ANNOUNCEMENT MONTHLY UPDATE RELATING TO THE PROPOSAL FOR THE PRIVATISATION OF MAOYE INTERNATIONAL HOLDINGS LIMITED BY W.F GROUP LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT OF THE CAYMAN ISLANDS",
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100469.pdf",
-          "verification": "official_document_review"
+          "sourceIssuerCode": "00848",
+          "sha256": "31e444424581b424f4f15cae290b8eded02b65b8f4bf586cfe8f980798ad1a4e",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00848",
+          "date": "2026-11-20",
+          "title": "JOINT ANNOUNCEMENT MONTHLY UPDATE RELATING TO THE PROPOSAL FOR THE PRIVATISATION OF MAOYE INTERNATIONAL HOLDINGS LIMITED BY W.F GROUP LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT OF THE CAYMAN ISLANDS",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1120/2026112001717.pdf",
+          "sourceIssuerCode": "00848",
+          "sha256": "1ffe7f6ada662358638579d63d5638e15b98d675ec0373cc7b9109483e2f6a7b",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00848",
+          "date": "2026-10-20",
+          "title": "JOINT ANNOUNCEMENT - DELAY IN DESPATCH OF THE SCHEME DOCUMENT RELATING TO THE PROPOSAL FOR THE PRIVATISATION OF MAOYE INTERNATIONAL HOLDINGS LIMITED BY W.F GROUP LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT OF THE CAYMAN ISLANDS",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1020/2026102001543.pdf",
+          "sourceIssuerCode": "00848",
+          "sha256": "3a109fdaa3ea661b334c5867c215630935c1cc16b53cbaa145f5b6e6a0d363ad",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
         },
         {
           "code": "00848",
           "date": "2026-09-29",
-          "title": "Official cash consideration / scheme filing",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL FOR THE PRIVATISATION OF MAOYE INTERNATIONAL HOLDINGS LIMITED BY W.F GROUP LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT OF THE CAYMAN ISLANDS; (2) PROPOSED WITHDRAWAL OF LISTING (3) SPECIAL DEAL RELATING TO THE ROLLOVER ARRANGEMENT; AND (4) RESUMPTION OF TRADING",
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0929/2026092902197.pdf",
-          "verification": "official_document_review"
+          "sourceIssuerCode": "00848",
+          "sha256": "9e6aa30ff0d2b963f0dab0b6cee76c8628075ed5171c64d2eab7dccc24848f3c",
+          "status": "announced",
+          "terms": {
+            "value": 0.208,
+            "currency": "HKD",
+            "excerpt": "HK$0.208 in cash for each Scheme Share",
+            "cashAlternative": false
+          },
+          "payment": null,
+          "vote": {
+            "excerpt": "at least 75% of the votes attaching to the Scheme Shares held by the Disinterested Scheme Shareholders that are cast either in person or by proxy at the Court Meeting and the number of votes cast by Disinterested / not more than 10% of the votes attaching to all Scheme Shares held by the Disinterested"
+          },
+          "ownerStake": null
         }
       ],
       "quote": {
@@ -214,6 +409,241 @@
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0929/2026092902197.pdf",
         "sourceDate": "2026-09-29",
         "excerpt": "Offeror concert parties held 82.69% of issued shares at announcement date"
+      },
+      "vote": {
+        "excerpt": "at least 75% of the votes attaching to the Scheme Shares held by the Disinterested Scheme Shareholders that are cast either in person or by proxy at the Court Meeting and the number of votes cast by Disinterested / not more than 10% of the votes attaching to all Scheme Shares held by the Disinterested",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0929/2026092902197.pdf",
+        "sourceDate": "2026-09-29"
+      }
+    },
+    {
+      "code": "01086",
+      "zhName": "好孩子国际",
+      "name": "Goodbaby International Holdings Limited",
+      "offeror": "Crystal Aurora International Ltd.",
+      "start": "2026-09-27",
+      "closed": "2026-12-22",
+      "status": "failed",
+      "listedCurrent": false,
+      "terms": {
+        "value": 1.5,
+        "currency": "HKD",
+        "excerpt": "Cancellation Price of HK$1.50 per Scheme Share",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001916.pdf",
+        "date": "2026-11-30",
+        "cashAlternative": false,
+        "firstAnnouncedDate": "2026-09-27"
+      },
+      "documents": [
+        {
+          "code": "01086",
+          "date": "2026-12-22",
+          "title": "JOINT ANNOUNCEMENT PROPOSAL FOR THE PRIVATISATION OF GOODBABY INTERNATIONAL HOLDINGS LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT OF THE CAYMAN ISLANDS PROPOSED WITHDRAWAL OF LISTING SPECIAL DEAL IN RELATION TO THE ROLLOVER ARRANGEMENT RESULTS OF THE COURT MEETING AND THE EGM AND LAPSE OF THE PROPOSAL, THE SCHEME AND THE SHARE OPTION OFFER",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1222/2026122200848.pdf",
+          "sourceIssuerCode": "01086",
+          "sha256": "6e6dc0baa37f8a43fc4b75c44c256a583310e311a00f219bdd87c0ec4d5d5556",
+          "status": "failed",
+          "terms": null,
+          "payment": null,
+          "vote": {
+            "excerpt": "at least 75% of the votes attaching to the Scheme Shares held by the Independent / not more than 10% of the votes attaching to all Scheme Shares held by all the Independent"
+          },
+          "ownerStake": null
+        },
+        {
+          "code": "01086",
+          "date": "2026-11-30",
+          "title": "Official cash consideration / scheme filing",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001916.pdf",
+          "verification": "official_document_review"
+        },
+        {
+          "code": "01086",
+          "date": "2026-11-16",
+          "title": "JOINT ANNOUNCEMENT MONTHLY UPDATE ON (1) PROPOSAL FOR THE PRIVATISATION OF GOODBABY INTERNATIONAL HOLDINGS LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT OF THE CAYMAN ISLANDS AND (2) PROPOSED WITHDRAWAL OF LISTING",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1116/2026111600896.pdf",
+          "sourceIssuerCode": "01086",
+          "sha256": "9b7f599b5d4a6027cc92bd5b0a4b5b0d4b832b2ee34eb69b3ddf210a3d0a3478",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "01086",
+          "date": "2026-09-27",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL FOR THE PRIVATISATION OF GOODBABY INTERNATIONAL HOLDINGS LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT OF THE CAYMAN ISLANDS (2) PROPOSED WITHDRAWAL OF LISTING (3) SPECIAL DEAL IN RELATION TO THE ROLLOVER ARRANGEMENT AND (4) ESTABLISHMENT OF INDEPENDENT BOARD COMMITTEE AND APPOINTMENT OF INDEPENDENT FINANCIAL ADVISER",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0927/2026092700021.pdf",
+          "sourceIssuerCode": "01086",
+          "sha256": "8e0a0c78016b146bbb60f46d0cf49feff8c6c1e786c4548b80e5e70709c70583",
+          "status": "announced",
+          "terms": {
+            "value": 1.5,
+            "currency": "HKD",
+            "excerpt": "HK$1.50 in cash for each Scheme Share",
+            "cashAlternative": false
+          },
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        }
+      ],
+      "quote": null,
+      "quoteHistory": [],
+      "id": "HK:01086:2026-09-27",
+      "statusDate": "2026-12-22",
+      "statusUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1222/2026122200848.pdf",
+      "vote": {
+        "excerpt": "at least 75% of the votes attaching to the Scheme Shares held by the Independent / not more than 10% of the votes attaching to all Scheme Shares held by all the Independent",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1222/2026122200848.pdf",
+        "sourceDate": "2026-12-22"
+      }
+    },
+    {
+      "code": "00626",
+      "zhName": "大众金融控股",
+      "name": "Public Financial Holdings Limited",
+      "offeror": "Public Bank Berhad",
+      "start": "2026-09-08",
+      "closed": "2026-12-07",
+      "status": "completed",
+      "listedCurrent": false,
+      "terms": {
+        "value": 2.5,
+        "currency": "HKD",
+        "excerpt": "Cancellation Price of HK$2.50 in cash",
+        "cashAlternative": false,
+        "adjustment": false,
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000263.pdf",
+        "date": "2026-10-30",
+        "firstAnnouncedDate": "2026-09-08"
+      },
+      "documents": [
+        {
+          "code": "00626",
+          "date": "2026-12-08",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL FOR THE PRIVATISATION OF PUBLIC FINANCIAL HOLDINGS LIMITED BY PUBLIC BANK BERHAD BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT 1981 OF BERMUDA (AS AMENDED FROM TIME TO TIME); (2) EFFECTIVE DATE OF THE SCHEME; (3) WITHDRAWAL OF LISTING OF SHARES OF PUBLIC FINANCIAL HOLDINGS LIMITED; AND (4) PAYMENT OF THE CANCELLATION PRICE",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1208/2026120800117.pdf",
+          "offereeName": "Public Financial Holdings Limited",
+          "sourceIssuerCode": "00626",
+          "sha256": "e1e935554bd990bfb389f70f1a913ae73649143346153c20d63a1f2a76bd38bc",
+          "status": "completed",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00626",
+          "date": "2026-12-07",
+          "title": "JOINT ANNOUNCEMENT (1) CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF PUBLIC FINANCIAL HOLDINGS LIMITED BY PUBLIC BANK BERHAD BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT 1981 OF BERMUDA (AS AMENDED FROM TIME TO TIME); (2) SANCTION OF THE SCHEME BY THE COURT; (3) EXPECTED EFFECTIVE DATE OF THE SCHEME; AND (4) PROPOSED WITHDRAWAL OF LISTING OF SHARES OF PUBLIC FINANCIAL HOLDINGS LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1207/2026120700208.pdf",
+          "offereeName": "Public Financial Holdings Limited",
+          "sourceIssuerCode": "00626",
+          "sha256": "b7339148e7dec0a74937b9112d713c6a0ec2757a9e5f7c6b9067cf4f68119892",
+          "status": "court_sanctioned",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00626",
+          "date": "2026-11-23",
+          "title": "JOINT ANNOUNCEMENT (1) CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF PUBLIC FINANCIAL HOLDINGS LIMITED BY PUBLIC BANK BERHAD BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT 1981 OF BERMUDA (AS AMENDED FROM TIME TO TIME); (2) PROPOSED WITHDRAWAL OF LISTING OF SHARES OF PUBLIC FINANCIAL HOLDINGS LIMITED; (3) RESULTS OF THE COURT MEETING AND THE SGM; AND (4) CLOSURE OF REGISTER OF MEMBERS",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1123/2026112301142.pdf",
+          "offereeName": "Public Financial Holdings Limited",
+          "sourceIssuerCode": "00626",
+          "sha256": "061ab4ffc5d0245c5701b3e76930e51d2ad573a1d6d6840415c3aea102c4ea20",
+          "status": "vote_passed",
+          "terms": null,
+          "payment": null,
+          "vote": {
+            "excerpt": "at least 75% of the votes attaching to the Scheme Shares held by Disinterested / not more than 10% of the votes attaching to all the Scheme Shares held by all the Disinterested"
+          },
+          "ownerStake": null
+        },
+        {
+          "code": "00626",
+          "date": "2026-10-30",
+          "title": "JOINT ANNOUNCEMENT (1) CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF PUBLIC FINANCIAL HOLDINGS LIMITED BY PUBLIC BANK BERHAD BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT 1981 OF BERMUDA (AS AMENDED FROM TIME TO TIME); AND (2) PROPOSED WITHDRAWAL OF LISTING OF SHARES OF PUBLIC FINANCIAL HOLDINGS LIMITED - DESPATCH OF THE SCHEME DOCUMENT",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000281.pdf",
+          "offereeName": "Public Financial Holdings Limited",
+          "sourceIssuerCode": "00626",
+          "sha256": "29d813b7fbff157b68f04ad0ccbce0a69b89879cdc91824c598311e264cdbce9",
+          "status": "scheme_document",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00626",
+          "date": "2026-10-30",
+          "title": "SCHEME DOCUMENT - (1) CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF PUBLIC FINANCIAL HOLDINGS LIMITED BY PUBLIC BANK BERHAD BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT 1981 OF BERMUDA (AS AMENDED FROM TIME TO TIME); AND (2) PROPOSED WITHDRAWAL OF LISTING OF SHARES OF PUBLIC FINANCIAL HOLDINGS LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000263.pdf",
+          "offereeName": "Public Financial Holdings Limited",
+          "sourceIssuerCode": "00626",
+          "sha256": "2bd4aef76b38daa0d597e8dd1981af2116dab4626010b42a4cd3512a8976a154",
+          "status": "scheme_document",
+          "terms": {
+            "value": 2.5,
+            "currency": "HKD",
+            "excerpt": "Cancellation Price of HK$2.50 in cash",
+            "cashAlternative": false,
+            "adjustment": false
+          },
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00626",
+          "date": "2026-09-29",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSED PRIVATISATION OF PUBLIC FINANCIAL HOLDINGS LIMITED BY PUBLIC BANK BERHAD BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT 1981 OF BERMUDA (AS AMENDED FROM TIME TO TIME); AND (2) PROPOSED WITHDRAWAL OF LISTING OF SHARES OF PUBLIC FINANCIAL HOLDINGS LIMITED - EXTENSION OF TIME FOR DESPATCH OF THE SCHEME DOCUMENT",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0929/2026092900612.pdf",
+          "offereeName": "Public Financial Holdings Limited",
+          "sourceIssuerCode": "00626",
+          "sha256": "550dff48e1ff88c7bd1c279e6044457eed1b732c7b78af836006b22332b935f0",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00626",
+          "date": "2026-09-08",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSED PRIVATISATION OF PUBLIC FINANCIAL HOLDINGS LIMITED BY PUBLIC BANK BERHAD BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT 1981 OF BERMUDA (AS AMENDED FROM TIME TO TIME); (2) PROPOSED WITHDRAWAL OF LISTING OF SHARES OF PUBLIC FINANCIAL HOLDINGS LIMITED; AND (3) RESUMPTION OF TRADING IN THE SHARES",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0908/2026090800612.pdf",
+          "offereeName": "Public Financial Holdings Limited",
+          "sourceIssuerCode": "00626",
+          "sha256": "0ed6ce0d34f24b9d260bb62dcb7875b550e4b3bcfd7b3e735bf113a2e808e7bf",
+          "status": "announced",
+          "terms": {
+            "value": 2.5,
+            "currency": "HKD",
+            "excerpt": "Cancellation Price of HK$2.50 per Scheme Share",
+            "cashAlternative": false,
+            "adjustment": false
+          },
+          "payment": null,
+          "vote": {
+            "excerpt": "at least 75% of the votes attaching to the Scheme Shares held by Disinterested / not more than 10% of the votes attaching to all the Scheme Shares held by all the Disinterested"
+          },
+          "ownerStake": null
+        }
+      ],
+      "quote": null,
+      "quoteHistory": [],
+      "id": "HK:00626:2026-09-08",
+      "statusDate": "2026-12-08",
+      "statusUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1208/2026120800117.pdf",
+      "vote": {
+        "excerpt": "at least 75% of the votes attaching to the Scheme Shares held by Disinterested / not more than 10% of the votes attaching to all the Scheme Shares held by all the Disinterested",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1123/2026112301142.pdf",
+        "sourceDate": "2026-11-23"
       }
     },
     {
@@ -231,15 +661,43 @@
         "excerpt": "Cancellation price HK$3.00 for every Scheme Share, payable in cash",
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1106/2026110600055.pdf",
         "date": "2026-11-06",
-        "cashAlternative": false
+        "cashAlternative": false,
+        "firstAnnouncedDate": "2026-08-07"
       },
       "documents": [
         {
           "code": "01788",
           "date": "2026-11-30",
-          "title": "Court meeting and EGM results; indicative payment date",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL FOR THE PRIVATISATION OF GUOTAI JUNAN INTERNATIONAL HOLDINGS LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 673 OF THE COMPANIES ORDINANCE AND (2) PROPOSED WITHDRAWAL OF LISTING OF THE SHARES OF GUOTAI JUNAN INTERNATIONAL HOLDINGS LIMITED RESULTS OF THE COURT MEETING AND THE EGM",
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001303.pdf",
-          "verification": "official_document_review"
+          "sourceIssuerCode": "01788",
+          "sha256": "1ea65f4e3a80c7c03daf82d75e7c87ad3a7ef5c203cdf7e55b3e8999b1ee8f73",
+          "status": "vote_passed",
+          "terms": null,
+          "payment": {
+            "date": "2027-02-11",
+            "excerpt": "Latest date for (1) despatch of cheques for the payment of the Cancellation Price to Scheme Shareholders (other than HKSCC Nominees) and payment of the Cancellation Price to HKSCC Nominees by electronic bank transfer; and (2) the Option Offer Price to the Share Option Holders who have accepted the Share Option Offer (Note 5) . . . . . . . . . . . . . . . . . . . . . . . .on or before Thursday, February 11, 2027"
+          },
+          "vote": {
+            "excerpt": "at least 75% of the votes attaching to the Takeovers Code Disinterested / not more than 10% of the votes attaching to all the Takeovers Code Disinterested"
+          },
+          "ownerStake": null
+        },
+        {
+          "code": "01788",
+          "date": "2026-11-06",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL FOR THE PRIVATISATION OF GUOTAI JUNAN INTERNATIONAL HOLDINGS LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 673 OF THE COMPANIES ORDINANCE AND (2) PROPOSED WITHDRAWAL OF LISTING OF THE SHARES OF GUOTAI JUNAN INTERNATIONAL HOLDINGS LIMITED DESPATCH OF THE SCHEME DOCUMENT AND OPTION OFFER LETTER",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1106/2026110600075.pdf",
+          "sourceIssuerCode": "01788",
+          "sha256": "15f98f5b3a7dfd790c6a41fa3f572c125d7743c4bb482613fbd9e5b511cb52bc",
+          "status": "scheme_document",
+          "terms": null,
+          "payment": {
+            "date": "2027-02-11",
+            "excerpt": "Latest date for (1) despatch of cheques for the payment of the Cancellation Price to Scheme Shareholders (other than HKSCC Nominees) and payment of the Cancellation Price to HKSCC Nominees by electronic bank transfer; and (2) the Option Offer Price to the Share Option Holders who have accepted the Share Option Offer (Note 8) . . . . . . . . . . . . . . . . . . . . . . . . . . . .on or before Thursday, February 11, 2027"
+          },
+          "vote": null,
+          "ownerStake": null
         },
         {
           "code": "01788",
@@ -247,6 +705,78 @@
           "title": "Official cash consideration / scheme filing",
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1106/2026110600055.pdf",
           "verification": "official_document_review"
+        },
+        {
+          "code": "01788",
+          "date": "2026-10-30",
+          "title": "JOINT ANNOUNCEMENT FULFILMENT OF THE PRE-CONDITION IN RELATION TO (1) PRE-CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF GUOTAI JUNAN INTERNATIONAL HOLDINGS LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 673 OF THE COMPANIES ORDINANCE AND (2) PROPOSED WITHDRAWAL OF LISTING OF THE SHARES OF GUOTAI JUNAN INTERNATIONAL HOLDINGS LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103002451.pdf",
+          "sourceIssuerCode": "01788",
+          "sha256": "efec11b028b7556dc06f26eec639de50c8dd717e6f62aa3d2bc5fad767ce8f9c",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "01788",
+          "date": "2026-10-16",
+          "title": "JOINT ANNOUNCEMENT UPDATE ON PROGRESS ON THE FULFILMENT OF THE PRE-CONDITION IN RELATION TO (1) PRE-CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF GUOTAI JUNAN INTERNATIONAL HOLDINGS LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 673 OF THE COMPANIES ORDINANCE AND (2) PROPOSED WITHDRAWAL OF LISTING OF THE SHARES OF GUOTAI JUNAN INTERNATIONAL HOLDINGS LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1016/2026101601350.pdf",
+          "sourceIssuerCode": "01788",
+          "sha256": "dc404c6a08e373e5ac2e22afda838d724b8e98e850760ae07574153cb26028e9",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "01788",
+          "date": "2026-09-28",
+          "title": "JOINT ANNOUNCEMENT MONTHLY UPDATE IN RELATION TO (1) PRE-CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF GUOTAI JUNAN INTERNATIONAL HOLDINGS LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 673 OF THE COMPANIES ORDINANCE AND (2) PROPOSED WITHDRAWAL OF LISTING OF THE SHARES OF GUOTAI JUNAN INTERNATIONAL HOLDINGS LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0928/2026092801767.pdf",
+          "sourceIssuerCode": "01788",
+          "sha256": "f2193af18231e956179bace7dce581977a8411a8cc264eab00b9c13b7a9509d1",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "01788",
+          "date": "2026-08-28",
+          "title": "JOINT ANNOUNCEMENT (1) PRE-CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF GUOTAI JUNAN INTERNATIONAL HOLDINGS LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 673 OF THE COMPANIES ORDINANCE AND (2) PROPOSED WITHDRAWAL OF LISTING OF THE SHARES OF GUOTAI JUNAN INTERNATIONAL HOLDINGS LIMITED UPDATE ON TIMELINE FOR DESPATCH OF SCHEME DOCUMENT",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082802100.pdf",
+          "sourceIssuerCode": "01788",
+          "sha256": "cc0b5413fdbd009e4cf9614d84567923f82ef81e9532f687d63609703ea0e29c",
+          "status": "scheme_document",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "01788",
+          "date": "2026-08-07",
+          "title": "JOINT ANNOUNCEMENT (1) PRE-CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF GUOTAI JUNAN INTERNATIONAL HOLDINGS LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 673 OF THE COMPANIES ORDINANCE (2) PROPOSED WITHDRAWAL OF LISTING OF THE SHARES OF GUOTAI JUNAN INTERNATIONAL HOLDINGS LIMITED AND (3) RESUMPTION OF TRADING",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0807/2026080700859.pdf",
+          "sourceIssuerCode": "01788",
+          "sha256": "5b0b8fbf8668a40cd82d84fbe53ddcf9629c6288d0638c028fb16012ebd5291b",
+          "status": "announced",
+          "terms": {
+            "value": 3.0,
+            "currency": "HKD",
+            "excerpt": "Cancellation Price of HK$3.00 per Scheme Share",
+            "cashAlternative": false
+          },
+          "payment": null,
+          "vote": {
+            "excerpt": "at least 75% of the votes attaching to the Takeovers Code Disinterested Shares held by the Takeovers Code Disinterested / not more than 10% of the votes attaching to all the Takeovers Code Disinterested Shares held by the Takeovers Code Disinterested"
+          },
+          "ownerStake": null
         }
       ],
       "quote": {
@@ -270,93 +800,1529 @@
       "statusUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001303.pdf",
       "payment": {
         "date": "2027-02-11",
+        "excerpt": "Latest date for (1) despatch of cheques for the payment of the Cancellation Price to Scheme Shareholders (other than HKSCC Nominees) and payment of the Cancellation Price to HKSCC Nominees by electronic bank transfer; and (2) the Option Offer Price to the Share Option Holders who have accepted the Share Option Offer (Note 5) . . . . . . . . . . . . . . . . . . . . . . . .on or before Thursday, February 11, 2027",
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001303.pdf",
-        "sourceDate": "2026-11-30",
-        "excerpt": "Indicative latest payment or cheque despatch date on or before 11 February 2027"
+        "sourceDate": "2026-11-30"
       },
       "vote": {
+        "excerpt": "at least 75% of the votes attaching to the Takeovers Code Disinterested / not more than 10% of the votes attaching to all the Takeovers Code Disinterested",
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001303.pdf",
-        "sourceDate": "2026-11-30",
-        "excerpt": "75% of disinterested votes cast in favour and no more than 10% of all disinterested votes against"
+        "sourceDate": "2026-11-30"
       }
     },
     {
-      "code": "01086",
-      "zhName": "好孩子国际",
-      "name": "Goodbaby International Holdings Limited",
-      "offeror": "Crystal Aurora International Ltd.",
-      "start": "2026-09-27",
-      "closed": "2026-12-22",
-      "status": "failed",
-      "listedCurrent": false,
-      "terms": {
-        "value": 1.5,
-        "currency": "HKD",
-        "excerpt": "Cancellation Price of HK$1.50 per Scheme Share",
-        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001916.pdf",
-        "date": "2026-11-30",
-        "cashAlternative": false
-      },
+      "code": "01168",
+      "name": "Z Fin Limited",
+      "offeror": "Asia Pacific Promotion Limited",
+      "start": "2026-07-21",
+      "closed": null,
+      "id": "HK:01168:2026-07-21",
+      "status": "announced",
       "documents": [
         {
-          "code": "01086",
-          "date": "2026-12-22",
-          "title": "Results of court meeting and lapse of proposal",
-          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1222/2026122200848.pdf",
-          "verification": "official_document_review"
+          "code": "01168",
+          "date": "2026-12-31",
+          "title": "JOINT ANNOUNCEMENT - EXTENSION OF THE LONG STOP DATE AND FURTHER DELAY IN DESPATCH OF THE SCHEME DOCUMENT IN RELATION TO (1) PROPOSAL FOR THE PRIVATISATION OF Z FIN LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT; AND (2) PROPOSED WITHDRAWAL OF THE LISTING OF Z FIN LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123100293.pdf",
+          "offereeName": "Z Fin Limited",
+          "sourceIssuerCode": "01168",
+          "sha256": "39f000c2c076a2ad33eaa86bd64e568972560a89b9bcb8860f4cd984781d6661",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
         },
         {
-          "code": "01086",
+          "code": "01168",
           "date": "2026-11-30",
-          "title": "Official cash consideration / scheme filing",
-          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001916.pdf",
-          "verification": "official_document_review"
+          "title": "JOINT ANNOUNCEMENT - FURTHER DELAY IN DESPATCH OF THE SCHEME DOCUMENT IN RELATION TO (1) PROPOSAL FOR THE PRIVATISATION OF Z FIN LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT; AND (2) PROPOSED WITHDRAWAL OF THE LISTING OF Z FIN LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001114.pdf",
+          "offereeName": "Z Fin Limited",
+          "sourceIssuerCode": "01168",
+          "sha256": "f02d16ea0f1c946826c945cdb3ffd7b3ff15d125fe25c55523da734a418ea7da",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "01168",
+          "date": "2026-10-30",
+          "title": "JOINT ANNOUNCEMENT - FURTHER DELAY IN DESPATCH OF THE SCHEME DOCUMENT IN RELATION TO (1) PROPOSAL FOR THE PRIVATISATION OF Z FIN LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT; AND (2) PROPOSED WITHDRAWAL OF THE LISTING OF Z FIN LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103001038.pdf",
+          "offereeName": "Z Fin Limited",
+          "sourceIssuerCode": "01168",
+          "sha256": "7d1bc9c4e3e692bbfde72834be627489c57b984386ca07817423c68880922417",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "01168",
+          "date": "2026-09-30",
+          "title": "JOINT ANNOUNCEMENT - FURTHER DELAY IN DESPATCH OF THE SCHEME DOCUMENT IN RELATION TO (1) PROPOSAL FOR THE PRIVATISATION OF Z FIN LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT; AND (2) PROPOSED WITHDRAWAL OF THE LISTING OF Z FIN LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0930/2026093001579.pdf",
+          "offereeName": "Z Fin Limited",
+          "sourceIssuerCode": "01168",
+          "sha256": "bb39f35a53a676e4b6106cb7ae2c83cab929382ecd69358784adfb02c8babdc5",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "01168",
+          "date": "2026-09-11",
+          "title": "JOINT ANNOUNCEMENT - MONTHLY UPDATE ON (1) PROPOSAL FOR THE PRIVATISATION OF Z FIN LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT; AND (2) PROPOSED WITHDRAWAL OF THE LISTING OF Z FIN LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0911/2026091100896.pdf",
+          "offereeName": "Z Fin Limited",
+          "sourceIssuerCode": "01168",
+          "sha256": "f6cf5d5522385f59d40d903bdfe0cb2bdf6e2f848ac5551cce327acc0c2a9aee",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "01168",
+          "date": "2026-08-11",
+          "title": "JOINT ANNOUNCEMENT - DELAY IN DESPATCH OF THE SCHEME DOCUMENT IN RELATION TO (1) PROPOSAL FOR THE PRIVATISATION OF Z FIN LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT; AND (2) PROPOSED WITHDRAWAL OF THE LISTING OF Z FIN LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0811/2026081100799.pdf",
+          "offereeName": "Z Fin Limited",
+          "sourceIssuerCode": "01168",
+          "sha256": "3f0624ab84ca48de1526b9e900961f72f33ca71286468433e1845d7d98de22ae",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "01168",
+          "date": "2026-07-21",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL FOR THE PRIVATISATION OF Z FIN LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT; (2) PROPOSED WITHDRAWAL OF THE LISTING OF Z FIN LIMITED; (3) ESTABLISHMENT OF THE INDEPENDENT BOARD COMMITTEE; AND (4) RESUMPTION OF TRADING IN THE SHARES",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0721/2026072101177.pdf",
+          "offereeName": "Z Fin Limited",
+          "sourceIssuerCode": "01168",
+          "sha256": "1c63220cd3e776b4949ac9af9b93ac5a27f3a153daf2be648689b6da3b4474ea",
+          "status": "announced",
+          "terms": {
+            "value": 6.6,
+            "currency": "HKD",
+            "excerpt": "For every Scheme Share cancelled . . . . . . . . . . . . . . . . . . . . . . . HK$6.60 in cash",
+            "cashAlternative": false,
+            "adjustment": false
+          },
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
         }
       ],
-      "quote": null,
-      "quoteHistory": [],
-      "id": "HK:01086:2026-09-27",
-      "statusDate": "2026-12-22",
-      "statusUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1222/2026122200848.pdf"
+      "quote": {
+        "price": 4.825,
+        "currency": "HKD",
+        "time": 1798690080,
+        "source": "sina_hk",
+        "url": "https://finance.sina.com.cn/stock/hkstock/quotes/01168.html"
+      },
+      "quoteHistory": [
+        {
+          "price": 4.825,
+          "currency": "HKD",
+          "time": 1798690080,
+          "source": "sina_hk",
+          "url": "https://finance.sina.com.cn/stock/hkstock/quotes/01168.html"
+        }
+      ],
+      "terms": {
+        "value": 6.6,
+        "currency": "HKD",
+        "excerpt": "For every Scheme Share cancelled . . . . . . . . . . . . . . . . . . . . . . . HK$6.60 in cash",
+        "cashAlternative": false,
+        "adjustment": false,
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0721/2026072101177.pdf",
+        "date": "2026-07-21",
+        "firstAnnouncedDate": "2026-07-21"
+      },
+      "listedCurrent": true,
+      "zhName": "Z FIN",
+      "statusDate": "2026-07-21",
+      "statusUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0721/2026072101177.pdf"
     },
     {
-      "code": "00626",
-      "zhName": "大众金融控股",
-      "name": "Public Financial Holdings Limited",
-      "offeror": "Public Bank Berhad",
-      "start": "2026-09-08",
-      "closed": "2026-12-07",
+      "code": "00064",
+      "name": "Get Nice Holdings Limited",
+      "offeror": "Honeylink Agents Limited",
+      "start": "2026-07-17",
+      "closed": "2026-11-06",
+      "id": "HK:00064:2026-07-17",
       "status": "completed",
-      "listedCurrent": false,
-      "terms": {
-        "value": 2.5,
-        "currency": "HKD",
-        "excerpt": "Cancellation Price of HK$2.50 in cash for each Scheme Share",
-        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0908/2026090800612.pdf",
-        "date": "2026-09-08",
-        "cashAlternative": false
-      },
+      "statusDate": "2026-11-06",
+      "statusUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1106/2026110600047.pdf",
       "documents": [
         {
-          "code": "00626",
-          "date": "2026-12-08",
-          "title": "Scheme became effective and binding on 7 December",
-          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1208/2026120800117.pdf",
-          "verification": "official_document_review"
+          "code": "00064",
+          "date": "2026-11-06",
+          "title": "JOINT ANNOUNCEMENT - (1) PROPOSED PRIVATISATION OF GET NICE HOLDINGS LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT OF THE CAYMAN ISLANDS; (2) PROPOSED WITHDRAWAL OF LISTING; AND (3) PROPOSED SPECIAL DIVIDEND EFFECTIVE DATE OF THE SCHEME AND EXPECTED DATE OF WITHDRAWAL OF LISTING OF THE SHARES",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1106/2026110600047.pdf",
+          "offereeName": "Get Nice Holdings Limited",
+          "sourceIssuerCode": "00064",
+          "sha256": "215ba2a139d5a7e9631fd167120130ec69fe8fc6c02b0b242011adcb410926aa",
+          "status": "completed",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null,
+          "ruleVersion": 2
         },
         {
-          "code": "00626",
-          "date": "2026-09-08",
-          "title": "Official cash consideration / scheme filing",
-          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0908/2026090800612.pdf",
-          "verification": "official_document_review"
+          "code": "00064",
+          "date": "2026-07-17",
+          "title": "JOINT ANNOUNCEMENT - (1) PROPOSED PRIVATISATION OF GET NICE HOLDINGS LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT OF THE CAYMAN ISLANDS; (2) PROPOSED WITHDRAWAL OF LISTING; (3)PROPOSED SPECIAL DIVIDEND; (4) ESTABLISHMENT OF THE INDEPENDENT BOARD COMMITTEE; AND (5) RESUMPTION OF TRADING IN SHARES",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0717/2026071701603.pdf",
+          "offereeName": "Get Nice Holdings Limited",
+          "sourceIssuerCode": "00064",
+          "sha256": "3449639e3daff24b6dcd1634e943392592512dc89280614d0faabbc28ba67ab0",
+          "status": "announced",
+          "terms": {
+            "value": 2.0,
+            "currency": "HKD",
+            "excerpt": "Cancellation Price of HK$2.00 in cash for each Scheme Share to be paid by the Offeror; and (ii) the Special Dividend of HK$2.00 in cash for each Share",
+            "cashAlternative": false,
+            "specialDividend": 2.0
+          },
+          "payment": null,
+          "vote": {
+            "excerpt": "at least 75% of the votes attaching to the Shares other than those held by the Offeror and the Offeror Concert Parties (the “Disinterested Shares”) held by the holder(s) of Disinterested Share(s) (the “Disinterested / not more than 10% of the votes attaching to all the Disinterested Shares held by the Disinterested"
+          },
+          "ownerStake": null
         }
       ],
       "quote": null,
       "quoteHistory": [],
-      "id": "HK:00626:2026-09-08",
-      "statusDate": "2026-12-08",
-      "statusUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1208/2026120800117.pdf"
+      "terms": {
+        "value": 2.0,
+        "currency": "HKD",
+        "excerpt": "Cancellation Price of HK$2.00 in cash for each Scheme Share to be paid by the Offeror; and (ii) the Special Dividend of HK$2.00 in cash for each Share",
+        "cashAlternative": false,
+        "specialDividend": 2.0,
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0717/2026071701603.pdf",
+        "date": "2026-07-17",
+        "firstAnnouncedDate": "2026-07-17"
+      },
+      "vote": {
+        "excerpt": "at least 75% of the votes attaching to the Shares other than those held by the Offeror and the Offeror Concert Parties (the “Disinterested Shares”) held by the holder(s) of Disinterested Share(s) (the “Disinterested / not more than 10% of the votes attaching to all the Disinterested Shares held by the Disinterested",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0717/2026071701603.pdf",
+        "sourceDate": "2026-07-17"
+      },
+      "listedCurrent": false,
+      "zhName": "结好控股"
+    },
+    {
+      "code": "01143",
+      "name": "China Energy Storage Technology Development Limited",
+      "offeror": "Fame Castle Enterprises Limited",
+      "start": "2026-03-30",
+      "closed": "2026-08-18",
+      "id": "HK:01143:2026-03-30",
+      "status": "completed",
+      "documents": [
+        {
+          "code": "01143",
+          "date": "2026-08-05",
+          "title": "JOINT ANNOUNCEMENT (1) EFFECTIVE DATE OF THE SCHEME; (2) DATE OF WITHDRAWAL OF LISTING OF CHINA ENERGY STORAGE TECHNOLOGY DEVELOPMENT LIMITED; (3) DESPATCH OF CHEQUES UNDER THE SCHEME; (4) THE OPTION PROPOSAL HAVING BECOME UNCONDITIONAL; AND (5) THE OPTION PROPOSAL TO REMAIN OPEN FOR ACCEPTANCE",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0805/2026080500019.pdf",
+          "offereeName": "China Energy Storage Technology Development Limited",
+          "sourceIssuerCode": "01143",
+          "sha256": "51b49489a655497522d6aed21cc7249216c259f59a3ea9de08f3edd0722d990f",
+          "status": "completed",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "01143",
+          "date": "2026-05-20",
+          "title": "JOINT ANNOUNCEMENT MONTHLY UPDATE ON (1) PROPOSAL FOR THE PRIVATISATION OF CHINA ENERGY STORAGE TECHNOLOGY DEVELOPMENT LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT OF THE CAYMAN ISLANDS; AND (2) PROPOSED WITHDRAWAL OF LISTING",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0520/2026052000890.pdf",
+          "offereeName": "China Energy Storage Technology Development Limited",
+          "sourceIssuerCode": "01143",
+          "sha256": "86e6cab6459a456f23fc071d20c5967e4c825fd26bbdbd7b1a69bcb0be75acd2",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "01143",
+          "date": "2026-04-20",
+          "title": "JOINT ANNOUNCEMENT DELAY IN DESPATCH OF THE SCHEME DOCUMENT IN RELATION TO (1) PROPOSAL FOR THE PRIVATISATION OF CHINA ENERGY STORAGE TECHNOLOGY DEVELOPMENT LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT OF THE CAYMAN ISLANDS; AND (2) PROPOSED WITHDRAWAL OF LISTING",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0420/2026042001384.pdf",
+          "offereeName": "China Energy Storage Technology Development Limited",
+          "sourceIssuerCode": "01143",
+          "sha256": "ab60bb4f0a3607ec3aded797c9fe69a62b375bddd6a6f0cdfaf4eac990490bdb",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "01143",
+          "date": "2026-03-30",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL FOR THE PRIVATISATION OF CHINA ENERGY STORAGE TECHNOLOGY DEVELOPMENT LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT OF THE CAYMAN ISLANDS; (2) PROPOSED WITHDRAWAL OF LISTING; (3) ESTABLISHMENT OF THE INDEPENDENT BOARD COMMITTEE; AND (4) RESUMPTION OF TRADING IN SHARES",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033004008.pdf",
+          "offereeName": "China Energy Storage Technology Development Limited",
+          "sourceIssuerCode": "01143",
+          "sha256": "794ff47113c29e51f3abf78f57e24eb656acbfea3a1ca44703c852ee1d0853a6",
+          "status": "announced",
+          "terms": {
+            "value": 0.45,
+            "currency": "HKD",
+            "excerpt": "For every Scheme Share cancelled . . . . . . . . . . . . . . . . . . . . . . . . . . . HK$0.45 in cash",
+            "cashAlternative": false,
+            "adjustment": false
+          },
+          "payment": null,
+          "vote": {
+            "excerpt": "at least 75% of the votes attaching to the Scheme Shares held by the Disinterested Scheme Shareholders that are cast either in person or by proxy at the Court Meeting and the number of votes cast by Disinterested / not more than 10% of the votes attaching to all Scheme Shares held by the Disinterested"
+          },
+          "ownerStake": null
+        }
+      ],
+      "quote": null,
+      "quoteHistory": [],
+      "terms": {
+        "value": 0.45,
+        "currency": "HKD",
+        "excerpt": "For every Scheme Share cancelled . . . . . . . . . . . . . . . . . . . . . . . . . . . HK$0.45 in cash",
+        "cashAlternative": false,
+        "adjustment": false,
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033004008.pdf",
+        "date": "2026-03-30",
+        "firstAnnouncedDate": "2026-03-30"
+      },
+      "vote": {
+        "excerpt": "at least 75% of the votes attaching to the Scheme Shares held by the Disinterested Scheme Shareholders that are cast either in person or by proxy at the Court Meeting and the number of votes cast by Disinterested / not more than 10% of the votes attaching to all Scheme Shares held by the Disinterested",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033004008.pdf",
+        "sourceDate": "2026-03-30"
+      },
+      "statusDate": "2026-08-05",
+      "statusUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0805/2026080500019.pdf",
+      "listedCurrent": false,
+      "zhName": "中国储能科技发展"
+    },
+    {
+      "code": "01793",
+      "name": "Wecon Holdings Limited",
+      "offeror": "Triple Arch Limited",
+      "start": "2026-03-16",
+      "closed": "2026-06-24",
+      "id": "HK:01793:2026-03-16",
+      "status": "failed",
+      "documents": [
+        {
+          "code": "01793",
+          "date": "2026-06-24",
+          "title": "Results of the court meeting and the EGM and lapse of the proposal",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0624/2026062400965.pdf",
+          "sha256": "6ce9175bf430326bc26bd7f40b656d28c41396e51d0c15ac747ce6e99e463c74",
+          "status": "failed",
+          "terms": null,
+          "payment": null,
+          "vote": {
+            "excerpt": "at least 75% of the votes attaching to the Scheme Shares held by the Independent / not more than 10% of the votes attaching to all Scheme Shares held by all the Independent"
+          },
+          "ownerStake": null
+        },
+        {
+          "code": "01793",
+          "date": "2026-05-08",
+          "title": "JOINT ANNOUNCEMENT MONTHLY UPDATE ON THE PROPOSAL FOR THE PRIVATISATION OF WECON HOLDINGS LIMITED BY TRIPLE ARCH LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT OF THE CAYMAN ISLANDS",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0508/2026050801294.pdf",
+          "offereeName": "Wecon Holdings Limited",
+          "sourceIssuerCode": "01793",
+          "sha256": "0e32cd2857637b69d58ea114b228286d3b69a65943b8ded4823eaed7bfca80b5",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "01793",
+          "date": "2026-04-08",
+          "title": "JOINT ANNOUNCEMENT DELAY IN DESPATCH OF THE SCHEME DOCUMENT RELATING TO THE PROPOSAL FOR THE PRIVATISATION OF WECON HOLDINGS LIMITED BY TRIPLE ARCH LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT OF THE CAYMAN ISLANDS",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0408/2026040801233.pdf",
+          "offereeName": "Wecon Holdings Limited",
+          "sourceIssuerCode": "01793",
+          "sha256": "fec87f4612d20cdea878bcd25c8c55e9eccb2528d66235a990734912af67943f",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "01793",
+          "date": "2026-03-16",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL FOR THE PRIVATISATION OF WECON HOLDINGS LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT OF THE CAYMAN ISLANDS (2) PROPOSED WITHDRAWAL OF LISTING (3) ESTABLISHMENT OF THE INDEPENDENT BOARD COMMITTEE AND APPOINTMENT OF THE INDEPENDENT FINANCIAL ADVISER AND (4) RESUMPTION OF TRADING IN SHARES",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0316/2026031602188.pdf",
+          "offereeName": "Wecon Holdings Limited",
+          "sourceIssuerCode": "01793",
+          "sha256": "17ee45d980f1f0899a7560f8ca57d1ba9759d9f9b49d8ae95e5dd0b6e7fbc1d1",
+          "status": "announced",
+          "terms": {
+            "value": 0.28,
+            "currency": "HKD",
+            "excerpt": "For every Scheme Share cancelled . . . . . . . . . . . . . . . . . . . . . . . . . . . HK$0.280 in cash",
+            "cashAlternative": false,
+            "adjustment": false
+          },
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        }
+      ],
+      "quote": null,
+      "quoteHistory": [],
+      "terms": {
+        "value": 0.28,
+        "currency": "HKD",
+        "excerpt": "For every Scheme Share cancelled . . . . . . . . . . . . . . . . . . . . . . . . . . . HK$0.280 in cash",
+        "cashAlternative": false,
+        "adjustment": false,
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0316/2026031602188.pdf",
+        "date": "2026-03-16",
+        "firstAnnouncedDate": "2026-03-16"
+      },
+      "statusDate": "2026-06-24",
+      "statusUrl": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0624/2026062400965.pdf",
+      "listedCurrent": false,
+      "zhName": "伟工控股",
+      "vote": {
+        "excerpt": "at least 75% of the votes attaching to the Scheme Shares held by the Independent / not more than 10% of the votes attaching to all Scheme Shares held by all the Independent",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0624/2026062400965.pdf",
+        "sourceDate": "2026-06-24"
+      }
+    },
+    {
+      "code": "00459",
+      "name": "Legend Upstar Holdings Limited",
+      "offeror": "Wealth Builder Holdings Limited",
+      "start": "2025-12-09",
+      "closed": "2026-03-20",
+      "id": "HK:00459:2025-12-09",
+      "status": "completed",
+      "documents": [
+        {
+          "code": "00459",
+          "date": "2026-03-27",
+          "title": "JOINT ANNOUNCEMENT - (1) EFFECTIVE DATE OF THE SCHEME; (2) DATE OF WITHDRAWAL OF LISTING OF LEGEND UPSTAR HOLDINGS LIMITED; AND (3) DESPATCH OF CHEQUES UNDER THE SCHEME",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0327/2026032700209.pdf",
+          "offereeName": "Legend Upstar Holdings Limited",
+          "sourceIssuerCode": "00459",
+          "sha256": "8d11a7468214880310151249385b9fd13936db76ce2961fb8c4c6252f6bdf66d",
+          "status": "completed",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00459",
+          "date": "2026-03-20",
+          "title": "JOINT ANNOUNCEMENT - (1) SANCTION OF THE SCHEME BY THE GRAND COURT; (2) EXPECTED EFFECTIVE DATE OF THE SCHEME; AND (3) EXPECTED DATE OF WITHDRAWAL OF LISTING OF LEGEND UPSTAR HOLDINGS LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0320/2026032000211.pdf",
+          "offereeName": "Legend Upstar Holdings Limited",
+          "sourceIssuerCode": "00459",
+          "sha256": "e1c4f6aef1db82ac429e5f576a7fcde9b047431043f8abd62150b92fa62e671d",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00459",
+          "date": "2025-12-30",
+          "title": "JOINT ANNOUNCEMENT - DELAY IN DESPATCH OF SCHEME DOCUMENT IN RELATION TO PROPOSAL FOR THE PRIVATISATION OF LEGEND UPSTAR HOLDINGS LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT OF THE CAYMAN ISLANDS",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123001988.pdf",
+          "offereeName": "Legend Upstar Holdings Limited",
+          "sourceIssuerCode": "00459",
+          "sha256": "e6ff6eef7cf645eea2d8433bf8492fcb58db76fa4499794e57ef04a7b7e69825",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00459",
+          "date": "2025-12-09",
+          "title": "JOINT ANNOUNCEMENT - (1) PROPOSAL FOR THE PRIVATISATION OF LEGEND UPSTAR HOLDINGS LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT OF THE CAYMAN ISLANDS (2) PROPOSED WITHDRAWAL OF LISTING AND (3) RESUMPTION OF TRADING",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1209/2025120901314.pdf",
+          "offereeName": "Legend Upstar Holdings Limited",
+          "sourceIssuerCode": "00459",
+          "sha256": "da9ad2c5d0e4b3b21decf3c91d4fbdd9ba6a1b35af0523972d54bb3c209244ac",
+          "status": "announced",
+          "terms": {
+            "value": 0.133,
+            "currency": "HKD",
+            "excerpt": "HK$0.133 in cash for each Scheme Share",
+            "cashAlternative": false,
+            "adjustment": false
+          },
+          "payment": null,
+          "vote": {
+            "excerpt": "at least 75% of the votes attaching to the Scheme Shares held by the Disinterested Scheme Shareholders that are cast either in person or by proxy at the Court Meeting and the number of votes cast by Disinterested / not more than 10% of the votes attaching to all Scheme Shares held by the Disinterested"
+          },
+          "ownerStake": null
+        }
+      ],
+      "quote": null,
+      "quoteHistory": [],
+      "terms": {
+        "value": 0.133,
+        "currency": "HKD",
+        "excerpt": "HK$0.133 in cash for each Scheme Share",
+        "cashAlternative": false,
+        "adjustment": false,
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1209/2025120901314.pdf",
+        "date": "2025-12-09",
+        "firstAnnouncedDate": "2025-12-09"
+      },
+      "vote": {
+        "excerpt": "at least 75% of the votes attaching to the Scheme Shares held by the Disinterested Scheme Shareholders that are cast either in person or by proxy at the Court Meeting and the number of votes cast by Disinterested / not more than 10% of the votes attaching to all Scheme Shares held by the Disinterested",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1209/2025120901314.pdf",
+        "sourceDate": "2025-12-09"
+      },
+      "statusDate": "2026-03-27",
+      "statusUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0327/2026032700209.pdf",
+      "listedCurrent": false
+    },
+    {
+      "code": "08257",
+      "name": "Genes Tech Group Holdings Company Limited",
+      "offeror": "Watlow Electric Manufacturing Company",
+      "start": "2025-11-14",
+      "closed": "2026-02-27",
+      "id": "HK:08257:2025-11-14",
+      "status": "completed",
+      "documents": [
+        {
+          "code": "08257",
+          "date": "2026-03-01",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL TO TAKE GENES TECH GROUP HOLDINGS COMPANY LIMITED PRIVATE BY WATLOW ELECTRIC MANUFACTURING COMPANY BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT (2) EFFECTIVE DATE OF THE SCHEME (3) DATE OF WITHDRAWAL OF LISTING AND (4) DESPATCH OF CHEQUES UNDER THE SCHEME",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/0301/2026030100031.pdf",
+          "sha256": "6b94cd39259cd8822c2d102e83430f92eb0b43f253c353370236009b5b9d54a1",
+          "status": "completed",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "08257",
+          "date": "2026-02-22",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL TO TAKE GENES TECH GROUP HOLDINGS COMPANY LIMITED PRIVATE BY WATLOW ELECTRIC MANUFACTURING COMPANY BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT (2) SANCTION OF THE SCHEME BY THE GRAND COURT (3) EXPECTED EFFECTIVE DATE OF THE SCHEME AND (4) EXPECTED DATE OF WITHDRAWAL OF LISTING",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/0222/2026022200007.pdf",
+          "sha256": "194d4c022e0a39f80396095ef55319fccb313183564aad0b7bae982482fcb2ae",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "08257",
+          "date": "2026-02-13",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL TO TAKE GENES TECH GROUP HOLDINGS COMPANY LIMITED PRIVATE BY WATLOW ELECTRIC MANUFACTURING COMPANY BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT (2) PROPOSED WITHDRAWAL OF LISTING (3) RESULTS OF THE COURT MEETING AND THE EGM AND (4) CLOSURE OF REGISTER OF MEMBERS",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/0213/2026021301269.pdf",
+          "sha256": "7c9d1b15c815de9f94b7ec771f8e2fa8788fcf86cbba65fb97aa516e801701f3",
+          "status": "vote_passed",
+          "terms": null,
+          "payment": null,
+          "vote": {
+            "excerpt": "at least 75% of the votes attaching to the Scheme Shares held by the Disinterested Shareholders present and voting, either in person or by proxy, at the Court Meeting; and the number of votes cast by the Disinterested / not more than 10% of the votes attaching to all Scheme Shares held by all the Disinterested"
+          },
+          "ownerStake": null
+        },
+        {
+          "code": "08257",
+          "date": "2026-01-21",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL TO TAKE GENES TECH GROUP HOLDINGS COMPANY LIMITED PRIVATE BY WATLOW ELECTRIC MANUFACTURING COMPANY BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING DESPATCH OF SCHEME DOCUMENT",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/0121/2026012100935.pdf",
+          "sha256": "9c48ff89a72f8392eeea55d4204b3c7f2ad0667ff78415b433a9b5949d44ab2d",
+          "status": "scheme_document",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "08257",
+          "date": "2026-01-19",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL TO TAKE GENES TECH GROUP HOLDINGS COMPANY LIMITED PRIVATE BY WATLOW ELECTRIC MANUFACTURING COMPANY BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING UPDATE ON TIMELINE FOR DESPATCH OF SCHEME DOCUMENT",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/0119/2026011901035.pdf",
+          "sha256": "9354498f303969ad45e25b6b5f13407c98477454a385cbfce0ef66b1965aa371",
+          "status": "scheme_document",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "08257",
+          "date": "2026-01-05",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL TO TAKE GENES TECH GROUP HOLDINGS COMPANY LIMITED PRIVATE BY WATLOW ELECTRIC MANUFACTURING COMPANY BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF GENES TECH GROUP HOLDINGS COMPANY LIMITED MONTHLY UPDATE ANNOUNCEMENT",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/0105/2026010502506.pdf",
+          "offereeName": "Genes Tech Group Holdings Company Limited",
+          "sourceIssuerCode": "08257",
+          "sha256": "f1d3709ef487caeb4fc3d5592ecc6e35dd72acb7e52d2137b6c2167aaf41ff46",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "08257",
+          "date": "2026-01-02",
+          "title": "JOINT ANNOUNCEMENT ADDITIONAL IRREVOCABLE UNDERTAKING IN RELATION TO (1) PROPOSAL TO TAKE GENES TECH GROUP HOLDINGS COMPANY LIMITED PRIVATE BY WATLOW ELECTRIC MANUFACTURING COMPANY BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF GENES TECH GROUP HOLDINGS COMPANY LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/0102/2026010202726.pdf",
+          "offereeName": "Genes Tech Group Holdings Company Limited",
+          "sourceIssuerCode": "08257",
+          "sha256": "40775781cfcb7fdae76b2faff1212edc3d6f667edbcf07883d265ba089faa90a",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "08257",
+          "date": "2025-12-05",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL TO TAKE GENES TECH GROUP HOLDINGS COMPANY LIMITED PRIVATE BY WATLOW ELECTRIC MANUFACTURING COMPANY BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING UPDATE ON TIMELINE FOR DESPATCH OF SCHEME DOCUMENT",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2025/1205/2025120501273.pdf",
+          "sha256": "8d9cfa4c58ef1ad965a8e52fdd755b4b8a95baa3339aab510fa9d8efe9eb11ab",
+          "status": "scheme_document",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "08257",
+          "date": "2025-11-14",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL TO TAKE GENES TECH GROUP HOLDINGS COMPANY LIMITED PRIVATE BY WATLOW ELECTRIC MANUFACTURING COMPANY BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT (2) PROPOSED WITHDRAWAL OF LISTING OF GENES TECH GROUP HOLDINGS COMPANY LIMITED (3) IRREVOCABLE UNDERTAKING (4) ESTABLISHMENT OF THE INDEPENDENT BOARD COMMITTEE (5) APPOINTMENT OF INDEPENDENT FINANCIAL ADVISER AND (6) RESUMPTION OF TRADING",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2025/1114/2025111401698.pdf",
+          "offereeName": "Genes Tech Group Holdings Company Limited",
+          "sourceIssuerCode": "08257",
+          "sha256": "9b0ca4f1c8178a95a2ec7bea26a4fe0c025ecbb7740299d2ac685816e9e6347c",
+          "status": "announced",
+          "terms": {
+            "value": 0.245,
+            "currency": "HKD",
+            "excerpt": "Cancellation Price of HK$0.245 per Scheme Share",
+            "cashAlternative": false,
+            "adjustment": false
+          },
+          "payment": null,
+          "vote": {
+            "excerpt": "not less than 75% of the votes attaching to the Scheme Shares held by the Disinterested / not more than 10% of the votes attaching to all Scheme Shares held by the Disinterested"
+          },
+          "ownerStake": null
+        }
+      ],
+      "quote": null,
+      "quoteHistory": [],
+      "terms": {
+        "value": 0.245,
+        "currency": "HKD",
+        "excerpt": "Cancellation Price of HK$0.245 per Scheme Share",
+        "cashAlternative": false,
+        "adjustment": false,
+        "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2025/1114/2025111401698.pdf",
+        "date": "2025-11-14",
+        "firstAnnouncedDate": "2025-11-14"
+      },
+      "vote": {
+        "excerpt": "at least 75% of the votes attaching to the Scheme Shares held by the Disinterested Shareholders present and voting, either in person or by proxy, at the Court Meeting; and the number of votes cast by the Disinterested / not more than 10% of the votes attaching to all Scheme Shares held by all the Disinterested",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/0213/2026021301269.pdf",
+        "sourceDate": "2026-02-13"
+      },
+      "statusDate": "2026-03-01",
+      "statusUrl": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/0301/2026030100031.pdf",
+      "listedCurrent": false,
+      "zhName": "靖洋集团"
+    },
+    {
+      "code": "00230",
+      "name": "Minmetals Land Limited",
+      "offeror": "June Glory International Limited",
+      "start": "2025-10-23",
+      "closed": "2026-02-27",
+      "id": "HK:00230:2025-10-23",
+      "status": "completed",
+      "documents": [
+        {
+          "code": "00230",
+          "date": "2026-03-02",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL FOR THE PRIVATISATION OF MINMETALS LAND LIMITED BY JUNE GLORY INTERNATIONAL LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF MINMETALS LAND LIMITED EFFECTIVE DATE OF THE SCHEME AND WITHDRAWAL OF LISTING",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0302/2026030200071.pdf",
+          "offereeName": "Minmetals Land Limited",
+          "sourceIssuerCode": "00230",
+          "sha256": "61364244ee514fc51fa43ea1cc50e1b078bade6ad0015c340b7cd8d85b33d31f",
+          "status": "completed",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00230",
+          "date": "2026-02-26",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL FOR THE PRIVATISATION OF MINMETALS LAND LIMITED BY JUNE GLORY INTERNATIONAL LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF MINMETALS LAND LIMITED SANCTION OF THE SCHEME BY THE COURT, EXPECTED EFFECTIVE DATE AND PROPOSED WITHDRAWAL OF LISTING",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0226/2026022600040.pdf",
+          "offereeName": "Minmetals Land Limited",
+          "sourceIssuerCode": "00230",
+          "sha256": "ba2aea59d5a2b951570fdfda217a03528a4468f9b644737996c274bab63bce52",
+          "status": "court_sanctioned",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00230",
+          "date": "2026-02-09",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL FOR THE PRIVATISATION OF MINMETALS LAND LIMITED BY JUNE GLORY INTERNATIONAL LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF MINMETALS LAND LIMITED RESULTS OF COURT MEETING AND SGM AND CLOSURE OF REGISTER OF MEMBERS",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0209/2026020900892.pdf",
+          "offereeName": "Minmetals Land Limited",
+          "sourceIssuerCode": "00230",
+          "sha256": "59e6d2a287fea339b65d63b9ef96e695eb391c88cda7911785086d5098e03974",
+          "status": "vote_passed",
+          "terms": null,
+          "payment": null,
+          "vote": {
+            "excerpt": "at least 75% of the votes attaching to the Disinterested Scheme Shares that were voted either in person or by proxy at the Court Meeting; and the number of votes cast (by way of poll) by the Disinterested / not more than 10% of the votes attaching to all the Disinterested"
+          },
+          "ownerStake": null
+        },
+        {
+          "code": "00230",
+          "date": "2026-01-16",
+          "title": "JOINT ANNOUNCEMENT DESPATCH OF THE SCHEME DOCUMENT RELATING TO (1) PROPOSAL FOR THE PRIVATISATION OF MINMETALS LAND LIMITED BY JUNE GLORY INTERNATIONAL LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF MINMETALS LAND LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0116/2026011600023.pdf",
+          "offereeName": "Minmetals Land Limited",
+          "sourceIssuerCode": "00230",
+          "sha256": "4aef838a8ff09eb35d417ea95a548b863877ccfcbb7bcc1e52cb7ea3c939e6a0",
+          "status": "scheme_document",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00230",
+          "date": "2026-01-16",
+          "title": "(1) PROPOSAL FOR THE PRIVATISATION OF MINMETALS LAND LIMITED BY THE OFFEROR BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT (2) PROPOSED WITHDRAWAL OF LISTING",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0116/2026011600007.pdf",
+          "offereeName": "Minmetals Land Limited",
+          "sourceIssuerCode": "00230",
+          "sha256": "d1d874544d19eced1c702063becfb194b858770fd5b5642b02144c6ff6fb3311",
+          "status": "announced",
+          "terms": {
+            "value": 1.0,
+            "currency": "HKD",
+            "excerpt": "cancellation price of HK$1.000 per Scheme Share",
+            "cashAlternative": false,
+            "adjustment": false
+          },
+          "payment": null,
+          "vote": {
+            "excerpt": "at least 75% of the votes attaching to the Disinterested Scheme Shares that are voted either in person or by proxy at the Court Meeting provided that the number of votes cast (by way of poll) by the Disinterested / not more than 10% of the votes attaching to all the Disinterested"
+          },
+          "ownerStake": null
+        },
+        {
+          "code": "00230",
+          "date": "2026-01-09",
+          "title": "JOINT ANNOUNCEMENT MONTHLY UPDATE RELATING TO (1) PROPOSAL FOR THE PRIVATISATION OF MINMETALS LAND LIMITED BY JUNE GLORY INTERNATIONAL LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF MINMETALS LAND LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0109/2026010900356.pdf",
+          "offereeName": "Minmetals Land Limited",
+          "sourceIssuerCode": "00230",
+          "sha256": "3a807f0a0318da0c2c3242305f0dba48fa26257c88688df7e28fd658eb1b016b",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00230",
+          "date": "2025-12-12",
+          "title": "JOINT ANNOUNCEMENT MONTHLY UPDATE RELATING TO (1) PROPOSAL FOR THE PRIVATISATION OF MINMETALS LAND LIMITED BY JUNE GLORY INTERNATIONAL LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF MINMETALS LAND LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1212/2025121200730.pdf",
+          "offereeName": "Minmetals Land Limited",
+          "sourceIssuerCode": "00230",
+          "sha256": "5f412f27fb84680433f085f1156ee4d9e6d19349c0e8dfab611700dfd1606676",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00230",
+          "date": "2025-11-13",
+          "title": "JOINT ANNOUNCEMENT EXTENSION OF TIME FOR DESPATCH OF THE SCHEME DOCUMENT WITH RESPECT TO (1) PROPOSAL FOR THE PRIVATISATION OF MINMETALS LAND LIMITED BY JUNE GLORY INTERNATIONAL LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF MINMETALS LAND LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1113/2025111300985.pdf",
+          "offereeName": "Minmetals Land Limited",
+          "sourceIssuerCode": "00230",
+          "sha256": "63f4ccec077a77f1ed463b7e5e29a598e9dfbc279217409b98ef802932af7bc2",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00230",
+          "date": "2025-10-23",
+          "title": "JOINT ANNOUNCEMENT (1) PROPOSAL FOR THE PRIVATISATION OF MINMETALS LAND LIMITED BY JUNE GLORY INTERNATIONAL LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT (2) PROPOSED WITHDRAWAL OF LISTING OF MINMETALS LAND LIMITED (3) ESTABLISHMENT OF THE INDEPENDENT BOARD COMMITTEE AND (4) RESUMPTION OF TRADING",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1023/2025102300765.pdf",
+          "offereeName": "Minmetals Land Limited",
+          "sourceIssuerCode": "00230",
+          "sha256": "a8e55a9320792ee9933f9e25be448c066ec2c5805497ca14af1cbec9de74ad66",
+          "status": "announced",
+          "terms": {
+            "value": 1.0,
+            "currency": "HKD",
+            "excerpt": "Cancellation Price of HK$1.000 per Scheme Share",
+            "cashAlternative": false,
+            "adjustment": false
+          },
+          "payment": null,
+          "vote": {
+            "excerpt": "at least 75% of the votes attaching to the Disinterested Scheme Shares that are voted either in person or by proxy at the Court Meeting provided that the number of votes cast (by way of poll) by the Disinterested / not more than 10% of the votes attaching to all the Disinterested"
+          },
+          "ownerStake": null
+        }
+      ],
+      "quote": null,
+      "quoteHistory": [],
+      "terms": {
+        "value": 1.0,
+        "currency": "HKD",
+        "excerpt": "cancellation price of HK$1.000 per Scheme Share",
+        "cashAlternative": false,
+        "adjustment": false,
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0116/2026011600007.pdf",
+        "date": "2026-01-16",
+        "firstAnnouncedDate": "2025-10-23"
+      },
+      "vote": {
+        "excerpt": "at least 75% of the votes attaching to the Disinterested Scheme Shares that were voted either in person or by proxy at the Court Meeting; and the number of votes cast (by way of poll) by the Disinterested / not more than 10% of the votes attaching to all the Disinterested",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0209/2026020900892.pdf",
+        "sourceDate": "2026-02-09"
+      },
+      "statusDate": "2026-03-02",
+      "statusUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0302/2026030200071.pdf",
+      "listedCurrent": false,
+      "zhName": "五矿地产"
+    },
+    {
+      "code": "09956",
+      "name": "ANE (Cayman) Inc.",
+      "offeror": "Celestia BidCo Limited",
+      "start": "2025-10-17",
+      "closed": "2026-02-05",
+      "id": "HK:09956:2025-10-17",
+      "status": "completed",
+      "documents": [
+        {
+          "code": "09956",
+          "date": "2026-02-06",
+          "title": "JOINT ANNOUNCEMENT PROPOSAL FOR THE DELISTING OF ANE (CAYMAN) INC. BY CELESTIA BIDCO LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT (1) EFFECTIVE DATE OF THE SCHEME (2) THE OPTION OFFER AND THE RSU OFFER BECOMING UNCONDITIONAL (3) RESULTS OF THE OPTION OFFER AND THE RSU OFFER (4) WITHDRAWAL OF LISTING AND (5) DELIVERY OF CHEQUES AND SHARE CERTIFICATES UNDER THE SCHEME AND PAYMENTS UNDER THE OPTION OFFER AND THE RSU OFFER",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0206/2026020600011.pdf",
+          "offereeName": "ANE (Cayman) Inc.",
+          "sourceIssuerCode": "09956",
+          "sha256": "f05398720cb8224e1ad81ce08f4a91bf2d49e543f0b8bbf7950c3d85fabf2cf3",
+          "status": "completed",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "09956",
+          "date": "2026-02-02",
+          "title": "JOINT ANNOUNCEMENT SANCTION OF THE SCHEME BY THE GRAND COURT IN RELATION TO (1) PROPOSAL FOR THE DELISTING OF ANE (CAYMAN) INC. BY CELESTIA BIDCO LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT (2) OPTION OFFER AND RSU OFFER TO CANCEL ALL OUTSTANDING SHARE OPTIONS AND RSUS (3) PROPOSED WITHDRAWAL OF LISTING AND (4) SPECIAL DEALS",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0202/2026020200063.pdf",
+          "offereeName": "ANE (Cayman) Inc.",
+          "sourceIssuerCode": "09956",
+          "sha256": "9b541e0d1700d57bece6a214b5225e5c85ead05ca9cf13f90f7dc6ce6853c0d0",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "09956",
+          "date": "2026-01-09",
+          "title": "JOINT ANNOUNCEMENT RESULTS OF THE COURT MEETING AND THE EGM IN RELATION TO (1) PROPOSAL FOR THE DELISTING OF ANE (CAYMAN) INC. BY CELESTIA BIDCO LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT (2) OPTION OFFER AND RSU OFFER TO CANCEL ALL OUTSTANDING SHARE OPTIONS AND RSUS (3) PROPOSED WITHDRAWAL OF LISTING AND (4) SPECIAL DEALS",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0109/2026010900944.pdf",
+          "offereeName": "ANE (Cayman) Inc.",
+          "sourceIssuerCode": "09956",
+          "sha256": "86c851f17ff05d2ef09236e677efbdf412c4288fa98114c7fb88dc90cb2bff9e",
+          "status": "vote_passed",
+          "terms": null,
+          "payment": null,
+          "vote": {
+            "excerpt": "at least 75% of the votes attaching to the Scheme Shares held by the Disinterested / not more than 10% of the votes attaching to all Scheme Shares held by all Disinterested"
+          },
+          "ownerStake": null
+        },
+        {
+          "code": "09956",
+          "date": "2025-12-17",
+          "title": "JOINT ANNOUNCEMENT DESPATCH OF SCHEME DOCUMENT, OPTION OFFER LETTER AND RSU OFFER LETTER IN RELATION TO (1) PROPOSAL FOR THE DELISTING OF ANE (CAYMAN) INC. BY CELESTIA BIDCO LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT (2) OPTION OFFER AND RSU OFFER TO CANCEL ALL OUTSTANDING SHARE OPTIONS AND RSUS (3) PROPOSED WITHDRAWAL OF LISTING AND (4) SPECIAL DEALS",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1217/2025121701384.pdf",
+          "offereeName": "ANE (Cayman) Inc.",
+          "sourceIssuerCode": "09956",
+          "sha256": "77b2f705162d6fd54f6fcf46ef8e36c75897813fcacb85f059b4130148ca3a19",
+          "status": "scheme_document",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "09956",
+          "date": "2025-12-17",
+          "title": "ANE (Cayman) Inc. proposal for delisting by way of a scheme of arrangement at the cancellation consideration",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1217/2025121701246.pdf",
+          "sha256": "dfd171c1fa27636bd3f6af7f6c50c5b51eeeb735f6c5e44abe7e9336aba9c92c",
+          "status": "announced",
+          "terms": {
+            "value": 12.18,
+            "currency": "HKD",
+            "excerpt": "Cash Alternative: cash of HK$12.18 for every Scheme Share",
+            "cashAlternative": true,
+            "adjustment": false
+          },
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "09956",
+          "date": "2025-12-04",
+          "title": "JOINT ANNOUNCEMENT DECISION OF THE OFFEROR NOT TO INCREASE THE SHARE ALTERNATIVE CAP IN RELATION TO (1) PROPOSAL FOR THE DELISTING OF ANE (CAYMAN) INC. BY CELESTIA BIDCO LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT (2) OPTION OFFER AND RSU OFFER TO CANCEL ALL OUTSTANDING SHARE OPTIONS AND RSUS (3) PROPOSED WITHDRAWAL OF LISTING AND (4) SPECIAL DEALS",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1204/2025120400688.pdf",
+          "offereeName": "ANE (Cayman) Inc.",
+          "sourceIssuerCode": "09956",
+          "sha256": "69ad94d99288efdd0c2d26d52656a0005063fdb6f6fb66226a1acbb48c5e4274",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "09956",
+          "date": "2025-11-28",
+          "title": "JOINT ANNOUNCEMENT FULFILMENT OF ALL OF THE PRE-CONDITIONS IN RELATION TO (1) PRE-CONDITIONAL PROPOSAL FOR THE DELISTING OF ANE (CAYMAN) INC. BY CELESTIA BIDCO LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT (2) OPTION OFFER AND RSU OFFER TO CANCEL ALL OUTSTANDING SHARE OPTIONS AND RSUS (3) PROPOSED WITHDRAWAL OF LISTING AND (4) SPECIAL DEALS",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1128/2025112801942.pdf",
+          "offereeName": "ANE (Cayman) Inc.",
+          "sourceIssuerCode": "09956",
+          "sha256": "8b2802d099761b5b9d452c302c4c547fa60b3ed8d683b76b565cc411056786fd",
+          "status": "preconditions_met",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "09956",
+          "date": "2025-11-28",
+          "title": "JOINT ANNOUNCEMENT FULFILMENT OF CONDITION TO THE OFFEROR'S RIGHT TO INCREASE THE SHARE ALTERNATIVE CAP IN RELATION TO (1) PRE-CONDITIONAL PROPOSAL FOR THE DELISTING OF ANE (CAYMAN) INC. BY CELESTIA BIDCO LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT (2) OPTION OFFER AND RSU OFFER TO CANCEL ALL OUTSTANDING SHARE OPTIONS AND RSUS (3) PROPOSED WITHDRAWAL OF LISTING AND (4) SPECIAL DEALS",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1128/2025112801912.pdf",
+          "offereeName": "ANE (Cayman) Inc.",
+          "sourceIssuerCode": "09956",
+          "sha256": "ace015c1c8360da34fe068bf1323e8e2b0361a9ae3cde04da1aba05425eb10b3",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "09956",
+          "date": "2025-11-25",
+          "title": "JOINT ANNOUNCEMENT DELAY IN DESPATCH OF SCHEME DOCUMENT IN RELATION TO (1) PRE-CONDITIONAL PROPOSAL FOR THE DELISTING OF ANE (CAYMAN) INC. BY CELESTIA BIDCO LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT (2) OPTION OFFER AND RSU OFFER TO CANCEL ALL OUTSTANDING SHARE OPTIONS AND RSUS (3) PROPOSED WITHDRAWAL OF LISTING AND (4) SPECIAL DEALS",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1125/2025112501485.pdf",
+          "offereeName": "ANE (Cayman) Inc.",
+          "sourceIssuerCode": "09956",
+          "sha256": "9898c3a52538115cee375a987521136048094c2d5e024e3445462b3274b0b472",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "09956",
+          "date": "2025-11-03",
+          "title": "JOINT ANNOUNCEMENT ADDITIONAL IRREVOCABLE UNDERTAKING IN RELATION TO (1) PRE-CONDITIONAL PROPOSAL FOR THE DELISTING OF ANE (CAYMAN) INC. BY CELESTIA BIDCO LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT (2) OPTION OFFER AND RSU OFFER TO CANCEL ALL OUTSTANDING SHARE OPTIONS AND RSUS (3) PROPOSED WITHDRAWAL OF LISTING AND (4) SPECIAL DEALS ADDITIONAL IRREVOCABLE UNDERTAKING",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1103/2025110303490.pdf",
+          "offereeName": "ANE (Cayman) Inc.",
+          "sourceIssuerCode": "09956",
+          "sha256": "364ab447c2db56d78193c5995375e0bdc4b09d93c3b2836bcc4cd0ab81ff8d2e",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "09956",
+          "date": "2025-10-28",
+          "title": "JOINT ANNOUNCEMENT (1) PRE-CONDITIONAL PROPOSAL FOR THE DELISTING OF ANE (CAYMAN) INC. BY CELESTIA BIDCO LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 86 OF THE COMPANIES ACT (2) OPTION OFFER AND RSU OFFER TO CANCEL ALL OUTSTANDING SHARE OPTIONS AND RSUS (3) PROPOSED WITHDRAWAL OF LISTING (4) SPECIAL DEALS (5) IRREVOCABLE UNDERTAKINGS AND (6) RESUMPTION OF TRADING",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102802256.pdf",
+          "offereeName": "ANE (Cayman) Inc.",
+          "sourceIssuerCode": "09956",
+          "sha256": "fd5b031d4b3598c3e885513dc10fb9b47f86c96d50bbdb0782b7f90c09627090",
+          "status": "announced",
+          "terms": {
+            "value": 12.18,
+            "currency": "HKD",
+            "excerpt": "Cash Alternative: cash of HK$12.18 for every Scheme Share",
+            "cashAlternative": true,
+            "adjustment": false
+          },
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        }
+      ],
+      "quote": null,
+      "quoteHistory": [],
+      "terms": {
+        "value": 12.18,
+        "currency": "HKD",
+        "excerpt": "Cash Alternative: cash of HK$12.18 for every Scheme Share",
+        "cashAlternative": true,
+        "adjustment": false,
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1217/2025121701246.pdf",
+        "date": "2025-12-17",
+        "firstAnnouncedDate": "2025-10-28"
+      },
+      "vote": {
+        "excerpt": "at least 75% of the votes attaching to the Scheme Shares held by the Disinterested / not more than 10% of the votes attaching to all Scheme Shares held by all Disinterested",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0109/2026010900944.pdf",
+        "sourceDate": "2026-01-09"
+      },
+      "statusDate": "2026-02-06",
+      "statusUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0206/2026020600011.pdf",
+      "listedCurrent": false,
+      "zhName": "安能物流"
+    },
+    {
+      "code": "00011",
+      "name": "Hang Seng Bank Limited",
+      "offeror": "The Hongkong and Shanghai Banking Corporation Limited",
+      "start": "2025-10-09",
+      "closed": "2026-01-26",
+      "id": "HK:00011:2025-10-09",
+      "status": "completed",
+      "documents": [
+        {
+          "code": "00011",
+          "date": "2026-01-26",
+          "title": "Joint Announcement - (1) Proposal for the Privatisation of Hang Seng Bank Limited by The Hongkong and Shanghai Banking Corporation Limited by way of a Scheme of Arrangement under Section 673 of the Companies Ordinance (2) Effective Date of the Scheme (3) Date of Withdrawal of Listing of Hang Seng Bank Shares and (4) Payment of Scheme Consideration",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0126/2026012600418.pdf",
+          "offereeName": "Hang Seng Bank Limited",
+          "sourceIssuerCode": "00011",
+          "sha256": "de62d41696b80f7fc7b3eb27b50b60c6679ddfc9b950ae51c358269c951799d7",
+          "status": "completed",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00011",
+          "date": "2026-01-26",
+          "title": "Joint Announcement - (1) Proposal for the Privatisation of Hang Seng Bank Limited by The Hongkong and Shanghai Banking Corporation Limited by way of a Scheme of Arrangement under Section 673 of the Companies Ordinance (2) Effective Date of the Scheme (3) Date of Withdrawal of Listing of Hang Seng Bank Shares and (4) Payment of Scheme Consideration",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0126/2026012600414.pdf",
+          "offereeName": "Hang Seng Bank Limited",
+          "sourceIssuerCode": "00005",
+          "sha256": "059a034a8c05fc300a9c5612271527a634298f6fdf24c7c5d402bbb1fa0dd0ae",
+          "status": "completed",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00011",
+          "date": "2026-01-23",
+          "title": "Joint Announcement - (1) Proposal for the Privatisation of Hang Seng Bank Limited by The Hongkong and Shanghai Banking Corporation Limited by way of a Scheme of Arrangement under Section 673 of the Companies Ordinance (2) Sanction of the Scheme by the High Court (3) Expected Effective Date of the Scheme and (4) Expected Date of Withdrawal of Listing of Hang Seng Bank Shares",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0123/2026012300297.pdf",
+          "offereeName": "Hang Seng Bank Limited",
+          "sourceIssuerCode": "00011",
+          "sha256": "0fadc81b6984b6a919a7cc5c8211586e424da8ab5fabae147446c5263b2fb48f",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00011",
+          "date": "2026-01-23",
+          "title": "Joint Announcement - (1) Proposal for the Privatisation of Hang Seng Bank Limited by The Hongkong and Shanghai Banking Corporation Limited by way of a Scheme of Arrangement under Section 673 of the Companies Ordinance (2) Sanction of the Scheme by the High Court (3) Expected Effective Date of the Scheme and (4) Expected Date of Withdrawal of Listing of Hang Seng Bank Shares",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0123/2026012300291.pdf",
+          "offereeName": "Hang Seng Bank Limited",
+          "sourceIssuerCode": "00005",
+          "sha256": "6a4280fdedff80b328ac659336a1b99795c5c060dc32f3702fb7ed9cd03a0310",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00011",
+          "date": "2026-01-08",
+          "title": "Joint Announcement - (1) Proposal for the Privatisation of Hang Seng Bank Limited by The Hongkong and Shanghai Banking Corporation Limited by way of a Scheme of Arrangement under Section 673 of the Companies Ordinance (2) Proposed Withdrawal of Listing of Hang Seng Bank Shares (3) Results of the Hang Seng Bank Court Meeting and the Hang Seng Bank General Meeting and (4) Closure of Register of Members of Hang Seng Bank Limited",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0108/2026010800802.pdf",
+          "offereeName": "Hang Seng Bank Limited",
+          "sourceIssuerCode": "00011",
+          "sha256": "6e61f8521fdd73e5f009e3caa6b5df19b612ccda868c2cb9afcb68ba81ba266f",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00011",
+          "date": "2026-01-08",
+          "title": "Joint Announcement - (1) Proposal for the Privatisation of Hang Seng Bank Limited by The Hongkong and Shanghai Banking Corporation Limited by way of a Scheme of Arrangement under Section 673 of the Companies Ordinance (2) Proposed Withdrawal of Listing of Hang Seng Bank Shares (3) Results of the Hang Seng Bank Court Meeting and the Hang Seng Bank General Meeting and (4) Closure of Register of Members of Hang Seng Bank Limited",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0108/2026010800798.pdf",
+          "offereeName": "Hang Seng Bank Limited",
+          "sourceIssuerCode": "00005",
+          "sha256": "6e61f8521fdd73e5f009e3caa6b5df19b612ccda868c2cb9afcb68ba81ba266f",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00011",
+          "date": "2025-12-17",
+          "title": "Joint Announcement - (1) Proposal for the Privatisation of Hang Seng Bank Limited by The Hongkong and Shanghai Banking Corporation Limited by way of a Scheme of Arrangement under Section 673 of the Companies Ordinance and (2) Proposed Withdrawal of Listing of Hang Seng Bank Shares - Disclosure of Supplemental Information up to Latest Practicable Date of the Scheme Document",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1217/2025121701842.pdf",
+          "offereeName": "Hang Seng Bank Limited",
+          "sourceIssuerCode": "00011",
+          "sha256": "b872d247bd692dc1eaa345a70289928f2a95d1b416ec97b4f26f2f7a94fd4ffc",
+          "status": "scheme_document",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00011",
+          "date": "2025-12-15",
+          "title": "Joint Announcement - (1) Proposal for the Privatisation of Hang Seng Bank Limited by The Hongkong and Shanghai Banking Corporation Limited by way of a Scheme of Arrangement under Section 673 of the Companies Ordinance and (2) Proposed Withdrawal of Listing of Hang Seng Bank Shares - Despatch of the Scheme Document",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1215/2025121500149.pdf",
+          "offereeName": "Hang Seng Bank Limited",
+          "sourceIssuerCode": "00011",
+          "sha256": "5240ec26945a06c7a0ebbbce42e9511eab7359bf9b0ecbeb652cda9de1010cb9",
+          "status": "scheme_document",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00011",
+          "date": "2025-12-15",
+          "title": "Joint Announcement - (1) Proposal for the Privatisation of Hang Seng Bank Limited by The Hongkong and Shanghai Banking Corporation Limited by way of a Scheme of Arrangement under Section 673 of the Companies Ordinance and (2) Proposed Withdrawal of Listing of Hang Seng Bank Shares - Despatch of the Scheme Document",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1215/2025121500147.pdf",
+          "offereeName": "Hang Seng Bank Limited",
+          "sourceIssuerCode": "00005",
+          "sha256": "aacca96367a39a15528d2c0148eeb6c294556a989e911761cbe13e2908dae8b7",
+          "status": "scheme_document",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00011",
+          "date": "2025-11-27",
+          "title": "Announcement - Proposal for the Privatisation of Hang Seng Bank Limited by The Hongkong and Shanghai Banking Corporation Limited by way of a Scheme of Arrangement under Section 673 of the Companies Ordinance - Grant of Relevant Consents and Confirmations by the Executive under the Takeovers Code",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1127/2025112701410.pdf",
+          "offereeName": "Hang Seng Bank Limited",
+          "sourceIssuerCode": "00011",
+          "sha256": "d7579c59d02843f63d5160ee2e007952da91f12003a52c777f20eb0cb2bf44a3",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00011",
+          "date": "2025-11-27",
+          "title": "Joint Announcement - Monthly Update on (1) Proposal for the Privatisation of Hang Seng Bank Limited by The Hongkong and Shanghai Banking Corporation Limited by way of a Scheme of Arrangement under Section 673 of the Companies Ordinance; and (2) Proposed Withdrawal of Listing of Hang Seng Bank Shares",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1127/2025112700351.pdf",
+          "offereeName": "Hang Seng Bank Limited",
+          "sourceIssuerCode": "00011",
+          "sha256": "b27337303c1f012318e6642c3064c4d989fc3470178293752a8a700b101f79a8",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00011",
+          "date": "2025-11-27",
+          "title": "Joint Announcement - Monthly update on privatisation of Hang Seng Bank",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1127/2025112700336.pdf",
+          "offereeName": "Hang Seng Bank Limited",
+          "sourceIssuerCode": "00005",
+          "sha256": "60a50211e58e7515e68c9a429badb6d05260b03962d246adf749a8c0417cd7c5",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00011",
+          "date": "2025-10-30",
+          "title": "Joint Announcement - (1) Proposal for the Privatisation of Hang Seng Bank Limited by The Hongkong and Shanghai Banking Corporation Limited by way of a Scheme of Arrangement under Section 673 of the Companies Ordinance; and (2) Proposed Withdrawal of Listing of Hang Seng Bank Shares - Update on Timeline for Despatch of Scheme Document",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1030/2025103000405.pdf",
+          "offereeName": "Hang Seng Bank Limited",
+          "sourceIssuerCode": "00011",
+          "sha256": "bfce71d329c8d15af32729b3ca94b16f3fed3325f0a6f9a4ccc4e2e1818f2d9f",
+          "status": "scheme_document",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00011",
+          "date": "2025-10-09",
+          "title": "JOINT ANNOUNCEMENT - PROPOSAL FOR THE PRIVATISATION OF HANG SENG BANK LIMITED AND DISCLOSEABLE TRANSACTION OF HSBC HOLDINGS PLC IN RELATION TO THE PROPOSAL",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1009/2025100900165.pdf",
+          "offereeName": "Hang Seng Bank Limited",
+          "sourceIssuerCode": "00005",
+          "sha256": "d1b99e879acff0de47d5fa5e5a1573106c9dfe8e538603a32674d99171b4fbfd",
+          "status": "announced",
+          "terms": {
+            "value": 155.0,
+            "currency": "HKD",
+            "excerpt": "Scheme Consideration of HK$155.00 in cash (less the Dividend Adjustment Amount, if any) for every Scheme Share",
+            "cashAlternative": false,
+            "adjustment": true
+          },
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "00011",
+          "date": "2025-10-09",
+          "title": "Joint Announcement - (1) Proposal for the Privatisation of Hang Seng Bank Limited by The Hongkong and Shanghai Banking Corporation Limited by way of a Scheme of Arrangement under Section 673 of the Companies Ordinance; (2) Proposed Withdrawal of Listing of Hang Seng Bank Shares; and (3) Discloseable Transaction of HSBC Holdings plc in relation to the Proposal",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1009/2025100900163.pdf",
+          "offereeName": "Hang Seng Bank Limited",
+          "sourceIssuerCode": "00011",
+          "sha256": "d1b99e879acff0de47d5fa5e5a1573106c9dfe8e538603a32674d99171b4fbfd",
+          "status": "announced",
+          "terms": {
+            "value": 155.0,
+            "currency": "HKD",
+            "excerpt": "Scheme Consideration of HK$155.00 in cash (less the Dividend Adjustment Amount, if any) for every Scheme Share",
+            "cashAlternative": false,
+            "adjustment": true
+          },
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        }
+      ],
+      "quote": null,
+      "quoteHistory": [],
+      "terms": {
+        "value": 155.0,
+        "currency": "HKD",
+        "excerpt": "Scheme Consideration of HK$155.00 in cash (less the Dividend Adjustment Amount, if any) for every Scheme Share",
+        "cashAlternative": false,
+        "adjustment": true,
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1009/2025100900163.pdf",
+        "date": "2025-10-09",
+        "firstAnnouncedDate": "2025-10-09"
+      },
+      "statusDate": "2026-01-26",
+      "statusUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0126/2026012600414.pdf",
+      "listedCurrent": false,
+      "zhName": "恒生银行"
+    },
+    {
+      "code": "03991",
+      "name": "Changhong Jiahua Holdings Limited",
+      "offeror": "Hongtu Investment Co., Limited",
+      "start": "2025-09-22",
+      "closed": "2026-09-20",
+      "id": "HK:03991:2025-09-22",
+      "status": "failed",
+      "documents": [
+        {
+          "code": "03991",
+          "date": "2026-09-20",
+          "title": "JOINT ANNOUNCEMENT - NON-FULFILLMENT OF PRE-CONDITIONS AND LAPSE OF THE PROPOSAL IN RELATION TO (1) PRE-CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF CHANGHONG JIAHUA HOLDINGS LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF CHANGHONG JIAHUA HOLDINGS LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0920/2026092000007.pdf",
+          "offereeName": "Changhong Jiahua Holdings Limited",
+          "sourceIssuerCode": "03991",
+          "sha256": "ea461c67d4f8317fc70f907ad85e50ef05c61157738260ba2dd5ae2f4bc9310f",
+          "status": "failed",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "03991",
+          "date": "2026-08-21",
+          "title": "JOINT ANNOUNCEMENT - MONTHLY UPDATE IN RELATION TO (1) PRE-CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF CHANGHONG JIAHUA HOLDINGS LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF CHANGHONG JIAHUA HOLDINGS LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101001.pdf",
+          "offereeName": "Changhong Jiahua Holdings Limited",
+          "sourceIssuerCode": "03991",
+          "sha256": "7d829e1626c2f623d664b65b188bd86ec23a7d91d08c5d2ae43532ab7593b1c3",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "03991",
+          "date": "2026-07-22",
+          "title": "JOINT ANNOUNCEMENT - MONTHLY UPDATE IN RELATION TO (1) PRE-CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF CHANGHONG JIAHUA HOLDINGS LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF CHANGHONG JIAHUA HOLDINGS LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0722/2026072200350.pdf",
+          "offereeName": "Changhong Jiahua Holdings Limited",
+          "sourceIssuerCode": "03991",
+          "sha256": "b672894f0d530dd15b90dce0cfe1815b1740db62251813b99d9b28b37e9494a1",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "03991",
+          "date": "2026-06-22",
+          "title": "JOINT ANNOUNCEMENT - MONTHLY UPDATE IN RELATION TO (1) PRE-CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF CHANGHONG JIAHUA HOLDINGS LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF CHANGHONG JIAHUA HOLDINGS LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0622/2026062200830.pdf",
+          "offereeName": "Changhong Jiahua Holdings Limited",
+          "sourceIssuerCode": "03991",
+          "sha256": "8fe55df37b7a5e92c6e590849889a17b652f730b9b324f671d92d3c4787591ad",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "03991",
+          "date": "2026-05-22",
+          "title": "JOINT ANNOUNCEMENT - MONTHLY UPDATE IN RELATION TO (1) PRE-CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF CHANGHONG JIAHUA HOLDINGS LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF CHANGHONG JIAHUA HOLDINGS LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0522/2026052201516.pdf",
+          "offereeName": "Changhong Jiahua Holdings Limited",
+          "sourceIssuerCode": "03991",
+          "sha256": "a5b1cf01e6a2105473c820c56a8e2d8e08139e438e7f717d7a599b7982a9e5db",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "03991",
+          "date": "2026-04-24",
+          "title": "JOINT ANNOUNCEMENT MONTHLY UPDATE IN RELATION TO (1) PRE-CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF CHANGHONG JIAHUA HOLDINGS LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF CHANGHONG JIAHUA HOLDINGS LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042402739.pdf",
+          "offereeName": "Changhong Jiahua Holdings Limited",
+          "sourceIssuerCode": "03991",
+          "sha256": "caef53cbcd7d9543339913950578b380854027df6458ec19379e6666e1665011",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "03991",
+          "date": "2026-03-24",
+          "title": "JOINT ANNOUNCEMENT MONTHLY UPDATE IN RELATION TO (1) PRE-CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF CHANGHONG JIAHUA HOLDINGS LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF CHANGHONG JIAHUA HOLDINGS LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0324/2026032400878.pdf",
+          "offereeName": "Changhong Jiahua Holdings Limited",
+          "sourceIssuerCode": "03991",
+          "sha256": "d6cea8f292bf9bd229aae6e69c47b60a9649a7d6cd1e04038b3761d078056215",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "03991",
+          "date": "2026-02-24",
+          "title": "JOINT ANNOUNCEMENT MONTHLY UPDATE IN RELATION TO (1) PRE-CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF CHANGHONG JIAHUA HOLDINGS LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF CHANGHONG JIAHUA HOLDINGS LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0224/2026022400363.pdf",
+          "offereeName": "Changhong Jiahua Holdings Limited",
+          "sourceIssuerCode": "03991",
+          "sha256": "ad428862f7da32762b183b5b3983595d56d21f83a109b4f3046f6d67bf3e6e95",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "03991",
+          "date": "2026-01-26",
+          "title": "JOINT ANNOUNCEMENT MONTHLY UPDATE IN RELATION TO (1) PRE-CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF CHANGHONG JIAHUA HOLDINGS LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF CHANGHONG JIAHUA HOLDINGS LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0126/2026012600007.pdf",
+          "offereeName": "Changhong Jiahua Holdings Limited",
+          "sourceIssuerCode": "03991",
+          "sha256": "15b8fde50b06fedbc3a1695ca331a6a6bb079222add1f48ead1e8d2a6bfba12e",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "03991",
+          "date": "2025-12-24",
+          "title": "JOINT ANNOUNCEMENT FULFILMENT OF A PRE-CONDITION IN RELATION TO (1) PRE-CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF CHANGHONG JIAHUA HOLDINGS LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF CHANGHONG JIAHUA HOLDINGS LIMITED APPROVAL FROM MIANYANG CITY SASAC",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1224/2025122401090.pdf",
+          "offereeName": "Changhong Jiahua Holdings Limited",
+          "sourceIssuerCode": "03991",
+          "sha256": "ab449906f09374cd3409ab9674254906cadd46d7b4b7140e5324d813380d1bde",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "03991",
+          "date": "2025-12-12",
+          "title": "JOINT ANNOUNCEMENT MONTHLY UPDATE IN RELATION TO (1) PRE-CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF CHANGHONG JIAHUA HOLDINGS LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF CHANGHONG JIAHUA HOLDINGS LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1212/2025121201042.pdf",
+          "offereeName": "Changhong Jiahua Holdings Limited",
+          "sourceIssuerCode": "03991",
+          "sha256": "a8e75c0ba40cb831e3dcdc81f6db16a1b601f80095270b931e14993139536b58",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "03991",
+          "date": "2025-11-13",
+          "title": "JOINT ANNOUNCEMENT MONTHLY UPDATE IN RELATION TO (1) PRE-CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF CHANGHONG JIAHUA HOLDINGS LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF CHANGHONG JIAHUA HOLDINGS LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1113/2025111300666.pdf",
+          "offereeName": "Changhong Jiahua Holdings Limited",
+          "sourceIssuerCode": "03991",
+          "sha256": "fcd6f2200cbf3891f496bdfcf604bedc9d4ef1e5f6a44956e36fc9aaea48ebf8",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "03991",
+          "date": "2025-10-13",
+          "title": "JOINT ANNOUNCEMENT DELAY IN DESPATCH OF SCHEME DOCUMENT AND PROGRESS UPDATE IN RELATION TO (1) PRE-CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF CHANGHONG JIAHUA HOLDINGS LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT AND (2) PROPOSED WITHDRAWAL OF LISTING OF CHANGHONG JIAHUA HOLDINGS LIMITED",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1013/2025101301083.pdf",
+          "offereeName": "Changhong Jiahua Holdings Limited",
+          "sourceIssuerCode": "03991",
+          "sha256": "2c477b5dce9f9f44d4c9dfdb4ecbe38cc49016c1164a562daede09654a60199a",
+          "status": "announced",
+          "terms": null,
+          "payment": null,
+          "vote": null,
+          "ownerStake": null
+        },
+        {
+          "code": "03991",
+          "date": "2025-09-22",
+          "title": "JOINT ANNOUNCEMENT (1) PRE-CONDITIONAL PROPOSAL FOR THE PRIVATISATION OF CHANGHONG JIAHUA HOLDINGS LIMITED BY WAY OF A SCHEME OF ARRANGEMENT UNDER SECTION 99 OF THE COMPANIES ACT (2) PROPOSED WITHDRAWAL OF LISTING OF CHANGHONG JIAHUA HOLDINGS LIMITED (3) ESTABLISHMENT OF INDEPENDENT BOARD COMMITTEE AND (4) RESUMPTION OF TRADING",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0922/2025092201040.pdf",
+          "offereeName": "Changhong Jiahua Holdings Limited",
+          "sourceIssuerCode": "03991",
+          "sha256": "0f62cd33cdea8bde2254b2962f892ec465581fa179ef13cc24f2d5706394378b",
+          "status": "announced",
+          "terms": {
+            "value": 1.223,
+            "currency": "HKD",
+            "excerpt": "Scheme Consideration Price of HK$1.223 per Scheme Share",
+            "cashAlternative": false,
+            "adjustment": false
+          },
+          "payment": null,
+          "vote": {
+            "excerpt": "at least 75% of the votes attaching to the Disinterested Shares that are voted either in person or by proxy at the Court Meeting, provided that the number of votes cast (by way of poll) by the Disinterested / not more than 10% of the votes attaching to all Disinterested Shares held by all the Disinterested"
+          },
+          "ownerStake": null
+        }
+      ],
+      "quote": null,
+      "quoteHistory": [],
+      "terms": {
+        "value": 1.223,
+        "currency": "HKD",
+        "excerpt": "Scheme Consideration Price of HK$1.223 per Scheme Share",
+        "cashAlternative": false,
+        "adjustment": false,
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0922/2025092201040.pdf",
+        "date": "2025-09-22",
+        "firstAnnouncedDate": "2025-09-22"
+      },
+      "vote": {
+        "excerpt": "at least 75% of the votes attaching to the Disinterested Shares that are voted either in person or by proxy at the Court Meeting, provided that the number of votes cast (by way of poll) by the Disinterested / not more than 10% of the votes attaching to all Disinterested Shares held by all the Disinterested",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0922/2025092201040.pdf",
+        "sourceDate": "2025-09-22"
+      },
+      "statusDate": "2026-09-20",
+      "statusUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0920/2026092000007.pdf",
+      "listedCurrent": false,
+      "zhName": "长虹佳华"
     }
   ]
 }
