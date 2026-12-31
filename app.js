@@ -505,7 +505,21 @@ async function ensureInvestorHistory() {
   _historyRequest={snapshot,controller,promise};return promise;
 }
 
+// A 13F CUSIP/PUT-CALL group is not a unique expiration or strike series.
+function optionGrouped(h) { return !!h?.putCall && !!(h.optionGrouped || h.optionHistoryGroup || (h.managerAllocations || []).length>1); }
+function optionGroupName(h) {
+  const side=(h.putCall||'').toUpperCase(), en=lang==='en';
+  const ident=h.ticker && !h.ticker.startsWith('?')?h.ticker:h.cusip?'CUSIP '+h.cusip:'';
+  const label=en?side+' option group':(side==='PUT'?'看跌期权汇总':'看涨期权汇总');
+  return ident?ident+' · '+label:label;
+}
+function optionSourceRows(h) {
+  if(Array.isArray(h.optionSourceRows) && h.optionSourceRows.length) return h.optionSourceRows.map(row=>({...row}));
+  if(optionGrouped(h))return null;
+  return [Object.fromEntries(['name','cls','shares','value'].filter(key=>key in h).map(key=>[key,h[key]]))];
+}
 function cn(name, h) {
+  if(optionGrouped(h))return optionGroupName(h);
   if (lang==='zh') {
     if (h && h.cnName) return h.cnName;
     return Object.prototype.hasOwnProperty.call(T.cnName,name) ? T.cnName[name] : name;
@@ -962,7 +976,10 @@ function optionPositionHTML(h,cur) {
   const weight=!cur.valueQuality && Number.isFinite(total) && total>0 && Number.isFinite(h.value) && h.value>=0?h.value/total*100:null;
   const formula=weight===null?(en?'Reported values unverified':'申报金额待核实'):`${currSymbol(h.ticker)}${h.value.toLocaleString('en-US')} ÷ ${currSymbol(h.ticker)}${total.toLocaleString('en-US')} = ${weight.toFixed(2)}%`;
   const filing=typeof cur.sourceFiling==='string' && /^https:\/\/www\.sec\.gov\/Archives\//.test(cur.sourceFiling)?`<a href="${hkEscape(cur.sourceFiling)}" target="_blank" rel="noopener noreferrer">${en?'Original filing':'原始申报'} ↗</a> · `:'';
-  return `<div class="option-position-content"><p><strong>${en?`Long ${type}: right to ${put?'sell':'buy'} the underlying at the strike.`:`${put?'买入／持有看跌期权':'买入／持有看涨期权'}：按行权价${put?'卖出':'买入'}标的的权利。`}</strong></p><p>${hkEscape(cn(h.name,h))} · ${hkEscape(h.ticker)} · ${h.shares.toLocaleString('en-US')} ${en?'shares covered, not contracts':'股，不是合约张数'}<br>${en?'Underlying notional / filed total':'标的名义金额 ÷ 申报总值'}：<strong>${formula}</strong></p><p class="option-field-note">${en?'Notional weight, not stock exposure. Strike, expiry and premium are not disclosed.':'名义占比不等于正股敞口。未披露行权价、到期日和权利金。'} ${filing}</p></div>`;
+  const groupNote=optionGrouped(h)?(en?'Aggregated filing rows; not one verified option series.':'申报汇总，不代表同一行权价或到期日。'):'';
+  const evidence=optionGrouped(h)&&Array.isArray(h.optionSourceRows)&&h.optionSourceRows.length
+    ? '<ul class="option-source-rows">'+h.optionSourceRows.map(row=>'<li>'+hkEscape(row.name||'')+' · '+hkEscape(row.cls||'')+' · '+hkEscape(row.shares)+' '+(en?'underlying shares':'标的股')+' · '+hkEscape(row.value)+' USD'+'</li>').join('')+'</ul>':'';
+  return `<div class="option-position-content"><p><strong>${en?`Long ${type}: right to ${put?'sell':'buy'} the underlying at the strike.`:`${put?'买入／持有看跌期权':'买入／持有看涨期权'}：按行权价${put?'卖出':'买入'}标的的权利。`}</strong></p><p>${hkEscape(cn(h.name,h))} · ${optionGrouped(h)?'':hkEscape(h.ticker)+' · '} ${h.shares.toLocaleString('en-US')} ${en?'shares covered, not contracts':'股，不是合约张数'}<br>${en?'Underlying notional / filed total':'标的名义金额 ÷ 申报总值'}：<strong>${formula}</strong></p><p class="option-field-note">${optionGrouped(h)?(en?'Notional weight, not stock exposure. The group does not establish a unique strike, expiry or premium.':'名义占比不等于正股敞口。汇总不能确定单一行权价、到期日或权利金。'):(en?'Notional weight, not stock exposure. Strike, expiry and premium are not disclosed.':'名义占比不等于正股敞口。未披露行权价、到期日和权利金。')} ${filing}</p>${groupNote?'<p class="option-field-note">'+hkEscape(groupNote)+'</p>'+evidence:''}</div>`;
 }
 function toggleOptionPosition(button) {
   const row=document.getElementById(button.getAttribute('aria-controls'));
@@ -1190,7 +1207,14 @@ function consolidateHoldings(holdings) {
     const identity=h.cusip || [(h.ticker || '').toUpperCase().replace(/[./-]/g,''),h.cls || ''];
     const key=JSON.stringify([identity,instrument(h)]);
     if (!merged.has(key)) merged.set(key,{...h});
-    else { const r=merged.get(key); for (const field of ['shares','value','prevShares','prevValue']) {
+    else { const r=merged.get(key);
+      if(r.putCall){
+        const left=optionSourceRows(r),right=optionSourceRows(h);
+        r.optionGrouped=true;
+        if(left&&right)r.optionSourceRows=[...left,...right];
+        else delete r.optionSourceRows;
+      }
+      for (const field of ['shares','value','prevShares','prevValue']) {
       if (field in r || field in h) r[field]=field.startsWith('prev') && (r[field]==null || h[field]==null)?null:(r[field] || 0)+(h[field] || 0);
     } delete r.shareAdjustment; }
   }
@@ -2041,8 +2065,13 @@ function timelineModel(snapshot) {
       if(instrumentHistoryIncludes(snapshot.meta||{},h.ticker) && q<snapshot.meta.instrumentHistoryFrom) continue;
       if (!(h.shares > 0)) continue;
       const tk = JSON.stringify([h.cusip || [h.ticker,h.cls||''],instrument(h)]);
-      if (!tickerInfo[tk]) tickerInfo[tk] = {ticker:h.ticker,cusip:h.cusip,shareType:h.shareType,putCall:h.putCall,cls:h.cls,first: q, last: q, quarters: [], sector: h.sector, sectorEn:h.sectorEn, displayName:h.displayName, name: h.name, cnName: h.cnName||'', maxShares: 0, curShares: 0};
+      if (!tickerInfo[tk]) tickerInfo[tk] = {ticker:h.ticker,cusip:h.cusip,shareType:h.shareType,putCall:h.putCall,optionHistoryGroup:!!h.putCall,optionHistoryLabels:[],cls:h.cls,first: q, last: q, quarters: [], sector: h.sector, sectorEn:h.sectorEn, displayName:h.displayName, name: h.name, cnName: h.cnName||'', maxShares: 0, curShares: 0};
       else {tickerInfo[tk].last=q; if(!h.ticker.startsWith('?'))tickerInfo[tk].ticker=h.ticker;}
+      if(h.putCall){
+        const labels=(h.optionSourceRows||[]).map(row=>row.name).filter(Boolean);
+        if(!labels.length && h.name)labels.push(h.name);
+        for(const name of labels)if(!tickerInfo[tk].optionHistoryLabels.includes(name))tickerInfo[tk].optionHistoryLabels.push(name);
+      }
       if(h.reportedIdentity)tickerInfo[tk].identityBridge=true;
       tickerInfo[tk].quarters.push(q);
       const factor = shareActionsFor(h,snapshot).filter(a =>
@@ -2121,13 +2150,15 @@ async function renderTimelineTable() {
     }
     const ledger=tradePriceEntry(e),retired=securityLifecycle(e);
     if(retired)status=`<span class="security-retired">${isEn?'Delisted':'退市'}</span><small>${hkEscape(retired.effectiveDate)}</small>`;
+    const optionLabels=e.optionHistoryGroup&&e.optionHistoryLabels.length
+      ? '<details class="trade-source-detail"><summary>'+(isEn?'Retained filing labels (not series identity)':'留存的申报标签（不代表同一期权）')+'</summary>'+e.optionHistoryLabels.map(n=>'<small>'+hkEscape(n)+'</small>').join('')+'</details>':'';
     const priceDetails=(ledger?.quarters?.length || ledger?.historicalSegments?.length)?`<details class="trade-price-details" ontoggle="renderTradePriceDetails(this,'${encodeURIComponent(e.cusip || e.ticker).replace(/'/g,'%27')}')"><summary>${isEn?'Quarterly estimates':'历季估价'}</summary></details>`:'';
     html += `<tr class="history-row ${retired?'history-retired':e.active?'history-held':'history-absent'}">
       <td class="stock-cell"><span class="ticker-line">${fmtTicker(e.ticker,e)}</span>${instrumentTag(e)}<span class="name-line">${hkEscape(cn(e.name, e))}</span><span class="sector-badge">${hkEscape(isEn?(e.sectorEn||ts(e.sector)):e.sector||'行业未分类')}</span><span style="display:block;font-size:.65rem;color:var(--text-lighter);margin-top:2px;">${e.qCount} ${isEn?'quarters':'季'}</span>${e.unknown.length?`<small class="data-quality-note">${isEn?'Missing reports (unknown)':'缺报（未知）'}: ${e.unknown.join(', ')}</small>`:''}</td>
       <td class="trade-price-cell price-current" data-label="${isEn?'Current price':'当前价格'}">${tradeQuoteHTML(e)}</td>
       <td class="trade-price-cell price-buy" data-label="${isEn?'Historical buy (est.)':'历史买入均价（估）'}">${estimatePriceHTML(ledger?.averageBuy,e,tradeHistoryCoverage(ledger,'buy'))}</td>
       <td class="trade-price-cell price-sell" data-label="${isEn?'Historical sale (est.)':'历史卖出均价（估）'}">${estimatePriceHTML(ledger?.averageSell,e,tradeHistoryCoverage(ledger,'sell'))}</td>
-      <td class="timeline-meta" data-label="${isEn?'Status / period':'状态 / 区间'}"><div class="timeline-status">${status}<small>${hkEscape(e.first)}–${hkEscape(e.last)}</small></div><div class="timeline-actions">${priceDetails}<details class="trade-source-detail"><summary>${isEn?'Share history':'持股记录'}</summary>${e.shareInfo}</details></div></td>
+      <td class="timeline-meta" data-label="${isEn?'Status / period':'状态 / 区间'}"><div class="timeline-status">${status}<small>${hkEscape(e.first)}–${hkEscape(e.last)}</small></div><div class="timeline-actions">${priceDetails}<details class="trade-source-detail"><summary>${isEn?'Share history':'持股记录'}</summary>${e.shareInfo}</details>${optionLabels}</div></td>
     </tr>`;
   });
   html += '</tbody></table></div>';
