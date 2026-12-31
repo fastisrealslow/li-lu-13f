@@ -16,6 +16,7 @@ const T = {
   tabHomework: ['价值筛选','Value Picks'],
   tabSpinoff:  ['港股分拆','HK Spin-offs'],
   tabSpinoffUS: ['美股分拆','US Spin-offs'],
+  tabPrivatization: ['港股私有化','HK Privatisations'],
   tabGame: ['思维试炼','Munger Trials'],
   tabPersonal: ['我的持仓','My Holdings'],
   selLabel: ['研究对象','Investor'],
@@ -558,6 +559,7 @@ function switchLang() {
   if (!document.getElementById('tab-homework').classList.contains('d-none')) renderHomework();
   if (!document.getElementById('tab-spinoff').classList.contains('d-none')) renderSpinoff();
   if (!document.getElementById('tab-spinoff_us').classList.contains('d-none')) renderSpinoffUS();
+  if (_activeInvestorTab==='privatization' && typeof renderPrivatization==='function') renderPrivatization();
   if (!document.getElementById('tab-game').classList.contains('d-none')) { _gameLoaded = false; renderGame(); }
 }
 
@@ -2340,17 +2342,18 @@ function toggleHKDisclosure(button) {
 function switchTab(name) {
   _activeInvestorTab=name;
   document.body?.classList?.toggle('personal-research', name === 'personal');
-  document.body?.classList?.toggle('spin-research', ['spinoff','spinoff_us'].includes(name));
-  ['current','changes','history','homework','spinoff','spinoff_us','game','personal'].forEach(t=>{
+  document.body?.classList?.toggle('spin-research', ['spinoff','spinoff_us','privatization'].includes(name));
+  ['current','changes','history','homework','spinoff','spinoff_us','privatization','game','personal'].forEach(t=>{
     document.getElementById('tab-'+t).classList.toggle('d-none',t!==name);
   });
   document.querySelectorAll('.tab-btn').forEach((b,i)=>{
-    b.classList.toggle('active',['current','changes','history','homework','spinoff','spinoff_us','game','personal'][i]===name);
+    b.classList.toggle('active',['current','changes','history','homework','spinoff','spinoff_us','privatization','game','personal'][i]===name);
   });
   if(['current','changes','history'].includes(name))renderActiveInvestorView();
   if (name==='homework') { renderHomework(); }
   if (name==='spinoff') { renderSpinoff(); }
   if (name==='spinoff_us') { renderSpinoffUS(); }
+  if (name==='privatization' && typeof renderPrivatization==='function') renderPrivatization();
   if (name==='game') { renderGame(); }
   if (name==='personal') {
     const strip=document.getElementById('tabsScroll');
@@ -2700,7 +2703,7 @@ async function renderStatusDrawer() {
     'akre_greenberg_13f','akre_prices','greenberg_prices',
     'batch2_13f','klarman_prices','ackman_prices','abrams_prices','berkowitz_prices','hawkins_prices',
     'webb_prices','webb_holdings',
-    'resolve_cusip','metadata','hk_disclosures','spinoff_hk','spinoff_us','spinoff_prices','greenblatt_notes',
+    'resolve_cusip','metadata','hk_disclosures','spinoff_hk','spinoff_us','hk_privatization','spinoff_prices','greenblatt_notes',
   ];
 
   const STEP_LABELS = {
@@ -2718,7 +2721,7 @@ async function renderStatusDrawer() {
     webb_prices:'Webb 股价', webb_holdings:'Webb 港股持仓',
     resolve_cusip:'股票代码解析', spinoff_prices:'分拆股价刷新', greenblatt_notes:'格林布拉特点评',
     metadata:'元数据富化', hk_disclosures:'港股披露监控',
-    spinoff_hk:'港股分拆', spinoff_us:'美股分拆',
+    spinoff_hk:'港股分拆', spinoff_us:'美股分拆', hk_privatization:'港股私有化',
   };
 
   function fmtTime(ts) {

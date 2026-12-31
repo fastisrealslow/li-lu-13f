@@ -83,6 +83,8 @@ on:
       - "resolve_spinoff_names.py"
       - "fetch_spinoff_us.py"
       - "fetch_spinoff.py"
+      - "hk_privatization.py"
+      - "tests/test_hk_privatization.py"
       - "tests/test_sec_primary.py"
       - "tests/test_spinoff_events.py"
 
@@ -228,6 +230,20 @@ jobs:
             python3 update_status.py --step spinoff_hk --status ok
           else
             python3 update_status.py --step spinoff_hk --status fail --msg "Step exited with error"
+          fi
+
+      - name: Refresh HK privatisation announcements
+        id: hk_privatization
+        continue-on-error: true
+        run: python3 hk_privatization.py
+
+      - name: Status - HK privatisations
+        if: ${{ !cancelled() && steps.init_status.outcome == 'success' }}
+        run: |
+          if [ "${{ steps.hk_privatization.outcome }}" = "success" ]; then
+            python3 update_status.py --step hk_privatization --status ok
+          else
+            python3 update_status.py --step hk_privatization --status fail --msg "公告采集部分失败，保留已核证据"
           fi
 
       - name: Fetch US spin-off announcements (SEC EDGAR)
