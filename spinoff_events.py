@@ -288,6 +288,9 @@ def parse_evidence(text, ann, cik=''):
     if not type_quote and identity.get('kind') == 'instrument' and re.search(r'基礎設施證券投資基金|基础设施证券投资基金', target_name):
         type_quote = identity.get('quote', '')
     type_fields = {'typeVersion': TYPE_RULE_VERSION}
+    if urlparse(url).hostname == 'www.sec.gov':
+        from us_spinoff_reconcile import merger_only
+        if merger_only(text): type_fields['usTransactionType']='merger'
     if type_quote and identity.get('reason') != 'conflicting_names':
         type_fields.update(listingType=classify_hk_type([ann.get('title', ''), type_quote]), typeQuote=type_quote)
     return {**match, **type_fields, 'url': url, 'date': iso_date(ann.get('date')), 'title': ann.get('title', ''), 'targetName': target_name,
@@ -359,7 +362,11 @@ def normalize(data, market, previous=None, now=None):
     initialized = bool((previous or data).get('eventsSchemaVersion'))
     changes = list((previous or data).get('changes', []))
     events = []
-    for c in link_child_filings(data.get('companies', []), old_events) if market == 'hk' else data.get('companies', []):
+    companies = data.get('companies', [])
+    if market == 'us':
+        from us_spinoff_reconcile import project_us_companies
+        companies = project_us_companies(companies, old_events)
+    for c in link_child_filings(companies, old_events) if market == 'hk' else companies:
         parent = str(c.get('stockCode') if market == 'hk' else c.get('ticker'))
         announcements = []
         for ann in c.get('announcements', []):
@@ -499,6 +506,8 @@ def normalize(data, market, previous=None, now=None):
                 if direct_source(p.get('url', '')):
                     for key, value in p.get('dates', {}).items():
                         if iso_date(value.get('date')):
+                            if market == 'us' and date_fields.get(key,{}).get('kind') == 'actual' and value.get('kind') != 'actual':
+                                continue
                             date_fields[key] = {**value, 'url': p['url'], 'sourceDate': p.get('date', '')}
             # Do not attach legacy tickers/prices to a different parsed target.
             same_target = len(groups) == 1 and (not named or candidate_name.casefold() == named.casefold())
@@ -528,6 +537,12 @@ def normalize(data, market, previous=None, now=None):
                     proof = max(typed, key=lambda p: p.get('date', ''))
                     event_type = proof['listingType']
                     type_evidence = {'url': proof['url'], 'date': proof.get('date', ''), 'quote': proof['typeQuote']}
+            if market == 'us':
+                typed = [p for p in group if p.get('usTransactionType') and p.get('quote') and direct_source(p.get('url', ''))]
+                if typed:
+                    proof = max(typed,key=lambda p:p.get('date',''))
+                    event_type = proof['usTransactionType']
+                    type_evidence = {'url':proof['url'],'date':proof.get('date',''),'quote':proof['quote']}
             linked_ids = c.get('_linkedEventIds', {}).get(target_key(named), [])
             merged_ids = set(linked_ids) | {alias for e in [*matching, *source_matching, *([old_events[eid]] if eid in old_events else [])] for alias in [e['id'], *e.get('mergedIds', [])]} - {eid}
             event = {'id': eid, 'mergedIds': sorted(merged_ids), 'market': market, 'parentTicker': c.get('ticker') or parent, 'parentName': c.get('stockName') or c.get('name', ''),
@@ -542,10 +557,20 @@ def normalize(data, market, previous=None, now=None):
                      'parentPrice': c.get('parentPricePerf') or c.get('pricePerf') or {}}
             if type_evidence:
                 event['typeEvidence'] = type_evidence
+            if market == 'us':
+                ratios = [p for p in group if p.get('distributionRatio') and direct_source(p.get('distributionRatio',{}).get('url',''))]
+                if ratios:
+                    proof=max(ratios,key=lambda p:p.get('date',''))
+                    event['distributionRatio']=proof['distributionRatio']
+                    if proof.get('distributionPercent') is not None:
+                        event['distributionPercent']=proof['distributionPercent']
             old = old_events.get(eid)
             def snapshot(value):
                 result = {k: value.get(k) for k in ('status', 'targetName', 'targetTicker', 'type')}
                 result['dates'] = {k: v['date'] for k, v in value.get('dates', {}).items()}
+                if value.get('distributionRatio'):
+                    ratio=value['distributionRatio']
+                    result['distributionRatio']=[ratio.get('parentShares'),ratio.get('targetShares')]
                 return result
             semantic = snapshot(event)
             old_semantic = snapshot(old) if old else {}
@@ -601,6 +626,10 @@ def validate_events(data):
         identity = event.get('identityEvidence')
         if identity and (not event.get('targetName') or not identity.get('quote') or not direct_source(source_url(identity))):
             raise ValueError('Target identity requires a name, quote and direct source')
+        if event.get('distributionRatio'):
+            ratio=event['distributionRatio']
+            if any(type(ratio.get(k)) not in (int,float) or not 0 < ratio[k] < 10**9 for k in ('parentShares','targetShares')) or not ratio.get('quote') or not direct_source(source_url(ratio)):
+                raise ValueError('Invalid distribution ratio evidence')
         for value in event.get('dates', {}).values():
             if not iso_date(value.get('date')) or not direct_source(source_url(value)):
                 raise ValueError('Invalid milestone evidence')
