@@ -28,7 +28,12 @@ def merge_evidence(previous, current):
                 merged[key] = {**proof, **old}
                 continue
             same_rules = old.get('identityVersion', 0) >= proof.get('identityVersion', 0)
-            if same_rules and old.get('identityReferences') and 'identityReferences' not in proof:
+            if old.get('identityReferences') and not proof.get('identityReferences') and (
+                    same_rules or old.get('url') == proof.get('url') and urlparse(proof.get('url','')).hostname in {'www1.hkexnews.hk','www.hkexnews.hk'}):
+                # The same immutable HKEX filing's previously extracted explicit
+                # reference dates remain valid if another parser reads only its
+                # status paragraph or a new parser version misses those dates.
+                # A non-empty new reference set always supersedes the old one.
                 proof = {**proof, 'identityReferences': old['identityReferences']}
             weaker_name = not proof.get('targetName') or (proof.get('identityKind') == 'business' and old.get('identityReason') == 'dated_reference')
             if weaker_name and proof.get('identityReason') != 'conflicting_names' and old.get('targetName') and same_rules:
@@ -291,6 +296,14 @@ def parse_evidence(text, ann, cik=''):
     if urlparse(url).hostname == 'www.sec.gov':
         from us_spinoff_reconcile import merger_only
         if merger_only(text): type_fields['usTransactionType']='merger'
+    if urlparse(url).hostname in {'www1.hkexnews.hk','www.hkexnews.hk'}:
+        compact=filing_text(text)
+        refs=[]
+        token=r'(?:20\d{2}年\d{1,2}月\d{1,2}日|[二零〇一三四五六七八九]{4}年[一二三四五六七八九十]{1,3}月[一二三四五六七八九十]{1,3}日)'
+        for ref in re.finditer(r'(?:茲提述|兹提述|謹此提述)[^。]{0,1300}',compact):
+            if re.search(r'公告|通函|公佈|公布',ref.group()):
+                refs.extend(iso_date(d) for d in re.findall(token,ref.group()))
+        if refs:type_fields['identityReferences']=sorted(set(refs)-{''})
     if target_name and urlparse(url).hostname in {'www1.hkexnews.hk','www.hkexnews.hk'}:
         from hk_spinoff_evidence import extract_hk_ratio
         ratio=extract_hk_ratio(text,target_name,target_aliases)
@@ -672,4 +685,5 @@ def main():
 
 if __name__ == '__main__':
     main()
+
 
