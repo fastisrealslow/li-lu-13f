@@ -4693,12 +4693,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text in 'content.paragraphs[1]' contains a factual error regarding revenue growth: it states revenue grew from $21.6 million to $72.9 million, whereas the source evidence (s2) explicitly lists the progression as $21.6 million -> $53.1 million -> $72.9 million. The English text omits the intermediate $53.1 mil"
     },
     "vinall-9841a594da96d9": {
-      "at": "2026-12-28T19:48:31+00:00",
+      "at": "2027-01-01T01:55:30+00:00",
       "status": "retry",
       "inputHash": "904d036646eb217f3ee2cfb7cf2fa881c5d17b20ad25dcdec5a8a7df88bb4a83",
-      "failures": 17,
-      "nextAttemptAt": "2026-12-31T19:48:31+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English title 'Rob's 2026 Postcard from China' does not match the ASR text which states the postcard is titled 'Rob's 2026 postcard from China' (missing 's').; The Chinese heading claims the shift occurred in 'Chinese Public Perception of AI', whereas the source (s0, s1) explicitly describes a shift in 'Western perce"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-04T01:55:30+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English title 'Rob's 2026 Postcard from China' does not match the ASR text which refers to it as 'Rob's 2026 postcard from China' (missing possessive apostrophe in transcript); while minor, the provided JSON title adds a possessive that isn't explicitly in the source text.; The Chinese heading 'Shift in Chinese Publi"
     },
     "marks-3582a029e7c200": {
       "at": "2026-12-30T21:06:36+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-01T01:55:15+00:00"
+  "updatedAt": "2027-01-01T01:55:30+00:00"
 }
