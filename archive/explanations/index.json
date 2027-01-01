@@ -1186,12 +1186,12 @@
       "reason": "ValueError: Bilingual editorial review: The content section contains an unsupported editorial interpretation claiming the text discusses 'Natural Disaster Risks and Underwriting Capacity', which contradicts the provided transcript evidence (s150-s152) that focus entirely on shoe industry profitability and management quality.; The content section asserts that t"
     },
     "pabrai-700b304a279285": {
-      "at": "2026-12-29T13:17:55+00:00",
+      "at": "2027-01-01T23:24:39+00:00",
       "status": "retry",
       "inputHash": "2d59b3cd06731bb13712a5036c180d95356edf0246b69733e358dee41b0f102f",
-      "failures": 17,
-      "nextAttemptAt": "2027-01-01T13:17:55+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s2) states Buffett's management period is '58 years', but the content section incorrectly specifies the age range as '65 to 22'. This is a factual contradiction; one cannot manage for 58 years while aging from 65 down to 22. The source text implies a span of roughly 50-60 years, likely referring to Buffe"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-04T23:24:39+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'moats' (defensive strategy/competitive advantage) or explicitly link the 'circle the wagons' analogy to building moats; it only uses the analogy for defensive posture against attacks.; The source text states Buffett's quote about 'about a dozen truly great decisions' and implies frequenc"
     },
     "pabrai-89c54f52c79a5d": {
       "at": "2027-01-01T13:37:55+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-01T23:24:28+00:00"
+  "updatedAt": "2027-01-01T23:24:39+00:00"
 }
