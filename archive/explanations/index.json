@@ -1882,12 +1882,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s0) states Pabrai runs a fund 'more than half a billion dollars', but the summary claims 'over half a billion dollars in assets'. While factually similar, the source does not explicitly use the term 'assets' or confirm the total value exceeds 500 million; it only says the fund is 'more than half a billio"
     },
     "pabrai-9a0eba26aa2ca1": {
-      "at": "2026-12-28T20:24:15+00:00",
+      "at": "2027-01-01T13:21:03+00:00",
       "status": "retry",
       "inputHash": "64459bc9da3b1aabb44389afedb829c01c8b04c434c3a0ea9f5e54c3fedbbfff",
-      "failures": 17,
-      "nextAttemptAt": "2026-12-31T20:24:15+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section incorrectly states Pabrai invested $1,500 in a broker where Goldman Sachs held a **20%** stake. The source text (s3) explicitly says Goldman Sachs took a **20% stake** in the courier companies (Blue Dart and Skypack), not the broker. The $1,500 investment was in the broker"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-04T13:21:03+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 15,000"
     },
     "pabrai-59f6d87e592581": {
       "at": "2026-12-29T13:36:37+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-01T13:19:40+00:00"
+  "updatedAt": "2027-01-01T13:21:03+00:00"
 }
