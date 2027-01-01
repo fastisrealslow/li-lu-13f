@@ -128,6 +128,9 @@ def window(ticker,start,end):
     series=SERIES[ticker]
     if series is None:return True,None
     stamps=series['timestamps'];a=bisect.bisect_left(stamps,start);b=bisect.bisect_left(stamps,end)
+    # A verified live quote can arrive without any historical candles.
+    # Treat an empty window as known unavailable, not a missing price column.
+    if a==b:return True,None
     # Preserve dates and weights: exclude incomplete candles, never fill a gap.
     rows=list(zip(*(series['values'][k][a:b] for k in ['close','high','low'])))
     rows=[r for r in rows if all(isinstance(x,(int,float)) and x>0 for x in r)]

@@ -9,7 +9,7 @@ from price_storage import atomic
 
 SFC='https://www.sfc.hk/en/Regulatory-functions/Corporates/Takeovers-and-mergers/'
 CURRENT=SFC+'offer-periods'; PAST=SFC+'past-offer-periods'; HKEX='https://www1.hkexnews.hk'
-RULE_VERSION=2
+RULE_VERSION=3
 OUT=Path('hk_privatization.json'); TERMINAL={'completed','failed','withdrawn'}
 RANK={'announced':0,'preconditions_met':1,'scheme_document':2,'vote_passed':3,'court_sanctioned':4,'closed_unverified':5}
 KEYWORDS=('privatisation','privatization','privatise','privatize','delisting','withdrawal of listing','withdrawal of the listing','lapse of the proposal','effective date of the scheme')
@@ -109,12 +109,31 @@ def terms(text):
     return dict(value=hits[0][0],currency='HKD',excerpt=hits[0][1],cashAlternative='cash alternative' in hits[0][1].casefold(),adjustment='dividend adjustment' in hits[0][1].casefold())
 
 def payment(text):
-    m=re.search(r'(?:latest date for.{0,50}(?:despatch|dispatch|payment)|last date for payment).{0,180}?(?:cancellation price|scheme consideration|cash consideration).{0,300}?(?:on or before|no later than)\s+(?:[A-Za-z]+,\s*)?((?:\d{1,2}\s+[A-Za-z]+\s+20\d{2})|(?:[A-Za-z]+\s+\d{1,2},\s+20\d{2}))',norm(text),re.I)
-    if m:
+    """Explicit cash/shareholder despatch deadlines, never inferred receipt dates."""
+    t=norm(text)
+    amount=r'(?:cancellation price|scheme consideration|cash consideration|cash payment under the scheme|total price under the scheme|cash alternative)'
+    action=r'(?:cheques?|payments?|despatch(?:ed|ing)?|dispatch(?:ed|ing)?|electronic bank transfer)'
+    boundary=r'(?:on or before|no later than|i\.e\.|latest date (?:for|to))'
+    date_rx=r'(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)?[,]?\s*((?:\d{1,2}\s+[A-Za-z]+\s+20\d{2})|(?:[A-Za-z]+\s+\d{1,2},\s+20\d{2}))'
+    hits={}
+    for m in re.finditer(date_rx,t,re.I):
+        # A single bounded sentence/row: do not bridge unrelated payment/record
+        # dates or subsequent employee option, trustee and weather provisions.
+        prefix=t[max(0,m.start()-500):m.start()]
+        prior_dates=list(re.finditer(date_rx,prefix,re.I))
+        if prior_dates:prefix=prefix[prior_dates[-1].end():]
+        prefix=re.split(r'(?<!\bi)(?<!\bi\.e)\.(?=\s+[A-Z])|;|\f',prefix)[-1]
+        anchors=list(re.finditer(amount,prefix,re.I))
+        if not anchors:continue
+        anchor=anchors[-1];before=prefix[max(0,anchor.start()-170):];tail=prefix[anchor.end():]
+        if not re.search(action,before,re.I) or not re.search(boundary,tail,re.I) and not re.search(r'latest date (?:for|to)',before,re.I):continue
+        if re.search(r'option cancellation price|share option holders|option proposal|(?:award|rsu|eip|scheme) trustee|weather|rainstorm|cyclone',before,re.I):continue
+        if re.search(r'\b(?:record date|board lot|OP closing date|share award|RSU holder)\b',tail,re.I):continue
         for fmt in ('%d %B %Y','%d %b %Y','%B %d, %Y','%b %d, %Y'):
-            try:return dict(date=datetime.strptime(m[1],fmt).date().isoformat(),excerpt=m[0])
-            except ValueError:pass
-    return None
+            try:parsed=datetime.strptime(m[1],fmt).date().isoformat()
+            except ValueError:continue
+            hits[parsed]=dict(date=parsed,excerpt=before+m[0]);break
+    return next(iter(hits.values())) if len(hits)==1 else None
 
 def voting(text):
     t=norm(text);a=re.search(r'(?:at least|not less than)\s*75%\s*(?:of the)?\s*(?:votes|voting rights).{0,180}(?:independent|disinterested)',t,re.I);b=re.search(r'(?:not more than|no more than|not exceed|does not exceed|not exceeding)\s*10%\s*(?:of the)?\s*(?:votes|voting rights).{0,160}(?:independent|disinterested)',t,re.I)
@@ -140,7 +159,9 @@ def verify(row,reader=read_pdf):
         target=row.get('offereeName')
         if not target or row.get('sourceIssuerCode')!=row['code'] or not target_named(row['title'],target) or not target_named(norm(text)[:2500],target):return None
     if not re.search(r'privati[sz](?:ation|e)|de-?listing|withdrawal of (?:the )?listing',text,re.I):return None
-    return {**row,'sha256':digest,'ruleVersion':RULE_VERSION,'status':stage(row['title'],text),'terms':terms(text),'payment':payment(text),'vote':voting(text),'ownerStake':stake(text)}
+    p=payment(text)
+    if p and p['date']<row['date']:p=None
+    return {**row,'sha256':digest,'ruleVersion':RULE_VERSION,'status':stage(row['title'],text),'terms':terms(text),'payment':p,'vote':voting(text),'ownerStake':stake(text)}
 
 def validate_dataset(p):
     if p.get('version')!=1 or not isinstance(p.get('events'),list) or not isinstance(p.get('sourceStatus'),dict):raise ValueError('Invalid dataset')
@@ -217,6 +238,27 @@ def merge(offers,rows,prior,reader=read_pdf):
         e['documents'].sort(key=lambda d:(d['date'],d['url']),reverse=True)
     return sorted(es.values(),key=lambda e:e['start'],reverse=True),errors
 
+def replay_completed_payments(es,reader=read_pdf):
+    """Read missing historical deadlines from the original effective filings.
+    Do not reopen an event, change its terms, or replace evidence on failure.
+    """
+    errors=[]
+    for e in es:
+        if e['status']!='completed' or e.get('payment'):continue
+        docs=[d for d in e.get('documents',[]) if d['url']==e.get('statusUrl')]
+        for d in docs:
+            if d.get('paymentCheckedVersion')==RULE_VERSION:continue
+            try:
+                text,digest=reader(d['url'])
+                if d.get('sha256') and d['sha256']!=digest:raise ValueError('Official document digest changed')
+                res=payment(text)
+            except Exception as ex:errors.append(f"{e['code']} payment: {type(ex).__name__}");continue
+            if res and res['date']>=d['date']:
+                d['payment']=res
+                e['payment']={**res,'url':d['url'],'sourceDate':d['date'],'basis':'effective_filing_deadline'}
+            d['paymentCheckedVersion']=RULE_VERSION
+    return errors
+
 def quotes(es,fetch=None):
     if fetch is None:
         from fetch_prices_all import get_hk_prices
@@ -246,7 +288,7 @@ def main():
             except Exception as ex:errs.append(f'{category} {kw}: {type(ex).__name__}')
     if errs and not rows:raise RuntimeError('HKEX search unavailable; keep prior snapshot')
     rows+=[dict(code=c,date=d,title=t,url=HKEX+'/listedco/listconews/sehk/'+u) for c,d,t,u in BOOTSTRAP]
-    es,errors=merge(list(by.values()),list({(r['code'],r['url']):r for r in rows}.values()),prior);errs+=errors
+    es,errors=merge(list(by.values()),list({(r['code'],r['url']):r for r in rows}.values()),prior);errs+=errors;errs+=replay_completed_payments(es)
     live={key(o) for o in current if not o['closed']}
     for e in es:e['listedCurrent']=e['id'] in live and e['status'] not in TERMINAL|{'closed_unverified'}
     try:quotes(es)
