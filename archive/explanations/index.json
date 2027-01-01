@@ -4171,12 +4171,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'Morgan Stanley' instead of 'Morgan's' as per source s21.; The Chinese text adds the phrase 'self-reinforcing destructive chain' which is not explicitly in the source but is a reasonable paraphrase of the described cycle.; The English text expands 'vicious circle' to 'vicious circle pr"
     },
     "marks-7344b034ec8674": {
-      "at": "2026-12-29T02:35:24+00:00",
+      "at": "2027-01-01T13:59:59+00:00",
       "status": "retry",
       "inputHash": "5c58de2b81d494135eda1d25841bb0d17387e197cab07f969356042c7b0f99f8",
-      "failures": 16,
-      "nextAttemptAt": "2027-01-01T02:35:24+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s10) states venture capital requires '30%' to induce investment, but the content section incorrectly claims this is to offset its 'low success ratio'. While s7 mentions 'low success ratio' in a similar context, s10 specifically links the 30% requirement to inducing investment in VC generally, not explici"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-04T13:59:59+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states that stocks require a 6-7% return threshold; source s10 says 'He won't go into stocks unless he gets 6-7%', implying the required *excess* return over the risk-free rate is 6-7%, not the total absolute return. The phrasing suggests the total yield must be 6-7% rather than an additional"
     },
     "marks-a7349c82108581": {
       "at": "2027-01-01T13:44:12+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-01T13:59:54+00:00"
+  "updatedAt": "2027-01-01T13:59:59+00:00"
 }
