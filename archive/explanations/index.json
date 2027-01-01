@@ -978,12 +978,12 @@
       "reason": "ValueError: Copied source passage"
     },
     "pabrai-d51fbb24bf6958": {
-      "at": "2026-12-29T03:45:27+00:00",
+      "at": "2027-01-01T23:07:31+00:00",
       "status": "retry",
       "inputHash": "19593a7f3e4c6ac8fd30b1ecabd7c7a9f05c57c33e4da23b3d3bb7c5fe48bf04",
-      "failures": 16,
-      "nextAttemptAt": "2027-01-01T03:45:27+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in s3 incorrectly states the chessboard reward formula as '2 to the power of 63 plus 1'. The source text correctly identifies this as '2^64 minus 1' (the sum of a geometric series from 2^0 to 2^63).; The English translation in s4 contains a factual error regarding Warren Buffett's age. The source "
+      "failures": 17,
+      "nextAttemptAt": "2027-01-04T23:07:31+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states Buffett was 'one of the wealthiest people' instead of 'the wealthiest person', contradicting the source text's claim that he would become 'probably the wealthiest person in the world'.; The English translation misrepresents the chess fable by implying the king agreed to the rewa"
     },
     "pabrai-cefd7c5b124db7": {
       "at": "2027-01-01T13:32:57+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-01T23:07:18+00:00"
+  "updatedAt": "2027-01-01T23:07:31+00:00"
 }
