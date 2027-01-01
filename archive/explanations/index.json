@@ -1178,12 +1178,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the 'content' section contains a factual error regarding Bill Gates and Microsoft's success. The source text (s26) states that Microsoft spent billions on R&D yielding nothing, and that their successes came from cloning external technologies (WordPerfect, Lotus, Apple). However, the translation"
     },
     "buffett-2d755ae6f4137c": {
-      "at": "2026-12-29T01:59:06+00:00",
+      "at": "2027-01-01T13:26:22+00:00",
       "status": "retry",
       "inputHash": "62fb8ead1e8e910db33c1c12750360c6d520fecbdbadf4dfb9b1c0b1f11b37ab",
-      "failures": 17,
-      "nextAttemptAt": "2027-01-01T01:59:06+00:00",
-      "reason": "ValueError: Bilingual editorial review: The provided content incorrectly claims the section discusses 'Natural Disaster Risks and Underwriting Capacity' (evidenceIds: s150-s152). The transcript evidence (s150-s152) is about Warren Buffett discussing the shoe industry's profitability and management quality, not natural disasters or underwriting capacity. This i"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-04T13:26:22+00:00",
+      "reason": "ValueError: Bilingual editorial review: The content section contains an unsupported editorial interpretation claiming the text discusses 'Natural Disaster Risks and Underwriting Capacity', which contradicts the provided transcript evidence (s150-s152) that focus entirely on shoe industry profitability and management quality.; The content section asserts that t"
     },
     "pabrai-700b304a279285": {
       "at": "2026-12-29T13:17:55+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-01T13:25:46+00:00"
+  "updatedAt": "2027-01-01T13:26:22+00:00"
 }
