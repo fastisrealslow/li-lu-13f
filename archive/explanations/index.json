@@ -1090,12 +1090,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in section 'content' contains a factual error regarding Enterprise Rent-A-Car's hiring strategy. The source text (s4) states that candidates rejected jobs because they believed washing cars or driving was beneath their education and preferred working at the counter. The translation incorrectly cla"
     },
     "pabrai-a368a4ef14193f": {
-      "at": "2026-12-29T03:00:43+00:00",
+      "at": "2027-01-01T22:42:35+00:00",
       "status": "retry",
       "inputHash": "92dfe0c6e61567496dd2ce5c545da682075f0c7ff02b880bfac1a2cd16402306",
-      "failures": 16,
-      "nextAttemptAt": "2027-01-01T03:00:43+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error: 'ninety-two' should be '92' to match source s3 exactly.; The English translation incorrectly states 'twenty-nine' instead of '29' for the number of individuals who went by the wayside (source s5)."
+      "failures": 17,
+      "nextAttemptAt": "2027-01-04T22:42:35+00:00",
+      "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "pabrai-0c3b0137fc117b": {
       "at": "2026-12-29T04:04:00+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-01T22:41:46+00:00"
+  "updatedAt": "2027-01-01T22:42:35+00:00"
 }
