@@ -1802,12 +1802,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "pabrai-f5fcff5c4d79a8": {
-      "at": "2026-12-28T20:30:39+00:00",
+      "at": "2027-01-01T02:26:22+00:00",
       "status": "retry",
       "inputHash": "02144b6d0dca10bc382de80731e62f6d86fa8d0158352089869913e456b0cffd",
-      "failures": 17,
-      "nextAttemptAt": "2026-12-31T20:30:39+00:00",
-      "reason": "ValueError: Unsupported numerical claim: 1986"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-04T02:26:22+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation contains a factual error regarding the founding capital: it states 'over a hundred thousand dollars' but the Chinese text claims 'over one ten-thousand dollars', contradicting the source s1 which says 'little over a hundred thousand dollars'.; The English translation incorrectly references 'Serene"
     },
     "pabrai-632419fca50123": {
       "at": "2026-12-29T02:56:56+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-01T02:24:31+00:00"
+  "updatedAt": "2027-01-01T02:26:22+00:00"
 }
