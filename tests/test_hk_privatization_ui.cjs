@@ -17,3 +17,10 @@ test('responsive dossier exposes economics, official evidence and history withou
  const css=fs.readFileSync('hk_privatization_ui.css','utf8');
  assert.match(css,/@media\(max-width:650px\)/);assert.match(css,/grid-template-columns:repeat\(3,minmax\(0,1fr\)\)/);
 });
+test('latest official progress is separate from original state date and sorts by newest filing',()=>{
+ const old={...e,code:'01168',statusDate:'2026-07-21',start:'2026-07-21',documents:[{date:'2026-12-31',url:'https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123100293.pdf',title:'Extension of Long Stop Date and Further Delay in Despatch of Scheme Document'}]};
+ const newer={...e,code:'00002',statusDate:'2026-12-15',start:'2026-12-15',documents:[]};
+ assert.equal(c.privFiltered([newer,old],'all','','latest')[0].code,'01168');
+ assert.match(c.prCard(old),/状态：2026-07-21/);assert.match(c.prCard(old),/最新公告：2026-12-31 · 延期/);
+ assert.match(c.prCard({...old,status:'completed',listedCurrent:false,payment:{date:'2027-01-15'}}),/最迟付款 \/ 寄票/);
+});

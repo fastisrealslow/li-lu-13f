@@ -58,3 +58,28 @@ class TestHKPrivatisation(unittest.TestCase):
   from hk_privatization import relevant
   self.assertTrue(relevant('Proposed share buy-back by way of a scheme of arrangement and proposed withdrawal of listing'))
   self.assertFalse(relevant('Ordinary share buy-back'))
+ def test_shareholder_payment_deadlines_and_unrelated_dates(self):
+  examples=[
+   ('Cheques for payment of the Cancellation Price will be despatched no later than seven Business Days following the Effective Date (on or before Wednesday, 16 December 2026).','2026-12-16'),
+   ('Cheques for cash payment under the Scheme will be despatched by ordinary post as soon as possible but in any event on or before Tuesday, 10 March 2026. Board lot size will change from 9 a.m. on Monday, 2 March 2026.','2026-03-10'),
+   ('Cheques for payment of the Total Price under the Scheme will be despatched to the Scheme Shareholders on or before Monday, 16 November 2026.','2026-11-16'),
+   ('Cheques in respect of the Cancellation Price will be made to the Scheme Shareholders no later than seven Business Days after the Effective Date, i.e. Thursday, 13 August 2026. Latest date to despatch cheques for payment of the Option Cancellation Price to the Share Option Holders: Thursday, 27 August 2026.','2026-08-13'),
+   ('Cheques for the cash payment in respect of the Cash Alternative or physical certificates for TopCo shares will be despatched to the relevant Shareholders no later than seven (7) Business Days after the Effective Date (i.e. on or before Monday, 16 February 2026).','2026-02-16')]
+  for text,expected in examples:
+   with self.subTest(expected=expected):self.assertEqual(payment(text)['date'],expected)
+  for text in ['Latest date to despatch cheques for payment of the Option Cancellation Price to the Share Option Holders on or before 27 August 2026.',
+               'If a black rainstorm warning is in force on the latest date for despatch of cheques for the Cancellation Price, such date will be rescheduled to 14 August 2026.',
+               'Scheme consideration is HK$2.00. The Scheme Record Date is 10 March 2026.',
+               examples[0][0]+' '+examples[1][0]]:
+   with self.subTest(text=text):self.assertIsNone(payment(text))
+ def test_historical_payment_replay_is_bound_to_final_document(self):
+  from hk_privatization import replay_completed_payments
+  o={**O,'closed':'2026-12-20'}
+  r={**R,'date':'2026-12-21','url':BASE+'done.pdf','title':'Privatisation: effective date of the scheme'}
+  es,_=merge([o],[R,r],{},READ(TEXT+' The Scheme became effective and binding.'))
+  e=es[0];original=e['terms'].copy()
+  text='Cheques for payment of the Cancellation Price will be despatched on or before 30 December 2026.'
+  self.assertEqual(replay_completed_payments(es,READ(text)),[])
+  self.assertEqual(e['payment']['date'],'2026-12-30');self.assertEqual(e['payment']['url'],r['url'])
+  self.assertEqual(e['terms'],original);self.assertEqual(e['status'],'completed')
+  self.assertEqual(replay_completed_payments(es,lambda _:self.fail('already checked')),[])

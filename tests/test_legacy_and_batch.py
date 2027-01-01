@@ -76,6 +76,18 @@ class LegacyAndBatchTests(unittest.TestCase):
             self.assertEqual(rows['TEST'][0]['timestamps'],[1,2,3])
             self.assertEqual(rows['TEST'][1]['historyFirstTrade'],1)
 
+    def test_quote_only_history_does_not_abort_other_securities(self):
+        meta={'symbol':'TEST','currency':'USD','regularMarketPrice':100,'regularMarketTime':int(time.time())}
+        empty={'meta':meta,'indicators':{'quote':[{}]}}
+        series,q=market.checked_series(empty,'TEST')
+        self.assertEqual(q['c'],100)
+        valid={'timestamps':[10,20],'values':{'close':[2,3],'high':[3,4],'low':[1,2]}}
+        with patch.dict(market.SERIES,{'TEST':series,'OTHER':valid},clear=True):
+            self.assertEqual(market.window('TEST',0,100),(True,None))
+            self.assertEqual(market.window('OTHER',30,100),(True,None))
+            self.assertEqual(market.window('OTHER',0,20),(True,{'closes':[2],'highs':[3],'lows':[1]}))
+        with self.assertRaises(ValueError):market.checked_series({**empty,'timestamp':[10]},'TEST')
+
     def test_batch_history_checks_identity_and_slices_actual_candles_only(self):
         result={'meta':{'symbol':'BRK-B','currency':'USD','regularMarketPrice':100,'regularMarketTime':int(time.time())},'timestamp':[10,20,30],'indicators':{'quote':[{'close':[1,None,3],'high':[2,None,4],'low':[.5,None,2]}]}}
         series,quote=market.checked_series(result,'BRK/B');self.assertEqual(quote['c'],100)
