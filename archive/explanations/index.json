@@ -1242,12 +1242,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 6"
     },
     "pabrai-3e9043a4dbb0d7": {
-      "at": "2026-12-29T03:37:08+00:00",
+      "at": "2027-01-01T22:48:43+00:00",
       "status": "retry",
       "inputHash": "92eca8325221e877ac2b2c7d9919114af4823b3c17af2f534016218d9630f3d5",
-      "failures": 16,
-      "nextAttemptAt": "2027-01-01T03:37:08+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of 'press on the accelerator' in paragraph 2 is inaccurate; the source text says 'press on the accelerator', which implies increasing speed or momentum, but the context suggests 'accelerate' or 'push forward'.; The phrase 'single-player games over team sports' in paragraph 1 is a slight generaliza"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-04T22:48:43+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s3) does not mention 'Bridge' as an example of a single-player game; it only states 'I play Bridge, for example. I play more single-player games.' The paraphrase incorrectly implies Bridge is the primary or defining example.; The source text (s5) does not explicitly state that Pabrai's friendship with Ch"
     },
     "pabrai-a08413f47088be": {
       "at": "2027-01-01T01:57:12+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-01T22:48:16+00:00"
+  "updatedAt": "2027-01-01T22:48:43+00:00"
 }
