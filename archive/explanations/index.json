@@ -1098,12 +1098,12 @@
       "reason": "ValueError: Incomplete AI Review at 1800 tokens"
     },
     "pabrai-0c3b0137fc117b": {
-      "at": "2026-12-29T04:04:00+00:00",
+      "at": "2027-01-01T23:32:10+00:00",
       "status": "retry",
       "inputHash": "d920bdd63f02da0b3d18c94617678336364bf0951691b29fde9ce6a8048744ed",
-      "failures": 17,
-      "nextAttemptAt": "2027-01-01T04:04:00+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s2) states 'two of the greatest cloners in human history were Bill Gates and Sam Walton', but the content section claims 'Pabrai considers Bill Gates and Sam Walton the greatest cloners'. The source does not explicitly state Pabrai's personal opinion or attribution of this specific superlative title ('gr"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-04T23:32:10+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of 'intense cloners' in the source text (s4) as 'exceptionally intense clone' is slightly inconsistent; 'cloner' should be plural to match 'clones' used for Gates and Walton in s2/s3.; The phrase 'visit more' in s4 is incomplete in the source, but the translation adds 'claimed visitation volume' w"
     },
     "pabrai-656ae25b22f620": {
       "at": "2027-01-01T13:50:25+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-01T23:31:21+00:00"
+  "updatedAt": "2027-01-01T23:32:10+00:00"
 }
