@@ -656,12 +656,12 @@
       "reason": "ValueError: Bilingual editorial review: The content section incorrectly claims that evidence s193, s194, and s196 address 'shareholder return policies' or 'special dividends', when the provided text explicitly discusses political views, fundraising for Hillary Clinton, and corporate neutrality. The analysis contradicts the source material by asserting a logica"
     },
     "pabrai-80ac2772f94ba4": {
-      "at": "2026-12-29T03:48:44+00:00",
+      "at": "2027-01-01T23:11:40+00:00",
       "status": "retry",
       "inputHash": "13aa1ee6f43a048e56b259cfed50f497bc0e8337defe223690e99ece6d519885",
-      "failures": 17,
-      "nextAttemptAt": "2027-01-01T03:48:44+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the '20-punch card' metaphor to Pabrai; it is actually attributed to Buffett in the source (s5), yet the Chinese translation states 'Pabrai uses Buffett's metaphor', which is factually accurate but the English section implies Pabrai is the primary speaker of this specific analogy w"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-04T23:11:40+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly attributes the '20-punch card' metaphor to Buffett in s5; the source text states 'Buffett talks about...', but the context implies Pabrai is recounting it as a known concept, not necessarily attributing the quote directly to him in the way the translation suggests. However, this is a m"
     },
     "vinall-c919ac8b6b58c4": {
       "at": "2027-01-01T01:56:40+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-01T23:11:13+00:00"
+  "updatedAt": "2027-01-01T23:11:40+00:00"
 }
