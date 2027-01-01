@@ -922,12 +922,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the content section incorrectly translates 'RSI' as 'Runaway Self-Improvement'. The source text (s13) explicitly defines RSI as 'all the improvement would eventually be self-made, without a human in the loop', which corresponds to 'Self-Made Self-Improvement' or similar phrasing, not 'Runaway'."
     },
     "pabrai-deed882841e367": {
-      "at": "2026-12-29T03:00:38+00:00",
+      "at": "2027-01-01T14:26:52+00:00",
       "status": "retry",
       "inputHash": "c1196969031f851ef22db0b1b25b76469b5ace52d0abe526bb35068e056d5bb9",
-      "failures": 16,
-      "nextAttemptAt": "2027-01-01T03:00:38+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation in the source content incorrectly states 'Disney stock' for Justin's purchase at age four. The evidence (s8) explicitly says 'Our parents bought him a stock' and later confirms 'Disney', but does not specify it was a Disney *stock*. However, given the context of Kevin buying Microsoft/Disney/Googl"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-04T14:26:52+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text contains a typo: 'underdevelopned' should be 'underdeveloped'.; The English text uses 'twenty-five' instead of the source's '25', which is acceptable but slightly less precise.; The English text adds 'or twenty-five' to describe the age limit, whereas the source only mentions '20, 25, or 30 years old' as"
     },
     "buffett-98e90a4cbe9b9a": {
       "at": "2027-01-01T14:14:50+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-01T14:25:26+00:00"
+  "updatedAt": "2027-01-01T14:26:52+00:00"
 }
