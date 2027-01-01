@@ -1946,12 +1946,12 @@
       "reason": "ValueError: Bilingual editorial review: Author name mismatch: Source uses 'Vinall' (s4, s5, s6), but content claims 'Rob Vinall'. Canonical list includes 'Rob Vinall', so the source text is inconsistent.; Factual error in evidence interpretation: Source says 'flagging economy' at [01:21], but content claims he holds a 'skeptical stance regarding the Chinese ec"
     },
     "pabrai-1e956456cad67c": {
-      "at": "2026-12-28T19:54:33+00:00",
+      "at": "2027-01-01T02:02:28+00:00",
       "status": "retry",
       "inputHash": "067c627cd69870aa6bfc7d791a2ec58805940a9dbe1a08b37da77713f9f9c1e4",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-31T19:54:33+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'David Hawkins' or his book 'Power Versus Force'; it only refers to a theory about lies and truth without naming the author.; The source text does not contain the phrase 'logarithmic scale' (forbids 'log scale' in quotes); it simply states there is a log scale in terms of lies versus trut"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-04T02:02:28+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text (s2, s3) does not mention 'David Hawkins' or the book 'Power Versus Force'; it only mentions 'a new age guy in Arizona'.; The source text (s3) describes a logarithmic scale regarding lies vs truth but does not explicitly state that the mechanism operates on a 'logarithmic scale' as a defined concept.; The"
     },
     "pabrai-d1dea134078fdc": {
       "at": "2026-12-29T04:26:43+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-01T01:59:15+00:00"
+  "updatedAt": "2027-01-01T02:02:28+00:00"
 }
