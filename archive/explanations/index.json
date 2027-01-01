@@ -1594,12 +1594,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly attributes Peter Thiel's lecture title 'Competition is for Losers' to Mohnish Pabrai as if he were the speaker or primary author of the lecture itself, though it correctly notes Pabrai references it. The phrasing '《...》' implies ownership by the subject of the sentence (Pabrai) in a way that "
     },
     "pabrai-fc099d6ba1ac88": {
-      "at": "2026-12-29T02:32:28+00:00",
+      "at": "2027-01-01T14:16:11+00:00",
       "status": "retry",
       "inputHash": "cd6bbae9552dfc90beea8daa56d3beb3bda1d6cea2f4ce950c06d521d2e16a72",
-      "failures": 17,
-      "nextAttemptAt": "2027-01-01T02:32:28+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states 'Munger's children' (implying Charlie Munger gave shares) when the source (s6) clearly attributes the action to Warren Buffett ('he gave Coke shares', 'he has pledged to give').; The English text repeats the same factual error by stating 'stocks given to Munger's children'.; The Chines"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-04T14:16:11+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the interview to 'Munger' as the speaker, whereas the source (s6) clearly identifies the speaker as Mohnish Pabrai discussing Warren Buffett.; The English text misidentifies the location of the 2018 meeting as 'Omaha', but the Chinese text correctly states 'Ohio' (likely a mistrans"
     },
     "pabrai-99a0eff7272af5": {
       "at": "2026-12-29T22:36:21+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-01T14:16:09+00:00"
+  "updatedAt": "2027-01-01T14:16:11+00:00"
 }
