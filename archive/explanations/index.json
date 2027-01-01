@@ -1482,12 +1482,12 @@
       "reason": "ValueError: Bilingual editorial review: The English title 'Leveraging Reciprocal Altruism to Build an Edge' is not supported by the source text; the content discusses mental models and cognitive quirks, not reciprocal altruism.; The Chinese heading incorrectly attributes the concept of 'reciprocal altruism' (which does not appear in s1-s3) to Pabrai's argument"
     },
     "pabrai-5b328b6415f6b0": {
-      "at": "2026-12-28T19:59:35+00:00",
+      "at": "2027-01-01T02:02:48+00:00",
       "status": "retry",
       "inputHash": "a59d4b2bf34f43da1a8fdaf7eccf4e65e5f90e6554cdf6c3e1a445c4cb3a9255",
-      "failures": 16,
-      "nextAttemptAt": "2026-12-31T19:59:35+00:00",
-      "reason": "ValueError: Copied source passage"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-04T02:02:48+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English translation of 'board of directors' (s3) is inaccurate; the source describes children acting as advisors during a crisis, not formal board members.; The English text incorrectly states businesses grew to '300-400 people', whereas the source specifies this was the size before collapse, implying the family's di"
     },
     "pabrai-af56eda3b8814e": {
       "at": "2026-12-29T02:14:34+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-01T02:02:38+00:00"
+  "updatedAt": "2027-01-01T02:02:48+00:00"
 }
