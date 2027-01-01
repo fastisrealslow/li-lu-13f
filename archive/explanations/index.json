@@ -664,12 +664,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly attributes the '20-punch card' metaphor to Pabrai; it is actually attributed to Buffett in the source (s5), yet the Chinese translation states 'Pabrai uses Buffett's metaphor', which is factually accurate but the English section implies Pabrai is the primary speaker of this specific analogy w"
     },
     "vinall-c919ac8b6b58c4": {
-      "at": "2026-12-28T19:43:19+00:00",
+      "at": "2027-01-01T01:56:40+00:00",
       "status": "retry",
       "inputHash": "5af4c68010fe5d16e180b31a59d9e58951db06672d9fbd70506aed811829e319",
-      "failures": 17,
-      "nextAttemptAt": "2026-12-31T19:43:19+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text does not mention 'Omaha, Nebraska'; it only says 'Omaha'. Adding the state name is an unwritten addition.; The source text states he visited 'companies' in China; the content claims he visited 'our companies', implying ownership. The source uses a generic plural without specifying ownership or number beyo"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-04T01:56:40+00:00",
+      "reason": "ValueError: Bilingual editorial review: The Chinese text contains factual errors regarding dates not present in the source: it claims Rob Vinall witnessed Buffett's meeting on May 24 and a friend's wedding on May 26, whereas the ASR transcript (s0) only mentions the date of the recording (May 22) and does not specify these event dates.; The Chinese text invent"
     },
     "buffett-d5e534b6a5c51f": {
       "at": "2026-12-31T17:07:29+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-01T01:55:30+00:00"
+  "updatedAt": "2027-01-01T01:56:40+00:00"
 }
