@@ -3403,12 +3403,12 @@
       "reason": "ValueError: Bilingual editorial review: The English text incorrectly identifies Amazon's stock ticker as AAPL; Amazon's actual ticker is AMZN. Apple's ticker is AAPL.; The English text incorrectly states that Restoration Hardware (RH) and Wayfair (W) utilized long-term call options, whereas the source only explicitly mentions using them for Amazon and Apple.; "
     },
     "marks-790d38d2f071e8": {
-      "at": "2026-12-29T02:45:54+00:00",
+      "at": "2027-01-01T14:08:44+00:00",
       "status": "retry",
       "inputHash": "1d35cff1af0cdd8e652130a224735d86f9204a42f01be21030948526a70448f7",
-      "failures": 17,
-      "nextAttemptAt": "2027-01-01T02:45:54+00:00",
-      "reason": "ValueError: Bilingual editorial review: The phrase 'any bond can be triple-A at a price' is an accurate paraphrase of source s2 ('any bond can be triple-A at a price'), correctly capturing the meaning that any security can be overpriced regardless of its quality.; The interpretation that investing is a 'popularity contest' and the danger of buying at the peak "
+      "failures": 18,
+      "nextAttemptAt": "2027-01-04T14:08:44+00:00",
+      "reason": "ValueError: Bilingual editorial review: The phrase 'any bond can be triple-A at a price' is a paraphrase of the source's quote 'any bond can be triple-A at a price.'; no correction needed as it matches the source exactly.; The interpretation that 'popularity contest' refers to market sentiment is supported by the source text ('Investing is a popularity contest"
     },
     "mclemore-19da9051365a28": {
       "at": "2026-12-29T03:44:51+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-01T14:08:11+00:00"
+  "updatedAt": "2027-01-01T14:08:44+00:00"
 }
