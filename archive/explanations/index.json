@@ -4488,12 +4488,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text contains a typo 'UourU' in s0 which should be 'our', but this is a minor clerical error rather than a canonical or factual contradiction requiring rejection.; The content accurately reflects the author attribution (Howard S. Marks), the document title, date, and core arguments without inventing motives or"
     },
     "marks-5a01e8c6cdc121": {
-      "at": "2026-12-29T03:54:40+00:00",
+      "at": "2027-01-01T23:03:06+00:00",
       "status": "retry",
       "inputHash": "9d5b056bcec5e945c888e2566b24e562796dac2014dc5f493d4a1684eb08bcc2",
-      "failures": 16,
-      "nextAttemptAt": "2027-01-01T03:54:40+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation of the evidence text incorrectly completes the sentence 'pushed prices for companies to levels which were' with 'unsustainable levels', whereas the source text explicitly cuts off at 'which were'.; The Chinese content adds specific consequences ('rendering these investments ill-fated') and general"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-04T23:03:06+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 20"
     },
     "mclemore-c63cd49977e879": {
       "at": "2027-01-01T22:41:46+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-01T23:02:16+00:00"
+  "updatedAt": "2027-01-01T23:03:06+00:00"
 }
