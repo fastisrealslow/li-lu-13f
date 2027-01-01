@@ -3507,12 +3507,12 @@
       "reason": "ValueError: Bilingual editorial review: The English translation in the `content` section contains a factual error regarding the radio commentator's quote. The source text (s5) states: 'do you want the best companies or the worst?' but the translation renders it as 'I want the best buys, not the best companies.' While the sentiment is correct, the translation m"
     },
     "mclemore-91da59523b1f9c": {
-      "at": "2026-12-29T02:38:20+00:00",
+      "at": "2027-01-01T13:55:44+00:00",
       "status": "retry",
       "inputHash": "30bd13db233f614f681e7c6036d71e876d104a832e04b7fe28c509561be4ddb0",
-      "failures": 16,
-      "nextAttemptAt": "2027-01-01T02:38:20+00:00",
-      "reason": "ValueError: Bilingual editorial review: The English translation incorrectly states 'less than one times its EBITDA', whereas the source text specifies 'pre-interest, pre-tax profit' (EBIT), not EBITDA.; The English translation claims a free cash flow yield of 'over 12%', while the source text explicitly states 'a 12% free cash flow yield'.; The Chinese content"
+      "failures": 17,
+      "nextAttemptAt": "2027-01-04T13:55:44+00:00",
+      "reason": "ValueError: Bilingual editorial review: The source text does not explicitly state that Delta's free cash flow yield is 'well over 100% higher' than the industry average; it only says it is 'well over 100%' (implied: of its own valuation or relative to a baseline, but the comparison phrasing in the summary may be slightly imprecise without explicit source confi"
     },
     "marks-d39edc8226b5ec": {
       "at": "2026-12-29T02:52:07+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-01T13:54:46+00:00"
+  "updatedAt": "2027-01-01T13:55:44+00:00"
 }
