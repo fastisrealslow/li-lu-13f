@@ -616,12 +616,12 @@
       "reason": "ValueError: Bilingual editorial review: The Chinese paragraph incorrectly claims the text contains 'no predictions or defensive measures regarding economic uncertainty' and states the original text 'contained no such content'. This is an editorial interpretation not supported by the provided transcript excerpts (s0-s2), which focus entirely on health and manag"
     },
     "pabrai-7cdabeb4fe63b6": {
-      "at": "2026-12-29T03:20:50+00:00",
+      "at": "2027-01-01T14:22:59+00:00",
       "status": "retry",
       "inputHash": "c5028c13bfc0a24445e6f91045c8909bfbcaa2b6b3fd81a70edae3f21ee734cf",
-      "failures": 17,
-      "nextAttemptAt": "2027-01-01T03:20:50+00:00",
-      "reason": "ValueError: Bilingual editorial review: The source text (s3) states 'reverse that missage' (likely a typo for 'mistake'), but the content does not support the specific claim that investors must 'correct erroneous judgments at times.' The text only mentions reversing a 'missage' in the context of needing to reverse a mistake after it has occurred, not as a gene"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-04T14:22:59+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 90%"
     },
     "vinall-29124350f57833": {
       "at": "2027-01-01T01:47:40+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-01T14:22:30+00:00"
+  "updatedAt": "2027-01-01T14:22:59+00:00"
 }
