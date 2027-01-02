@@ -21,11 +21,11 @@ test('ranking uses the two unrounded ratios, preserves ties, and excludes invali
   assert.equal(result[2].id,'negative');assert.equal(result[2].overallRank,undefined);
 });
 
-test('all ten report-backed holdings stay visible in both annual modes',()=>{
+test('all report-backed holdings and IFBH watchlist stay visible in all annual modes',()=>{
   const data=JSON.parse(fs.readFileSync(path.join(root,'personal_portfolio.json'),'utf8'));
-  for(const years of ['1','3']){
+  for(const years of ['1','3','5']){
     const rows=rank(data.companies.map(c=>({...c.results[c.listings[0].ticker][years],id:c.id})));
-    assert.equal(rows.length,10);assert.equal(new Set(rows.map(r=>r.id)).size,10);
+    assert.equal(rows.length,11);assert.equal(new Set(rows.map(r=>r.id)).size,11);
     rows.filter(r=>r.status==='ranked').forEach(r=>assert.equal(r.rankSum,r.earningsRank+r.capitalRank));
   }
 });
@@ -52,6 +52,7 @@ test('every holding explains actual EV and capital numbers in both modes with ra
     const eligible=rows.filter(r=>r.status==='ranked').length;
     for(const r of rows){
       const c=data.companies.find(c=>c.id===r.id),notes=explanations(c,r,eligible);
+      if(r.status==='incomplete'){assert.equal(notes.length,0);assert.equal(equations(c,r),'');continue;}
       assert(notes.some(n=>n.title.includes('盈利收益率')));
       assert(notes.some(n=>n.title.includes('资本分母')));
       const text=notes.map(n=>n.body).join(' ');
@@ -81,4 +82,10 @@ test('Tencent Music other gains are identified as already included, never added 
   const c=data.companies.find(c=>c.id==='tme'),r=c.results[c.listings[0].ticker]['1'];
   const notes=explanations(c,r);
   assert(notes.some(n=>n.body.includes('不再重复相加')));
+});
+
+test('5-year mode exists and IFBH is not ranked without complete periods',()=>{
+  const data=JSON.parse(fs.readFileSync(path.join(root,'personal_portfolio.json'),'utf8'));
+  const c=data.companies.find(c=>c.id==='ifbh');assert.equal(c.watchlist,true);assert.equal(c.results['6603.HK']['5'].status,'incomplete');
+  assert(fs.readFileSync(path.join(root,'personal_portfolio.js'),'utf8').includes('data-years=\"5\"'));
 });
