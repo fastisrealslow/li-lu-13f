@@ -2002,12 +2002,12 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1-s3) does not mention 'mental illness' as a clinical diagnosis; it describes a psychological tendency or demographic trait. The Chinese translation uses the term 'spiritual disease' (which is likely a mistranslation of 'mental illness') and the English version uses 'mental illness', both implying a med"
     },
     "pabrai-a93149b98a61c2": {
-      "at": "2026-12-29T13:30:39+00:00",
+      "at": "2027-01-02T07:42:20+00:00",
       "status": "retry",
       "inputHash": "c5ae94b4dec8734e12b974d3f3121c1fb7a2a833e59653a9092d27276c4dda8c",
-      "failures": 17,
-      "nextAttemptAt": "2027-01-01T13:30:39+00:00",
-      "reason": "JSONDecodeError: Extra data: line 3 column 1 (char 2946)"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-05T07:42:20+00:00",
+      "reason": "ValueError: Unsupported numerical claim: 1967"
     },
     "pabrai-3c50faebea715c": {
       "at": "2027-01-01T02:10:47+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-02T07:42:01+00:00"
+  "updatedAt": "2027-01-02T07:42:20+00:00"
 }
