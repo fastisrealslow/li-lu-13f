@@ -2,7 +2,7 @@ const test=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
-const {rank,esc,capitalReading,explanations,equations}=require('../personal_portfolio.js');
+const {rank,esc,capitalReading,earningsReading,companyCard,explanations,equations}=require('../personal_portfolio.js');
 const root=path.resolve(__dirname,'..');
 
 test('personal tab follows trials and remains a separate panel',()=>{
@@ -88,4 +88,34 @@ test('5-year mode exists and IFBH is not ranked without complete periods',()=>{
   const data=JSON.parse(fs.readFileSync(path.join(root,'personal_portfolio.json'),'utf8'));
   const c=data.companies.find(c=>c.id==='ifbh');assert.equal(c.watchlist,true);assert.equal(c.results['6603.HK']['5'].status,'incomplete');
   assert(fs.readFileSync(path.join(root,'personal_portfolio.js'),'utf8').includes('data-years=\"5\"'));
+});
+
+test('IFBH summary displays both negative denominators and EBIT; arithmetic only in detail',()=>{
+  const data=JSON.parse(fs.readFileSync(path.join(root,'personal_portfolio.json'),'utf8'));
+  const c=data.companies.find(c=>c.id==='ifbh'),r=c.results['6603.HK']['1'];
+  const card=companyCard(c,r,0),summary=card.split('</summary>')[0],detail=card.slice(summary.length);
+  assert(summary.includes('EV '+(r.enterpriseValue/1e4).toLocaleString('zh-CN',{maximumFractionDigits:1})+'万 USD'));
+  assert(summary.includes('有形经营资本 -148.3万 USD'));
+  assert(summary.includes('EBIT 2,524.1万 USD'));
+  assert(summary.includes('收盘价 2.315 HKD'));
+  assert(summary.includes('不参与'));assert.equal((summary.match(/不适用/g)||[]).length,2);
+  assert(!summary.includes('-30.82%'));assert(!summary.includes('-1702.02%'));
+  assert(detail.includes('仅为算术结果'));assert(detail.includes((r.ebit/r.enterpriseValue*100).toFixed(2)+'%'));
+  assert(detail.includes((r.ebit/r.investedCapital*100).toFixed(2)+'%'));
+});
+test('zero denominator is undefined; negative EBIT with positive denominator stays numeric',()=>{
+  const zero=earningsReading({ebit:10,enterpriseValue:0,earningsYield:null});
+  assert.equal(zero.arithmetic,null);assert.equal(zero.label,'不适用');
+  const loss=earningsReading({ebit:-5,enterpriseValue:50,earningsYield:-.1});
+  assert.equal(loss.label,'-10.00%');assert.equal(loss.applicable,true);
+});
+test('insufficient history is explicitly different from a nonpositive denominator',()=>{
+  const data=JSON.parse(fs.readFileSync(path.join(root,'personal_portfolio.json'),'utf8'));
+  const c=data.companies.find(c=>c.id==='ifbh');
+  for(const years of [3,5]){
+    const html=companyCard(c,c.results['6603.HK'][years],0),summary=html.split('</summary>')[0];
+    assert(summary.includes('财报不足'));assert(summary.includes('完整年度 2/'+years));
+    assert(!summary.includes('EV 为负'));assert(!summary.includes('不适用'));
+    assert(!/NaN|Infinity|undefined/.test(html));
+  }
 });
