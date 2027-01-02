@@ -2,7 +2,7 @@ const test=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
-const {rank,esc,capitalReading,earningsReading,companyCard,explanations,equations}=require('../personal_portfolio.js');
+const {rank,esc,capitalReading,earningsReading,financialAmount,valuationReading,companyCard,explanations,equations}=require('../personal_portfolio.js');
 const root=path.resolve(__dirname,'..');
 
 test('personal tab follows trials and remains a separate panel',()=>{
@@ -94,10 +94,10 @@ test('IFBH summary displays both negative denominators and EBIT; arithmetic only
   const data=JSON.parse(fs.readFileSync(path.join(root,'personal_portfolio.json'),'utf8'));
   const c=data.companies.find(c=>c.id==='ifbh'),r=c.results['6603.HK']['1'];
   const card=companyCard(c,r,0),summary=card.split('</summary>')[0],detail=card.slice(summary.length);
-  assert(summary.includes('EV '+(r.enterpriseValue/1e4).toLocaleString('zh-CN',{maximumFractionDigits:1})+'万 USD'));
-  assert(summary.includes('有形经营资本 -148.3万 USD'));
-  assert(summary.includes('EBIT 2,524.1万 USD'));
-  assert(summary.includes('收盘价 2.315 HKD'));
+  assert(summary.includes('EV '+financialAmount(r.enterpriseValue/r.quote.fxToReportCurrency,'HKD')));
+  assert(summary.includes('有形经营资本 '+financialAmount(r.investedCapital/r.quote.fxToReportCurrency,'HKD')));
+  assert(summary.includes('EBIT '+financialAmount(r.ebit/r.quote.fxToReportCurrency,'HKD')));
+  assert(summary.includes('收盘价 '+new Intl.NumberFormat('zh-CN',{maximumFractionDigits:6}).format(r.quote.price)+' HKD'));
   assert(summary.includes('不参与'));assert.equal((summary.match(/不适用/g)||[]).length,2);
   assert(!summary.includes('-30.82%'));assert(!summary.includes('-1702.02%'));
   assert(detail.includes('仅为算术结果'));assert(detail.includes((r.ebit/r.enterpriseValue*100).toFixed(2)+'%'));
@@ -118,4 +118,38 @@ test('insufficient history is explicitly different from a nonpositive denominato
     assert(!summary.includes('EV 为负'));assert(!summary.includes('不适用'));
     assert(!/NaN|Infinity|undefined/.test(html));
   }
+});
+
+test('market-native valuation is available independently of 1/3/5 history and ADS units',()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,'personal_portfolio.json'),'utf8'));
+ for(const c of data.companies)for(const l of c.listings){
+   for(const years of ['1','3','5']){
+     const r=c.results[l.ticker][years],v=valuationReading(c,r);
+     const latest=c.latestBalance||[...c.annuals].sort((a,b)=>b.end.localeCompare(a.end))[0];
+     assert(Math.abs(v.marketCap-r.quote.price*latest.facts.ordinaryShares.value/l.ordinarySharesPerQuoteUnit)<.01);
+     assert(Number.isFinite(v.profit));assert(Number.isFinite(v.equity));
+     if(v.profit>0)assert(Math.abs(v.pe-v.marketCap/v.profit)<1e-10);
+     if(v.equity>0)assert(Math.abs(v.pb-v.marketCap/v.equity)<1e-10);
+     const card=companyCard(c,r,0).split('</summary>')[0];assert(card.includes('总市值'));assert(card.includes('有形市净率'));
+     assert(card.includes(financialAmount(v.marketCap,l.currency)));assert(!/NaN|Infinity|undefined/.test(card));
+   }
+ }
+});
+test('IFBH uses reported TTM profit and tangible parent equity, shown in HKD',()=>{
+ const c=JSON.parse(fs.readFileSync(path.join(root,'personal_portfolio.json'),'utf8')).companies.find(c=>c.id==='ifbh');
+ const r=c.results['6603.HK']['1'],v=valuationReading(c,r);
+ if(c.bookValuation.annual.end!=='2025-12-31' || c.bookValuation.interim?.end!=='2026-06-30')return;
+ assert.equal(v.profitPeriod,'2026-06-30');assert.equal(v.balanceDate,'2026-06-30');assert(v.ttm);
+ assert(Math.abs(v.profit-(22768000+4582000-14976000)/r.quote.fxToReportCurrency)<.001);
+ assert(Math.abs(v.equity-(164657000-7311000)/r.quote.fxToReportCurrency)<.001);
+ assert(Math.abs(v.marketCap-264778000*r.quote.price)<.001);
+});
+test('non-positive book and profit are distinguished from missing evidence',()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,'personal_portfolio.json'),'utf8'));
+ const c=structuredClone(data.companies.find(c=>c.id==='ifbh')),r=c.results['6603.HK']['1'];
+ c.bookValuation.interim.facts.netProfit.value=-100000000;
+ c.bookValuation.interim.facts.parentEquity.value=0;
+ const v=valuationReading(c,r);assert.equal(v.pe,null);assert.equal(v.pb,null);
+ const summary=companyCard(c,r,0).split('</summary>')[0];assert(summary.includes('亏损/零'));assert(summary.includes('不适用'));
+ delete c.bookValuation;assert(companyCard(c,r,0).split('</summary>')[0].includes('待核'));
 });

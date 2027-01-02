@@ -46,10 +46,55 @@
     const scale=Math.abs(n)>=1e8?1e8:1e4;
     return new Intl.NumberFormat('zh-CN',{maximumFractionDigits:scale===1e8?2:1}).format(n/scale)+(scale===1e8?'亿':'万')+' '+currency;
   }
+  function marketCurrency(c,r) {return r.quote?.currency || c.currency;}
+  function marketAmount(n,c,r) {
+    const fx=r.quote?.fxToReportCurrency;
+    return finite(n) && finite(fx) && fx>0?n/fx:null;
+  }
+  function marketCompact(c,r) {return n=>compact(marketAmount(n,c,r));}
+  function valuationReading(c,r) {
+    const q=r.quote, latest=c.latestBalance || [...c.annuals].sort((a,b)=>b.end.localeCompare(a.end))[0];
+    const shares=latest?.facts?.ordinaryShares?.value, ratio=q?.ordinarySharesPerQuoteUnit;
+    const shareDate=latest?.end;
+    const marketCap=finite(q?.price)&&q.price>0&&finite(shares)&&shares>0&&finite(ratio)&&ratio>0?q.price*shares/ratio:null;
+    const a=c.bookValuation?.annual, i=c.bookValuation?.interim;
+    const p=a?.facts?.netProfit?.value;
+    const isTTM=!!(a&&i&&i.end.slice(0,4)===String(Number(a.end.slice(0,4))+1)&&(i.end.endsWith('-06-30')||i.end.endsWith('-09-30'))&&a.end.endsWith('-12-31')&&finite(i.facts?.netProfit?.value)&&finite(i.facts?.priorNetProfit?.value)&&finite(p));
+    const b=i&&(!a||i.end>a.end)?i:a;
+    const tb=b?.facts, tangible=finite(tb?.parentEquity?.value)&&finite(tb?.intangibles?.value)?tb.parentEquity.value-tb.intangibles.value-(tb.nonordinaryEquity?.value||0):null;
+    const netProfit=isTTM?p+i.facts.netProfit.value-i.facts.priorNetProfit.value:p;
+    const equity=marketAmount(tangible,c,r), profit=marketAmount(netProfit,c,r);
+    return {marketCap,shareDate,profit,equity,pe:finite(marketCap)&&finite(profit)&&profit>0?marketCap/profit:null,
+      pb:finite(marketCap)&&finite(equity)&&equity>0?marketCap/equity:null,
+      profitPeriod:isTTM?i.end:a?.end,balanceDate:b?.end,ttm:isTTM,annual:a,balance:b};
+  }
+  function valuationCard(c,r) {
+    const v=valuationReading(c,r), currency=marketCurrency(c,r);
+    const mult=(x,n,lossLabel)=>finite(x)?x.toFixed(2)+'×':finite(n)&&n<=0?lossLabel:tr('待核','Pending');
+    return `<div class="pp-valuation">
+      <div><small>${tr('总市值（估）','Est. market cap')}</small><b>${esc(financialAmount(v.marketCap,currency))}</b></div>
+      <div><small>${tr('市盈率','P/E')} ${v.ttm?'TTM':v.profitPeriod?esc(v.profitPeriod.slice(0,4)):''}</small><b>${esc(mult(v.pe,v.profit,tr('亏损/零','Loss/zero')))}</b></div>
+      <div><small>${tr('有形市净率','P/TBV')} ${v.balanceDate?esc(v.balanceDate.slice(0,7)):''}</small><b>${esc(mult(v.pb,v.equity,tr('不适用','N/A')))}</b></div>
+    </div>`;
+  }
+  function valuationDetail(c,r) {
+    const v=valuationReading(c,r), currency=marketCurrency(c,r), amounts=n=>financialAmount(marketAmount(n,c,r),currency);
+    if(!v.annual)return '';
+    const b=v.balance, f=b.facts, a=v.annual.facts;
+    const lines=[a.netProfit,...(v.ttm?[b.facts.netProfit,b.facts.priorNetProfit]:[]),f.parentEquity,f.intangibles,f.nonordinaryEquity].filter(Boolean);
+    return `<section class="pp-equation"><strong>${tr('账面估值依据','Reported valuation')}</strong>
+      <p>${tr('总市值','Market cap')} ${esc(financialAmount(v.marketCap,currency))} · ${tr('归母净利润','Net profit attributable to owners')} ${esc(financialAmount(v.profit,currency))} (${v.ttm?'TTM ':tr('完整年度 ','FY ')}${esc(v.profitPeriod)})</p>
+      <p>${tr('有形归母净资产','Tangible attributable equity')} = ${esc(amounts(f.parentEquity.value))} − ${esc(amounts(f.intangibles.value))}${f.nonordinaryEquity?' − '+esc(amounts(f.nonordinaryEquity.value)):''} = <b>${esc(financialAmount(v.equity,currency))}</b> · ${esc(v.balanceDate)}</p>
+      <p class="pp-small">${tr('有形PB＝市值÷（归母权益−商誉及其他无形资产−归母权益内非普通股资本）；合并报表无单独归属分拆时保守扣除全部列示无形资产。已合并计入的商誉不重复扣。PE＝市值÷实际归母净利润，不扣除资产存量、不用预测；若无较新可核实中期数据，标注完整年度而非TTM。','P/TBV excludes goodwill, other intangibles and nonordinary equity from parent equity. Consolidated intangibles are conservatively deducted in full when allocation is unavailable, without double-counting goodwill. P/E uses reported attributable profit, not forecasts or balance-sheet deductions; older full-year figures are labeled FY, not TTM.')}</p>
+      <p class="pp-small">${tr('市值股本依据日期','Market cap share-count basis date')}: ${esc((c.latestBalance||[...c.annuals].sort((a,b)=>b.end.localeCompare(a.end))[0]).end)} · ${tr('使用最近已核实股数，未核实的回购或增发不猜测。','Uses the last verified share count; unverified issuances and buybacks are not guessed.')}</p>
+      <p class="pp-small">${tr('原始财报币种','Original report currency')}: ${esc(c.currency)} · ${tr('来源','Evidence')}: ${lines.map(f=>sourceLink(c,f)).join(' · ')}</p>
+      <details class="pp-year"><summary>${tr('财报原始数值','Original amounts')}</summary><div class="pp-ledger-scroll"><table class="pp-ledger"><tbody>${lines.map(f=>factRow(c,f)).join('')}</tbody></table></div></details>
+    </section>`;
+  }
   function metricCard(r,c,key,ratio,title,denomLabel,rankField,missingLabel,coverage='') {
     const reading=metricReading(r,key,ratio), n=r[key];
     const status=!reading.known?missingLabel:reading.label;
-    const hint=reading.known&&n<=0?denomLabel+' '+financialAmount(n,c.currency):
+    const hint=reading.known&&n<=0?denomLabel+' '+financialAmount(marketAmount(n,c,r),marketCurrency(c,r)):
         r[rankField]?tr('第 ','#')+r[rankField]+tr(' 名',''):
         coverage||tr('不参与联合排名','Excluded from combined rank');
     return `<div class="pp-metric"><small>${esc(title)}</small><b class="${reading.applicable?'':'pp-na'}">${esc(status)}</b><span class="${reading.known&&n<=0?'pp-denominator':''}">${esc(hint)}</span></div>`;
@@ -58,7 +103,8 @@
     if (!r.balanceComponents || !r.annualComponents?.length) return [];
     const parts=r.annualComponents,avg=key=>parts.reduce((s,p)=>s+p[key],0)/parts.length;
     const b=r.balanceComponents, latest=c.latestBalance || [...c.annuals].sort((a,b)=>b.end.localeCompare(a.end))[0],f=latest.facts;
-    const unit=tr(`（${c.currency}，金额单位：亿元）`,` (${c.currency}, amounts in millions)`);
+    const compact=marketCompact(c,r), currency=marketCurrency(c,r);
+    const unit=tr(`（${currency}，金额单位：亿元）`,` (${currency}, amounts in millions)`);
     const period=r.years>1?tr(`${r.years}年平均`,`${r.years}-year average`):tr('本年度','Annual');
     const netFunding=b.debt+f.minorityInterest.value+f.preferredEquity.value-b.cashLike;
     const notes=[{title:tr('盈利收益率为什么是这个数','What drives earnings yield'),body:tr(
@@ -77,7 +123,7 @@
     return notes;
   }
   function sourceLink(c,f) {
-    const s=c.sources[f?.sourceId];if (!s) return '';
+    const s=c.sources[f?.sourceId] || c.bookValuationSources?.[f?.sourceId];if (!s) return '';
     const url=s.url+(f.page ? '#page='+f.page : '');
     return `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}${f.page?' · PDF '+f.page:''} ↗</a>`;
   }
@@ -95,12 +141,13 @@
   }
   function equations(c,r) {
     const years=r.years || windowYears;
+    const compact=marketCompact(c,r), operand=n=>n<0?`(${compact(n)})`:compact(n), currency=marketCurrency(c,r);
     const ps=[...c.annuals].sort((a,b)=>b.end.localeCompare(a.end)).slice(0,years);
     const latest=c.latestBalance || ps[0], f=latest.facts, b=r.balanceComponents;
     if (!b) return '';
     const perYear=ps.map((p,i) => {
       const f=p.facts,a=r.annualComponents[i];
-      return `<div class="pp-equation"><p class="pp-small">${esc(c.currency)} · ${tr('金额单位：亿元','Amounts in millions')}</p><strong>${p.end.slice(0,4)} · ${tr('① 税前利润 EBIT（按列明项调整）','① EBIT with disclosed adjustments')}</strong><p class="pp-symbolic">${tr('报表经营利润＋列明的调整项','Reported operating profit + listed adjustments')}</p><p>${compact(f.operatingProfit.value)}${p.ebitAdjustments.map(x=>` ${x.value>=0?'+':'−'} ${compact(Math.abs(x.value))} (${esc(x.label)})`).join('')} = <b>${compact(a.ebit)}</b></p>
+      return `<div class="pp-equation"><p class="pp-small">${esc(currency)} · ${tr('金额单位：亿元','Amounts in millions')}</p><strong>${p.end.slice(0,4)} · ${tr('① 税前利润 EBIT（按列明项调整）','① EBIT with disclosed adjustments')}</strong><p class="pp-symbolic">${tr('报表经营利润＋列明的调整项','Reported operating profit + listed adjustments')}</p><p>${compact(f.operatingProfit.value)}${p.ebitAdjustments.map(x=>` ${x.value>=0?'+':'−'} ${compact(Math.abs(x.value))} (${esc(x.label)})`).join('')} = <b>${compact(a.ebit)}</b></p>
         <strong>${tr('② 经营性流动资产','② Operating current assets')}</strong><p class="pp-symbolic">${tr('流动资产−现金−受限现金−流动金融资产−其他非经营流动资产','Current assets − cash − restricted cash − current financial assets − other non-operating current assets')}</p><p>${compact(f.currentAssets.value)} − ${compact(f.cash.value)} − ${compact(f.restrictedCash.value)} − ${compact(f.currentFinancialAssets.value)} − ${compact(f.otherNonOperatingCurrentAssets.value)} = <b>${compact(a.operatingCurrentAssets)}</b></p>
         <strong>${tr('③ 经营性流动负债','③ Operating current liabilities')}</strong><p class="pp-symbolic">${tr('流动负债−流动借款−流动租赁负债−其他非经营流动负债','Current liabilities − current debt − current leases − other non-operating current liabilities')}</p><p>${compact(f.currentLiabilities.value)} − ${compact(f.currentDebt.value)} − ${compact(f.currentLeases.value)} − ${compact(f.currentNonOperatingLiabilities.value)} = <b>${compact(a.operatingCurrentLiabilities)}</b></p>
         <strong>${tr('④ 净运营资本','④ Net operating working capital')}</strong><p class="pp-symbolic">${tr('② 经营性流动资产−③ 经营性流动负债','② Operating current assets − ③ operating current liabilities')}</p><p>${compact(a.operatingCurrentAssets)} − ${compact(a.operatingCurrentLiabilities)} = <b>${compact(a.workingCapital)}</b></p>
@@ -109,7 +156,7 @@
     }).join('');
     const q=r.quote;
     const fx=new Intl.NumberFormat('zh-CN',{maximumFractionDigits:6}).format(q.fxToReportCurrency);
-    return `<div class="pp-equations">${perYear}<div class="pp-equation"><strong>${tr('报价换算为公司全部普通股市值','Quote → all ordinary equity')}</strong><p>${quotePrice(q.price)} ${esc(q.currency)} × ${exact(f.ordinaryShares.value)} ${tr('股','shares')} ÷ ${q.ordinarySharesPerQuoteUnit} × ${fx} = <b>${compact(r.equityValue)} ${esc(c.currency)}</b></p><p class="pp-small">${tr('港股每份报价对应 1 股；美股每份 ADS 对应财报注明的普通股数量。这里算公司全部市值，双重上市不相加。','HK quotes are per ordinary share; US quotes are per ADS. Dual listings are not added together.')} ${esc(q.fxDate?tr('汇率日期：','FX date: ')+q.fxDate:'')}</p>
+    return `<div class="pp-equations">${perYear}<div class="pp-equation"><strong>${tr('报价换算为公司全部普通股市值','Quote → all ordinary equity')}</strong><p>${quotePrice(q.price)} ${esc(q.currency)} × ${exact(f.ordinaryShares.value)} ${tr('股','shares')} ÷ ${q.ordinarySharesPerQuoteUnit} = <b>${compact(r.equityValue)} ${esc(currency)}</b></p><p class="pp-small">${tr('港股每份报价对应 1 股；美股每份 ADS 对应财报注明的普通股数量。这里算公司全部市值，双重上市不相加。','HK quotes are per ordinary share; US quotes are per ADS. Dual listings are not added together.')} ${esc(q.fxDate?tr('汇率日期：','FX date: ')+q.fxDate:'')} · ${tr('财报原币金额 ÷ 汇率','Report amounts ÷ FX')} ${fx}</p>
       <strong>${tr('企业价值 EV','Enterprise value EV')}</strong><p>${compact(r.equityValue)} + ${compact(b.debt)} (${tr('借款＋租赁','debt + leases')}) + ${compact(f.minorityInterest.value)} (${tr('少数股东','minorities')}) + ${compact(f.preferredEquity.value)} (${tr('其他融资资本','other financing capital')}) − ${compact(b.cashLike)} (${tr('可抵扣现金与存款／证券','eligible cash / deposits / securities')}) = <b>${compact(r.enterpriseValue)}</b></p>
       <p class="pp-small">${tr('EV 抵扣项：非受限现金','EV offsets: unrestricted cash')} ${compact(f.cash.value)} + ${tr('可抵扣流动存款／证券','eligible current deposits / securities')} ${compact(latest.evCashLikeFinancialAssets.value)} + ${tr('非受限长期存款','unrestricted long-term deposits')} ${compact(f.noncurrentCashLike.value)} = ${compact(b.cashLike)}。</p>
       <p class="pp-small">${tr('受限现金不抵扣 EV；抵扣的流动证券范围见逐项财报依据。资产负债表日期：','Restricted cash does not reduce EV. Eligible securities are identified in the ledger. Balance date: ')}${latest.end}。</p>
@@ -139,13 +186,16 @@
       ? tr(`EV 为市值的 ${pct(r.enterpriseValue/r.equityValue)}；${r.annualComponents.reduce((s,a)=>s+a.workingCapital,0)<0?'负净运营资本缩小 ROC 分母':'净运营资本计入 ROC 分母'}。展开看数字推导。`, `EV is ${pct(r.enterpriseValue/r.equityValue)} of equity; ${r.annualComponents.reduce((s,a)=>s+a.workingCapital,0)<0?'negative working capital reduces':'working capital enters'} the ROC denominator. Expand for the numbers.`)
       : tr('参考财报计算，展开查看依据','Expand to inspect the calculation'));
     return `<details class="pp-company" data-company="${esc(c.id)}"><summary>
-      <div class="pp-name"><span class="pp-rank">${r.overallRank || '—'}</span><div><strong>${esc(en()?c.nameEn:c.name)}</strong><small>${esc(displayTicker(choice))}${c.watchlist?tr(' · 自选',' · Watchlist'):''} · ${esc(c.currency)} ${tr('财报','reports')}</small></div></div>
+      <div class="pp-name"><span class="pp-rank">${r.overallRank || '—'}</span><div><strong>${esc(en()?c.nameEn:c.name)}</strong><small>${esc(displayTicker(choice))}${c.watchlist?tr(' · 自选',' · Watchlist'):''} · ${esc(marketCurrency(c,r))}</small><small>${q?tr('收盘价 ','Close ')+quotePrice(q.price)+' '+esc(q.currency)+' · '+esc(q.asOf.slice(0,10)):''}${stale?' · '+tr('旧价','Older quote'):''}</small></div></div>
+      ${valuationCard(c,r)}
       ${metricCard(r,c,'enterpriseValue','earningsYield',tr('盈利收益率 EBIT / EV','Earnings yield EBIT / EV'),'EV', 'earningsRank',missingLabel,coverage)}
       ${metricCard(r,c,'investedCapital','returnOnCapital',tr('资本回报率 ROC（税前）','Pre-tax ROC'),tr('有形经营资本','Tangible capital'),'capitalRank',missingLabel,coverage)}
       <div class="pp-score"><small>${tr('名次之和','Rank sum')}</small><b class="${r.rankSum?'':'pp-na'}">${r.rankSum||tr('不参与','Excluded')}</b><span>${r.rankSum?tr('越小越靠前','Lower ranks first'):tr('联合排名','Combined rank')}</span></div>
-      <div class="pp-verdict"><p>${esc(verdict)}</p>${hasNonpositive?`<small class="pp-denominator">${tr('EBIT ','EBIT ')}${esc(financialAmount(r.ebit,c.currency))}</small>`:''}${selectedPeriods.some(p=>p.audited===false)?`<small>${tr('含未审计全年可比数','Includes unaudited calendar-year comparatives')}</small>`:''}<small>${q?tr('收盘价 ','Close ')+quotePrice(q.price)+' '+esc(q.currency)+' · '+esc(q.asOf.slice(0,10)):''}${stale?' · '+tr('沿用历史报价','Older quote retained'):''}</small></div>
+      ${hasNonpositive?`<div class="pp-verdict"><small class="pp-denominator">${tr('EBIT ','EBIT ')}${esc(financialAmount(marketAmount(r.ebit,c,r),marketCurrency(c,r)))}</small></div>`:''}
       <span class="pp-open">${tr('计算依据','Calculation')} <span aria-hidden="true">＋</span></span></summary>
       <div class="pp-detail"><div class="pp-detail-top"><h3>${esc(c.name)} · ${tr('每一步如何算','How each step is calculated')}</h3>${c.listings.length>1?`<label>${tr('报价市场','Quote market')} <select data-listing="${esc(c.id)}" aria-label="${esc(c.name)} 报价市场">${c.listings.map(l=>`<option value="${esc(l.ticker)}"${l.ticker===choice?' selected':''}>${esc(displayTicker(l.ticker))} · ${l.currency}${l.ordinarySharesPerQuoteUnit>1?' · ADS ×'+l.ordinarySharesPerQuoteUnit:''}</option>`).join('')}</select></label>`:''}</div>
+      ${valuationDetail(c,r)}
+      ${verdict?`<p class="pp-note">${esc(verdict)}</p>`:''}
       ${c.notes.map(n=>`<p class="pp-note">${esc(n)}</p>`).join('')}
       ${c.historyEvidence?`<p class="pp-note">${esc(c.historyEvidence.evidence)} · ${sourceLink(c,c.historyEvidence)}</p>`:''}
       ${c.latestBalance?`<p class="pp-small">${tr('EV采用资产负债表日期','EV balance-sheet date')} ${esc(c.latestBalance.end)} · ${sourceLink(c,c.latestBalance.facts.currentAssets)}</p>`:''}
@@ -158,6 +208,7 @@
       ${windowYears>1?`<p class="pp-note">${tr(`${windowYears}年模式：先分别计算各年 EBIT 和投入资本，再取算术平均；两者相除。盈利收益率分母仍是当前股价与注明日期的资产负债表计算的 EV，不是平均历史收益率。`,`${windowYears}-year mode divides average EBIT by average capital. Earnings yield uses the current quoted EV, not an average of historical percentages.`)}</p>`:''}
       ${[...c.annuals].sort((a,b)=>b.end.localeCompare(a.end)).slice(0,windowYears).map(p=>ledger(c,p)).join('')}
       ${c.latestBalance?ledger(c,c.latestBalance,true):''}
+            ${c.bookValuationStatus?.message?`<p class="pp-note">${esc(c.bookValuationStatus.message)}</p>`:''}
       ${c.financialStatus?.message?`<p class="pp-note">${esc(c.financialStatus.message)}</p>`:''}</div></details>`;
   }
   function render() {
@@ -172,7 +223,7 @@
     const periods=[...new Set(data.companies.flatMap(c=>[...c.annuals].sort((a,b)=>b.end.localeCompare(a.end)).slice(0,windowYears).map(p=>p.end.slice(0,4))))].sort().join(' / ');
     el.innerHTML=`<section class="pp-dashboard"><div class="pp-heading"><div><p class="pp-eyebrow">${tr('持仓与自选 · 财报计算','HOLDINGS & WATCHLIST · REPORT CALCULATIONS')}</p><h2>${tr('神奇公式','The Magic Formula')}</h2><p>${tr('用两个数字看公司：经营利润相对企业价值有多高，经营投入的资本赚得有多好。','Two measures: operating earnings relative to enterprise value, and earnings relative to invested capital.')}</p></div><div class="pp-window" role="group" aria-label="计算年限"><button data-years="1" aria-pressed="${windowYears===1}">${tr('最近完整年度','Latest full year')}</button><button data-years="3" aria-pressed="${windowYears===3}">${tr('三年平均','3-year average')}</button><button data-years="5" aria-pressed="${windowYears===5}">${tr('五年平均','5-year average')}</button></div></div>
       <div class="pp-context"><span>${data.companies.length} ${tr('家公司','companies')} · ${eligible} ${tr('只参与本组合排序','ranked within this portfolio')}</span><span>${tr('财报年度','Report years')} ${periods}</span><span>${tr('更新检查','Update check')} ${esc(displayDate(data.checkedAt || data.updatedAt))} ${tr('北京时间','China time')}</span></div>
-      <div class="pp-rules"><p><strong>${tr('排序规则','Ranking')}</strong> ${tr('盈利收益率、资本回报率各自从高到低排，两个名次相加；总和越小越靠前。只比较本页公司。','Rank each metric from high to low and add both ranks. A lower sum ranks first, within the companies shown here.')}</p><p>${tr('展开公司即可看加减项和原始财报。亏损、投入资本或 EV 非正数的公司保留数据，说明原因，不强行排名。','Expand a company to inspect arithmetic and source filings. Losses and non-positive denominators remain visible without a misleading ranking.')}</p></div>
+      <div class="pp-rules"><p>${tr('PE 以实际归母利润计算；有形PB扣除商誉和无形资产。点击公司查看原始财报及计算依据。','Reported attributable profit for P/E; tangible P/B excludes goodwill and intangibles. Expand a company for calculation evidence.')}</p></div>
       ${error?`<p class="pp-note" role="status">${esc(error)} ${tr('当前仍显示上次读取成功的数据。','The last successful dataset remains visible.')}</p>`:''}
       <div class="pp-list">${rows.map(r=>companyCard(data.companies.find(c=>c.id===r.id),r,eligible)).join('')}</div>
       <details class="pp-method"><summary>${tr('统一计算口径与自动更新','Method and automatic updates')}</summary><p class="pp-note">${tr('本页 ROC 是神奇公式的“税前有形资本回报率”。常见 ROIC 通常用税后经营利润 NOPAT ÷ 投入资本（常采用期初或平均资本，资本范围也可能不同）。名称有时混用，但这两套计算口径不能直接比较；本页不把 ROC 改名为税后 ROIC。','This ROC is the Magic Formula’s pre-tax tangible-capital measure. Common ROIC uses after-tax operating profit (NOPAT) / invested capital, often opening or average capital with a different asset scope. Names are sometimes interchangeable, but the formulas are not directly comparable.')} <a href="https://pages.stern.nyu.edu/~adamodar/pdfiles/papers/returnmeasures.pdf" target="_blank" rel="noopener noreferrer">${tr('ROIC 定义依据（NYU Stern）','ROIC definitions (NYU Stern)')} ↗</a></p><p>${tr('EBIT / EV 为盈利收益率；EBIT /（净运营资本＋有形固定资本）为资本回报率。固定资本采用财报期末净账面值，包含使用权资产并将租赁负债计入 EV；酒店经营物业与单独列示的土地使用权按公司附注计入。不是 EBITDA，也不是净利润。','Earnings yield is EBIT / EV; ROC is EBIT / (net working capital + net tangible fixed capital). Net book values include ROU assets, operating hotel property and separately disclosed land rights; lease liabilities enter EV. EBIT is neither EBITDA nor net income.')}</p><p>${tr('只从 SEC 20-F、港交所／发行人年报、巨潮资讯年报读取财务数字。报价与汇率单独更新，保留实际交易日期。自动识别新年报，按公司规则读取、校验，再重算各年限；格式变化或来源失败时保留上一版已核实数据，并在公司明细显示状态。AI 不补造缺失数字。','Financial inputs come only from original SEC, HKEX/issuer and CNINFO reports. Prices and FX are updated separately with trading dates. New reports are discovered and validated automatically; failed extraction retains the last verified ledger with a company-level status. AI never invents financial inputs.')}</p><p>${tr('所有加减项下方都有来源与原始文本。表内百分比和亿元为展示舍入，实际排名使用未舍入数值。','Every input links to its original report and evidence. Displayed amounts are rounded; rankings use unrounded values.')}</p></details></section>`;
@@ -189,5 +240,5 @@
   }
   root.renderPersonalPortfolio=load;
   if (typeof document !== 'undefined') document.addEventListener('DOMContentLoaded',()=>{if(location.hash==='#personal')switchTab('personal');});
-  if (typeof module !== 'undefined') module.exports={rank,esc,capitalReading,earningsReading,financialAmount,companyCard,explanations,equations};
+  if (typeof module !== 'undefined') module.exports={rank,esc,capitalReading,earningsReading,financialAmount,valuationReading,companyCard,explanations,equations};
 })(typeof window !== 'undefined' ? window : globalThis);

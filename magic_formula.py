@@ -112,6 +112,8 @@ def rank(results):
 
 
 def validate_company(company):
+    from book_valuation import validate_book_valuation
+    validate_book_valuation(company)
     sources=company['sources']
     for listing in company.get('listings',[]):
         if listing['ordinarySharesPerQuoteUnit']>1:
