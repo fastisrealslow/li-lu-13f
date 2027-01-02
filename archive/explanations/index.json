@@ -1434,12 +1434,12 @@
       "reason": "ValueError: Unsupported scaled numerical claim: 600"
     },
     "pabrai-890538700bb512": {
-      "at": "2026-12-29T13:12:36+00:00",
+      "at": "2027-01-02T07:41:34+00:00",
       "status": "retry",
       "inputHash": "30f3e5564c03eb730615821a68a8fa602e8365e07ef182e5e80dfce1c1290856",
-      "failures": 17,
-      "nextAttemptAt": "2027-01-01T13:12:36+00:00",
-      "reason": "ValueError: Bilingual editorial review: The Chinese text incorrectly states the father passed away '26 years ago' while the English source says '26 years ago', but the context implies the mother died 'just under four years ago'. The Chinese translation correctly identifies the mother's death time as 'less than four years prior', which is accurate. However, the"
+      "failures": 18,
+      "nextAttemptAt": "2027-01-05T07:41:34+00:00",
+      "reason": "ValueError: Bilingual editorial review: The English text incorrectly states 'father never saw Dakshana before passing away 26 years ago', whereas the source (s2) says 'he never saw Dakshana' after stating he passed away 26 years ago; the phrasing implies the father died before seeing it, which is accurate, but the sentence structure in the summary could be cle"
     },
     "pabrai-341e9bdd1f2352": {
       "at": "2027-01-01T22:34:56+00:00",
@@ -4781,5 +4781,5 @@
       "reason": "ValueError: Bilingual editorial review: The source text (s1) states Buffett wanted his legacy as a teacher and considered himself one; the content section claims he viewed himself as a teacher 'throughout his life,' which is an unwarranted generalization not explicitly supported by s1.; The source text (s2) quotes Buffett saying people should say, 'Man, he was"
     }
   },
-  "updatedAt": "2027-01-02T07:39:39+00:00"
+  "updatedAt": "2027-01-02T07:41:34+00:00"
 }
