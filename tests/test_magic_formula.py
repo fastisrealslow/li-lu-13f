@@ -259,6 +259,31 @@ class ExtractionTests(unittest.TestCase):
         self.assertEqual(after['companies'][0]['financialStatus']['status'],'retained')
         self.assertEqual(max(p['year'] for p in cfg['companies'][0]['annuals']),2025)
 
+    def test_hk_flat_zero_volume_bar_uses_confirmed_same_session_market_close(self):
+        # Real 2026-12-31 half-day IFBH feed: raw history was flat 2.43
+        # at zero volume, quote header 2.315 after the session ended.
+        from update_personal_portfolio import quote_data
+        chart={'meta':{'symbol':'6603.HK','currency':'HKD','exchangeTimezoneName':'Asia/Hong_Kong','priceHint':3,
+             'regularMarketTime':1798690109,'regularMarketPrice':2.315,'regularMarketVolume':352600,
+             'regularMarketDayLow':2.155,'regularMarketDayHigh':2.55,
+             'currentTradingPeriod':{'regular':{'start':1798680600,'end':1798689960}}},
+             'timestamp':[1798594200,1798680600],'indicators':{'quote':[{'open':[2.295,2.43],'high':[2.3,2.43],
+             'low':[2.125,2.43],'close':[2.16,2.43],'volume':[48800,0]}]}}
+        def fetch():
+            payload={'chart':{'result':[chart],'error':None}}
+            with patch('update_personal_portfolio.request',return_value=json.dumps(payload).encode()),patch('update_personal_portfolio.time.time',return_value=1798900000):
+                return quote_data('6603.HK','HKD')
+        q=fetch();self.assertEqual((q['asOf'],q['price'],q['sessionTimestamp']),('2026-12-31',2.315,1798690109))
+        self.assertEqual(q['rejectedDailyClose'],2.43)
+        chart['meta']['regularMarketTime']=1798685000
+        with self.assertRaisesRegex(ValueError,'confirmed'):fetch()
+        chart['meta']['regularMarketTime']=1798690109
+        chart['indicators']['quote'][0]['volume'][1]=400
+        self.assertEqual(fetch()['price'],2.43)
+        chart['indicators']['quote'][0]['volume'][1]=0
+        chart['meta']['regularMarketVolume']=0
+        self.assertEqual(fetch()['price'],2.43)
+
     def test_quote_ignores_incomplete_current_session_and_carries_trading_date(self):
         payload={'chart':{'result':[{'meta':{'symbol':'SAMPLE','currency':'USD','exchangeTimezoneName':'America/New_York','priceHint':2,'currentTradingPeriod':{'regular':{'start':1000,'end':2000}}},'timestamp':[0,1500],'indicators':{'quote':[{'close':[10.1234,99]}]}}],'error':None}}
         with patch('update_personal_portfolio.request',return_value=json.dumps(payload).encode()),patch('update_personal_portfolio.time.time',return_value=2100):
