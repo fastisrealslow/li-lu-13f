@@ -9,6 +9,7 @@ import re
 from urllib.parse import urlsplit
 
 VERSION = 1
+WINDOWS = (1, 3, 5)
 BALANCE_FIELDS = (
     'currentAssets', 'cash', 'restrictedCash', 'currentFinancialAssets',
     'currentLiabilities', 'currentDebt', 'noncurrentDebt',
@@ -60,12 +61,12 @@ def financial_components(period):
 def calculate(company, quote, years=1):
     periods = sorted(company['annuals'], key=lambda x: x['end'], reverse=True)[:years]
     if len(periods) != years:
-        return {'status': 'incomplete', 'reason': f'需要 {years} 个完整年度财报','quote':quote,'years':years}
+        return {'status': 'incomplete', 'reason': f'需要 {years} 个完整年度财报（已核实 {sum(p["months"] == 12 for p in periods)} 个）','quote':quote,'years':years}
     if any(p['months'] != 12 for p in periods):
-        return {'status': 'incomplete', 'reason': '不能把半年财报当作全年','quote':quote,'years':years}
+        return {'status': 'incomplete', 'reason': '存在非完整12个月财报，不能当作全年','quote':quote,'years':years}
     ends=[int(p['end'][:4]) for p in periods]
     if years > 1 and ends != list(range(ends[0],ends[0]-years,-1)):
-        return {'status': 'incomplete', 'reason': '三年财报年度不连续','quote':quote,'years':years}
+        return {'status': 'incomplete', 'reason': f'{years}年财报年度不连续','quote':quote,'years':years}
     parts = [financial_components(p) for p in periods]
     ebit = sum(p['ebit'] for p in parts)/years
     capital = sum(p['investedCapital'] for p in parts)/years
@@ -83,7 +84,7 @@ def calculate(company, quote, years=1):
     if capital <= 0: reasons.append('投入资本非正数，资本回报率不适用')
     if ev <= 0: reasons.append('企业价值非正数，盈利收益率不适用')
     return dict(status='ranked' if not reasons else 'not_ranked',reason='；'.join(reasons),
-        capitalCaution=('三年平均资本为正，但有年度的投入资本非正数；比率对经营负债变化敏感' if years==3 and capital>0 and any(p['investedCapital']<=0 for p in parts) else ''),
+        capitalCaution=(('三年' if years==3 else '五年' if years==5 else f'{years}年')+'平均资本为正，但有年度的投入资本非正数；比率对经营负债变化敏感' if years>1 and capital>0 and any(p['investedCapital']<=0 for p in parts) else ''),
         years=years,periods=[p['end'][:4] for p in periods],ebit=ebit,
         investedCapital=capital,enterpriseValue=ev,equityValue=equity,
         earningsYield=ebit/ev if ev>0 else None,
@@ -121,8 +122,14 @@ def validate_company(company):
         url=urlsplit(source['url'])
         if url.scheme!='https' or url.hostname not in OFFICIAL_HOSTS:
             raise ValueError('Financial inputs must link to original issuer/SEC/HKEX/CNINFO reports')
-        if source.get('kind') not in ('annual_report','interim_report','financial_results') or not re.fullmatch(r'[a-f0-9]{64}',source.get('sha256','')):
+        if source.get('kind') not in ('annual_report','interim_report','financial_results','prospectus_accountants_report') or not re.fullmatch(r'[a-f0-9]{64}',source.get('sha256','')):
             raise ValueError('Missing financial-report identity or content digest')
+    if company.get('historyEvidence'):
+        e=company['historyEvidence']
+        if e.get('sourceId') not in sources or not e.get('evidence') or not isinstance(e.get('page'),int) or e['page']<1:
+            raise ValueError('Historical-period limitation needs original-report evidence')
+    if company.get('latestBalance') and company['latestBalance']['end']<max(p['end'] for p in company['annuals']):
+        raise ValueError('An older interim balance cannot override a later annual balance')
     for p in company['annuals']+([company['latestBalance']] if company.get('latestBalance') else []):
         required=BALANCE_FIELDS+('operatingProfit',)
         if p is (company.get('latestBalance') or max(company['annuals'],key=lambda a:a['end'])):

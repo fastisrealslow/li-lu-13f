@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from magic_formula import BALANCE_FIELDS, calculate, financial_components, rank, validate_dataset
+from magic_formula import BALANCE_FIELDS, WINDOWS, calculate, financial_components, rank, validate_dataset
 from personal_reports import InlineReport, PDFReport, extract_recipe, ads_conversion
 from update_personal_portfolio import update, retarget, quote_data
 
@@ -71,18 +71,48 @@ class FormulaTests(unittest.TestCase):
         results=rank(rows);self.assertEqual([r['id'] for r in results],['1','0','2','loss'])
         self.assertEqual(rows[0]['earningsRank'],1);self.assertEqual(rows[2]['earningsRank'],3)
 
-    def test_published_dataset_has_ten_holdings_and_reproducible_results(self):
+    def test_published_dataset_has_configured_holdings_and_watchlist_and_reproducible_results(self):
         data=json.loads((ROOT/'personal_portfolio.json').read_text());validate_dataset(data)
-        self.assertEqual({c['id'] for c in data['companies']},{'pdd','trt','lining','viva','langham','tme','wuliangye','miniso','carpenter','sihuan'})
+        self.assertEqual({c['id'] for c in data['companies']},{'pdd','trt','lining','viva','langham','tme','wuliangye','miniso','carpenter','sihuan','ifbh'})
         for c in data['companies']:
             latest=max(int(p['end'][:4]) for p in c['annuals'])
-            self.assertEqual([p['end'] for p in c['annuals']],[f'{y}-12-31' for y in range(latest,latest-3,-1)])
+            self.assertEqual([p['end'] for p in c['annuals']],[f'{y}-12-31' for y in range(latest,latest-len(c['annuals']),-1)])
             self.assertTrue(c['results'],c['id'])
         miniso=next(c for c in data['companies'] if c['id']=='miniso')
         calendar2023=next((p for p in miniso['annuals'] if p['end']=='2023-12-31'),None)
         if calendar2023:
             self.assertFalse(calendar2023['audited'])
             self.assertEqual(calendar2023['facts']['operatingProfit']['value'],2819648000)
+
+    def test_ifbh_inputs_latest_balance_and_insufficient_history(self):
+        d=json.loads((ROOT/'personal_portfolio.json').read_text())
+        c=next(c for c in d['companies'] if c['id']=='ifbh')
+        self.assertTrue(c['watchlist'])
+        self.assertEqual([p['end'] for p in c['annuals']],['2025-12-31','2024-12-31'])
+        self.assertEqual([p['facts']['operatingProfit']['value'] for p in c['annuals']],[25241000,39065000])
+        b=c['latestBalance'];self.assertEqual((b['end'],b['months']),('2026-06-30',6))
+        self.assertEqual(b['facts']['ordinaryShares']['value'],264778000)
+        self.assertEqual(b['facts']['cash']['value'],161580000)
+        self.assertEqual(b['facts']['restrictedCash']['value'],1015000)
+        self.assertEqual(c['sources'][c['historyEvidence']['sourceId']]['kind'],'prospectus_accountants_report')
+        results=c['results']['6603.HK']
+        self.assertEqual(results['1']['ebit'],25241000)
+        self.assertEqual(results['1']['investedCapital'],-1483000)
+        for y in ('3','5'):
+            self.assertEqual(results[y]['status'],'incomplete')
+            self.assertNotIn('earningsYield',results[y])
+        self.assertAlmostEqual(results['1']['enterpriseValue'],results['1']['equityValue']+1522000+16000-161580000)
+
+    def test_five_year_formula_and_gaps(self):
+        c,q=fixture()
+        for year,profit in [(2022,400),(2021,500)]:
+            p=copy.deepcopy(c['annuals'][-1]);p['end']=f'{year}-12-31'
+            p['facts']['operatingProfit']['value']=profit;c['annuals'].append(p)
+        r=calculate(c,q,5);self.assertEqual(r['ebit'],300)
+        self.assertAlmostEqual(r['returnOnCapital'],300/1100)
+        self.assertEqual(len(r['periods']),5)
+        c['annuals'][-1]['months']=13
+        self.assertEqual(calculate(c,q,5)['status'],'incomplete')
 
     def test_new_hk_reports_reconcile_key_disclosed_amounts(self):
         data=json.loads((ROOT/'personal_portfolio.json').read_text())
@@ -103,7 +133,7 @@ class FormulaTests(unittest.TestCase):
                     if year==2025:
                         self.assertEqual([period['facts'][k]['value'] for k in ('ordinaryShares','currentAssets','currentLiabilities')],[shares,ca,cl])
                         self.assertEqual(period['evCashLikeFinancialAssets']['value'],liquid)
-                self.assertEqual(set(issuer['results'][ticker]),{'1','3'})
+                self.assertEqual(set(issuer['results'][ticker]),{'1','3','5'})
                 self.assertEqual([p['year'] for p in config['annuals']],[int(p['end'][:4]) for p in annuals])
                 for period in annuals:
                     self.assertTrue(all(f.get('page') for f in period['facts'].values()))
@@ -219,7 +249,7 @@ class ExtractionTests(unittest.TestCase):
 
     def test_new_annual_report_refreshes_revised_comparatives(self):
         _,after,cfg=self.future_update();c=after['companies'][0]
-        self.assertEqual([p['end'] for p in c['annuals']],['2026-12-31','2025-12-31','2024-12-31'])
+        self.assertEqual([p['end'] for p in c['annuals']],['2026-12-31','2025-12-31','2024-12-31','2023-12-31'])
         self.assertEqual(c['annuals'][1]['facts']['operatingProfit']['value'],190)
         self.assertEqual(c['financialStatus']['status'],'updated')
 
@@ -242,7 +272,7 @@ class QuoteRefreshRegressionTests(unittest.TestCase):
         self.c=c
         for ticker in ('0123.HK','000123.SZ'):
             c['listings'].append({'ticker':ticker,'currency':'USD','ordinarySharesPerQuoteUnit':4})
-        c['results']={l['ticker']:{str(y):calculate(c,q,y) for y in (1,3)} for l in c['listings']}
+        c['results']={l['ticker']:{str(y):calculate(c,q,y) for y in WINDOWS} for l in c['listings']}
 
     def fetch(self,ticker,currency,date='2026-10-12'):
         return {'price':7.1 if ticker.endswith('=X') else 11,'currency':currency,
@@ -259,7 +289,7 @@ class QuoteRefreshRegressionTests(unittest.TestCase):
         self.assertEqual(errors,[])
         for t in ('0123.HK','000123.SZ'):
             q=old[t]['1']['quote']
-            self.assertEqual(self.c['results'][t],{str(y):calculate(self.c,q,y) for y in (1,3)})
+            self.assertEqual(self.c['results'][t],{str(y):calculate(self.c,q,y) for y in WINDOWS})
             self.assertNotEqual(self.c['results'][t],old[t])
         self.assertEqual(self.c['results']['SAMPLE']['1']['quote']['asOf'],'2026-10-12')
 
@@ -278,7 +308,7 @@ class QuoteRefreshRegressionTests(unittest.TestCase):
         q.update(fxDate='2026-10-09',fxSourceUrl='https://finance.yahoo.com/quote/USDCNY=X/')
         with patch('update_personal_portfolio.quote_data',side_effect=lambda t,c:self.fetch(t,c,date='2026-10-08' if t.endswith('=X') else '2026-10-12')):
             rebuild_results(self.c,{},[],{'US'})
-        for y in ('1','3'):
+        for y in ('1','3','5'):
             new=self.c['results']['SAMPLE'][y]['quote']
             self.assertEqual((new['asOf'],new['price'],new['fxDate'],new['fxToReportCurrency']),('2026-10-12',11,'2026-10-09',7))
 

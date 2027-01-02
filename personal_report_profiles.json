@@ -9975,6 +9975,971 @@
           }
         }
       ]
+    },
+    {
+      "id": "ifbh",
+      "discovery": {
+        "kind": "hkex",
+        "code": "06603"
+      },
+      "annuals": [
+        {
+          "year": 2025,
+          "sourceId": "ifbh-fy2025",
+          "selectors": {
+            "operatingProfit": {
+              "terms": [
+                {
+                  "coefficient": 1,
+                  "selector": {
+                    "signature": [
+                      "CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+                      "Gross profit",
+                      "Profit before tax"
+                    ],
+                    "row": "Profit before tax",
+                    "numberCount": 3,
+                    "numberIndex": 1,
+                    "multiplier": 1000,
+                    "unitPattern": "US\\$[’']000"
+                  }
+                },
+                {
+                  "coefficient": -1,
+                  "selector": {
+                    "signature": [
+                      "CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+                      "Gross profit",
+                      "Profit before tax"
+                    ],
+                    "row": "Interest income",
+                    "numberCount": 3,
+                    "numberIndex": 1,
+                    "multiplier": 1000,
+                    "unitPattern": "US\\$[’']000"
+                  }
+                },
+                {
+                  "coefficient": -1,
+                  "selector": {
+                    "signature": [
+                      "CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+                      "Gross profit",
+                      "Profit before tax"
+                    ],
+                    "row": "Finance costs",
+                    "numberCount": 3,
+                    "numberIndex": 1,
+                    "multiplier": 1000,
+                    "unitPattern": "US\\$[’']000"
+                  }
+                }
+              ]
+            },
+            "currentAssets": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "row": "Total current assets",
+              "numberCount": 4,
+              "numberIndex": 0,
+              "multiplier": 1000,
+              "unitPattern": "US\\$[’']000"
+            },
+            "cash": {
+              "terms": [
+                {
+                  "coefficient": 1,
+                  "selector": {
+                    "signature": [
+                      "22. CASH AT BANKS",
+                      "Money market funds",
+                      "Pledged deposits"
+                    ],
+                    "row": "Cash at banks\\s+[\\d,]+",
+                    "numberCount": 4,
+                    "numberIndex": 0,
+                    "multiplier": 1000,
+                    "unitPattern": "US\\$[’']000"
+                  }
+                },
+                {
+                  "coefficient": 1,
+                  "selector": {
+                    "signature": [
+                      "22. CASH AT BANKS",
+                      "Money market funds",
+                      "Pledged deposits"
+                    ],
+                    "row": "Money market funds\\s+[\\d,–—-]+",
+                    "numberCount": 4,
+                    "numberIndex": 0,
+                    "multiplier": 1000,
+                    "unitPattern": "US\\$[’']000"
+                  }
+                }
+              ]
+            },
+            "restrictedCash": {
+              "signature": [
+                "22. CASH AT BANKS",
+                "Money market funds",
+                "Pledged deposits"
+              ],
+              "row": "Pledged deposits\\s+[\\d,–—-]+",
+              "numberCount": 4,
+              "numberIndex": 0,
+              "multiplier": 1000,
+              "unitPattern": "US\\$[’']000"
+            },
+            "currentFinancialAssets": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "zeroPolicy": "货币市场基金与定存均含在银行现金附注，未另列可抵扣金融资产。",
+              "proof": "Cash at banks",
+              "forbid": "(?im)^.*(?:Financial assets at fair value|Short-term deposits)\\s"
+            },
+            "currentLiabilities": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "row": "Total current liabilities",
+              "numberCount": 4,
+              "numberIndex": 0,
+              "multiplier": 1000,
+              "unitPattern": "US\\$[’']000"
+            },
+            "currentDebt": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "zeroPolicy": "流动负债未单列借款；租赁负债另计。",
+              "proof": "Total current liabilities",
+              "forbid": "(?im)^.*(?:Bank borrowings|Interest-bearing borrowings|Bank loans|Current borrowings)\\b"
+            },
+            "noncurrentDebt": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION (continued)",
+                "Total non-current liabilities",
+                "Non-controlling interests"
+              ],
+              "zeroPolicy": "非流动负债未单列借款；租赁负债另计。",
+              "proof": "Total non-current liabilities",
+              "forbid": "(?im)^.*(?:Bank borrowings|Interest-bearing borrowings|Bank loans|Non-current borrowings)\\b"
+            },
+            "currentLeases": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "row": "Lease liabilities",
+              "numberCount": 5,
+              "numberIndex": 1,
+              "multiplier": 1000,
+              "unitPattern": "US\\$[’']000"
+            },
+            "noncurrentLeases": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION (continued)",
+                "Total non-current liabilities",
+                "Non-controlling interests"
+              ],
+              "row": "Lease liabilities",
+              "numberCount": 5,
+              "numberIndex": 1,
+              "multiplier": 1000,
+              "unitPattern": "US\\$[’']000"
+            },
+            "ppe": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "row": "Plant and equipment",
+              "numberCount": 5,
+              "numberIndex": 1,
+              "multiplier": 1000,
+              "unitPattern": "US\\$[’']000"
+            },
+            "rou": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "row": "Right-of-use assets",
+              "numberCount": 5,
+              "numberIndex": 1,
+              "multiplier": 1000,
+              "unitPattern": "US\\$[’']000"
+            },
+            "operatingInvestmentProperty": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "zeroPolicy": "无单列经营性投资物业。",
+              "proof": "Plant and equipment",
+              "forbid": "(?im)^.*Investment propert(?:y|ies)\\s"
+            },
+            "landUseRights": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "zeroPolicy": "无单列土地使用权，使用权资产另计。",
+              "proof": "Right-of-use assets",
+              "forbid": "(?im)^.*Land use rights\\s"
+            },
+            "minorityInterest": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION (continued)",
+                "Total non-current liabilities",
+                "Non-controlling interests"
+              ],
+              "row": "Non-controlling interests",
+              "numberCount": 4,
+              "numberIndex": 0,
+              "multiplier": 1000,
+              "unitPattern": "US\\$[’']000"
+            },
+            "preferredEquity": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION (continued)",
+                "Total non-current liabilities",
+                "Non-controlling interests"
+              ],
+              "zeroPolicy": "权益表无独立优先股资本。",
+              "proof": "Share capital",
+              "forbid": "(?im)^.*(?:Preference shares|Preferred shares)\\s"
+            },
+            "currentNonOperatingLiabilities": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "zeroPolicy": "未单列股息应付或其他非经营融资；外汇套保属于经营性风险管理。",
+              "proof": "Total current liabilities",
+              "forbid": "(?im)^.*Dividend payable\\s"
+            },
+            "otherNonOperatingCurrentAssets": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "row": "Loan receivables",
+              "numberCount": 5,
+              "numberIndex": 1,
+              "multiplier": 1000,
+              "unitPattern": "US\\$[’']000",
+              "occurrence": 1,
+              "matches": 2
+            },
+            "noncurrentCashLike": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "zeroPolicy": "非流动资产无单列非受限存款；计息贷款不是现金等价物。",
+              "proof": "Total non-current assets",
+              "forbid": "(?im)^.*(?:Non-current deposits|Long-term deposits)\\s"
+            },
+            "ordinaryShares": {
+              "signature": [
+                "SHARE CAPITAL",
+                "Shares were issued and",
+                "outstanding."
+              ],
+              "capturePattern": "As at 31 December 2025, ([\\d,]+) Shares were issued and",
+              "multiplier": 1
+            }
+          },
+          "labels": {
+            "currentAssets": "流动资产合计",
+            "cash": "非受限银行现金、货币基金及定期存款",
+            "restrictedCash": "流动受限现金",
+            "currentFinancialAssets": "已并入银行现金的金融资产不重复扣除",
+            "currentLiabilities": "流动负债合计",
+            "currentDebt": "短期借款／一年内到期债务",
+            "noncurrentDebt": "长期借款／债券",
+            "currentLeases": "流动租赁负债",
+            "noncurrentLeases": "非流动租赁负债",
+            "ppe": "物业、厂房、设备及在建工程净额",
+            "rou": "使用权资产净额",
+            "operatingInvestmentProperty": "经营性投资物业",
+            "landUseRights": "单独列示土地使用权净额",
+            "minorityInterest": "少数股东权益",
+            "preferredEquity": "永续／优先／赎回及金融衍生负债",
+            "currentNonOperatingLiabilities": "流动非经营负债（股利／投资／赎回等）",
+            "otherNonOperatingCurrentAssets": "单列计息应收贷款（流动部分）",
+            "noncurrentCashLike": "非受限长期定期存款（EV 抵扣）",
+            "ordinaryShares": "期末在外普通股（不含库存股）",
+            "operatingProfit": "推导 EBIT：税前利润－利息收入＋融资成本"
+          },
+          "cashLike": {
+            "signature": [
+              "STATEMENTS OF FINANCIAL POSITION",
+              "Total current assets",
+              "Net current assets"
+            ],
+            "zeroPolicy": "货币市场基金与定存均含在银行现金附注，未另列可抵扣金融资产。",
+            "proof": "Cash at banks",
+            "forbid": "(?im)^.*(?:Financial assets at fair value|Short-term deposits)\\s"
+          }
+        },
+        {
+          "year": 2024,
+          "sourceId": "ifbh-fy2025",
+          "selectors": {
+            "operatingProfit": {
+              "terms": [
+                {
+                  "coefficient": 1,
+                  "selector": {
+                    "signature": [
+                      "CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+                      "Gross profit",
+                      "Profit before tax"
+                    ],
+                    "row": "Profit before tax",
+                    "numberCount": 3,
+                    "numberIndex": 2,
+                    "multiplier": 1000,
+                    "unitPattern": "US\\$[’']000"
+                  }
+                },
+                {
+                  "coefficient": -1,
+                  "selector": {
+                    "signature": [
+                      "CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+                      "Gross profit",
+                      "Profit before tax"
+                    ],
+                    "row": "Interest income",
+                    "numberCount": 3,
+                    "numberIndex": 2,
+                    "multiplier": 1000,
+                    "unitPattern": "US\\$[’']000"
+                  }
+                },
+                {
+                  "coefficient": -1,
+                  "selector": {
+                    "signature": [
+                      "CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+                      "Gross profit",
+                      "Profit before tax"
+                    ],
+                    "row": "Finance costs",
+                    "numberCount": 3,
+                    "numberIndex": 2,
+                    "multiplier": 1000,
+                    "unitPattern": "US\\$[’']000"
+                  }
+                }
+              ]
+            },
+            "currentAssets": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "row": "Total current assets",
+              "numberCount": 4,
+              "numberIndex": 1,
+              "multiplier": 1000,
+              "unitPattern": "US\\$[’']000"
+            },
+            "cash": {
+              "terms": [
+                {
+                  "coefficient": 1,
+                  "selector": {
+                    "signature": [
+                      "22. CASH AT BANKS",
+                      "Money market funds",
+                      "Pledged deposits"
+                    ],
+                    "row": "Cash at banks\\s+[\\d,]+",
+                    "numberCount": 4,
+                    "numberIndex": 1,
+                    "multiplier": 1000,
+                    "unitPattern": "US\\$[’']000"
+                  }
+                },
+                {
+                  "coefficient": 1,
+                  "selector": {
+                    "signature": [
+                      "22. CASH AT BANKS",
+                      "Money market funds",
+                      "Pledged deposits"
+                    ],
+                    "row": "Money market funds\\s+[\\d,–—-]+",
+                    "numberCount": 4,
+                    "numberIndex": 1,
+                    "multiplier": 1000,
+                    "unitPattern": "US\\$[’']000"
+                  }
+                }
+              ]
+            },
+            "restrictedCash": {
+              "signature": [
+                "22. CASH AT BANKS",
+                "Money market funds",
+                "Pledged deposits"
+              ],
+              "row": "Pledged deposits\\s+[\\d,–—-]+",
+              "numberCount": 4,
+              "numberIndex": 1,
+              "multiplier": 1000,
+              "unitPattern": "US\\$[’']000"
+            },
+            "currentFinancialAssets": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "zeroPolicy": "货币市场基金与定存均含在银行现金附注，未另列可抵扣金融资产。",
+              "proof": "Cash at banks",
+              "forbid": "(?im)^.*(?:Financial assets at fair value|Short-term deposits)\\s"
+            },
+            "currentLiabilities": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "row": "Total current liabilities",
+              "numberCount": 4,
+              "numberIndex": 1,
+              "multiplier": 1000,
+              "unitPattern": "US\\$[’']000"
+            },
+            "currentDebt": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "zeroPolicy": "流动负债未单列借款；租赁负债另计。",
+              "proof": "Total current liabilities",
+              "forbid": "(?im)^.*(?:Bank borrowings|Interest-bearing borrowings|Bank loans|Current borrowings)\\b"
+            },
+            "noncurrentDebt": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION (continued)",
+                "Total non-current liabilities",
+                "Non-controlling interests"
+              ],
+              "zeroPolicy": "非流动负债未单列借款；租赁负债另计。",
+              "proof": "Total non-current liabilities",
+              "forbid": "(?im)^.*(?:Bank borrowings|Interest-bearing borrowings|Bank loans|Non-current borrowings)\\b"
+            },
+            "currentLeases": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "row": "Lease liabilities",
+              "numberCount": 5,
+              "numberIndex": 2,
+              "multiplier": 1000,
+              "unitPattern": "US\\$[’']000"
+            },
+            "noncurrentLeases": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION (continued)",
+                "Total non-current liabilities",
+                "Non-controlling interests"
+              ],
+              "row": "Lease liabilities",
+              "numberCount": 5,
+              "numberIndex": 2,
+              "multiplier": 1000,
+              "unitPattern": "US\\$[’']000"
+            },
+            "ppe": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "row": "Plant and equipment",
+              "numberCount": 5,
+              "numberIndex": 2,
+              "multiplier": 1000,
+              "unitPattern": "US\\$[’']000"
+            },
+            "rou": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "row": "Right-of-use assets",
+              "numberCount": 5,
+              "numberIndex": 2,
+              "multiplier": 1000,
+              "unitPattern": "US\\$[’']000"
+            },
+            "operatingInvestmentProperty": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "zeroPolicy": "无单列经营性投资物业。",
+              "proof": "Plant and equipment",
+              "forbid": "(?im)^.*Investment propert(?:y|ies)\\s"
+            },
+            "landUseRights": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "zeroPolicy": "无单列土地使用权，使用权资产另计。",
+              "proof": "Right-of-use assets",
+              "forbid": "(?im)^.*Land use rights\\s"
+            },
+            "minorityInterest": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION (continued)",
+                "Total non-current liabilities",
+                "Non-controlling interests"
+              ],
+              "row": "Non-controlling interests",
+              "numberCount": 4,
+              "numberIndex": 1,
+              "multiplier": 1000,
+              "unitPattern": "US\\$[’']000"
+            },
+            "preferredEquity": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION (continued)",
+                "Total non-current liabilities",
+                "Non-controlling interests"
+              ],
+              "zeroPolicy": "权益表无独立优先股资本。",
+              "proof": "Share capital",
+              "forbid": "(?im)^.*(?:Preference shares|Preferred shares)\\s"
+            },
+            "currentNonOperatingLiabilities": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "zeroPolicy": "未单列股息应付或其他非经营融资；外汇套保属于经营性风险管理。",
+              "proof": "Total current liabilities",
+              "forbid": "(?im)^.*Dividend payable\\s"
+            },
+            "otherNonOperatingCurrentAssets": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "row": "Loan receivables",
+              "numberCount": 5,
+              "numberIndex": 2,
+              "multiplier": 1000,
+              "unitPattern": "US\\$[’']000",
+              "occurrence": 1,
+              "matches": 2
+            },
+            "noncurrentCashLike": {
+              "signature": [
+                "STATEMENTS OF FINANCIAL POSITION",
+                "Total current assets",
+                "Net current assets"
+              ],
+              "zeroPolicy": "非流动资产无单列非受限存款；计息贷款不是现金等价物。",
+              "proof": "Total non-current assets",
+              "forbid": "(?im)^.*(?:Non-current deposits|Long-term deposits)\\s"
+            }
+          },
+          "labels": {
+            "currentAssets": "流动资产合计",
+            "cash": "非受限银行现金、货币基金及定期存款",
+            "restrictedCash": "流动受限现金",
+            "currentFinancialAssets": "已并入银行现金的金融资产不重复扣除",
+            "currentLiabilities": "流动负债合计",
+            "currentDebt": "短期借款／一年内到期债务",
+            "noncurrentDebt": "长期借款／债券",
+            "currentLeases": "流动租赁负债",
+            "noncurrentLeases": "非流动租赁负债",
+            "ppe": "物业、厂房、设备及在建工程净额",
+            "rou": "使用权资产净额",
+            "operatingInvestmentProperty": "经营性投资物业",
+            "landUseRights": "单独列示土地使用权净额",
+            "minorityInterest": "少数股东权益",
+            "preferredEquity": "永续／优先／赎回及金融衍生负债",
+            "currentNonOperatingLiabilities": "流动非经营负债（股利／投资／赎回等）",
+            "otherNonOperatingCurrentAssets": "单列计息应收贷款（流动部分）",
+            "noncurrentCashLike": "非受限长期定期存款（EV 抵扣）",
+            "ordinaryShares": "期末在外普通股（不含库存股）",
+            "operatingProfit": "推导 EBIT：税前利润－利息收入＋融资成本"
+          },
+          "cashLike": {
+            "signature": [
+              "STATEMENTS OF FINANCIAL POSITION",
+              "Total current assets",
+              "Net current assets"
+            ],
+            "zeroPolicy": "货币市场基金与定存均含在银行现金附注，未另列可抵扣金融资产。",
+            "proof": "Cash at banks",
+            "forbid": "(?im)^.*(?:Financial assets at fair value|Short-term deposits)\\s"
+          }
+        }
+      ],
+      "latestBalance": {
+        "year": 2026,
+        "end": "2026-06-30",
+        "months": 6,
+        "audited": false,
+        "sourceId": "ifbh-h12026",
+        "selectors": {
+          "operatingProfit": {
+            "terms": [
+              {
+                "coefficient": 1,
+                "selector": {
+                  "signature": [
+                    "INTERIM CONDENSED CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+                    "Gross profit",
+                    "PROFIT BEFORE TAX"
+                  ],
+                  "row": "PROFIT BEFORE TAX",
+                  "numberCount": 3,
+                  "numberIndex": 1,
+                  "multiplier": 1000,
+                  "unitPattern": "US\\$[’']000"
+                }
+              },
+              {
+                "coefficient": -1,
+                "selector": {
+                  "signature": [
+                    "INTERIM CONDENSED CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+                    "Gross profit",
+                    "PROFIT BEFORE TAX"
+                  ],
+                  "row": "Interest income",
+                  "numberCount": 2,
+                  "numberIndex": 0,
+                  "multiplier": 1000,
+                  "unitPattern": "US\\$[’']000"
+                }
+              },
+              {
+                "coefficient": -1,
+                "selector": {
+                  "signature": [
+                    "INTERIM CONDENSED CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+                    "Gross profit",
+                    "PROFIT BEFORE TAX"
+                  ],
+                  "row": "Finance costs",
+                  "numberCount": 2,
+                  "numberIndex": 0,
+                  "multiplier": 1000,
+                  "unitPattern": "US\\$[’']000"
+                }
+              }
+            ]
+          },
+          "currentAssets": {
+            "signature": [
+              "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+              "Total current assets",
+              "Total current liabilities"
+            ],
+            "row": "Total current assets",
+            "numberCount": 2,
+            "numberIndex": 0,
+            "multiplier": 1000,
+            "unitPattern": "US\\$[’']000"
+          },
+          "cash": {
+            "terms": [
+              {
+                "coefficient": 1,
+                "selector": {
+                  "signature": [
+                    "10. CASH AT BANKS",
+                    "Money market funds",
+                    "Cash and cash equivalents"
+                  ],
+                  "row": "^Cash at banks\\s+[\\d,]+",
+                  "numberCount": 2,
+                  "numberIndex": 0,
+                  "multiplier": 1000,
+                  "unitPattern": "US\\$[’']000"
+                }
+              },
+              {
+                "coefficient": 1,
+                "selector": {
+                  "signature": [
+                    "10. CASH AT BANKS",
+                    "Money market funds",
+                    "Cash and cash equivalents"
+                  ],
+                  "row": "^Money market funds\\s+[\\d,]+",
+                  "numberCount": 2,
+                  "numberIndex": 0,
+                  "multiplier": 1000,
+                  "unitPattern": "US\\$[’']000"
+                }
+              }
+            ]
+          },
+          "restrictedCash": {
+            "signature": [
+              "10. CASH AT BANKS",
+              "Money market funds",
+              "Cash and cash equivalents"
+            ],
+            "row": "^Pledged deposits\\s+[\\d,]+",
+            "numberCount": 2,
+            "numberIndex": 0,
+            "multiplier": 1000,
+            "unitPattern": "US\\$[’']000",
+            "occurrence": 0,
+            "matches": 1
+          },
+          "currentFinancialAssets": {
+            "signature": [
+              "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+              "Total current assets",
+              "Total current liabilities"
+            ],
+            "zeroPolicy": "货币基金与短期定存含于银行现金附注，不重复扣减。",
+            "proof": "Cash at banks",
+            "forbid": "(?im)^Financial assets at fair value"
+          },
+          "currentLiabilities": {
+            "signature": [
+              "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+              "Total current assets",
+              "Total current liabilities"
+            ],
+            "row": "Total current liabilities",
+            "numberCount": 2,
+            "numberIndex": 0,
+            "multiplier": 1000,
+            "unitPattern": "US\\$[’']000"
+          },
+          "currentDebt": {
+            "signature": [
+              "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+              "Total current assets",
+              "Total current liabilities"
+            ],
+            "zeroPolicy": "未单列借款；租赁负债另计。",
+            "proof": "Total current liabilities",
+            "forbid": "(?im)^(?:Bank borrowings|Interest-bearing borrowings|Bank loans|Current borrowings)\\b"
+          },
+          "noncurrentDebt": {
+            "signature": [
+              "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+              "(CONTINUED)",
+              "Non-controlling interests"
+            ],
+            "zeroPolicy": "未单列长期借款；租赁负债另计。",
+            "proof": "Total non-current liabilities",
+            "forbid": "(?im)^(?:Bank borrowings|Interest-bearing borrowings|Bank loans|Non-current borrowings)\\b"
+          },
+          "currentLeases": {
+            "signature": [
+              "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+              "Total current assets",
+              "Total current liabilities"
+            ],
+            "row": "^Lease liabilities",
+            "numberCount": 2,
+            "numberIndex": 0,
+            "multiplier": 1000,
+            "unitPattern": "US\\$[’']000"
+          },
+          "noncurrentLeases": {
+            "signature": [
+              "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+              "(CONTINUED)",
+              "Non-controlling interests"
+            ],
+            "row": "^Lease liabilities",
+            "numberCount": 2,
+            "numberIndex": 0,
+            "multiplier": 1000,
+            "unitPattern": "US\\$[’']000"
+          },
+          "ppe": {
+            "signature": [
+              "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+              "Total current assets",
+              "Total current liabilities"
+            ],
+            "row": "^Plant and equipment",
+            "numberCount": 3,
+            "numberIndex": 1,
+            "multiplier": 1000,
+            "unitPattern": "US\\$[’']000"
+          },
+          "rou": {
+            "signature": [
+              "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+              "Total current assets",
+              "Total current liabilities"
+            ],
+            "row": "^Right-of-use assets",
+            "numberCount": 2,
+            "numberIndex": 0,
+            "multiplier": 1000,
+            "unitPattern": "US\\$[’']000"
+          },
+          "operatingInvestmentProperty": {
+            "signature": [
+              "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+              "Total current assets",
+              "Total current liabilities"
+            ],
+            "zeroPolicy": "未单列经营性投资物业。",
+            "proof": "Plant and equipment",
+            "forbid": "(?im)^Investment propert(?:y|ies)\\b"
+          },
+          "landUseRights": {
+            "signature": [
+              "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+              "Total current assets",
+              "Total current liabilities"
+            ],
+            "zeroPolicy": "未单列独立土地使用权。",
+            "proof": "Right-of-use assets",
+            "forbid": "(?im)^Land use rights\\b"
+          },
+          "minorityInterest": {
+            "signature": [
+              "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+              "(CONTINUED)",
+              "Non-controlling interests"
+            ],
+            "row": "^Non-controlling interests",
+            "numberCount": 2,
+            "numberIndex": 0,
+            "multiplier": 1000,
+            "unitPattern": "US\\$[’']000"
+          },
+          "preferredEquity": {
+            "signature": [
+              "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+              "(CONTINUED)",
+              "Non-controlling interests"
+            ],
+            "zeroPolicy": "权益表无独立优先股。",
+            "proof": "Share capital",
+            "forbid": "(?im)^(?:Preference shares|Preferred shares)\\b"
+          },
+          "currentNonOperatingLiabilities": {
+            "signature": [
+              "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+              "Total current assets",
+              "Total current liabilities"
+            ],
+            "zeroPolicy": "未单列应付股息或非经营融资；采购外汇套保属经营风险管理。",
+            "proof": "Total current liabilities",
+            "forbid": "(?im)^Dividend payable"
+          },
+          "otherNonOperatingCurrentAssets": {
+            "signature": [
+              "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+              "Total current assets",
+              "Total current liabilities"
+            ],
+            "row": "^Loan receivables",
+            "numberCount": 2,
+            "numberIndex": 0,
+            "multiplier": 1000,
+            "unitPattern": "US\\$[’']000",
+            "occurrence": 1,
+            "matches": 2
+          },
+          "noncurrentCashLike": {
+            "signature": [
+              "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+              "Total current assets",
+              "Total current liabilities"
+            ],
+            "zeroPolicy": "未单列非流动非受限现金；长期贷款不视为现金。",
+            "proof": "Total non-current assets",
+            "forbid": "(?im)^(?:Non-current deposits|Long-term deposits)"
+          },
+          "ordinaryShares": {
+            "signature": [
+              "2025 final exempt one-tier dividend",
+              "treasury shares",
+              "EARNINGS PER SHARE"
+            ],
+            "capturePattern": "for every share of the Company[’\\']s ([\\d,]+) ordinary shares \\(excluding 1,888,800 treasury shares\\)",
+            "multiplier": 1
+          }
+        },
+        "labels": {
+          "currentAssets": "流动资产合计",
+          "cash": "非受限银行现金、货币基金及定期存款",
+          "restrictedCash": "流动受限现金",
+          "currentFinancialAssets": "已并入银行现金的金融资产不重复扣除",
+          "currentLiabilities": "流动负债合计",
+          "currentDebt": "短期借款／一年内到期债务",
+          "noncurrentDebt": "长期借款／债券",
+          "currentLeases": "流动租赁负债",
+          "noncurrentLeases": "非流动租赁负债",
+          "ppe": "物业、厂房、设备及在建工程净额",
+          "rou": "使用权资产净额",
+          "operatingInvestmentProperty": "经营性投资物业",
+          "landUseRights": "单独列示土地使用权净额",
+          "minorityInterest": "少数股东权益",
+          "preferredEquity": "永续／优先／赎回及金融衍生负债",
+          "currentNonOperatingLiabilities": "流动非经营负债（股利／投资／赎回等）",
+          "otherNonOperatingCurrentAssets": "单列计息应收贷款（流动部分）",
+          "noncurrentCashLike": "非受限长期定期存款（EV 抵扣）",
+          "ordinaryShares": "期末在外普通股（不含库存股）",
+          "operatingProfit": "推导 EBIT：税前利润－利息收入＋融资成本"
+        },
+        "cashLike": {
+          "signature": [
+            "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+            "Total current assets",
+            "Total current liabilities"
+          ],
+          "zeroPolicy": "货币基金与短期定存含于银行现金附注，不重复扣减。",
+          "proof": "Cash at banks",
+          "forbid": "(?im)^Financial assets at fair value"
+        }
+      }
     }
   ],
   "sources": {
@@ -9997,6 +10962,9 @@
     "t25": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0417/2026041701755.pdf",
     "t24": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0416/2025041601787.pdf",
     "s25": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042700708.pdf",
-    "s24": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0428/2025042801667.pdf"
+    "s24": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0428/2025042801667.pdf",
+    "ifbh-fy2025": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0327/2026032700938.pdf",
+    "ifbh-h12026": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082803036.pdf",
+    "ifbh-prospectus": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0620/2025062000033.pdf"
   }
 }

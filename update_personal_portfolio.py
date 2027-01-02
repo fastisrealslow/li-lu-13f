@@ -17,7 +17,7 @@ from urllib.parse import quote as urlquote, urlencode, urljoin, urlsplit
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 
-from magic_formula import calculate, validate_company, validate_dataset
+from magic_formula import calculate, validate_company, validate_dataset, WINDOWS
 from personal_reports import InlineReport, PDFReport, extract_recipe, ads_conversion
 
 ROOT=Path(__file__).resolve().parent
@@ -76,7 +76,7 @@ def original_report(url, cache):
 
 def read_period(profile, sources, reports, year=None):
     year=year or profile['year'];sid=profile['sourceId'];report=reports[sid]
-    p={'end':f'{year}-12-31','months':12,'audited':profile.get('audited',True),'facts':{},'ebitAdjustments':[]}
+    p={'end':profile.get('end',f'{year}-12-31'),'months':profile.get('months',12),'audited':profile.get('audited',True),'facts':{},'ebitAdjustments':[]}
     for field,selector in profile['selectors'].items():
         override=profile.get('overrides',{}).get(field)
         field_sid=override['sourceId'] if override else sid
@@ -183,7 +183,7 @@ def rebuild_results(c, quotes, failures, markets=None):
         ticker=listing['ticker']
         old=c['results'].get(ticker,{}).get('1',{}).get('quote')
         if markets is not None and listing_market(ticker) not in markets:
-            if old:c['results'][ticker]={str(years):calculate(c,old,years) for years in (1,3)}
+            if old:c['results'][ticker]={str(years):calculate(c,old,years) for years in WINDOWS}
             continue
         try:
             key=(ticker,listing['currency'])
@@ -201,20 +201,22 @@ def rebuild_results(c, quotes, failures, markets=None):
                     q.update({k:old[k] for k in ('fxToReportCurrency','fxDate','fxSourceUrl') if k in old})
                 else:
                     q.update(fxToReportCurrency=fx['price'],fxDate=fx['asOf'][:10],fxSourceUrl=fx['sourceUrl'])
-            c['results'][ticker]={str(years):calculate(c,q,years) for years in (1,3)}
+            c['results'][ticker]={str(years):calculate(c,q,years) for years in WINDOWS}
         except Exception as exc:
             failures.append(c['id']+' / '+ticker+' quote: '+str(exc))
             # Recalculate against retained dated quote after financial updates.
-            if old:c['results'][ticker]={str(years):calculate(c,old,years) for years in (1,3)}
+            if old:c['results'][ticker]={str(years):calculate(c,old,years) for years in WINDOWS}
 
 
 def verify_existing_reports(company,profile,reports,checked):
     """A byte change is acceptable only after replaying every consumed number."""
     changed={sid for sid,report in reports.items() if report.digest!=company['sources'][sid]['sha256']}
     replayed={};covered=set()
-    for spec in profile['annuals']:
+    specs=[(spec,next(p for p in company['annuals'] if int(p['end'][:4])==spec['year'])) for spec in profile['annuals']]
+    if profile.get('latestBalance'):
+        specs.append((profile['latestBalance'],company['latestBalance']))
+    for spec,stored in specs:
         extracted=read_period(spec,company['sources'],reports)
-        stored=next(p for p in company['annuals'] if int(p['end'][:4])==spec['year'])
         if set(extracted['facts'])!=set(stored['facts']):raise ValueError('Report fact scope changed')
         for field,fact in extracted['facts'].items():
             if abs(fact['value']-stored['facts'][field]['value'])>.001:raise ValueError('Report replay mismatch: '+field)
@@ -235,6 +237,8 @@ def verify_existing_reports(company,profile,reports,checked):
             source=company['sources'][sid];source['previousSha256']=source['sha256'];source['sha256']=reports[sid].digest
             source.update(verificationMethod='exact_financial_replay',verifiedAt=checked)
         company['annuals']=[replayed.get(p['end'],p) for p in company['annuals']]
+        if company.get('latestBalance'):
+            company['latestBalance']=replayed.get(company['latestBalance']['end'],company['latestBalance'])
         if ads:company['adsConversion']={**ads,'sourceId':company['adsConversion']['sourceId']}
         if company.get('financialStatus',{}).get('status')!='updated':
             company['financialStatus']={'checkedAt':checked,'status':'checked','message':'原始财报已复核，利润、现金、债务、股本及 ADS 比例等计算数据均与留存记录一致。'}
@@ -271,7 +275,7 @@ def update(data,config,cache,verify=False,discovery=True,quotes_enabled=True,mar
                                 listing['ordinarySharesPerQuoteUnit']=proof['value']
                     p=read_period(new_profile,candidate['sources'],reports)
                     candidate['annuals']=[p]+[a for a in candidate['annuals'] if a['end']!=p['end']]
-                    candidate['annuals']=sorted(candidate['annuals'],key=lambda a:a['end'],reverse=True)[:3]
+                    candidate['annuals']=sorted(candidate['annuals'],key=lambda a:a['end'],reverse=True)[:max(WINDOWS)]
                     # Re-read the prior year's comparative column too. A new
                     # report may restate it; old values cannot silently survive.
                     comparative_template=next((a for a in profile['annuals'] if a['year']==latest['year']-1 and a['sourceId']==latest['sourceId']),None)
@@ -280,10 +284,12 @@ def update(data,config,cache,verify=False,discovery=True,quotes_enabled=True,mar
                         comparative_profile=retarget(comparative_template,new['year']-1,sid)
                         prior=read_period(comparative_profile,candidate['sources'],reports)
                         candidate['annuals']=[prior if a['end']==prior['end'] else a for a in candidate['annuals']]
+                    if candidate.get('latestBalance') and p['end']>=candidate['latestBalance']['end']:
+                        candidate.pop('latestBalance');profile.pop('latestBalance',None)
                     validate_company(candidate)
-                    c.update(candidate);profile['annuals']=[new_profile]+[a for a in profile['annuals'] if a['year']!=new['year']]
+                    c.clear();c.update(candidate);profile['annuals']=[new_profile]+[a for a in profile['annuals'] if a['year']!=new['year']]
                     if comparative_profile:profile['annuals']=[comparative_profile if a['year']==comparative_profile['year'] else a for a in profile['annuals']]
-                    profile['annuals']=sorted(profile['annuals'],key=lambda a:a['year'],reverse=True)[:3];config['sources'][sid]=new['url']
+                    profile['annuals']=sorted(profile['annuals'],key=lambda a:a['year'],reverse=True)[:max(WINDOWS)];config['sources'][sid]=new['url']
                     c['financialStatus']={'checkedAt':checked,'status':'updated','message':'新年度原始财报已通过读取、分类与计算校验；上年度采用新年报的比较数。' if comparative_profile else '新年度原始财报已通过读取、分类与计算校验。'}
             if verify:
                 reports={sid:original_report(source['url'],cache) for sid,source in c['sources'].items()}
@@ -295,7 +301,7 @@ def update(data,config,cache,verify=False,discovery=True,quotes_enabled=True,mar
         if quotes_enabled:rebuild_results(c,quotes,failures,markets)
         else:
             for ticker,group in list(c.get('results',{}).items()):
-                q=group['1']['quote'];c['results'][ticker]={str(y):calculate(c,q,y) for y in (1,3)}
+                q=group['1']['quote'];c['results'][ticker]={str(y):calculate(c,q,y) for y in WINDOWS}
         validate_company(c)
         print(f"Personal {c['id']}: {c.get('financialStatus',{}).get('status','unknown')}",flush=True)
     data['checkedAt']=checked;data['updatedAt']=checked;data['updateStatus']={'failures':failures,'status':'partial' if failures else 'checked'}
