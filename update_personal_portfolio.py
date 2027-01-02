@@ -162,13 +162,42 @@ def quote_data(ticker, currency):
     # Use the most recent actual DAILY close and that session's timestamp.
     regular=meta.get('currentTradingPeriod',{}).get('regular',{})
     session_duration=regular.get('end',0)-regular.get('start',0)
-    pairs=[(ts,price) for ts,price in zip(chart.get('timestamp',[]),chart['indicators']['quote'][0]['close'])
+    bars=chart['indicators']['quote'][0]
+    pairs=[(index,ts,price) for index,(ts,price) in enumerate(zip(chart.get('timestamp',[]),bars['close']))
         if price is not None and price>0 and (session_duration<=0 or ts+session_duration<=time.time())]
     if not pairs:raise ValueError('No valid dated closing quote')
-    ts,price=pairs[-1]
-    date=datetime.fromtimestamp(ts,ZoneInfo(meta.get('exchangeTimezoneName','UTC'))).date().isoformat()
-    return {'price':round(price,int(meta.get('priceHint',6))),'currency':currency,'asOf':date,'sessionTimestamp':ts,'quoteType':'daily_close',
+    index,ts,price=pairs[-1]
+    tz=ZoneInfo(meta.get('exchangeTimezoneName','UTC'))
+    date=datetime.fromtimestamp(ts,tz).date().isoformat()
+    out={'price':round(price,int(meta.get('priceHint',6))),'currency':currency,'asOf':date,'sessionTimestamp':ts,'quoteType':'daily_close',
         'sourceUrl':'https://finance.yahoo.com/quote/'+urlquote(ticker,safe='')+'/','source':'Yahoo Finance daily close'}
+    # A HK equity's newest zero-volume, flat OHLC row can be a synthetic
+    # placeholder instead of the final session close.  Only replace such a
+    # row with a same-session regular-market quote *after* the market closed,
+    # backed by positive traded volume and a valid intraday range.  A genuine
+    # no-trade day is not automatically replaced.  FX and normal bars keep
+    # their existing behavior.  Fail closed on a contradictory, unverified
+    # same-session quote instead of replacing a known prior value.
+    if ticker.upper().endswith('.HK') and index==len(chart.get('timestamp',[]))-1:
+        def item(k):
+            values=bars.get(k,[])
+            return values[index] if index<len(values) else None
+        volume=item('volume')
+        fields=[item(k) for k in ('open','high','low','close')]
+        if volume in (None,0) and all(type(x) in (int,float) and abs(x-price)<1e-7 for x in fields):
+            mark=meta.get('regularMarketPrice');mt=meta.get('regularMarketTime');mv=meta.get('regularMarketVolume')
+            same_session=type(mt) in (int,float) and datetime.fromtimestamp(mt,tz).date().isoformat()==date
+            if same_session and type(mv) in (int,float) and mv>0:
+                start,end=regular.get('start'),regular.get('end')
+                low,high=meta.get('regularMarketDayLow'),meta.get('regularMarketDayHigh')
+                if not(type(start) in (int,float) and type(end) in (int,float) and start<end<=mt<=time.time()
+                    and datetime.fromtimestamp(start,tz).date().isoformat()==date
+                    and all(type(v) in (int,float) for v in (low,mark,high)) and 0<low<=mark<=high):
+                    raise ValueError('Flat zero-volume HK bar has no confirmed same-session closing quote')
+                out.update(price=round(mark,max(3,int(meta.get('priceHint',6)))),sessionTimestamp=mt,
+                    quoteType='regular_market_close',source='Yahoo Finance regular-session close (zero-volume placeholder excluded)',
+                    regularMarketVolume=mv,rejectedDailyClose=out['price'])
+    return out
 
 
 def listing_market(ticker):
