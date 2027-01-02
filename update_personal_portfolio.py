@@ -19,6 +19,7 @@ from urllib.error import HTTPError
 
 from magic_formula import calculate, validate_company, validate_dataset, WINDOWS
 from personal_reports import InlineReport, PDFReport, extract_recipe, ads_conversion
+from book_valuation import refresh_book_valuation
 
 ROOT=Path(__file__).resolve().parent
 UA='PersonalPortfolioResearch/1.0 (+https://github.com/fastisrealslow/li-lu-13f)'
@@ -327,6 +328,12 @@ def update(data,config,cache,verify=False,discovery=True,quotes_enabled=True,mar
         except Exception as exc:
             c.clear();c.update(original_company);profile.clear();profile.update(original_profile);config['sources']=original_sources
             failures.append(c['id']+' report: '+str(exc));c['financialStatus']={'checkedAt':checked,'status':'retained','message':'本次财报读取／校验未完成，沿用已核实年报：'+str(exc)}
+        try:
+            if refresh_book_valuation(c,profile,cache,original_report,retarget,verify,discovery):
+                c.pop('bookValuationStatus',None)
+        except Exception as exc:
+            c['bookValuationStatus']={'status':'retained','message':'账面估值财报读取失败，保留上一版日期：'+str(exc)}
+            failures.append(c['id']+' valuation: '+str(exc))
         if quotes_enabled:rebuild_results(c,quotes,failures,markets)
         else:
             for ticker,group in list(c.get('results',{}).items()):

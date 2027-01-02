@@ -846,6 +846,51 @@
         "label": "每份 ADS 对应普通股数量",
         "evidence": "handise or the merchant refunds the purchase price; ● “ADSs” are to our American depositary shares, each of which represents four Class A ordinary shares, par value US$0.000005 each; ● “China” or the “PRC” are to the People",
         "sourceId": "pdd-2025"
+      },
+      "bookValuation": {
+        "annual": {
+          "end": "2025-12-31",
+          "sourceId": "pdd-2025",
+          "sourceSha256": "306788e7f08ef681f2b29e0b0104ca6bd746dc2baf62cc3be315a48de36a98e3",
+          "facts": {
+            "netProfit": {
+              "value": 97842539000.0,
+              "evidence": "us-gaap:NetIncomeLoss; {'startdate': '2025-01-01', 'enddate': '2025-12-31', 'dimensions': False}; 97,842,539 × 10^3",
+              "concept": "us-gaap:NetIncomeLoss",
+              "contextId": "Duration_1_1_2025_To_12_31_2025_59m14yoACEew4MGzO6xPCw",
+              "raw": "97,842,539",
+              "scale": "3",
+              "sourceId": "pdd-2025",
+              "label": "归母净利润"
+            },
+            "parentEquity": {
+              "value": 413385156000.0,
+              "evidence": "us-gaap:StockholdersEquity; {'instant': '2025-12-31', 'dimensions': False}; 413,385,156 × 10^3",
+              "concept": "us-gaap:StockholdersEquity",
+              "contextId": "As_Of_12_31_2025_A5sykLE5T0aiRCn8_ICjUQ",
+              "raw": "413,385,156",
+              "scale": "3",
+              "sourceId": "pdd-2025",
+              "label": "归母权益"
+            },
+            "intangibles": {
+              "value": 15387000.0,
+              "evidence": "us-gaap:IntangibleAssetsNetExcludingGoodwill; {'instant': '2025-12-31', 'dimensions': False}; 15,387 × 10^3",
+              "terms": [
+                {
+                  "value": 15387000.0,
+                  "evidence": "us-gaap:IntangibleAssetsNetExcludingGoodwill; {'instant': '2025-12-31', 'dimensions': False}; 15,387 × 10^3",
+                  "concept": "us-gaap:IntangibleAssetsNetExcludingGoodwill",
+                  "contextId": "As_Of_12_31_2025_A5sykLE5T0aiRCn8_ICjUQ",
+                  "raw": "15,387",
+                  "scale": "3"
+                }
+              ],
+              "sourceId": "pdd-2025",
+              "label": "商誉及其他无形资产账面值（合并口径）"
+            }
+          }
+        }
       }
     },
     {
@@ -1620,6 +1665,116 @@
             "years": 5
           }
         }
+      },
+      "bookValuation": {
+        "annual": {
+          "end": "2025-12-31",
+          "sourceId": "trt-2025",
+          "sourceSha256": "f352d928a98961fff9e1b4c6ce7fc95a6fcc1ea3b09b395ace7964d6dd4254fd",
+          "facts": {
+            "netProfit": {
+              "value": 397216000.0,
+              "evidence": "Owners of the Company 本公司擁有人 397,216 500,278",
+              "page": 56,
+              "raw": "397,216",
+              "sourceId": "trt-2025",
+              "label": "归母净利润"
+            },
+            "parentEquity": {
+              "value": 4187890000.0,
+              "evidence": "+1 × (LIMITED Total equity 權益總額 4,368,861 4,246,434); -1 × (Non-controlling interests 非控股權益 180,971 171,074)",
+              "terms": [
+                {
+                  "value": 4368861000.0,
+                  "evidence": "LIMITED Total equity 權益總額 4,368,861 4,246,434",
+                  "page": 58,
+                  "raw": "4,368,861",
+                  "coefficient": 1
+                },
+                {
+                  "value": 180971000.0,
+                  "evidence": "Non-controlling interests 非控股權益 180,971 171,074",
+                  "page": 58,
+                  "raw": "180,971",
+                  "coefficient": -1
+                }
+              ],
+              "page": 58,
+              "sourceId": "trt-2025",
+              "label": "归母权益"
+            },
+            "intangibles": {
+              "value": 64494000.0,
+              "evidence": "Intangible assets 無形資產 18 64,494 67,313",
+              "page": 58,
+              "raw": "64,494",
+              "sourceId": "trt-2025",
+              "label": "商誉及其他无形资产账面值（合并口径）"
+            }
+          }
+        },
+        "interim": {
+          "end": "2026-06-30",
+          "sourceId": "trt-book-h12026",
+          "sourceSha256": "a58946b57439bc31f60662674b11b34b192849ded682ac0aff59662e87ded66d",
+          "facts": {
+            "netProfit": {
+              "value": 198200000.0,
+              "evidence": "Owners of the Company 198,200 234,866",
+              "page": 11,
+              "raw": "198,200",
+              "sourceId": "trt-book-h12026",
+              "label": "归母净利润"
+            },
+            "priorNetProfit": {
+              "value": 234866000.0,
+              "evidence": "Owners of the Company 198,200 234,866",
+              "page": 11,
+              "raw": "234,866",
+              "sourceId": "trt-book-h12026",
+              "label": "上年同期归母净利润"
+            },
+            "parentEquity": {
+              "value": 4054741000.0,
+              "evidence": "+1 × (MEDICINE Total equity 4,237,177 4,368,861); -1 × (Non-controlling interests 182,436 180,971)",
+              "terms": [
+                {
+                  "value": 4237177000.0,
+                  "evidence": "MEDICINE Total equity 4,237,177 4,368,861",
+                  "page": 13,
+                  "raw": "4,237,177",
+                  "coefficient": 1
+                },
+                {
+                  "value": 182436000.0,
+                  "evidence": "Non-controlling interests 182,436 180,971",
+                  "page": 13,
+                  "raw": "182,436",
+                  "coefficient": -1
+                }
+              ],
+              "page": 13,
+              "sourceId": "trt-book-h12026",
+              "label": "归母权益"
+            },
+            "intangibles": {
+              "value": 62589000.0,
+              "evidence": "Intangible assets 13 62,589 64,494",
+              "page": 13,
+              "raw": "62,589",
+              "sourceId": "trt-book-h12026",
+              "label": "商誉及其他无形资产账面值（合并口径）"
+            }
+          }
+        }
+      },
+      "bookValuationSources": {
+        "trt-book-h12026": {
+          "kind": "interim_report",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801870.pdf",
+          "title": "2026 中期报告／业绩公告",
+          "sha256": "a58946b57439bc31f60662674b11b34b192849ded682ac0aff59662e87ded66d"
+        }
       }
     },
     {
@@ -2321,6 +2476,86 @@
             },
             "years": 5
           }
+        }
+      },
+      "bookValuation": {
+        "annual": {
+          "end": "2025-12-31",
+          "sourceId": "lining-2025",
+          "sourceSha256": "a46bd100d9919bde1f9a64a286adbd404a31f13395428cb0f3c9a344817a8b3b",
+          "facts": {
+            "netProfit": {
+              "value": 2935743000.0,
+              "evidence": "Equity holders of the Company 2,935,743 3,012,918",
+              "page": 193,
+              "raw": "2,935,743",
+              "sourceId": "lining-2025",
+              "label": "归母净利润"
+            },
+            "parentEquity": {
+              "value": 27627499000.0,
+              "evidence": "Total equity 27,627,499 26,103,689",
+              "page": 195,
+              "raw": "27,627,499",
+              "sourceId": "lining-2025",
+              "label": "归母权益"
+            },
+            "intangibles": {
+              "value": 156823000.0,
+              "evidence": "Intangible assets 17 156,823 234,736",
+              "page": 195,
+              "raw": "156,823",
+              "sourceId": "lining-2025",
+              "label": "商誉及其他无形资产账面值（合并口径）"
+            }
+          }
+        },
+        "interim": {
+          "end": "2026-06-30",
+          "sourceId": "lining-book-h12026",
+          "sourceSha256": "7e53ed58da58a75bfb1a88e58c884e8a5728fd95468a569df3f5910c78a67f88",
+          "facts": {
+            "netProfit": {
+              "value": 1816185000.0,
+              "evidence": "Equity holders of the Company 1,816,185 1,737,422",
+              "page": 2,
+              "raw": "1,816,185",
+              "sourceId": "lining-book-h12026",
+              "label": "归母净利润"
+            },
+            "priorNetProfit": {
+              "value": 1737422000.0,
+              "evidence": "Equity holders of the Company 1,816,185 1,737,422",
+              "page": 2,
+              "raw": "1,737,422",
+              "sourceId": "lining-book-h12026",
+              "label": "上年同期归母净利润"
+            },
+            "parentEquity": {
+              "value": 28658629000.0,
+              "evidence": "Total equity 28,658,629 27,627,499",
+              "page": 5,
+              "raw": "28,658,629",
+              "sourceId": "lining-book-h12026",
+              "label": "归母权益"
+            },
+            "intangibles": {
+              "value": 581109000.0,
+              "evidence": "Intangible assets 581,109 156,823",
+              "page": 4,
+              "raw": "581,109",
+              "sourceId": "lining-book-h12026",
+              "label": "商誉及其他无形资产账面值（合并口径）"
+            }
+          }
+        }
+      },
+      "bookValuationSources": {
+        "lining-book-h12026": {
+          "kind": "interim_report",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0820/2026082001445.pdf",
+          "title": "2026 中期报告／业绩公告",
+          "sha256": "7e53ed58da58a75bfb1a88e58c884e8a5728fd95468a569df3f5910c78a67f88"
         }
       }
     },
@@ -3095,6 +3330,132 @@
             },
             "years": 5
           }
+        }
+      },
+      "bookValuation": {
+        "annual": {
+          "end": "2025-12-31",
+          "sourceId": "viva-2025",
+          "sourceSha256": "f81ce5a07af6eab8198dfcf372a6a53e0c0f9f58b12908c14fdb113ecf9df0a5",
+          "facts": {
+            "netProfit": {
+              "value": 170363000.0,
+              "evidence": "– Equity holders of the Company 170,363 (70,410)",
+              "page": 219,
+              "raw": "170,363",
+              "sourceId": "viva-2025",
+              "label": "归母净利润"
+            },
+            "parentEquity": {
+              "value": 7747795000.0,
+              "evidence": "+1 × (TOTAL EQUITY 8,731,410 8,197,200); -1 × (Non-controlling interests 983,615 941,883)",
+              "terms": [
+                {
+                  "value": 8731410000.0,
+                  "evidence": "TOTAL EQUITY 8,731,410 8,197,200",
+                  "page": 221,
+                  "raw": "8,731,410",
+                  "coefficient": 1
+                },
+                {
+                  "value": 983615000.0,
+                  "evidence": "Non-controlling interests 983,615 941,883",
+                  "page": 221,
+                  "raw": "983,615",
+                  "coefficient": -1
+                }
+              ],
+              "page": 221,
+              "sourceId": "viva-2025",
+              "label": "归母权益"
+            },
+            "intangibles": {
+              "value": 606827000.0,
+              "evidence": "Intangible assets 14 606,827 706,196",
+              "page": 220,
+              "raw": "606,827",
+              "sourceId": "viva-2025",
+              "label": "商誉及其他无形资产账面值（合并口径）"
+            },
+            "nonordinaryEquity": {
+              "value": 810621000.0,
+              "evidence": "Perpetual convertible bonds 32 810,621 810,621",
+              "page": 221,
+              "raw": "810,621",
+              "sourceId": "viva-2025",
+              "label": "归母权益内非普通股资本"
+            }
+          }
+        },
+        "interim": {
+          "end": "2026-06-30",
+          "sourceId": "viva-book-h12026",
+          "sourceSha256": "6ff16cf746463707359e6a73fb1501ad6d379a2f65199edc399bfdab5ed3cea4",
+          "facts": {
+            "netProfit": {
+              "value": 268799000.0,
+              "evidence": "Equity holders of the Company 268,799 181,503",
+              "page": 22,
+              "raw": "268,799",
+              "sourceId": "viva-book-h12026",
+              "label": "归母净利润"
+            },
+            "priorNetProfit": {
+              "value": 181503000.0,
+              "evidence": "Equity holders of the Company 268,799 181,503",
+              "page": 22,
+              "raw": "181,503",
+              "sourceId": "viva-book-h12026",
+              "label": "上年同期归母净利润"
+            },
+            "parentEquity": {
+              "value": 8328927000.0,
+              "evidence": "+1 × (TOTAL EQUITY 9,376,329 8,731,410); -1 × (Non-controlling interests 1,047,402 983,615)",
+              "terms": [
+                {
+                  "value": 9376329000.0,
+                  "evidence": "TOTAL EQUITY 9,376,329 8,731,410",
+                  "page": 24,
+                  "raw": "9,376,329",
+                  "coefficient": 1
+                },
+                {
+                  "value": 1047402000.0,
+                  "evidence": "Non-controlling interests 1,047,402 983,615",
+                  "page": 24,
+                  "raw": "1,047,402",
+                  "coefficient": -1
+                }
+              ],
+              "page": 24,
+              "sourceId": "viva-book-h12026",
+              "label": "归母权益"
+            },
+            "intangibles": {
+              "value": 572992000.0,
+              "evidence": "Intangible assets 於聯營公司及合營企業之 572,992 606,827",
+              "page": 23,
+              "raw": "572,992",
+              "sourceId": "viva-book-h12026",
+              "label": "商誉及其他无形资产账面值（合并口径）"
+            },
+            "nonordinaryEquity": {
+              "value": 810621000.0,
+              "evidence": "Perpetual convertible bonds 儲備 810,621 810,621",
+              "page": 24,
+              "raw": "810,621",
+              "sourceId": "viva-book-h12026",
+              "label": "归母权益内非普通股资本"
+            }
+          }
+        }
+      },
+      "bookValuationSources": {
+        "viva-book-h12026": {
+          "kind": "interim_report",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0824/2026082401259.pdf",
+          "title": "2026 中期报告／业绩公告",
+          "sha256": "6ff16cf746463707359e6a73fb1501ad6d379a2f65199edc399bfdab5ed3cea4"
         }
       }
     },
@@ -3893,6 +4254,86 @@
             },
             "years": 5
           }
+        }
+      },
+      "bookValuation": {
+        "annual": {
+          "end": "2025-12-31",
+          "sourceId": "langham-2025",
+          "sourceSha256": "12f637c916a3c5124b9907d96abebc9c9b07c14f755808107b8084f6ecf1523a",
+          "facts": {
+            "netProfit": {
+              "value": 54154000.0,
+              "evidence": "attributable to holders of Share Stapled Units 13 54,154 231,724",
+              "page": 144,
+              "raw": "54,154",
+              "sourceId": "langham-2025",
+              "label": "归母净利润"
+            },
+            "parentEquity": {
+              "value": 9528281000.0,
+              "evidence": "TOTAL EQUITY 9,528,281 9,502,411",
+              "page": 145,
+              "raw": "9,528,281",
+              "sourceId": "langham-2025",
+              "label": "归母权益"
+            },
+            "intangibles": {
+              "value": 0,
+              "evidence": "完整合并资产负债表未列示商誉或其他无形资产。",
+              "page": 145,
+              "policy": true,
+              "sourceId": "langham-2025",
+              "label": "商誉及其他无形资产账面值（合并口径）"
+            }
+          }
+        },
+        "interim": {
+          "end": "2026-06-30",
+          "sourceId": "langham-book-h12026",
+          "sourceSha256": "cba53085fab2e1cd2f023f464474b83f85727c4a93d68c8157d3b7b277c3eb12",
+          "facts": {
+            "netProfit": {
+              "value": 142538000.0,
+              "evidence": "holders of Share Stapled Units 10 142,538 (142,254)",
+              "page": 16,
+              "raw": "142,538",
+              "sourceId": "langham-book-h12026",
+              "label": "归母净利润"
+            },
+            "priorNetProfit": {
+              "value": -142254000.0,
+              "evidence": "holders of Share Stapled Units 10 142,538 (142,254)",
+              "page": 16,
+              "raw": "(142,254)",
+              "sourceId": "langham-book-h12026",
+              "label": "上年同期归母净利润"
+            },
+            "parentEquity": {
+              "value": 9591427000.0,
+              "evidence": "TOTAL EQUITY 9,591,427 9,528,281",
+              "page": 17,
+              "raw": "9,591,427",
+              "sourceId": "langham-book-h12026",
+              "label": "归母权益"
+            },
+            "intangibles": {
+              "value": 0,
+              "evidence": "完整合并资产负债表未列示商誉或其他无形资产。",
+              "page": 17,
+              "policy": true,
+              "sourceId": "langham-book-h12026",
+              "label": "商誉及其他无形资产账面值（合并口径）"
+            }
+          }
+        }
+      },
+      "bookValuationSources": {
+        "langham-book-h12026": {
+          "kind": "interim_report",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0813/2026081301224.pdf",
+          "title": "2026 中期报告／业绩公告",
+          "sha256": "cba53085fab2e1cd2f023f464474b83f85727c4a93d68c8157d3b7b277c3eb12"
         }
       }
     },
@@ -4995,6 +5436,139 @@
         "label": "每份 ADS 对应普通股数量",
         "evidence": " each class Trading Symbol(s) Name of each exchange on which registered American depositary shares, each ADS represents two Class A ordinary shares, par value US$0.000083 per share TME The New York Stock Exchange Clas",
         "sourceId": "tme-2025"
+      },
+      "bookValuation": {
+        "annual": {
+          "end": "2025-12-31",
+          "sourceId": "tme-2025",
+          "sourceSha256": "8f37af6a1e24b8f0a0085fe38c118a4effdb57a7a7a6ec4057a28e10ac8c96e5",
+          "facts": {
+            "netProfit": {
+              "value": 11056000000.0,
+              "evidence": "ifrs-full:ProfitLossAttributableToOwnersOfParent; {'startdate': '2025-01-01', 'enddate': '2025-12-31', 'dimensions': False}; 11,056 × 10^6",
+              "concept": "ifrs-full:ProfitLossAttributableToOwnersOfParent",
+              "contextId": "C_07456e8d-30ed-4690-a501-6437cdb67d25",
+              "raw": "11,056",
+              "scale": "6",
+              "sourceId": "tme-2025",
+              "label": "归母净利润"
+            },
+            "parentEquity": {
+              "value": 80287000000.0,
+              "evidence": "ifrs-full:EquityAttributableToOwnersOfParent; {'instant': '2025-12-31', 'dimensions': False}; 80,287 × 10^6",
+              "concept": "ifrs-full:EquityAttributableToOwnersOfParent",
+              "contextId": "C_17c4068b-59d7-49b6-87a4-00f3682261b6",
+              "raw": "80,287",
+              "scale": "6",
+              "sourceId": "tme-2025",
+              "label": "归母权益"
+            },
+            "intangibles": {
+              "value": 23420000000.0,
+              "evidence": "+1 × (ifrs-full:Goodwill; {'instant': '2025-12-31', 'dimensions': False}; 20,521 × 10^6); +1 × (ifrs-full:IntangibleAssetsOtherThanGoodwill; {'instant': '2025-12-31', 'dimensions': False}; 2,899 × 10^6)",
+              "terms": [
+                {
+                  "value": 20521000000.0,
+                  "evidence": "ifrs-full:Goodwill; {'instant': '2025-12-31', 'dimensions': False}; 20,521 × 10^6",
+                  "concept": "ifrs-full:Goodwill",
+                  "contextId": "C_17c4068b-59d7-49b6-87a4-00f3682261b6",
+                  "raw": "20,521",
+                  "scale": "6",
+                  "coefficient": 1
+                },
+                {
+                  "value": 2899000000.0,
+                  "evidence": "ifrs-full:IntangibleAssetsOtherThanGoodwill; {'instant': '2025-12-31', 'dimensions': False}; 2,899 × 10^6",
+                  "concept": "ifrs-full:IntangibleAssetsOtherThanGoodwill",
+                  "contextId": "C_17c4068b-59d7-49b6-87a4-00f3682261b6",
+                  "raw": "2,899",
+                  "scale": "6",
+                  "coefficient": 1
+                }
+              ],
+              "page": null,
+              "sourceId": "tme-2025",
+              "label": "商誉及其他无形资产账面值（合并口径）"
+            }
+          }
+        },
+        "interim": {
+          "end": "2026-09-30",
+          "sourceId": "tme-book-q32026",
+          "sourceSha256": "17804dc954578fb09c62efcdf033fffc0bf3578de00abbf0b04cbde7c5240757",
+          "facts": {
+            "netProfit": {
+              "value": 6716000000.0,
+              "evidence": "Equity holders of the Company 2,153 2,154 321 8,853 6,716 1,002",
+              "page": 9,
+              "raw": "6,716",
+              "sourceId": "tme-book-q32026",
+              "label": "归母净利润"
+            },
+            "priorNetProfit": {
+              "value": 8853000000.0,
+              "evidence": "Equity holders of the Company 2,153 2,154 321 8,853 6,716 1,002",
+              "page": 9,
+              "raw": "8,853",
+              "sourceId": "tme-book-q32026",
+              "label": "上年同期归母净利润"
+            },
+            "parentEquity": {
+              "value": 77742000000.0,
+              "evidence": "+1 × (Total equity 83,050 80,581 12,019); -1 × (Non-controlling interests 2,763 2,839 423)",
+              "terms": [
+                {
+                  "value": 80581000000.0,
+                  "evidence": "Total equity 83,050 80,581 12,019",
+                  "page": 15,
+                  "raw": "80,581",
+                  "coefficient": 1
+                },
+                {
+                  "value": 2839000000.0,
+                  "evidence": "Non-controlling interests 2,763 2,839 423",
+                  "page": 15,
+                  "raw": "2,839",
+                  "coefficient": -1
+                }
+              ],
+              "page": 15,
+              "sourceId": "tme-book-q32026",
+              "label": "归母权益"
+            },
+            "intangibles": {
+              "value": 35323000000.0,
+              "evidence": "+1 × (  Intangible assets 2,899 5,550 828); +1 × (  Goodwill 20,521 29,773 4,441)",
+              "terms": [
+                {
+                  "value": 5550000000.0,
+                  "evidence": "  Intangible assets 2,899 5,550 828",
+                  "page": 14,
+                  "raw": "5,550",
+                  "coefficient": 1
+                },
+                {
+                  "value": 29773000000.0,
+                  "evidence": "  Goodwill 20,521 29,773 4,441",
+                  "page": 14,
+                  "raw": "29,773",
+                  "coefficient": 1
+                }
+              ],
+              "page": 14,
+              "sourceId": "tme-book-q32026",
+              "label": "商誉及其他无形资产账面值（合并口径）"
+            }
+          }
+        }
+      },
+      "bookValuationSources": {
+        "tme-book-q32026": {
+          "kind": "financial_results",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1117/2026111700642.pdf",
+          "title": "2026 第三季度业绩公告",
+          "sha256": "17804dc954578fb09c62efcdf033fffc0bf3578de00abbf0b04cbde7c5240757"
+        }
       }
     },
     {
@@ -5857,6 +6431,54 @@
               "fxDate": "2026-12-31"
             },
             "years": 5
+          }
+        }
+      },
+      "bookValuation": {
+        "annual": {
+          "end": "2025-12-31",
+          "sourceId": "wuliangye-2025",
+          "sourceSha256": "09133e1f44b3bb4b2cebe211529ad68f5b04b6be10b43870f2a78c947d5910a4",
+          "facts": {
+            "netProfit": {
+              "value": 8954257202.51,
+              "evidence": "1.归属于母公司股东的净利润 31,853,172,533.98 | 8,954,257,202.51",
+              "page": 57,
+              "raw": "8,954,257,202.51",
+              "sourceId": "wuliangye-2025",
+              "label": "归母净利润"
+            },
+            "parentEquity": {
+              "value": 119932271234.99,
+              "evidence": "归属于母公司所有者权益合计 133,285,282,015.97 | 119,932,271,234.99",
+              "page": 53,
+              "raw": "119,932,271,234.99",
+              "sourceId": "wuliangye-2025",
+              "label": "归母权益"
+            },
+            "intangibles": {
+              "value": 2675948498.36,
+              "evidence": "+1 × (无形资产 2,674,326,878.83 2,671,286,519.55); +1 × (商誉 1,621,619.53 1,621,619.53)",
+              "terms": [
+                {
+                  "value": 2674326878.83,
+                  "evidence": "无形资产 2,674,326,878.83 2,671,286,519.55",
+                  "page": 52,
+                  "raw": "2,674,326,878.83",
+                  "coefficient": 1
+                },
+                {
+                  "value": 1621619.53,
+                  "evidence": "商誉 1,621,619.53 1,621,619.53",
+                  "page": 52,
+                  "raw": "1,621,619.53",
+                  "coefficient": 1
+                }
+              ],
+              "page": 52,
+              "sourceId": "wuliangye-2025",
+              "label": "商誉及其他无形资产账面值（合并口径）"
+            }
           }
         }
       }
@@ -6880,6 +7502,145 @@
         "label": "每份 ADS 对应普通股数量",
         "evidence": " ​ ​ Trading symbol (s) ​ ​ ​ Name of each exchange on which registered American depositary shares (each American depositary share representing four ordinary shares, par value US$0.00001 per share) ​ MNSO ​ The New York Stock Exchange",
         "sourceId": "miniso-2025"
+      },
+      "bookValuation": {
+        "annual": {
+          "end": "2025-12-31",
+          "sourceId": "miniso-2025",
+          "sourceSha256": "3675b8134e963add5ad3fead3a870afe0745ee88900fff6bacaf34d58e029443",
+          "facts": {
+            "netProfit": {
+              "value": 1205045000.0,
+              "evidence": "ifrs-full:ProfitLossAttributableToOwnersOfParent; {'startdate': '2025-01-01', 'enddate': '2025-12-31', 'dimensions': False}; 1,205,045 × 10^3",
+              "concept": "ifrs-full:ProfitLossAttributableToOwnersOfParent",
+              "contextId": "Duration_1_1_2025_To_12_31_2025_n--RFBPc3kqo_lyFtFXYuw",
+              "raw": "1,205,045",
+              "scale": "3",
+              "sourceId": "miniso-2025",
+              "label": "归母净利润"
+            },
+            "parentEquity": {
+              "value": 10618763000.0,
+              "evidence": "ifrs-full:EquityAttributableToOwnersOfParent; {'instant': '2025-12-31', 'dimensions': False}; 10,618,763 × 10^3",
+              "concept": "ifrs-full:EquityAttributableToOwnersOfParent",
+              "contextId": "As_Of_12_31_2025_pCvMjlULiECwkJ71cKjlCg",
+              "raw": "10,618,763",
+              "scale": "3",
+              "sourceId": "miniso-2025",
+              "label": "归母权益"
+            },
+            "intangibles": {
+              "value": 318138000.0,
+              "evidence": "+1 × (ifrs-full:Goodwill; {'instant': '2025-12-31', 'dimensions': False}; 223,187 × 10^3); +1 × (ifrs-full:IntangibleAssetsOtherThanGoodwill; {'instant': '2025-12-31', 'dimensions': False}; 94,951 × 10^3)",
+              "terms": [
+                {
+                  "value": 223187000.0,
+                  "evidence": "ifrs-full:Goodwill; {'instant': '2025-12-31', 'dimensions': False}; 223,187 × 10^3",
+                  "concept": "ifrs-full:Goodwill",
+                  "contextId": "As_Of_12_31_2025_pCvMjlULiECwkJ71cKjlCg",
+                  "raw": "223,187",
+                  "scale": "3",
+                  "coefficient": 1
+                },
+                {
+                  "value": 94951000.0,
+                  "evidence": "ifrs-full:IntangibleAssetsOtherThanGoodwill; {'instant': '2025-12-31', 'dimensions': False}; 94,951 × 10^3",
+                  "concept": "ifrs-full:IntangibleAssetsOtherThanGoodwill",
+                  "contextId": "As_Of_12_31_2025_pCvMjlULiECwkJ71cKjlCg",
+                  "raw": "94,951",
+                  "scale": "3",
+                  "coefficient": 1
+                }
+              ],
+              "page": null,
+              "sourceId": "miniso-2025",
+              "label": "商誉及其他无形资产账面值（合并口径）"
+            }
+          }
+        },
+        "interim": {
+          "end": "2026-09-30",
+          "sourceId": "miniso-book-q32026",
+          "sourceSha256": "26219cf713d763baf1c92368ed4024dee3acca69dfa2b5759633667684c56eb4",
+          "facts": {
+            "netProfit": {
+              "value": 1244767000.0,
+              "evidence": "Equity shareholders of the Company 440,539 283,216 42,244 1,346,569 1,244,767 185,661",
+              "page": 18,
+              "raw": "1,244,767",
+              "sourceId": "miniso-book-q32026",
+              "label": "归母净利润"
+            },
+            "priorNetProfit": {
+              "value": 1346569000.0,
+              "evidence": "Equity shareholders of the Company 440,539 283,216 42,244 1,346,569 1,244,767 185,661",
+              "page": 18,
+              "raw": "1,346,569",
+              "sourceId": "miniso-book-q32026",
+              "label": "上年同期归母净利润"
+            },
+            "parentEquity": {
+              "value": 10081477000.0,
+              "evidence": "+1 × (Total equity 10,719,271 10,197,763 1,521,032); -1 × (Non-controlling interests 100,508 116,286 17,344)",
+              "terms": [
+                {
+                  "value": 10197763000.0,
+                  "evidence": "Total equity 10,719,271 10,197,763 1,521,032",
+                  "page": 17,
+                  "raw": "10,197,763",
+                  "coefficient": 1
+                },
+                {
+                  "value": 116286000.0,
+                  "evidence": "Non-controlling interests 100,508 116,286 17,344",
+                  "page": 17,
+                  "raw": "116,286",
+                  "coefficient": -1
+                }
+              ],
+              "page": 17,
+              "sourceId": "miniso-book-q32026",
+              "label": "归母权益"
+            },
+            "intangibles": {
+              "value": 439220000.0,
+              "evidence": "+1 × (Intangible assets 94,951 231,831 34,578); +1 × (Goodwill 223,187 207,389 30,933)",
+              "terms": [
+                {
+                  "value": 231831000.0,
+                  "evidence": "Intangible assets 94,951 231,831 34,578",
+                  "page": 16,
+                  "raw": "231,831",
+                  "coefficient": 1
+                },
+                {
+                  "value": 207389000.0,
+                  "evidence": "Goodwill 223,187 207,389 30,933",
+                  "page": 16,
+                  "raw": "207,389",
+                  "coefficient": 1
+                }
+              ],
+              "page": 16,
+              "sourceId": "miniso-book-q32026",
+              "label": "商誉及其他无形资产账面值（合并口径）"
+            }
+          }
+        }
+      },
+      "bookValuationSources": {
+        "miniso-book-h12026": {
+          "kind": "interim_report",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0924/2026092400866.pdf",
+          "title": "2026 中期报告／业绩公告",
+          "sha256": "f74fa88c7c275956e4a2782900bae06bf15b5ac1be89cdc763ff029792e5ad73"
+        },
+        "miniso-book-q32026": {
+          "kind": "financial_results",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1117/2026111700378.pdf",
+          "title": "2026 第三季度业绩公告",
+          "sha256": "26219cf713d763baf1c92368ed4024dee3acca69dfa2b5759633667684c56eb4"
+        }
       }
     },
     {
@@ -8002,6 +8763,86 @@
             },
             "years": 5
           }
+        }
+      },
+      "bookValuation": {
+        "annual": {
+          "end": "2025-12-31",
+          "sourceId": "t25",
+          "sourceSha256": "2520fa3c49abec15e965fa5c21b77d9b35c0f23f3882a91deb399fc8567b74a5",
+          "facts": {
+            "netProfit": {
+              "value": 171027000.0,
+              "evidence": "Owners of the Company 171,027 171,366",
+              "page": 77,
+              "raw": "171,027",
+              "sourceId": "t25",
+              "label": "归母净利润"
+            },
+            "parentEquity": {
+              "value": 970204000.0,
+              "evidence": "TOTAL EQUITY 970,204 883,959",
+              "page": 80,
+              "raw": "970,204",
+              "sourceId": "t25",
+              "label": "归母权益"
+            },
+            "intangibles": {
+              "value": 0.0,
+              "evidence": "Intangible assets 16 – –",
+              "page": 79,
+              "raw": "–",
+              "sourceId": "t25",
+              "label": "商誉及其他无形资产账面值（合并口径）"
+            }
+          }
+        },
+        "interim": {
+          "end": "2026-06-30",
+          "sourceId": "carpenter-book-h12026",
+          "sourceSha256": "528c4f777ce172d0d85bf5e76ad71620621fddda6a3ee9bca270f77bd8a08661",
+          "facts": {
+            "netProfit": {
+              "value": 100486000.0,
+              "evidence": "Owners of the Company 100,486 109,046",
+              "page": 2,
+              "raw": "100,486",
+              "sourceId": "carpenter-book-h12026",
+              "label": "归母净利润"
+            },
+            "priorNetProfit": {
+              "value": 109046000.0,
+              "evidence": "Owners of the Company 100,486 109,046",
+              "page": 2,
+              "raw": "109,046",
+              "sourceId": "carpenter-book-h12026",
+              "label": "上年同期归母净利润"
+            },
+            "parentEquity": {
+              "value": 981498000.0,
+              "evidence": "TOTAL EQUITY 981,498 970,204",
+              "page": 4,
+              "raw": "981,498",
+              "sourceId": "carpenter-book-h12026",
+              "label": "归母权益"
+            },
+            "intangibles": {
+              "value": 0.0,
+              "evidence": "Intangible assets – –",
+              "page": 4,
+              "raw": "–",
+              "sourceId": "carpenter-book-h12026",
+              "label": "商誉及其他无形资产账面值（合并口径）"
+            }
+          }
+        }
+      },
+      "bookValuationSources": {
+        "carpenter-book-h12026": {
+          "kind": "interim_report",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082802030.pdf",
+          "title": "2026 中期报告／业绩公告",
+          "sha256": "528c4f777ce172d0d85bf5e76ad71620621fddda6a3ee9bca270f77bd8a08661"
         }
       }
     },
@@ -9434,6 +10275,146 @@
             "years": 5
           }
         }
+      },
+      "bookValuation": {
+        "annual": {
+          "end": "2025-12-31",
+          "sourceId": "s25",
+          "sourceSha256": "8f2b10ae3ac7e9797a7de38254af84a43e8cb6b868ed04d26424875fcf0762fd",
+          "facts": {
+            "netProfit": {
+              "value": 179696000.0,
+              "evidence": "本公司擁有人 Owners of the Company 179,696 (216,662)",
+              "page": 139,
+              "raw": "179,696",
+              "sourceId": "s25",
+              "label": "归母净利润"
+            },
+            "parentEquity": {
+              "value": 5849471000.0,
+              "evidence": "+1 × (總權益 Total equity 6,900,222 4,949,304); -1 × (非控股權益 Non-controlling interests 1,050,751 577,046)",
+              "terms": [
+                {
+                  "value": 6900222000.0,
+                  "evidence": "總權益 Total equity 6,900,222 4,949,304",
+                  "page": 142,
+                  "raw": "6,900,222",
+                  "coefficient": 1
+                },
+                {
+                  "value": 1050751000.0,
+                  "evidence": "非控股權益 Non-controlling interests 1,050,751 577,046",
+                  "page": 142,
+                  "raw": "1,050,751",
+                  "coefficient": -1
+                }
+              ],
+              "page": 142,
+              "sourceId": "s25",
+              "label": "归母权益"
+            },
+            "intangibles": {
+              "value": 955618000.0,
+              "evidence": "+1 × (商譽 Goodwill 16 1,853 1,853); +1 × (無形資產 Intangible assets 17 953,765 841,729)",
+              "terms": [
+                {
+                  "value": 1853000.0,
+                  "evidence": "商譽 Goodwill 16 1,853 1,853",
+                  "page": 141,
+                  "raw": "1,853",
+                  "coefficient": 1
+                },
+                {
+                  "value": 953765000.0,
+                  "evidence": "無形資產 Intangible assets 17 953,765 841,729",
+                  "page": 141,
+                  "raw": "953,765",
+                  "coefficient": 1
+                }
+              ],
+              "page": 141,
+              "sourceId": "s25",
+              "label": "商誉及其他无形资产账面值（合并口径）"
+            }
+          }
+        },
+        "interim": {
+          "end": "2026-06-30",
+          "sourceId": "sihuan-book-h12026",
+          "sourceSha256": "a2ac2a852597187a3e026ba15f130a1c9eb1201d71050f8d7c79ec07ab9c0156",
+          "facts": {
+            "netProfit": {
+              "value": 224704000.0,
+              "evidence": "Owners of the Company 224,704 102,603",
+              "page": 31,
+              "raw": "224,704",
+              "sourceId": "sihuan-book-h12026",
+              "label": "归母净利润"
+            },
+            "priorNetProfit": {
+              "value": 102603000.0,
+              "evidence": "Owners of the Company 224,704 102,603",
+              "page": 31,
+              "raw": "102,603",
+              "sourceId": "sihuan-book-h12026",
+              "label": "上年同期归母净利润"
+            },
+            "parentEquity": {
+              "value": 6149252000.0,
+              "evidence": "+1 × (Total equity 6,961,819 6,900,222); -1 × (Non-controlling interests 812,567 1,050,751)",
+              "terms": [
+                {
+                  "value": 6961819000.0,
+                  "evidence": "Total equity 6,961,819 6,900,222",
+                  "page": 34,
+                  "raw": "6,961,819",
+                  "coefficient": 1
+                },
+                {
+                  "value": 812567000.0,
+                  "evidence": "Non-controlling interests 812,567 1,050,751",
+                  "page": 34,
+                  "raw": "812,567",
+                  "coefficient": -1
+                }
+              ],
+              "page": 34,
+              "sourceId": "sihuan-book-h12026",
+              "label": "归母权益"
+            },
+            "intangibles": {
+              "value": 999414000.0,
+              "evidence": "+1 × (Goodwill 1,853 1,853); +1 × (Intangible assets 997,561 953,765)",
+              "terms": [
+                {
+                  "value": 1853000.0,
+                  "evidence": "Goodwill 1,853 1,853",
+                  "page": 33,
+                  "raw": "1,853",
+                  "coefficient": 1
+                },
+                {
+                  "value": 997561000.0,
+                  "evidence": "Intangible assets 997,561 953,765",
+                  "page": 33,
+                  "raw": "997,561",
+                  "coefficient": 1
+                }
+              ],
+              "page": 33,
+              "sourceId": "sihuan-book-h12026",
+              "label": "商誉及其他无形资产账面值（合并口径）"
+            }
+          }
+        }
+      },
+      "bookValuationSources": {
+        "sihuan-book-h12026": {
+          "kind": "interim_report",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600207.pdf",
+          "title": "2026 中期报告／业绩公告",
+          "sha256": "a2ac2a852597187a3e026ba15f130a1c9eb1201d71050f8d7c79ec07ab9c0156"
+        }
       }
     },
     {
@@ -10215,6 +11196,108 @@
               "fxSourceUrl": "https://finance.yahoo.com/quote/HKDUSD%3DX/"
             },
             "years": 5
+          }
+        }
+      },
+      "bookValuation": {
+        "annual": {
+          "end": "2025-12-31",
+          "sourceId": "ifbh-fy2025",
+          "sourceSha256": "c99148b835cbe0c0bb250aff9546766a1e69fee618d3cbe8bb068315da5651ee",
+          "facts": {
+            "netProfit": {
+              "value": 22768000.0,
+              "evidence": "本公司擁有人 Owners of the Company 22,768 33,316",
+              "page": 98,
+              "raw": "22,768",
+              "sourceId": "ifbh-fy2025",
+              "label": "归母净利润"
+            },
+            "parentEquity": {
+              "value": 170816000.0,
+              "evidence": "+1 × (權益總額 Total equity 170,832 48,089 167,516 18,274); -1 × (非控制性權益 Non-controlling interests 16 16 – –)",
+              "terms": [
+                {
+                  "value": 170832000.0,
+                  "evidence": "權益總額 Total equity 170,832 48,089 167,516 18,274",
+                  "page": 101,
+                  "raw": "170,832",
+                  "coefficient": 1
+                },
+                {
+                  "value": 16000.0,
+                  "evidence": "非控制性權益 Non-controlling interests 16 16 – –",
+                  "page": 101,
+                  "raw": "16",
+                  "coefficient": -1
+                }
+              ],
+              "page": 101,
+              "sourceId": "ifbh-fy2025",
+              "label": "归母权益"
+            },
+            "intangibles": {
+              "value": 7868000.0,
+              "evidence": "無形資產 Intangible assets 17 7,868 8,992 – –",
+              "page": 100,
+              "raw": "7,868",
+              "sourceId": "ifbh-fy2025",
+              "label": "商誉及其他无形资产账面值（合并口径）"
+            }
+          }
+        },
+        "interim": {
+          "end": "2026-06-30",
+          "sourceId": "ifbh-h12026",
+          "sourceSha256": "0894905c84f7d1a930fedc094a65635e4a0103c8f03dbc21df031e82f1ee351e",
+          "facts": {
+            "netProfit": {
+              "value": 4582000.0,
+              "evidence": "Owners of the parent 4,582 14,976",
+              "page": 2,
+              "raw": "4,582",
+              "sourceId": "ifbh-h12026",
+              "label": "归母净利润"
+            },
+            "priorNetProfit": {
+              "value": 14976000.0,
+              "evidence": "Owners of the parent 4,582 14,976",
+              "page": 2,
+              "raw": "14,976",
+              "sourceId": "ifbh-h12026",
+              "label": "上年同期归母净利润"
+            },
+            "parentEquity": {
+              "value": 164657000.0,
+              "evidence": "+1 × (Total equity 164,673 170,832); -1 × (Non-controlling interests 16 16)",
+              "terms": [
+                {
+                  "value": 164673000.0,
+                  "evidence": "Total equity 164,673 170,832",
+                  "page": 5,
+                  "raw": "164,673",
+                  "coefficient": 1
+                },
+                {
+                  "value": 16000.0,
+                  "evidence": "Non-controlling interests 16 16",
+                  "page": 5,
+                  "raw": "16",
+                  "coefficient": -1
+                }
+              ],
+              "page": 5,
+              "sourceId": "ifbh-h12026",
+              "label": "归母权益"
+            },
+            "intangibles": {
+              "value": 7311000.0,
+              "evidence": "Intangible assets 7,311 7,868",
+              "page": 4,
+              "raw": "7,311",
+              "sourceId": "ifbh-h12026",
+              "label": "商誉及其他无形资产账面值（合并口径）"
+            }
           }
         }
       }

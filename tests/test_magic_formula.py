@@ -386,3 +386,25 @@ class SourceRequestStabilityTests(unittest.TestCase):
             result=u.quote_data('SAMPLE','USD')
         self.assertEqual(result['price'],10)
         self.assertIn('query2.finance.yahoo.com',fetch.call_args.args[0])
+
+
+class BookValuationTests(unittest.TestCase):
+    def test_original_book_facts_exist_and_have_dates_for_every_company(self):
+        from book_valuation import validate_book_valuation
+        data=json.loads((ROOT/'personal_portfolio.json').read_text())
+        for c in data['companies']:
+            self.assertIn('bookValuation',c)
+            validate_book_valuation(c)
+            v=c['bookValuation']
+            self.assertEqual(v['annual']['end'],max(p['end'] for p in c['annuals']))
+            if v.get('interim'):
+                self.assertGreater(v['interim']['end'],v['annual']['end'])
+    def test_book_source_invalid_or_missing_fails_closed(self):
+        from book_valuation import validate_book_valuation
+        data=json.loads((ROOT/'personal_portfolio.json').read_text())
+        c=copy.deepcopy(next(x for x in data['companies'] if x['id']=='ifbh'))
+        c['bookValuation']['annual']['facts'].pop('intangibles')
+        with self.assertRaises(ValueError):validate_book_valuation(c)
+        c=copy.deepcopy(next(x for x in data['companies'] if x['id']=='ifbh'))
+        c['bookValuation']['annual']['facts']['intangibles']['value']=-1
+        with self.assertRaises(ValueError):validate_book_valuation(c)

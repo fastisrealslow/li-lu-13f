@@ -434,7 +434,30 @@
           },
           "audited": true
         }
-      ]
+      ],
+      "bookValuation": {
+        "year": 2025,
+        "sourceId": "pdd-2025",
+        "selectors": {
+          "netProfit": {
+            "concept": "us-gaap:NetIncomeLoss",
+            "instant": false,
+            "unit": "CNY"
+          },
+          "parentEquity": {
+            "concept": "us-gaap:StockholdersEquity",
+            "instant": true,
+            "unit": "CNY"
+          },
+          "intangibles": {
+            "sumConcepts": [
+              "us-gaap:IntangibleAssetsNetExcludingGoodwill",
+              "us-gaap:Goodwill"
+            ],
+            "unit": "CNY"
+          }
+        }
+      }
     },
     {
       "id": "trt",
@@ -1237,7 +1260,139 @@
           },
           "audited": true
         }
-      ]
+      ],
+      "bookValuation": {
+        "year": 2025,
+        "sourceId": "trt-2025",
+        "selectors": {
+          "netProfit": {
+            "signature": [
+              "CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+              "Profit attributable to:"
+            ],
+            "row": "^Owners of the Company 本公司擁有人",
+            "multiplier": 1000,
+            "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+            "xEnd": 0.87883
+          },
+          "parentEquity": {
+            "terms": [
+              {
+                "selector": {
+                  "signature": [
+                    "CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+                    "Non-controlling interests 非控股權益"
+                  ],
+                  "row": "Total equity 權益總額",
+                  "multiplier": 1000,
+                  "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+                  "xEnd": 0.87883
+                },
+                "coefficient": 1
+              },
+              {
+                "selector": {
+                  "signature": [
+                    "CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+                    "Non-controlling interests 非控股權益"
+                  ],
+                  "row": "^Non-controlling interests 非控股權益",
+                  "multiplier": 1000,
+                  "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+                  "xEnd": 0.87883
+                },
+                "coefficient": -1
+              }
+            ]
+          },
+          "intangibles": {
+            "signature": [
+              "CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+              "Non-controlling interests 非控股權益"
+            ],
+            "row": "^Intangible assets 無形資產",
+            "multiplier": 1000,
+            "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+            "xEnd": 0.87883
+          }
+        },
+        "interim": {
+          "sourceId": "trt-book-h12026",
+          "end": "2026-06-30",
+          "selectors": {
+            "netProfit": {
+              "signature": [
+                "CONDENSED CONSOLIDATED STATEMENT OF",
+                "PROFIT OR LOSS",
+                "Profit attributable to:",
+                "Six months ended 30 June"
+              ],
+              "row": "^Owners of the Company ",
+              "multiplier": 1000,
+              "xEnd": 0.74611,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+            },
+            "priorNetProfit": {
+              "signature": [
+                "CONDENSED CONSOLIDATED STATEMENT OF",
+                "PROFIT OR LOSS",
+                "Profit attributable to:",
+                "Six months ended 30 June"
+              ],
+              "row": "^Owners of the Company ",
+              "multiplier": 1000,
+              "xEnd": 0.87959,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+            },
+            "parentEquity": {
+              "terms": [
+                {
+                  "selector": {
+                    "signature": [
+                      "CONDENSED CONSOLIDATED STATEMENT OF",
+                      "FINANCIAL POSITION",
+                      "Intangible assets",
+                      "Total equity"
+                    ],
+                    "row": "Total equity ",
+                    "multiplier": 1000,
+                    "xEnd": 0.74611,
+                    "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+                  },
+                  "coefficient": 1
+                },
+                {
+                  "selector": {
+                    "signature": [
+                      "CONDENSED CONSOLIDATED STATEMENT OF",
+                      "FINANCIAL POSITION",
+                      "Intangible assets",
+                      "Total equity"
+                    ],
+                    "row": "^Non-controlling interests",
+                    "multiplier": 1000,
+                    "xEnd": 0.74611,
+                    "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+                  },
+                  "coefficient": -1
+                }
+              ]
+            },
+            "intangibles": {
+              "signature": [
+                "CONDENSED CONSOLIDATED STATEMENT OF",
+                "FINANCIAL POSITION",
+                "Intangible assets",
+                "Total equity"
+              ],
+              "row": "^Intangible assets ",
+              "multiplier": 1000,
+              "xEnd": 0.7461,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+            }
+          }
+        }
+      }
     },
     {
       "id": "lining",
@@ -2186,7 +2341,98 @@
           },
           "audited": true
         }
-      ]
+      ],
+      "bookValuation": {
+        "year": 2025,
+        "sourceId": "lining-2025",
+        "selectors": {
+          "netProfit": {
+            "signature": [
+              "CONSOLIDATED STATEMENT OF",
+              "PROFIT OR LOSS",
+              "EARNINGS PER SHARE"
+            ],
+            "row": "^Equity holders of the Company [0-9(]",
+            "multiplier": 1000,
+            "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+            "xEnd": 0.77623
+          },
+          "parentEquity": {
+            "signature": [
+              "CONSOLIDATED STATEMENT OF",
+              "FINANCIAL POSITION",
+              "NON-CURRENT ASSETS",
+              "Total equity"
+            ],
+            "row": "^Total equity ",
+            "multiplier": 1000,
+            "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+            "xEnd": 0.77624
+          },
+          "intangibles": {
+            "signature": [
+              "CONSOLIDATED STATEMENT OF",
+              "FINANCIAL POSITION",
+              "NON-CURRENT ASSETS",
+              "Total equity"
+            ],
+            "row": "^Intangible assets ",
+            "multiplier": 1000,
+            "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+            "xEnd": 0.77622
+          }
+        },
+        "interim": {
+          "sourceId": "lining-book-h12026",
+          "end": "2026-06-30",
+          "selectors": {
+            "netProfit": {
+              "signature": [
+                "INTERIM CONDENSED CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+                "Equity holders of the Company",
+                "Profit before income tax"
+              ],
+              "row": "^Equity holders of the Company [0-9(]",
+              "multiplier": 1000,
+              "xEnd": 0.78571,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+            },
+            "priorNetProfit": {
+              "signature": [
+                "INTERIM CONDENSED CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+                "Equity holders of the Company",
+                "Profit before income tax"
+              ],
+              "row": "^Equity holders of the Company [0-9(]",
+              "multiplier": 1000,
+              "xEnd": 0.92857,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+            },
+            "parentEquity": {
+              "signature": [
+                "Equity attributable to equity holders of the Company",
+                "Total equity and liabilities",
+                "Retained earnings"
+              ],
+              "row": "^Total equity [0-9(]",
+              "multiplier": 1000,
+              "xEnd": 0.78571,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+            },
+            "intangibles": {
+              "signature": [
+                "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+                "Intangible assets",
+                "Total assets"
+              ],
+              "row": "^Intangible assets ",
+              "multiplier": 1000,
+              "xEnd": 0.78571,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+            }
+          }
+        }
+      }
     },
     {
       "id": "viva",
@@ -3441,7 +3687,168 @@
           },
           "audited": true
         }
-      ]
+      ],
+      "bookValuation": {
+        "year": 2025,
+        "sourceId": "viva-2025",
+        "selectors": {
+          "netProfit": {
+            "signature": [
+              "綜合損益及其他全面收益表",
+              "Profit/(loss) attributable to:",
+              "Earnings/(loss) per share attributable"
+            ],
+            "row": "Equity holders of the Company [0-9(]",
+            "multiplier": 1000,
+            "matches": 2,
+            "occurrence": 0,
+            "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+            "xEnd": 0.75455
+          },
+          "parentEquity": {
+            "terms": [
+              {
+                "selector": {
+                  "signature": [
+                    "Consolidated Statement of Financial Position",
+                    "TOTAL EQUITY",
+                    "Perpetual convertible bonds"
+                  ],
+                  "row": "^TOTAL EQUITY",
+                  "multiplier": 1000,
+                  "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+                  "xEnd": 0.75455
+                },
+                "coefficient": 1
+              },
+              {
+                "selector": {
+                  "signature": [
+                    "Consolidated Statement of Financial Position",
+                    "TOTAL EQUITY",
+                    "Perpetual convertible bonds"
+                  ],
+                  "row": "^Non-controlling interests",
+                  "multiplier": 1000,
+                  "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+                  "xEnd": 0.75455
+                },
+                "coefficient": -1
+              }
+            ]
+          },
+          "intangibles": {
+            "signature": [
+              "Consolidated Statement of Financial Position",
+              "NON-CURRENT ASSETS",
+              "Intangible assets"
+            ],
+            "row": "^Intangible assets",
+            "multiplier": 1000,
+            "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+            "xEnd": 0.76818
+          },
+          "nonordinaryEquity": {
+            "signature": [
+              "Consolidated Statement of Financial Position",
+              "TOTAL EQUITY",
+              "Perpetual convertible bonds"
+            ],
+            "row": "^Perpetual convertible bonds",
+            "multiplier": 1000,
+            "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+            "xEnd": 0.75455
+          }
+        },
+        "interim": {
+          "sourceId": "viva-book-h12026",
+          "end": "2026-06-30",
+          "selectors": {
+            "netProfit": {
+              "signature": [
+                "STATEMENT OF PROFIT OR LOSS AND OTHER",
+                "COMPREHENSIVE INCOME (Continued)",
+                "Profit attributable to:",
+                "Earnings per share"
+              ],
+              "row": "^Equity holders of the Company [0-9(]",
+              "multiplier": 1000,
+              "xEnd": 0.74375,
+              "matches": 2,
+              "occurrence": 0,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+            },
+            "priorNetProfit": {
+              "signature": [
+                "STATEMENT OF PROFIT OR LOSS AND OTHER",
+                "COMPREHENSIVE INCOME (Continued)",
+                "Profit attributable to:",
+                "Earnings per share"
+              ],
+              "row": "^Equity holders of the Company [0-9(]",
+              "multiplier": 1000,
+              "xEnd": 0.86875,
+              "matches": 2,
+              "occurrence": 0,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+            },
+            "parentEquity": {
+              "terms": [
+                {
+                  "selector": {
+                    "signature": [
+                      "STATEMENT OF FINANCIAL POSITION",
+                      "TOTAL EQUITY",
+                      "Perpetual convertible bonds"
+                    ],
+                    "row": "^TOTAL EQUITY",
+                    "multiplier": 1000,
+                    "xEnd": 0.74375,
+                    "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+                  },
+                  "coefficient": 1
+                },
+                {
+                  "selector": {
+                    "signature": [
+                      "STATEMENT OF FINANCIAL POSITION",
+                      "TOTAL EQUITY",
+                      "Perpetual convertible bonds"
+                    ],
+                    "row": "^Non-controlling interests",
+                    "multiplier": 1000,
+                    "xEnd": 0.74375,
+                    "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+                  },
+                  "coefficient": -1
+                }
+              ]
+            },
+            "intangibles": {
+              "signature": [
+                "STATEMENT OF FINANCIAL POSITION",
+                "NON-CURRENT ASSETS",
+                "Intangible assets"
+              ],
+              "row": "^Intangible assets ",
+              "multiplier": 1000,
+              "xEnd": 0.725,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+            },
+            "nonordinaryEquity": {
+              "signature": [
+                "STATEMENT OF FINANCIAL POSITION",
+                "TOTAL EQUITY",
+                "Perpetual convertible bonds"
+              ],
+              "row": "^Perpetual convertible bonds",
+              "multiplier": 1000,
+              "xEnd": 0.74375,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+            }
+          }
+        }
+      }
     },
     {
       "id": "langham",
@@ -4362,7 +4769,95 @@
           },
           "audited": true
         }
-      ]
+      ],
+      "bookValuation": {
+        "year": 2025,
+        "sourceId": "langham-2025",
+        "selectors": {
+          "netProfit": {
+            "signature": [
+              "CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+              "attributable to holders of Share Stapled Units"
+            ],
+            "row": "^attributable to holders of Share Stapled Units",
+            "multiplier": 1000,
+            "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+            "xEnd": 0.7477
+          },
+          "parentEquity": {
+            "signature": [
+              "CONSOLIDATED STATEMENT OF",
+              "FINANCIAL POSITION",
+              "OF THE TRUST AND THE COMPANY",
+              "TOTAL EQUITY"
+            ],
+            "row": "^TOTAL EQUITY",
+            "multiplier": 1000,
+            "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+            "xEnd": 0.7477
+          },
+          "intangibles": {
+            "signature": [
+              "CONSOLIDATED STATEMENT OF",
+              "FINANCIAL POSITION",
+              "OF THE TRUST AND THE COMPANY",
+              "TOTAL EQUITY"
+            ],
+            "zeroPolicy": "完整合并资产负债表未列示商誉或其他无形资产。",
+            "proof": "Investment properties[\\s\\S]*TOTAL EQUITY",
+            "forbid": "(?im)^.*(?:Goodwill|Intangible assets)\\s"
+          }
+        },
+        "interim": {
+          "sourceId": "langham-book-h12026",
+          "end": "2026-06-30",
+          "selectors": {
+            "netProfit": {
+              "signature": [
+                "STATEMENT OF PROFIT OR LOSS AND OTHER",
+                "COMPREHENSIVE INCOME OF THE TRUST AND OF THE COMPANY",
+                "holders of Share Stapled Units"
+              ],
+              "row": "^holders of Share Stapled Units",
+              "multiplier": 1000,
+              "xEnd": 0.76352,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+            },
+            "priorNetProfit": {
+              "signature": [
+                "STATEMENT OF PROFIT OR LOSS AND OTHER",
+                "COMPREHENSIVE INCOME OF THE TRUST AND OF THE COMPANY",
+                "holders of Share Stapled Units"
+              ],
+              "row": "^holders of Share Stapled Units",
+              "multiplier": 1000,
+              "xEnd": 0.91472,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+            },
+            "parentEquity": {
+              "signature": [
+                "STATEMENT OF FINANCIAL POSITION OF THE TRUST",
+                "TOTAL EQUITY",
+                "Investment properties"
+              ],
+              "row": "^TOTAL EQUITY",
+              "multiplier": 1000,
+              "xEnd": 0.76352,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+            },
+            "intangibles": {
+              "signature": [
+                "STATEMENT OF FINANCIAL POSITION OF THE TRUST",
+                "TOTAL EQUITY",
+                "Investment properties"
+              ],
+              "zeroPolicy": "完整合并资产负债表未列示商誉或其他无形资产。",
+              "proof": "Investment properties[\\s\\S]*TOTAL EQUITY",
+              "forbid": "(?im)^.*(?:Goodwill|Intangible assets)\\s"
+            }
+          }
+        }
+      }
     },
     {
       "id": "tme",
@@ -4850,7 +5345,137 @@
           },
           "audited": true
         }
-      ]
+      ],
+      "bookValuation": {
+        "year": 2025,
+        "sourceId": "tme-2025",
+        "selectors": {
+          "netProfit": {
+            "concept": "ifrs-full:ProfitLossAttributableToOwnersOfParent",
+            "instant": false,
+            "unit": "CNY"
+          },
+          "parentEquity": {
+            "concept": "ifrs-full:EquityAttributableToOwnersOfParent",
+            "instant": true,
+            "unit": "CNY"
+          },
+          "intangibles": {
+            "terms": [
+              {
+                "selector": {
+                  "concept": "ifrs-full:Goodwill",
+                  "instant": true,
+                  "unit": "CNY"
+                },
+                "coefficient": 1
+              },
+              {
+                "selector": {
+                  "concept": "ifrs-full:IntangibleAssetsOtherThanGoodwill",
+                  "instant": true,
+                  "unit": "CNY"
+                },
+                "coefficient": 1
+              }
+            ]
+          }
+        },
+        "interim": {
+          "sourceId": "tme-book-q32026",
+          "end": "2026-09-30",
+          "selectors": {
+            "netProfit": {
+              "signature": [
+                "CONSOLIDATED INCOME STATEMENTS",
+                "Nine Months Ended September 30",
+                "Equity holders of the Company"
+              ],
+              "row": "^Equity holders of the Company ",
+              "xEnd": 0.84288,
+              "multiplier": 1000000,
+              "unitPattern": "in millions"
+            },
+            "priorNetProfit": {
+              "signature": [
+                "CONSOLIDATED INCOME STATEMENTS",
+                "Nine Months Ended September 30",
+                "Equity holders of the Company"
+              ],
+              "row": "^Equity holders of the Company ",
+              "xEnd": 0.74287,
+              "multiplier": 1000000,
+              "unitPattern": "in millions"
+            },
+            "parentEquity": {
+              "terms": [
+                {
+                  "selector": {
+                    "signature": [
+                      "Equity attributable to equity holders",
+                      "Total equity and liabilities",
+                      "As at September 30,"
+                    ],
+                    "row": "^Total equity [0-9(]",
+                    "xEnd": 0.79999,
+                    "multiplier": 1000000,
+                    "unitPattern": "in millions"
+                  },
+                  "coefficient": 1
+                },
+                {
+                  "selector": {
+                    "signature": [
+                      "Equity attributable to equity holders",
+                      "Total equity and liabilities",
+                      "As at September 30,"
+                    ],
+                    "row": "^Non-controlling interests ",
+                    "xEnd": 0.79996,
+                    "multiplier": 1000000,
+                    "unitPattern": "in millions"
+                  },
+                  "coefficient": -1
+                }
+              ]
+            },
+            "intangibles": {
+              "terms": [
+                {
+                  "selector": {
+                    "signature": [
+                      "CONSOLIDATED BALANCE SHEETS",
+                      "As at September 30,",
+                      "Goodwill",
+                      "Intangible assets"
+                    ],
+                    "row": "Intangible assets ",
+                    "xEnd": 0.79991,
+                    "multiplier": 1000000,
+                    "unitPattern": "in millions"
+                  },
+                  "coefficient": 1
+                },
+                {
+                  "selector": {
+                    "signature": [
+                      "CONSOLIDATED BALANCE SHEETS",
+                      "As at September 30,",
+                      "Goodwill",
+                      "Intangible assets"
+                    ],
+                    "row": "Goodwill ",
+                    "xEnd": 0.79988,
+                    "multiplier": 1000000,
+                    "unitPattern": "in millions"
+                  },
+                  "coefficient": 1
+                }
+              ]
+            }
+          }
+        }
+      }
     },
     {
       "id": "wuliangye",
@@ -5825,7 +6450,65 @@
           },
           "audited": true
         }
-      ]
+      ],
+      "bookValuation": {
+        "year": 2025,
+        "sourceId": "wuliangye-2025",
+        "selectors": {
+          "netProfit": {
+            "signature": [
+              "归属于母公司股东的净利润",
+              "归属于少数股东的综合收益总额"
+            ],
+            "row": "^1.归属于母公司股东的净利润",
+            "multiplier": 1,
+            "below": 14,
+            "xEnd": 0.63555
+          },
+          "parentEquity": {
+            "signature": [
+              "保险合同准备金",
+              "归属于母公司所有者权益合计"
+            ],
+            "row": "^归属于母公司所有者权益合计",
+            "multiplier": 1,
+            "below": 14,
+            "xEnd": 0.63554
+          },
+          "intangibles": {
+            "terms": [
+              {
+                "selector": {
+                  "signature": [
+                    "无形资产",
+                    "商誉",
+                    "流动负债合计",
+                    "资产总计"
+                  ],
+                  "row": "^无形资产 ",
+                  "multiplier": 1,
+                  "xEnd": 0.63555
+                },
+                "coefficient": 1
+              },
+              {
+                "selector": {
+                  "signature": [
+                    "无形资产",
+                    "商誉",
+                    "流动负债合计",
+                    "资产总计"
+                  ],
+                  "row": "^商誉 ",
+                  "multiplier": 1,
+                  "xEnd": 0.63558
+                },
+                "coefficient": 1
+              }
+            ]
+          }
+        }
+      }
     },
     {
       "id": "miniso",
@@ -6252,7 +6935,137 @@
           },
           "audited": false
         }
-      ]
+      ],
+      "bookValuation": {
+        "year": 2025,
+        "sourceId": "miniso-2025",
+        "selectors": {
+          "netProfit": {
+            "concept": "ifrs-full:ProfitLossAttributableToOwnersOfParent",
+            "instant": false,
+            "unit": "CNY"
+          },
+          "parentEquity": {
+            "concept": "ifrs-full:EquityAttributableToOwnersOfParent",
+            "instant": true,
+            "unit": "CNY"
+          },
+          "intangibles": {
+            "terms": [
+              {
+                "selector": {
+                  "concept": "ifrs-full:Goodwill",
+                  "instant": true,
+                  "unit": "CNY"
+                },
+                "coefficient": 1
+              },
+              {
+                "selector": {
+                  "concept": "ifrs-full:IntangibleAssetsOtherThanGoodwill",
+                  "instant": true,
+                  "unit": "CNY"
+                },
+                "coefficient": 1
+              }
+            ]
+          }
+        },
+        "interim": {
+          "sourceId": "miniso-book-q32026",
+          "end": "2026-09-30",
+          "selectors": {
+            "netProfit": {
+              "signature": [
+                "UNAUDITED CONDENSED CONSOLIDATED STATEMENTS OF PROFIT OR LOSS",
+                "Nine months ended September 30,",
+                "except for per ordinary share and per ADS data",
+                "Equity shareholders of the Company"
+              ],
+              "row": "^Equity shareholders of the Company ",
+              "xEnd": 0.83333,
+              "multiplier": 1000,
+              "unitPattern": "RMB[’ ]*000"
+            },
+            "priorNetProfit": {
+              "signature": [
+                "UNAUDITED CONDENSED CONSOLIDATED STATEMENTS OF PROFIT OR LOSS",
+                "Nine months ended September 30,",
+                "except for per ordinary share and per ADS data",
+                "Equity shareholders of the Company"
+              ],
+              "row": "^Equity shareholders of the Company ",
+              "xEnd": 0.73809,
+              "multiplier": 1000,
+              "unitPattern": "RMB[’ ]*000"
+            },
+            "parentEquity": {
+              "terms": [
+                {
+                  "selector": {
+                    "signature": [
+                      "UNAUDITED CONDENSED CONSOLIDATED STATEMENTS OF FINANCIAL POSITION (CONTINUED)",
+                      "Total equity and liabilities",
+                      "Equity attributable to equity shareholders of"
+                    ],
+                    "row": "^Total equity [0-9(]",
+                    "xEnd": 0.78571,
+                    "multiplier": 1000,
+                    "unitPattern": "RMB[’ ]*000"
+                  },
+                  "coefficient": 1
+                },
+                {
+                  "selector": {
+                    "signature": [
+                      "UNAUDITED CONDENSED CONSOLIDATED STATEMENTS OF FINANCIAL POSITION (CONTINUED)",
+                      "Total equity and liabilities",
+                      "Equity attributable to equity shareholders of"
+                    ],
+                    "row": "^Non-controlling interests ",
+                    "xEnd": 0.78571,
+                    "multiplier": 1000,
+                    "unitPattern": "RMB[’ ]*000"
+                  },
+                  "coefficient": -1
+                }
+              ]
+            },
+            "intangibles": {
+              "terms": [
+                {
+                  "selector": {
+                    "signature": [
+                      "UNAUDITED CONDENSED CONSOLIDATED STATEMENTS OF FINANCIAL POSITION",
+                      "Goodwill",
+                      "Intangible assets"
+                    ],
+                    "row": "^Intangible assets ",
+                    "xEnd": 0.78571,
+                    "multiplier": 1000,
+                    "unitPattern": "RMB[’ ]*000"
+                  },
+                  "coefficient": 1
+                },
+                {
+                  "selector": {
+                    "signature": [
+                      "UNAUDITED CONDENSED CONSOLIDATED STATEMENTS OF FINANCIAL POSITION",
+                      "Goodwill",
+                      "Intangible assets"
+                    ],
+                    "row": "^Goodwill ",
+                    "xEnd": 0.78571,
+                    "multiplier": 1000,
+                    "unitPattern": "RMB[’ ]*000"
+                  },
+                  "coefficient": 1
+                }
+              ]
+            }
+          }
+        }
+      }
     },
     {
       "id": "carpenter",
@@ -7828,7 +8641,96 @@
             ]
           }
         }
-      ]
+      ],
+      "bookValuation": {
+        "year": 2025,
+        "sourceId": "t25",
+        "selectors": {
+          "netProfit": {
+            "signature": [
+              "CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+              "Profit from operations",
+              "Owners of the Company"
+            ],
+            "row": "^Owners of the Company",
+            "multiplier": 1000,
+            "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+            "xEnd": 0.7381
+          },
+          "parentEquity": {
+            "signature": [
+              "CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+              "TOTAL EQUITY",
+              "CAPITAL AND RESERVES"
+            ],
+            "row": "^TOTAL EQUITY",
+            "multiplier": 1000,
+            "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+            "xEnd": 0.76191
+          },
+          "intangibles": {
+            "signature": [
+              "CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+              "Intangible assets",
+              "Net current assets"
+            ],
+            "row": "^Intangible assets",
+            "multiplier": 1000,
+            "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+            "xEnd": 0.76185
+          }
+        },
+        "interim": {
+          "sourceId": "carpenter-book-h12026",
+          "end": "2026-06-30",
+          "selectors": {
+            "netProfit": {
+              "signature": [
+                "CONDENSED CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+                "Profit from operations",
+                "Owners of the Company"
+              ],
+              "row": "^Owners of the Company",
+              "multiplier": 1000,
+              "xEnd": 0.7619,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+            },
+            "priorNetProfit": {
+              "signature": [
+                "CONDENSED CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+                "Profit from operations",
+                "Owners of the Company"
+              ],
+              "row": "^Owners of the Company",
+              "multiplier": 1000,
+              "xEnd": 0.92858,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+            },
+            "parentEquity": {
+              "signature": [
+                "CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+                "TOTAL EQUITY",
+                "Intangible assets"
+              ],
+              "row": "^TOTAL EQUITY",
+              "multiplier": 1000,
+              "xEnd": 0.78571,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+            },
+            "intangibles": {
+              "signature": [
+                "CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+                "TOTAL EQUITY",
+                "Intangible assets"
+              ],
+              "row": "^Intangible assets",
+              "multiplier": 1000,
+              "xEnd": 0.78571,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+            }
+          }
+        }
+      }
     },
     {
       "id": "sihuan",
@@ -9974,7 +10876,182 @@
             "unitPattern": "RMB[’']000"
           }
         }
-      ]
+      ],
+      "bookValuation": {
+        "year": 2025,
+        "sourceId": "s25",
+        "selectors": {
+          "netProfit": {
+            "signature": [
+              "CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+              "Finance expenses",
+              "Owners of the Company"
+            ],
+            "row": "Owners of the Company",
+            "multiplier": 1000,
+            "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+            "xEnd": 0.77915
+          },
+          "parentEquity": {
+            "terms": [
+              {
+                "selector": {
+                  "signature": [
+                    "CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+                    "TOTAL ASSETS LESS CURRENT LIABILITIES",
+                    "Total equity"
+                  ],
+                  "row": "^總權益 Total equity",
+                  "multiplier": 1000,
+                  "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+                  "xEnd": 0.78572
+                },
+                "coefficient": 1
+              },
+              {
+                "selector": {
+                  "signature": [
+                    "CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+                    "TOTAL ASSETS LESS CURRENT LIABILITIES",
+                    "Total equity"
+                  ],
+                  "row": "Non-controlling interests",
+                  "multiplier": 1000,
+                  "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+                  "xEnd": 0.78572
+                },
+                "coefficient": -1
+              }
+            ]
+          },
+          "intangibles": {
+            "terms": [
+              {
+                "selector": {
+                  "signature": [
+                    "CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+                    "Goodwill",
+                    "Intangible assets",
+                    "Total current assets"
+                  ],
+                  "row": "Goodwill ",
+                  "multiplier": 1000,
+                  "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+                  "xEnd": 0.78567
+                },
+                "coefficient": 1
+              },
+              {
+                "selector": {
+                  "signature": [
+                    "CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+                    "Goodwill",
+                    "Intangible assets",
+                    "Total current assets"
+                  ],
+                  "row": "Intangible assets",
+                  "multiplier": 1000,
+                  "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+                  "xEnd": 0.78565
+                },
+                "coefficient": 1
+              }
+            ]
+          }
+        },
+        "interim": {
+          "sourceId": "sihuan-book-h12026",
+          "end": "2026-06-30",
+          "selectors": {
+            "netProfit": {
+              "signature": [
+                "INTERIM CONDENSED CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+                "Finance expenses",
+                "Owners of the Company"
+              ],
+              "row": "^Owners of the Company ",
+              "multiplier": 1000,
+              "xEnd": 0.76191,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+            },
+            "priorNetProfit": {
+              "signature": [
+                "INTERIM CONDENSED CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+                "Finance expenses",
+                "Owners of the Company"
+              ],
+              "row": "^Owners of the Company ",
+              "multiplier": 1000,
+              "xEnd": 0.90477,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+            },
+            "parentEquity": {
+              "terms": [
+                {
+                  "selector": {
+                    "signature": [
+                      "Equity attributable to owners of the Company",
+                      "Total equity",
+                      "Total non-current liabilities"
+                    ],
+                    "row": "^Total equity ",
+                    "multiplier": 1000,
+                    "xEnd": 0.7619,
+                    "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+                  },
+                  "coefficient": 1
+                },
+                {
+                  "selector": {
+                    "signature": [
+                      "Equity attributable to owners of the Company",
+                      "Total equity",
+                      "Total non-current liabilities"
+                    ],
+                    "row": "^Non-controlling interests ",
+                    "multiplier": 1000,
+                    "xEnd": 0.7619,
+                    "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+                  },
+                  "coefficient": -1
+                }
+              ]
+            },
+            "intangibles": {
+              "terms": [
+                {
+                  "selector": {
+                    "signature": [
+                      "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+                      "Goodwill",
+                      "Intangible assets"
+                    ],
+                    "row": "^Goodwill ",
+                    "multiplier": 1000,
+                    "xEnd": 0.76198,
+                    "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+                  },
+                  "coefficient": 1
+                },
+                {
+                  "selector": {
+                    "signature": [
+                      "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+                      "Goodwill",
+                      "Intangible assets"
+                    ],
+                    "row": "^Intangible assets ",
+                    "multiplier": 1000,
+                    "xEnd": 0.762,
+                    "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000"
+                  },
+                  "coefficient": 1
+                }
+              ]
+            }
+          }
+        }
+      }
     },
     {
       "id": "ifbh",
@@ -10938,6 +12015,138 @@
           "zeroPolicy": "货币基金与短期定存含于银行现金附注，不重复扣减。",
           "proof": "Cash at banks",
           "forbid": "(?im)^Financial assets at fair value"
+        }
+      },
+      "bookValuation": {
+        "year": 2025,
+        "sourceId": "ifbh-fy2025",
+        "selectors": {
+          "netProfit": {
+            "signature": [
+              "CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+              "Profit for the year",
+              "Owners of the Company"
+            ],
+            "row": "Owners of the Company",
+            "multiplier": 1000,
+            "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+            "xEnd": 0.75238
+          },
+          "parentEquity": {
+            "terms": [
+              {
+                "selector": {
+                  "signature": [
+                    "STATEMENTS OF FINANCIAL POSITION (continued)",
+                    "Total non-current liabilities",
+                    "Non-controlling interests"
+                  ],
+                  "row": "Total equity",
+                  "multiplier": 1000,
+                  "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+                  "xEnd": 0.61428
+                },
+                "coefficient": 1
+              },
+              {
+                "selector": {
+                  "signature": [
+                    "STATEMENTS OF FINANCIAL POSITION (continued)",
+                    "Total non-current liabilities",
+                    "Non-controlling interests"
+                  ],
+                  "row": "Non-controlling interests",
+                  "multiplier": 1000,
+                  "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+                  "xEnd": 0.61428
+                },
+                "coefficient": -1
+              }
+            ]
+          },
+          "intangibles": {
+            "signature": [
+              "STATEMENTS OF FINANCIAL POSITION",
+              "Total current assets",
+              "Net current assets",
+              "Intangible assets"
+            ],
+            "row": "Intangible assets",
+            "multiplier": 1000,
+            "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+            "xEnd": 0.61428
+          }
+        },
+        "interim": {
+          "sourceId": "ifbh-h12026",
+          "end": "2026-06-30",
+          "selectors": {
+            "netProfit": {
+              "signature": [
+                "INTERIM CONDENSED CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+                "Six months ended 30 June",
+                "Owners of the parent"
+              ],
+              "row": "^Owners of the parent",
+              "multiplier": 1000,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+              "xEnd": 0.7619
+            },
+            "priorNetProfit": {
+              "signature": [
+                "INTERIM CONDENSED CONSOLIDATED STATEMENT OF PROFIT OR LOSS",
+                "Six months ended 30 June",
+                "Owners of the parent"
+              ],
+              "row": "^Owners of the parent",
+              "multiplier": 1000,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+              "xEnd": 0.90476
+            },
+            "parentEquity": {
+              "terms": [
+                {
+                  "selector": {
+                    "signature": [
+                      "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+                      "Total non-current liabilities",
+                      "Total equity"
+                    ],
+                    "row": "^Total equity",
+                    "multiplier": 1000,
+                    "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+                    "xEnd": 0.76191
+                  },
+                  "coefficient": 1
+                },
+                {
+                  "selector": {
+                    "signature": [
+                      "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+                      "Total non-current liabilities",
+                      "Total equity"
+                    ],
+                    "row": "^Non-controlling interests",
+                    "multiplier": 1000,
+                    "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+                    "xEnd": 0.76191
+                  },
+                  "coefficient": -1
+                }
+              ]
+            },
+            "intangibles": {
+              "signature": [
+                "INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION",
+                "Total current assets",
+                "Intangible assets"
+              ],
+              "row": "^Intangible assets",
+              "multiplier": 1000,
+              "unitPattern": "(?:HK\\$|RMB|US\\$)[’']000|千港元",
+              "xEnd": 0.7619
+            }
+          }
         }
       }
     }
